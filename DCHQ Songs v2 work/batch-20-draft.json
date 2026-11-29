@@ -1,0 +1,737 @@
+[
+ {
+  "title": "Jesus Omeka Nnaya",
+  "from": [
+   "Jesus omeka nnaya.pro"
+  ],
+  "base": "Jesus omeka nnaya.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus omeka nnaya\nI worship You today",
+     "Jesus omeka nnaya e\nI bow before Your throne"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Nara nara nara oh\nNara ekelem jiri bia",
+     "Onye di nso\nNara nara nara oh",
+     "Nara ekelem jiri bia\nOnye di nso",
+     "Onye di nso\nI lift my hands to You",
+     "Onye di nso\nCause only You deserve it",
+     "Onye di nso\nIhi nemerem ebuka",
+     "Chionye di nso\nTo You I give my all",
+     "Men may not understand\nHow far You've brought me",
+     "They may not understand\nMen may not understand",
+     "How far You've brought me\nThey may not understand"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Nara nara nara oh\nNara ekelem jiri bia",
+     "Onye di nso\nNara nara nara oh",
+     "Nara ekelem jiri bia\nOnye di nso",
+     "Onye di nso\nThe doer of all good things",
+     "Onye di nso\nInhe ikwuru ga eme",
+     "Onye di nso\nThe only precious Lamb of God",
+     "Onye di nso\nObata obiye",
+     "I can't imagine what I would be without You\nGo without You, can't live without You",
+     "I can't imagine what I will be without You\nWhere I would go without You",
+     "Can't live without You",
+     "Jesus, omeka nnaya, omeka nnaya, obato obiye\nJesus, omeka nnaya, inhe ikwuru ga eme",
+     "Men may not understand\nHow far You've brought me",
+     "They may not understand\nMen may not understand",
+     "How far You've brought me\nThey may not understand",
+     "Oh Jesus\nOmeka nnaya e",
+     "Obata obiye\nMen may not understand",
+     "How far You've brought me\nThey may not understand",
+     "Omeka nnaya e\nObata obiye",
+     "Omeka nnaya e (men may have written you off)\nOmeka nnaya e (Omeka nnaya will change your story)",
+     "Inhe ikwuru ga eme\nJehovah Ekwueme, oh",
+     "Omeka nnaya e",
+     "Destiny Changer\nWisdom of the wise",
+     "I don't know how You do it but I like it\nYou're consistent in all Your ways",
+     "You are closer than a friend\nI worship You",
+     "(The only true God!)\nI don't know how You do it but I like it",
+     "Jesus"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: The only true God!",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "44 slides became 38: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (5)",
+   "English meanings from the old part names moved to the slide notes (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kabiyesi Oo,Hosanna Oo",
+  "from": [
+   "Kabiyesi oo,Hosanna oo.pro"
+  ],
+  "base": "Kabiyesi oo,Hosanna oo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kabiyesi oo, Hosanna oo\n(King, Hosanna",
+     "Eyin Jesu Kristi, oba ayikun"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": [
+   "Chorus: a line is cut off in your copy after \"(King, Hosanna\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "Kadosh (We Worship You)",
+  "from": [
+   "Kadosh (We Worship You).pro"
+  ],
+  "base": "Kadosh (We Worship You).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Kadosh Kadosh Kadosh\nKadosh we worship You"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Halleluyah Halleluyah\nKadosh we worship You"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Yahweh Yahweh Yahweh\nYahweh we worship You"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Halleluyah Halleluyah\nYahweh we worship You"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "That's what we came here for\nThat's what we came here for",
+     "That's what I came here for\nThat's what I came here for"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus 1",
+   "Chorus 1",
+   "Verse 2",
+   "Verse 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Bridge",
+   "Chorus 2",
+   "Chorus 2"
+  ],
+  "changes": [
+   "12 slides became 6: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ke a Leboga Morena",
+  "from": [
+   "Ke a leboga Morena,.pro"
+  ],
+  "base": "Ke a leboga Morena,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ke a leboga Morena\nKe a leboga Morena",
+     "For all the so so of things you do for me o\nFor all the so so of things you do for me o",
+     "I wanna thank you, Lord my God\nI wanna thank you, Lord my God",
+     "For all the so so of things you do for me o\nFor all the so so of things you do for me o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kele Chineke",
+  "from": [
+   "Kele Chineke.pro"
+  ],
+  "base": "Kele Chineke.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kele Chineke\n(Give thanks to God)",
+     "Omeriwo\n(For He has won)"
+    ],
+    "notes": [
+     "",
+     "Meaning: Give thanks to God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kele Nu Chineke Nihe Na Odinma",
+  "from": [
+   "Kele nu Chineke Nihe na odinma.pro"
+  ],
+  "base": "Kele nu Chineke Nihe na odinma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kele nu Chineke Nihe na odinma\n(Give thanks to God for He is good)",
+     "Nihe na ru e mgbe ebighebi ka ebere Ya di\n(His mercies endure forever)"
+    ],
+    "notes": [
+     "",
+     "Meaning: Give thanks to God for He is good"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kelerem Chimo",
+  "from": [
+   "Kelerem Chimo.pro"
+  ],
+  "base": "Kelerem Chimo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kelerem Chimo\n(Thank my God)",
+     "Nwannem, Kelerem Chimo\n(My brother, thank my God)",
+     "Na Chim emela\n(For my God has done me well)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Kelerem Chimo Na Chi Me Mela",
+  "from": [
+   "Kelerem chimo na chi me mela..pro"
+  ],
+  "base": "Kelerem chimo na chi me mela..pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kelerem chimo na chi me mela"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kelerem Chineke Onye M Dabere",
+  "from": [
+   "Kelerem Chineke Onye m dabere.pro"
+  ],
+  "base": "Kelerem Chineke Onye m dabere.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kelerem Chineke Onye m dabere\n(Help me thank God whom I trust)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 slides became 1: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "King of Kings and Lord of Lords",
+  "from": [
+   "King of Kings and Lord of Lord.pro"
+  ],
+  "base": "King of Kings and Lord of Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "King of Kings and Lord of Lords\nLover of my soul Jehovah",
+     "One and only God I am\nJesus Christ the Holy Lamb"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Thy truth reaches the clouds\nYour mercy never runs out",
+     "We give You honor\nBe thou exalted",
+     "Above the heavens and above the earth\nI give all Glory unto your name"
+    ]
+   },
+   {
+    "name": "Verse 2 (2)",
+    "slides": [
+     "Hills melt in Your presence\nAnd Your foes tremble at Your",
+     "Awesome power\nI will rejoice now and forever 'cause You are mine",
+     "So gracious and so divine",
+     "He's a wonder, he's a wonder\nHe's a wonder, he's a wonder",
+     "He's a wonder, he's a wonder\nHe's a mighty God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kiri Dodo Oghene",
+  "from": [
+   "Kiri dodo Oghene.pro"
+  ],
+  "base": "Kiri dodo Oghene.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Kiri dodo Oghene"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Doh Oghene Doh"
+    ],
+    "notes": [
+     "Meaning: Let us thank our God"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Kiri doh doh, kiri doh doh\nKiri doh oh oh"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Kiri doh doh, kiri doh doh kiri doh"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Verse 3"
+  ],
+  "changes": [
+   "7 slides became 4: each part written once, the sung order saved as the song order.",
+   "empty slides removed (3)",
+   "English meanings from the old part names moved to the slide notes (4)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ko So Ba Bi Re",
+  "from": [
+   "Ko so ba bi re.pro"
+  ],
+  "base": "Ko so ba bi re.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ko so ba bi re\nKosi kosi",
+     "Laiye yi ati lorun\nKo so ba bi re",
+     "Your love is so great\nYou're merciful and gracious",
+     "You redeemed my soul\nFrom every destruction",
+     "I will sing your praise\nI will dance and lift you up",
+     "You've been so good to me\nNo one like you",
+     "No one like you",
+     "Kosi kosi"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Koinonia",
+  "from": [
+   "Koinonia!.pro"
+  ],
+  "base": "Koinonia!.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Koinonia!\nWhere it all begins!",
+     "In the Presence of He who is The End\nYet the Beginning",
+     "Here, we prepare a banquet for Our King to eat\nAnd He, in turn, invites us into His Inner chamber",
+     "There, we satisfy our King's yearning for intimacy\nBy responding to an eternal invite",
+     "The one He began with Adam when He would descend\nHis Throne daily in search of His beloved",
+     "Today, Eden still holds in its bosom echoes of a cry\nWe are never to ignore,\"Man, where are thou?'",
+     "For man was not made to exist\nOutside Koinonia with Elohim",
+     "Even the Psalmist declared, 'O Lord\nYou have been our dwelling place in all generations'",
+     "And in every generation God has left evidences of men\nWho accepted this invite to intimacy",
+     "From Enoch who walked with Him and was raptured alive\nAbraham, who He was called Friend",
+     "Moses with whom He spoke with face to face\nDavid a man after His heart",
+     "Or the Prophets and Apostles\nHe made His oracles",
+     "Many have lived pages of this book\nAnd every name we have known Him by",
+     "Rapha\nNissi",
+     "Jireh\nShammah",
+     "Elohim\nWas a birth child of GOD's intercourse with His men",
+     "A place where Divine fusion occurs, where the weak are made valiant\nAnd the little becomes a mighty oak",
+     "Where life is received\nIn place of death",
+     "Our insufficiency traded for His sufficiency\nAnd help is given to he who is without",
+     "Indeed, it is such an intimate exchange of identity\nIn this place, men take the form of the One he worships and Oneness is forged",
+     "In this place, men are equipped to reveal and\nUnveil the One he has met in the Secret",
+     "Friends, the invite remains as He says\nI stand at the door and knock and to he who opens",
+     "I will come in and dine with him and he with me",
+     "Tonight, Let us in unison respond to His call for intimacy\nRaise for Yourself true worshippers",
+     "A people of His presence\nCome bow before His feet",
+     "Come in surrender to Him\nFor there is One to whom we all pay full obeisance",
+     "The Eternal\nAlmighty",
+     "Incomparable\nOnly Potentate",
+     "In a class all by Himself\nThe Father of Spirits",
+     "The Rauch Elohim\nThe Life alive in us",
+     "Breathe upon us oh\nWind of the Spirit",
+     "Ruach Hakodesh!\nRuach Hakodesh!",
+     "Come and do or we do in vain"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (28)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kpo Ya Omemma",
+  "from": [
+   "Kpo Ya Omemma.pro"
+  ],
+  "base": "Kpo Ya Omemma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpo Ya Omemma\n(Call Him the Doer of good things)",
+     "Omemma\n(The Doer of good things)"
+    ],
+    "notes": [
+     "",
+     "Meaning: Call Him the Doer of good things"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kpukpru S'abasi",
+  "from": [
+   "Kpukpru S’abasi 1.pro"
+  ],
+  "base": "Kpukpru S’abasi 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpukpru S'abasi\nAnamde Ku'wem Mi\nEmenyene Nyo",
+     "Emenyene Nyo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Kpukpru S'abasi",
+  "from": [
+   "Kpukpru S’abasi.pro"
+  ],
+  "base": "Kpukpru S’abasi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpukpru S'abasi, Anamde Ku'wem Mi\n(What God did in my life is …)",
+     "Emenyene Nyo (Marvelous)",
+     "Kpukpru S'abasi\nAnamde Ku'wem Mi",
+     "Emenyene Nyo\n(Marvelous }"
+    ],
+    "notes": [
+     "",
+     "Meaning: What God did in my life is …",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": [
+   "Chorus: a line is cut off in your copy after \"(Marvelous }\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "Kuwara Ya Aka Mara Nma",
+  "from": [
+   "Kuwara ya aka Mara nma.pro"
+  ],
+  "base": "Kuwara ya aka Mara nma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kuwara ya aka Mara nma\nAkaa",
+     "Akaa\n(Clap)",
+     "Akaa eeeh"
+    ],
+    "notes": [
+     "",
+     "Meaning: Clap for Jesus",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Kuwara Ya Aka Maranma",
+  "from": [
+   "kuwara ya aka maranma.pro"
+  ],
+  "base": "kuwara ya aka maranma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kuwara ya aka maranma",
+     "Aka ( clap )",
+     "Aka eh eh eh\nAka eh eh eh",
+     "Aka eh eh eh\nAka ah ah ah"
+    ],
+    "notes": [
+     "",
+     "Meaning: Clap those beautiful hands for him",
+     "All: Aka eh eh eh",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (1)",
+   "English meanings from the old part names moved to the slide notes (1)",
+   "singer labels (Leader:, Response:...) moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Let Your Kingdom Come",
+  "from": [
+   "Let Your Kingdom come,.pro"
+  ],
+  "base": "Let Your Kingdom come,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Let Your Kingdom come\nLet Your will be done",
+     "As we worship You today",
+     "Let our lives be changed\nLet Your Glory reign",
+     "As we Worship You today",
+     "Let Your Kingdom come\nLet Your will be done",
+     "As we worship You today",
+     "Let our lives be changed\nLet Your Glory reign",
+     "As we Worship You today",
+     "Oh"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oh oh oh\nBlessing and Honour to Jesus, The Lion",
+     "Oh oh oh\nGlory and Power, forever Amen",
+     "Oh oh oh\nBlessing and Honour to Jesus, The Lion",
+     "Oh oh oh\nGlory and Power, forever Amen",
+     "Oh oh oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (13)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Let Your Living Water Flow Over My Soul",
+  "from": [
+   "Let Your living water flow ove.pro"
+  ],
+  "base": "Let Your living water flow ove.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Let Your living water flow over my soul\nLet your Holy Spirit come and take control",
+     "Of every situation that has troubled my mind\nAll my cares and burdens on to you I roll",
+     "Father, Father, Father",
+     "Give your life to Jesus, let Him fill your soul\nLet Him take you in His arms and make you whole",
+     "As you give your life to Him, He'll set you free\nYou will live and reign with Him eternally",
+     "Jesus, Jesus, Jesus",
+     "Come now Holy Spirit and take control\nHold me in your loving arms and make me whole",
+     "Wipe away all doubt and fear and take my pride\nDraw me to your love and keep me by your side",
+     "Spirit, Spirit, Spirit",
+     "Let your living water flow over my soul\nLet your Holy spirit come and take control",
+     "Of every situation that has troubled my mind\nAll my cares and burdens onto you I roll",
+     "Father, Jesus, Spirit"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (18)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Let Your Living Water Flow Ove",
+  "from": [
+   "Let Your living water flow ove 1.pro"
+  ],
+  "base": "Let Your living water flow ove 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Let Your living water flow over my soul\nLet Your Holy Spirit come and take control",
+     "Of every situation that has troubled my mind\nAll my cares and burdens on to You, I roll",
+     "Jesus, Jesus, Jesus",
+     "Sing to the Father",
+     "Father, Father, Father\nHoly Spirit\nSpirit, Spirit, Spirit"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ }
+]

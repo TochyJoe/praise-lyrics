@@ -1,0 +1,736 @@
+[
+ {
+  "title": "I Will Lift Up My Voice",
+  "from": [
+   "I will lift up my voice.pro",
+   "I will lift up my voice 1.pro"
+  ],
+  "base": "I will lift up my voice.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will lift up my voice\nI will joyfully sing",
+     "Not for what You have done\nBut for who You are",
+     "You are the reason I sing\nMelody in my heart",
+     "You are the song that I sing\nI will praise You Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "He reigns, He reigns\nHe reigns, He reigns",
+     "Forevermore\nForevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Made from the first copy, which is typed more carefully and has the whole chorus."
+  ],
+  "check": [
+   "Your two copies differ: the second has \"I'll joyfully sing\", \"Not for what You have done for me\", \"But for whom You are\", and swaps the \"reason\" and \"song\" lines. I kept the first copy. Tell me if your team sings it the other way.",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "I Will Never Be Ungrateful to You Lord",
+  "from": [
+   "I will never be ungrateful to.pro"
+  ],
+  "base": "I will never be ungrateful to.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will never be ungrateful to You Lord\nI will never be ungrateful to You Lord"
+    ],
+    "notes": [
+     "Sung 5 times in your copy"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy typed the one line 5 times: written once, with \"Sung 5 times\" in the notes; full stops taken out."
+  ],
+  "check": [
+   "Your copy has only this one line. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I Will Praise Him",
+  "from": [
+   "I will praise him 1.pro"
+  ],
+  "base": "I will praise him 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise Him\nI will praise Him",
+     "I will praise Him\nForevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"Him\" with a capital for the Lord."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Praise Him for Everlasting",
+  "from": [
+   "I Will Praise Him From Everlasting 1.pro"
+  ],
+  "base": "I Will Praise Him From Everlasting 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise Him for everlasting\nEverlasting to everlasting"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "A gam aja gi nma\nSi na-ebighebi, ebighebi ruo na-ebighebi"
+    ],
+    "notes": [
+     "Igbo"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "The English slide was typed twice: written once, sung twice by the song order; the Igbo slide is Chorus 2."
+  ],
+  "check": [
+   "Your file is named \"I Will Praise Him From Everlasting\", but the slides sing \"for everlasting\". I used the slides' words in the title: tell me which is right."
+  ]
+ },
+ {
+  "title": "Winner Man (I Will Praise You Lord)",
+  "from": [
+   "Winner Man (I Will Praise You Lord).pro"
+  ],
+  "base": "Winner Man (I Will Praise You Lord).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will praise You Lord\nFor Your grace on my life",
+     "You have blessed me oh Father\nNow I dance like a Winner Man"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "When you see me dance, I dance like a Winner Man\nWhen you see me dance, I dance like a Winner Man"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Come on, come on\nCan I hear you"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Oh oh oh Winner Man"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Vamp",
+   "Tag",
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Vamp",
+   "Vamp",
+   "Outro"
+  ],
+  "changes": [
+   "Your copy typed the verse 6 times and the chorus lines up to 7 times: each part written once, and the sung order saved as the song order (the verse 4 times, chorus, \"oh oh oh\" lines, \"Come on\", the verse twice, then the dance line 3 times and the \"oh oh oh\" lines 4 times).",
+   "The \"oh oh oh Winner Man\" lines made a Vamp so the long ending clicks through in order; \"Come on, come on\" is the Tag; the last line is the Outro."
+  ],
+  "check": [
+   "Your copy calls the verse \"Verse 1\" and \"Verse 2\", but both have the same words, so they are one part. Tell me if Verse 2 has other words.",
+   "There is another song in the old library called \"Winner Man\" (\"Jesus is a winner man\"). It has different words, so it will be its own song."
+  ]
+ },
+ {
+  "title": "I Will Praise You Oh My Saviour",
+  "from": [
+   "_  I will praise you. Oh my sa 1.pro",
+   "_  I will praise you. Oh my sa.pro",
+   "I will praise you oh my saviou.pro"
+  ],
+  "base": "I will praise you oh my saviou.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise You, oh my Saviour\nI will praise You forever more"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "The full stop in the middle of the line made a comma; the second, cut-off typing of the slide left out (sung twice by the song order)."
+  ],
+  "check": [
+   "Your copies have only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I Will Sing of the Lord's Great Love",
+  "from": [
+   "1. I will sing of the Lords gr.pro",
+   "I WILL SING OF THE LORDS GREAT.pro"
+  ],
+  "base": "1. I will sing of the Lords gr.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will sing of the Lord's great love forevermore\nWith my mouth I will shout for joy forevermore"
+    ],
+    "notes": [
+     "One copy sings the first line twice"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The capital-letter copy and the other copy made into one slide; the full stops taken out; \"Lord's\" with its apostrophe; \"forevermore\" as one word, as in the capital-letter copy."
+  ],
+  "check": [
+   "One copy sings the first line twice before the second; the other sings each line once. Tell me which is right."
+  ]
+ },
+ {
+  "title": "I Will Sing of Your Mercy and Your Love",
+  "from": [
+   "I will sing of your mercy and.pro"
+  ],
+  "base": "I will sing of your mercy and.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will sing of Your mercy and Your love\nOf Your goodness and Your grace\nHallelujah"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oh oh oh oh\nOh oh oh, glory to Your name",
+     "I shout it loud\nGlory to Your name"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "Your copy typed the first lines twice and the \"glory to Your name\" lines twice: each written once, sung twice by the song order.",
+   "\"Your\" with a capital for the Lord."
+  ],
+  "check": [
+   "The second time through the chorus, your copy does not have the first \"Oh oh oh oh\" line. Tell me if that matters."
+  ]
+ },
+ {
+  "title": "I Will Sing Unto the Lord a Joyful Song",
+  "from": [
+   "2. I will sing unto the Lord a.pro"
+  ],
+  "base": "2. I will sing unto the Lord a.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will sing unto the Lord a joyful song\nI will praise His name\nFor the Lord is good"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The two slides made one; normal capitals."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "You Are the Great and Mighty God",
+  "from": [
+   "verse 3.pro",
+   "You Are the Great and Mighty God.pro",
+   "Heaven sings of your glory.pro"
+  ],
+  "base": "verse 3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will speak of Your glory\nI will show forth Your beauty",
+     "If I dance, it should be enough\nAnd if I shout, it should be enough",
+     "For You are the great and mighty King\nYou rule in every nation",
+     "Oh, praise this holy God\nYou are worthy to be praised"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are Alpha and Omega\nI worship You today",
+     "In You, I put my trust\nYour name, I will extol",
+     "Heaven speaks of Your glory\nAnd the earth of Your beauty",
+     "Your love is new every morning\nAnd Your faithfulness is ever sure"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "For You are the great and mighty God\nSo worthy to be praised",
+     "You're beautiful for all situation\nYou are the joy of the whole world"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Jesus, Jesus, Jesus\nYou are the joy of the whole world"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Bridge"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Made from the copy \"You Are the Great and Mighty God\", which has the parts named; its \"Verse 3\" and \"Outro\" (the same \"Jesus, Jesus, Jesus\" lines) became one Bridge, and the sung order saved as the song order.",
+   "\"Your beautiful\" typed for \"You're beautiful\": put right (the word \"You're\" is in added_words).",
+   "\"For\" at the start of the chorus as in 2 of the 3 copies; \"You\" and \"Your\" with capitals for the Lord."
+  ],
+  "check": [
+   "\"You're beautiful for all situation\": all 3 copies type \"Your beautiful\"; I made it \"You're\". Tell me if it should be \"all situations\".",
+   "One copy (\"Heaven sings of your glory\") has \"Heaven sings\"; the other two have \"Heaven speaks\". I used \"speaks\".",
+   "The longest copy (\"verse 3\") sings the first two slides twice and the \"Heaven speaks\" slides twice (the second time \"I say, heaven speaks...\"), and has no \"Jesus, Jesus, Jesus\" part. Tell me which order your team sings."
+  ],
+  "added_words": [
+   "You're"
+  ]
+ },
+ {
+  "title": "Ia Fo Mu Tieghe Nte Owo Etiede",
+  "from": [
+   "ia fo mu tieghe nte owo etiede.pro"
+  ],
+  "base": "ia fo mu tieghe nte owo etiede.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ia fo mu tieghe nte owo etiede\n(Because You are not like how other people)",
+     "Bo ekom\n(Receive praise, thanks)",
+     "Halle halle hallelujah\nHalle halle hallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"ekoM\" typed with a capital M put right; \"/\" in the English line made a comma; \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Please confirm the spelling of the first line (\"Ia fo mu tieghe nte owo etiede\") and its English meaning."
+  ]
+ },
+ {
+  "title": "Ibu Chukwu Onyedike",
+  "from": [
+   "Ibu Chukwu Onyedike.pro"
+  ],
+  "base": "Ibu Chukwu Onyedike.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ibu Chukwu Onyedike\nIbu Chukwu Onye dinma"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ibu Alpha na Omega mo\nOnye nbu na Onye Ikpazu",
+     "N'ma lite na Ogbugbu\nYa Ka ji na si n'buchi mo"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Idiebube\nN'marama"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Bridge",
+   "Chorus"
+  ],
+  "changes": [
+   "Your copy typed the \"Alpha na Omega\" slides twice: they are the Chorus, written once and sung twice by the song order; the first slide is Verse 1 and \"Idiebube\" the Bridge."
+  ],
+  "check": [
+   "Your copy types the last line two ways: \"n'buchi mo\" and \"ni buchi mo\". I used \"n'buchi mo\".",
+   "The part names (Verse 1, Chorus, Bridge) are my reading of your copy, which had one part: tell me if they are wrong."
+  ]
+ },
+ {
+  "title": "Ibu O Lileanya (You Are My Strong Tower)",
+  "from": [
+   "Ibu o lileanya — You are my st.pro",
+   "Ibu o lileanya, papa na ibu eb.pro"
+  ],
+  "base": "Ibu o lileanya — You are my st.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ibu o lileanya\n(You are my strong tower)",
+     "Papa na ibu ebe m zoro ndi mo\n(Father, You are where I hide from the enemy)",
+     "Ebe ndabere mo o\n(My place of refuge)",
+     "Okay gi bu onu na ekwuru mo oo\n(Your word is what You have spoken concerning me)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chineke mu, nke ikwu eziokwu\n(My God, who speaks the truth)",
+     "I burum ihe niile\n(You are everything to me)",
+     "Lord, I confess my love for You\nYou are all that I have"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Okpara Chineke mo\n(Son of my God)",
+     "Obi gi bu o lileanya\n(Your heart is a strong tower)",
+     "Agu nche mba\n(Lion who protects the nation)",
+     "Na gi kam zoro ndu mu\n(In You I hide my life)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Made from the copy with the English meanings; each Igbo line and its English meaning on one slide (the meanings were after a dash on the same line, which made the lines too long for the screens).",
+   "The parts named by the lyrics, and the sung order from the other copy (first part twice, then the \"Okpara\" part) saved as the song order.",
+   "A stray \"Thank you for watching\" line at the end of the other copy left out."
+  ],
+  "check": [
+   "Both copies type \"Okay gi bu onu na ekwuru mo oo\". Its English line says \"Your word...\", so the Igbo may be \"Okwu gi...\". Please confirm the Igbo words.",
+   "Please confirm the spelling of \"Ibu o lileanya\" (\"You are my strong tower\"); the copies look as if they were typed from a video."
+  ]
+ },
+ {
+  "title": "Idi Ebube (You Are Glorious)",
+  "from": [
+   "Idi ebube 1.pro"
+  ],
+  "base": "Idi ebube 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Idi ebube\n(You are glorious)",
+     "Idi omimi\n(You are mysterious)",
+     "Idikwa itu anya\n(You are awesome)",
+     "I kariri echiche mmadu\n(You are beyond human comprehension)",
+     "Odighi onye di ka Gi\n(There is no one like You)",
+     "Odighi onye yiri Gi\n(No one matches You)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy's part names were the English meanings, which are already on the slides: one part, Chorus."
+  ],
+  "check": []
+ },
+ {
+  "title": "Idi Nma (You Are Good)",
+  "from": [
+   "Idi nma 1.pro"
+  ],
+  "base": "Idi nma 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Idi nma\n(You are good)",
+     "Idi ukwu\n(You are big)",
+     "Oh Chineke\n(Oh our Creator)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning \"(You are good)\" was a part name in your copy: put under \"Idi nma\" like the other lines; one part, Chorus."
+  ],
+  "check": [
+   "Your copy has only these three slides. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Too Many Reasons (If I Start to Count)",
+  "from": [
+   "If i start to count 123 e no g.pro"
+  ],
+  "base": "If i start to count 123 e no g.pro",
+  "details": {
+   "artist": "Mercy Chinwo feat. Chioma Jesus"
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If I start to count 1, 2, 3, e no go reach oh\nE too plenty oh",
+     "Too many reasons oh\nToo many reasons oh"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Iheoma imerem oh\n(The good things You've done)",
+     "Onu m apughi ikochaya\n(My mouth can't tell it all)",
+     "Ekpere izaram oh\n(The prayer You answered)",
+     "Onu m apugi ikocha ya\n(My mouth can't tell it all)"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Too many reasons to give You praise\nOh God, You are good"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Title: the song is \"Too Many Reasons\" by Mercy Chinwo featuring Chioma Jesus (confirmed online); the church's first line in brackets.",
+   "\"(x2)\" on the slide taken out and the line written out twice; \"123\" written \"1, 2, 3\" (the numbers are in added_words); the last line split into two."
+  ],
+  "check": [
+   "Your copy spells one line two ways: \"Onu m apughi ikochaya\" and \"Onu m apugi ikocha ya\". I kept each as typed: tell me the right spelling.",
+   "The part names (Chorus, Verse 1, Tag) are my reading of your copy, which had one part. Your copy shows no order."
+  ],
+  "added_words": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "title": "If to Say My Body",
+  "from": [
+   "If to say my body.pro"
+  ],
+  "base": "If to say my body.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If to say my body\nNa mouth full am o",
+     "Nanoiwei\nNanoiwei\nNanoiwei",
+     "Ogonomo kiri mose\nNanowei"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals (\"NANOIWEI\" was typed in capitals)."
+  ],
+  "check": [
+   "Your copy spells it \"Nanoiwei\" and \"Nanowei\". I kept each as typed: tell me the right spelling.",
+   "The old library also has \"Nanowei Nanowei\" (\"God our owner\"), which has the \"Ogonomo kiri mose\" line too. Tell me if they are one song."
+  ]
+ },
+ {
+  "title": "Ìga Asim Efela Ya (Are You Going to Tell Me Not to Worship Him)",
+  "from": [
+   "Ìga asim efela ya( are you goi.pro"
+  ],
+  "base": "Ìga asim efela ya( are you goi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ìga asim efela ya\n(Are you going to tell me not to worship Him)",
+     "Obu gi ń emerem ihe ona emerm\n(Are you the one that does the things that He does for me)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meanings tidied (spaces) and \"Him\"/\"He\" with capitals for the Lord; the church's tone marks kept."
+  ],
+  "check": [
+   "\"ihe ona emerm\": is the last word \"emerem\"? I kept it as typed.",
+   "Your copy has only these two slides. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Ihe I Na-emere M Di Mma",
+  "from": [
+   "Ihe I Na-emere M Di Mma 1.pro"
+  ],
+  "base": "Ihe I Na-emere M Di Mma 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ihe I na-emere m di mma\nIhe I na-emere m di mma",
+     "Aah ah ah aah\nIhe I na-emere m di mma"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "On the old rugged cross\nYou bled and You died for me",
+     "On the old rugged cross\nYou paid a heavy price for me",
+     "Aah ah ah aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "What is man that You're mindful of\nWho am I that You're mindful of",
+     "Aah ah ah aah\nIhe I na-emere m di mma"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "When I look back over my life\nI see Your hand, I see Your glory",
+     "When I look back over my life\nI see Your goodness all around",
+     "Aah ah ah aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Oh! I'm bought with the price of the blood",
+     "What You've done for me\nMy mouth can't tell it all",
+     "Aah ah ah aah\nIhe I na-emere m di mma"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Verse 2",
+   "Verse 3",
+   "Verse 4",
+   "Chorus"
+  ],
+  "changes": [
+   "Slides typed twice in a row (the first chorus slide, the Verse 2 slide) written once, with \"Sung 2 times\" in the notes.",
+   "Verse 4's lines regrouped so each slide ends at the end of a phrase; normal capitals, \"You\" and \"Your\" with capitals for the Lord."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ikóng Kóng Kóng Kóng, Ikóng Kóng Abasi Ibom",
+  "from": [
+   "Ikóng kóng kóng kóng.... Ikóng.pro"
+  ],
+  "base": "Ikóng kóng kóng kóng.... Ikóng.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ikóng kóng kóng kóng\nIkóng kóng Abasi Ibom"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The one line split into two at the dots; the full stop taken out; the tone marks kept."
+  ],
+  "check": [
+   "Your copy has only this one line. Is the rest of the song missing?"
+  ]
+ }
+]

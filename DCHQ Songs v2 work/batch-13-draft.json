@@ -1,0 +1,897 @@
+[
+ {
+  "title": "I Never See Any God Like You",
+  "from": [
+   "I never see any God like you,.pro",
+   "I never seen any God like you.pro",
+   "I never see any God like you 1.pro"
+  ],
+  "base": "I never see any God like you,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I never see any God like you\nI never see any God like you",
+     "No o, No o, No o\nI never see any God like you",
+     "Nobody\nNobody"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: I never see any God like you,.pro).",
+   "full stops and commas at line ends removed (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Never See Anyone Like You, I Never See Anyone Like You",
+  "from": [
+   "I never see anyone like you,I.pro"
+  ],
+  "base": "I never see anyone like you,I.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I never see anyone like you, I never see anyone like you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Never See This Kind God Before",
+  "from": [
+   "I never see this kind God befo.pro"
+  ],
+  "base": "I never see this kind God befo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I never see this kind God before\nI never never never never",
+     "This kind God another one no dey\nNever never never never"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "A Place Where We'll Be Safe",
+  "from": [
+   "A WORLD WHERE PAIN AND SORROW.pro",
+   "A PLACE WHERE WE'LL BE SAFE.pro"
+  ],
+  "base": "A WORLD WHERE PAIN AND SORROW.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I pray you\nAnd watch us where we go",
+     "And help us to be wise\nIn times when we don",
+     "Let this be our prayer\nWhen we loose our way",
+     "Lead us to a place\nGuide us with your grace",
+     "To a place where\nWE",
+     "I pray we\nAnd hold it in our heart",
+     "Stars go out each night\nRemind us where you are",
+     "Let this be our prayer\nWhen shadows fill our day",
+     "Lead us to a place\nGuide us with your grace\nGive us faith so we"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "A world where pain and\nWill be ended",
+     "And every that\nWill be mended",
+     "And we\nWe are all gods children\nReaching out to touch you",
+     "We ask that light be kind\nAnd watch us from above",
+     "We hope each soul will find\nAnother soul to love",
+     "Let this be our prayer\nJust like every child",
+     "Needs to find a place\nGuide us with your grace",
+     "Give us faith so we\n'\n?ll be safe"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: A WORLD WHERE PAIN AND SORROW.pro).",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (35)",
+   "full stops and commas at line ends removed (1)",
+   "slides of 4 lines or more cut into 2-line slides (4)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Remember You Said",
+  "from": [
+   "I remember you said.pro"
+  ],
+  "base": "I remember you said.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I remember you said\nYou′ll never leave me",
+     "And in times of trouble\nYou'll be my friend",
+     "Sometimes when doubt and fear\nTry to steal my faith",
+     "Well i′ll just run to you\nI'll run to you",
+     "I just set aside the cares of this world\nFall in love with you again",
+     "I just throw away the troubles of this world\nFall in love with you",
+     "I know you said\nI'm the apple of your eyes",
+     "And for loving me\nYou gave your life",
+     "Sometimes my heart just wants to break from loving you\nThen I′ll just let it break",
+     "Then run to you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I See Jesus Sitted on the Throne",
+  "from": [
+   "I see Jesus sitted on the thro.pro"
+  ],
+  "base": "I see Jesus sitted on the thro.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I see Jesus sitted on the throne",
+     "I See his angels ascending every where",
+     "I see the spirit fixing alters again ooo",
+     "Hallelujah to the lamb upon the throne",
+     "I see Jesus he's sitted on the throne",
+     "I see his angels ascending every where",
+     "I see the spirit he's fixing alters again ooo",
+     "Hallelujah to the lamb upon the throne",
+     "For you are here, yes you are here",
+     "Yes you are here, yes you are here"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are here, you are here"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Yes you are here, yes you are here"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2"
+  ],
+  "changes": [
+   "15 slides became 12: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I See the Hand of God",
+  "from": [
+   "Things Are Working For My Sake.pro"
+  ],
+  "base": "Things Are Working For My Sake.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I see the hand of God\nI see His turning it around",
+     "Everything is working together\nFor my good"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Things are working for my sake\nThings are working for my sake",
+     "Everywhere I go, everything I do\nThings are working for my sake"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I See the King of Glory",
+  "from": [
+   "I see the King of glory.pro"
+  ],
+  "base": "I see the King of glory.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I see the King of glory\nComing on the clouds with fire",
+     "The whole earth shakes\nThe whole earth shakes, yeah"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I see His love and mercy\nWashing over all our sin",
+     "The people sing\nThe people sing"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hosanna, hosanna\nHosanna in the highest"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "I see a generation\nRising up to take their place",
+     "With selfless faith\nWith selfless faith"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "I see a near revival\nStirring as we pray and seek",
+     "We're on our knees\nWe're on our knees",
+     "You might also like\nHosanna (Be Lifted Higher)",
+     "Israel Houghton\nWay Maker (Live)",
+     "Leeland\nHoly Forever",
+     "Chris Tomlin"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Heal my heart and make it clean\nOpen up my eyes to the things unseen",
+     "Show me how to love like You have loved me\nBreak my heart for what breaks Yours",
+     "Everything I am for Your Kingdom's cause\nAs I walk from earth into eternity"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Hosanna in the highest\nIn the highest",
+     "In the highest\nHosanna, hosanna in the highest",
+     "We will cry"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Verse 3",
+   "Verse 4",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "26 slides became 19: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I See the Lord, I See the Lord",
+  "from": [
+   "I see the lord, I see the lord.pro"
+  ],
+  "base": "I see the lord, I see the lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I see the lord, I see the lord\nExalted high upon the worship",
+     "Of the people of the earth\nI see the lord, I see the lord",
+     "My eyes have seen the king\nThe lamb upon the throne",
+     "Who reigns forevermore",
+     "The train of his robe",
+     "Fills the temple\nA cloud of heavenly worshipers",
+     "Surrounding his throne\nWe join with them now crying",
+     "\"Holy, holy is the lamb\nThe lamb alone\"",
+     "And ever\nForever and ever, forever and ever",
+     "Forever and ever, forever and ever\nForever and evermore",
+     "Forevermore\nMy eyes have seen the king",
+     "The lamb upon the throne\nWho reigns forevermore",
+     "God is able"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Serve a God Who is Powerful",
+  "from": [
+   "I serve a God who is powerful.pro"
+  ],
+  "base": "I serve a God who is powerful.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I serve a God who is powerful\nHallelujah eh!",
+     "I serve a God who is mighty\nYoyoyo",
+     "This God is a good God\nHallelujah eh!",
+     "You can call Him the miracle\nMiracle Baba!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Serve a God Who is Powerful Eh (Hallelujah, Eh)",
+  "from": [
+   "I serve a God who is powerful-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "I serve a God who is powerful-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I serve a God who is powerful eh (hallelujah, eh)\nI serve a God who is mighty (iyoh-yoh-yoh)",
+     "This God is a good God (hallelujah, eh)\nYou can call Him a miracle (miracle papa)"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "When I think about the things that You′ve done\nAnd I think about the God that You are",
+     "How You shower me with Your love everyday\nMy papa, I will sing to you the day we shall see (iyoh)",
+     "Iyoh yoh yoh (yoh yoh yoh)\nIyoh yoh yoh (yoh yoh yoh)",
+     "Iyoh yoh yoh (ah-ah, yoh yoh yoh)\nYou can call him a miracle (miracle papa)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Sing Praises",
+  "from": [
+   "I sing praises.pro"
+  ],
+  "base": "I sing praises.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I sing praises to Your name, O Lord",
+     "Praises to Your name, O Lord",
+     "For Your name is great",
+     "And greatly to be praised",
+     "I sing praises to Your name, O Lord",
+     "Praises to Your name, O Lord\nFor Your name is great",
+     "And greatly to be praised"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (6)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Spread My Wings to the Top I'll Soar",
+  "from": [
+   "I spread my wings to the top I.pro"
+  ],
+  "base": "I spread my wings to the top I.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I spread my wings to the top I'll soar\nI take my place in the realm of the sons",
+     "I spread my wings unto higher grounds\nI take my place in the realm of the Spirit",
+     "I'm walking in dominion\nI'll run and not be weary",
+     "I wait on the Holy Ghost\nUntil my my strength is renewed",
+     "Eh eh eh\nDominion!",
+     "Oh oh\nDominion!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Stand Amazed in Your Presence",
+  "from": [
+   "I stand amazed in Your presenc.pro"
+  ],
+  "base": "I stand amazed in Your presenc.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I stand amazed in Your presence\nThere is nothing You cannot do",
+     "I stand amazed in Your presence\nThere is joy, peace and hope"
+    ]
+   },
+   {
+    "name": "Pre-Chorus",
+    "slides": [
+     "There's no one like You, Jesus\nThere's no one like You, in all the earth",
+     "There's no one like You, Jesus\nThere's no one like You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You do mighty things, You do glorious things\nYou're a faithful God, awesome is Your name"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Pre-Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "6 slides became 5: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "A Heart Like Yours",
+  "from": [
+   "A HEART LIKE YOURS.pro"
+  ],
+  "base": "A HEART LIKE YOURS.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I try to reach out for you but I fall\nSometimes you seem so close and yet so far",
+     "Oh I need another chance\nI need to know your mercy"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "Just give me the strength to change within"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I know that I am not all that I can be\nMy weakness seems to get the best of me",
+     "But as long as you are here\nI know that I will make it",
+     "Every step along the way\nPlease hear my prayer"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "A heart like yours, is my desire\nA heart like yours, is what I am searching for",
+     "Full of compassion, nothing wrong within\nPlease hear me Lord, give me a heart like yours"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "So much grace, so much kindness\nSo much faith, for ever true",
+     "Strong as the wind, soft as the shadows\nIf just once, I could be like you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "part names typed into slides removed (1)",
+   "slides of 4 lines or more cut into 2-line slides (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Want More of You",
+  "from": [
+   "I want more of you.pro"
+  ],
+  "base": "I want more of you.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I want more of you\nAnd less of self in me",
+     "I want all of you\nAnd non of flesh in me",
+     "As I lay down in your presence\nYou're the potter, I'm the clay",
+     "Break me Mold and fill me\nUntil Christ is formed in me",
+     "Soak me\nSoak me",
+     "Soak me till I'm dripping you\nSo that where ever I go",
+     "I will leave some drops of you",
+     "So that where ever I go\nI will leave some drops of you",
+     "So that where ever I go\nI will make Jesus proud",
+     "Oh oh oh oh oh oh oh\nOh oh oh oh oh oh oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Will Bless the Lord",
+  "from": [
+   "I will bless the Lord at all t.pro"
+  ],
+  "base": "I will bless the Lord at all t.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will bless the Lord",
+     "I will bless the Lord at all times\nHe's good"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "He's good, so good, real good\nEach and every day of my life",
+     "I'll bless the Lord for He's good",
+     "I will bless the Lord at all times, He's good\nI will bless the Lord at all times, He's good",
+     "I will bless the Lord at all times, He's good\nI will bless the Lord at all times, He's good"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "He's good, so good, real good\nEach and every day of my life",
+     "I'll bless the Lord for He's good"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I'll will bless the Lord at all times\nI'll will bless the Lord at all times"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "I'll will bless the Lord, I'll will bless the Lord\nI'll will bless the Lord, I'll will bless the Lord"
+    ]
+   },
+   {
+    "name": "Verse 5",
+    "slides": [
+     "I will bless the Lord at all times, He's good"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Verse 2",
+   "Verse 3",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 4",
+   "Verse 4",
+   "Verse 5"
+  ],
+  "changes": [
+   "19 slides became 11: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Bless the Lord, Oh My Soul",
+  "from": [
+   "Verse 1 3.pro",
+   "I will bless the Lord.pro",
+   "Bless the Lord, Oh my soul.pro"
+  ],
+  "base": "Verse 1 3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will bless the Lord, oh my soul",
+     "And all that is within me, bless His holy name"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "He has done great things\nBless His holy name"
+    ]
+   },
+   {
+    "name": "Instrumental",
+    "slides": [
+     "Hallelujah, Hallelujah"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Lord, You're worthy of the glory and the honor",
+     "Hallelu",
+     "Been too good, Lord, Hallelu",
+     "Lord, You're worthy, yes You're worthy",
+     "You're so worthy, Hallelu"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: Verse 1 3.pro).",
+   "10 slides became 9: each part written once.",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Call Upon the Lord for He is Worthy to Be Praised",
+  "from": [
+   "I WILL CALL UPON THE LORD FOR HE IS WORTHY TO BE PRAISED-LAPTOP-A36PNDUE.pro",
+   "I WILL CALL UPON THE LORD FOR HE IS WORTHY TO BE PRAISED.pro",
+   "I will call upon the lord.pro"
+  ],
+  "base": "I WILL CALL UPON THE LORD FOR HE IS WORTHY TO BE PRAISED.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will call upon the Lord (I will call upon the Lord)\nFor he is worthy to be praised (for He is worthy to be praised)",
+     "I will call upon the Lord (I will call upon the Lord)\nFor He is worthy to be praised (for He is worthy to be praised)",
+     "So shall I be saved from my enemies"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "The Lord reigneth\nBlessed be the Rock",
+     "And let the Rock of my salvation be exalted"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Hosanna\nBlessed be the Rock",
+     "And let the Rock of my salvation be exalted"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: I WILL CALL UPON THE LORD FOR HE IS WORTHY TO BE PRAISED.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Come and Bow Down",
+  "from": [
+   "I will come and bow down 1.pro"
+  ],
+  "base": "I will come and bow down 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will come and bow down\nAt Your feet Lord Jesus",
+     "In Your presence\nIs fullness of joy",
+     "There is nothing, there is no one\nWho compares with You",
+     "I take pleasure in\nWorshiping You Lord",
+     "Heaven is Your Throne\nAnd the earth is Your footstool",
+     "Jesus I come to bow down\nAt Your feet",
+     "O how I love just\nTo worship before You",
+     "In Your presence\nMy joy is complete",
+     "I will come and bow down\nAt Your feet Lord Jesus",
+     "In Your presence\nIs fullness of joy",
+     "There is nothing, there is no one\nWho compares with You",
+     "I take pleasure in\nWorshiping You Lord",
+     "There is no one\nWho compares with You",
+     "I take pleasure in worshiping\nI take pleasure in worshiping",
+     "I take pleasure in worshiping\nYou Lord",
+     "There is nothing\nThere is no one",
+     "Who compares with You\nIt's my pleasure to",
+     "Love You Lord\nIt's my pleasure to",
+     "Glorify You Lord\nIt's my pleasure to",
+     "Worship You Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Enter",
+  "from": [
+   "I will enter.pro"
+  ],
+  "base": "I will enter.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will enter\nI will enter",
+     "I will enter His gates with singing, Hallelujah oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Will Enter His Gates",
+  "from": [
+   "I will enter His gates with th.pro",
+   "I will enter his gates.pro"
+  ],
+  "base": "I will enter His gates with th.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will enter His gates with thanksgiving in my heart\nI will enter His courts with praise",
+     "I will say this is the day that the Lord has made\nI will rejoice for He has made me glad",
+     "He has made me glad\nI am so glad",
+     "I will rejoice for He has made me glad"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: I will enter His gates with th.pro).",
+   "full stops and commas at line ends removed (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Exalt You Lord",
+  "from": [
+   "I will exalt you Lord 1.pro"
+  ],
+  "base": "I will exalt you Lord 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will exalt you Lord\nFor thou has lifted me",
+     "Above my enemies\nYour banner over me is love"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Will Lift My Voice",
+  "from": [
+   "I will lift my voice.pro",
+   "I will lift my voice and I wil.pro"
+  ],
+  "base": "I will lift my voice.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will lift my voice\nAnd I will sing",
+     "I will sing holy, holy\nTo my Lord and Savior",
+     "My God and King\nI will sing holy"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise the lamb of God\nWho sits upon the throne",
+     "I will worship Him\nAnd give the praise to Him alone",
+     "He who was and is\nAnd is to come",
+     "I will sing before His throne\nForever, forever"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "All the angels sing\nAnd they bow down",
+     "And they sing holy\nHallelujah, holy",
+     "We, Your sons and daughters\nWe praise You now",
+     "And we cry holy\nYes we cry holy",
+     "Bridge / Vamp\nHoly, I say holy",
+     "Holy, yes holy",
+     "Holy, holy\nHoly, holy",
+     "You're holy, holy\nHoly Lord God, holy"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: I will lift my voice.pro).",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Lift Up His Name",
+  "from": [
+   "I will lift up His name 1.pro",
+   "I will lift up His name.pro"
+  ],
+  "base": "I will lift up His name 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will lift up His name\nHigher!",
+     "I will lift us His name\nHigher!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: I will lift up His name 1.pro)."
+  ],
+  "check": []
+ }
+]

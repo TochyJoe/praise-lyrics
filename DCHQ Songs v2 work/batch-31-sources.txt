@@ -1,0 +1,900 @@
+
+##### 1 file(s)
+=== Tambira Jehovah.pro | name: Tambira Jehovah
+  [Group]
+    Tambira Jehovah / Tambira Jehovah
+    Tambira Jehovah / Tambira Jehovah
+    Iyelele yelele / Iyelele yelele
+    Iyelele yelele / Tambira Jehovah
+
+##### 1 file(s)
+=== Tamuno Be.pro | name: Tamuno Be
+  [Group]
+    Tamuno Be
+    Tamuno Be Sikima / (Beside (our) God)
+    Jein Tamuno ofori eh
+  [There’s no other God]
+    (empty)
+    Eiye, ye wo oboma / (Yes (it’s true), let’s praise Him)
+
+##### 1 file(s)
+=== 8. Tamuno boma eh.pro | name: 8. Tamuno boma eh
+  [Group]
+    Tamuno boma eh / Te te tamuno
+
+##### 1 file(s)
+=== Tamuno eh (God).pro | name: Tamuno eh (God)
+  [Group]
+    Tamuno eh (God) / Tamuno eh(God)
+    Tamuno(God) / You've done so much
+    I cannot tell it Tamuno(God) / Tamuno eh(God)
+    Tamuno eh(God) / Tamuno(God)
+    You′ve done so much / I cannot tell it Tamuno(God)
+    Ayiba eh(God) / Ayiba eh(God)
+    Ayiba(God) / You've done so much
+    I cannot tell it Ayiba(God) / Ayiba eh(God)
+    Ayiba eh(God) / Ayiba(God)
+    You′ve done so much / I cannot tell it Ayiba(God)
+
+##### 2 file(s)
+=== Tell am,tell am,tell am-LAPTOP-A36PNDUE.pro | name: Tell am,tell am,tell am
+  [Group]
+    Tell am,tell am,tell am / I go tell Baba God
+    thank You / Tell am,tell am,tell am
+    I go tell Baba God / Thank you
+    E she o Baba
+  [Thank you God]
+    Uwese Oghene me / (Thank you God)
+    Imela o,Chineke mu o / (Thank you God)
+    I go tell Baba God / Thank you
+=== Tell am,tell am,tell am.pro | name: Tell am,tell am,tell am
+  [Group]
+    Tell am,tell am,tell am / I go tell Baba God
+    thank You / Tell am,tell am,tell am
+    I go tell Baba God / Thank you
+    E she o Baba
+  [Thank you God]
+    Uwese Oghene me / (Thank you God)
+    Imela o,Chineke mu o / (Thank you God)
+    I go tell Baba God / Thank you
+
+##### 2 file(s)
+=== Thank you for fighting my batt 1.pro | name: Thank you for fighting my batt 1
+  [Group]
+    Thank you for fighting my battles for me / Jehovah Olugbeja
+    Thank you for fighting my battles for me / Jehovah Olugbeja     (Jehovah my Defender )
+=== Thank you for fighting my batt.pro | name: Thank you for fighting my batt
+  [Group]
+    Thank you for fighting my battles for me / Jehovah Olugbeja (Jehovah my Defender )
+    Thank you for fighting my battles for me / Jehovah Olugbeja (Jehovah my Defender )
+
+##### 2 file(s)
+=== Countdown Timer 1.pro | name: Countdown Timer
+  []
+    (empty)
+    Thank you for joining us!
+=== Countdown Timer.pro | name: Countdown Timer
+  []
+    (empty)
+    Thank you for joining us!
+
+##### 2 file(s)
+=== Thank You for the cross, Lord; 1.pro | name: Thank You for the cross, Lord; 1
+  [Group]
+    Thank You for the cross, Lord;
+    Thank You for the price You paid;
+    Bearing all my sin and shame,
+    In love You came,
+    And gave amazing grace.
+    Thank You for this love, Lord;
+    Thank You for the nail-pierced hands;
+    Washed me in Your cleansing flow,
+    Now all I know
+    Your forgiveness and embrace.
+    Worthy is the Lamb, seated on the throne;
+    Crown You now with many crowns,
+    You reign victorious.
+    High and lifted up, Jesus Son of God,
+    The Darling of Heaven crucified;
+    Worthy is the Lamb, Worthy is the Lamb.
+=== Thank You for the cross, Lord;.pro | name: Thank You for the cross, Lord;
+  [Group]
+    Thank You for the cross, Lord;
+    Thank You for the price You paid;
+    Bearing all my sin and shame,
+    In love You came,
+    And gave amazing grace.
+    Thank You for this love, Lord;
+    Thank You for the nail-pierced hands;
+    Washed me in Your cleansing flow,
+    Now all I know
+    Your forgiveness and embrace.
+    Worthy is the Lamb, seated on the throne;
+    Crown You now with many crowns,
+    You reign victorious.
+    High and lifted up, Jesus Son of God,
+    The Darling of Heaven crucified;
+    Worthy is the Lamb, Worthy is the Lamb.
+
+##### 1 file(s)
+=== Thank you Jesus.pro | name: Thank you Jesus
+  [Group]
+    Thank you Jesus
+    C'mon Let your worship rise
+    Lift your hands where you are
+    And just say thank you Jesus
+    We are thank you Lord
+    Not just for the things that you do
+    But necessarily for who you are
+    You are the melodious monarch of the universe
+    The heavens and earth adore you
+    Eh Olorun Oluwa
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Not just for what you do
+    But for who you are
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Eh Olorun
+    Oluwa (Oluwa)
+    Emi ko
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Not just for what you do
+  [Not just for what you do]
+    (empty)
+    But for who you are
+  [But for who you are]
+    (empty)
+    Emi Kole
+  [I can't]
+    (empty)
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Say Olorun
+    Oluwa (Oluwa)
+    Emi ko
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Not just for what you do
+  [Not just for what you do]
+    (empty)
+    But for who you are
+  [But for who you are]
+    (empty)
+    If you know what you are saying
+    C'mon lift it up
+    Lift it up
+    Lift your hands and mean it
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Eh Olorun
+    Jesu o(Oluwa)
+    Emi ko
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Not just for what you do
+  [Not just for what you do]
+    (empty)
+    But for who you are
+  [But for who you are]
+    (empty)
+    Jesu oro godo gan
+    Ala fun fun gbo
+  [The God clothed in clean white garment]
+    (empty)
+    Emi Kole
+  [I can't]
+    (empty)
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Eh Olorun
+    Oluwa (Oluwa)
+    Emi ko
+    Emi ko le sai S'ope
+    (I cannot do without giving you thanks))
+    Not just for what you do
+  [Not just for what you do]
+    (empty)
+    But for who you are
+  [But for who you are]
+    (empty)
+    The things you do are great but I see you
+    The things you do are great but I see you
+    Emi Kole
+  [I can't]
+    (empty)
+    Emi ko le sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Emi ko le sai S'ope
+    Emi Kole Sai S'ope
+    Kabiyesi oro godo gan
+    Emi Kole Sai S'ope o
+    Kabiyesi Ala funfun gboo
+    Emi Kole Sai S'ope o
+    Oro mo nise faya tii
+    Ye
+    Emi Kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Emi Kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Emi Kole sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Emi Kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Wo bi ti o ti lo mu mi jade
+  [See where you brought me out from]
+    (empty)
+    Iranlowo mi
+  [My help]
+    (empty)
+    Wo bi o se so Egan mi d'ogo o
+  [See how you turned my shame to glory]
+    (empty)
+    Iranlowo mi
+  [My help]
+    (empty)
+    Wo bi o se gbekun Loju mi
+  [See how you wiped my tears]
+    (empty)
+    To f'erin ropo
+  [And replaced with a smile]
+    (empty)
+    Iwo ni
+  [It's all you]
+    (empty)
+    Oba awon Oba Olori aye
+  [King of kings ruler of the earth]
+    (empty)
+    Olokun ajobo
+  [The river that we worship]
+    (empty)
+    Mogaji awon alagbara
+  [The head over all powerful people]
+    (empty)
+    Eni mimo o
+  [The holy one]
+    (empty)
+    To'mo iye awon irawo
+    (That knows the number of the stars
+    Oko mi
+  [My groom]
+    (empty)
+    Baba mi oko mi
+  [My father ,my groom]
+    (empty)
+    Not just for what you do
+    But for who you are
+    Emi ko le sai S'ope
+    Emi kole sai S'ope
+    Emi Kole Sai S'ope
+    Emi kole sai S'ope
+    Emi kole Sai S'ope
+    when men gave up on me
+    I saw your hand
+    I saw your hand oo
+    Emi kole Sai S'ope
+    When men shot their doors on me
+    I saw you opening gates
+    You were opening gates
+    Emi kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Not just for what you do
+    But for who you are
+    Emi kole Sai S'ope
+    Not just for what you do
+    Not just for what you do
+    But for who you are
+    Emi kole Sai S'ope
+    Emi kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Emi kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Not just for what you do
+    But for who you are
+    Emi kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Not just for what you do
+    But for who you are
+    Emi kole Sai S'ope
+  [I cannot do without giving you thanks]
+    (empty)
+    Not just for what you do
+    But for who you are
+    Emi kole Sai S'ope
+
+##### 1 file(s)
+=== Thank you Jesus the owner of m.pro | name: Thank you Jesus the owner of m
+  [Group]
+    (empty)
+    (empty)
+    Thank you Jesus / The owner of my soul
+    Alpha and Omega / You are worthy to be praised
+    In all generation / There is no one like you
+    Alpha and omega / You are worthy to be praised
+    you are worthy to be praised oh Lord
+
+##### 1 file(s)
+=== Thank you Lord 1.pro | name: Thank you Lord 1
+  [Group]
+    Thank you Lord / Thank you Lord
+    For your goodness / And your mercy
+    And protection
+    Awan DC angels lo tunde / Awan DC angels lo tunde oo
+    For your goodness / And your mercy
+    And protection / And provision
+    Joy / Peace
+    Grace / Love
+
+##### 1 file(s)
+=== That wonderful Name, Jesus!.pro | name: That wonderful Name, Jesus!
+  [Group]
+    That wonderful Name, Jesus! / That wonderful Name, Jesus!
+    That wonderful Name, Jesus! / There is no other name I know.
+    (empty)
+     The Great Redeemer, Jesus! / His blood washed me clean, Jesus!
+    And now I am saved, Jesus! / There is no other name I know
+    (empty)
+    The Great Physician, Jesus! / His stripes health me, Jesus!
+    And now I am whole, Jesus! / There is no other name I know.
+    (empty)
+    The Great Lord of host, Jesus! / His truth set me free, Jesus!
+    I am free indeed, Jesus! / There is no other name I know.
+    5.      The Great Provider, Jesus! / He supplies my needs, Jesus!
+    And now I am full, Jesus! / There is no other name I know.
+    (empty)
+    My Great Companion, Jesus! / Always by my side, Jesus!
+    I have a sure Friend, Jesus! / There is no other name I know.
+    (empty)
+    The Soon Coming King, Jesus! / Coming back for me, Jesus!
+    I will reign with Him, Jesus! / There is no other Name I know.
+    (empty)
+     Let us praise His Name, Jesus! / Name above all names, Jesus!
+    Let us shout His Name, Jesus! / I will sing I will shout, JESUS!
+
+##### 2 file(s)
+=== The air I breathe you gave 1.pro | name: The air I breathe you gave 1
+  [Group]
+    The air I breathe you gave /   The sunlight and the rain
+      Vegetation great and small /   Necessities of life
+      You gave them all for free /   Oghene me do
+      See the mountains and the hills /   The oceans and the caves
+      All creation great and small /   The wonders of your hands
+      You gave them all to man /   Oghene me do
+      So I ask /   Who am I
+      That you are so mindful of me
+      That you gave your life for me
+      Oghene me do
+      Once a wretched soul I was /   A disaster bound to happen
+      Lawful captive of the mighty /   Heavy laden with the yoke of sin and shame
+      What a tragedy I was
+      But you did something amazing /   You left your throne and glory
+      You paid the price so dearly /   To make me pure and holy
+      This is too good to be real /   But you did it anyway
+      Oghene me do
+      So I ask /   Who am I (2x)
+      That you are so mindful of me /   Who am I
+      That you gave your life for me /   Who am I Oghene me do
+      Do do do do /   Oghene me do
+=== The air I breathe you gave 2.pro | name: The air I breathe you gave 2
+  [Group]
+    The air I breathe you gave /   The sunlight and the rain
+      Vegetation great and small /   Necessities of life
+      You gave them all for free /   Oghene me do
+      See the mountains and the hills /   The oceans and the caves
+      All creation great and small /   The wonders of your hands
+      You gave them all to man /   Oghene me do
+      So I ask Who am Who am I /   That you are so mindful of me
+      Who am I That you gave your life for me Oghene me do
+      Once a wretched soul I was /   A disaster bound to happen
+      Lawful captive of the mighty /   Heavy laden with the yoke of sin and shame
+      What a tragedy I was /   But you did something amazing
+      You left your throne and glory /   You paid the price so dearly
+      To make me pure and holy /   This is too good to be real
+      But you did it anyway /   Oghene me do
+      So I ask Who am I (2x) /   That you are so mindful of me
+      Who am I That you gave your life for me Oghene me do
+      Do do do do /   Oghene me do
+
+##### 1 file(s)
+=== The Angels are Singing 1.pro | name: The Angels are Singing 1
+  [Group]
+    The Angels are Singing / Hosanna in the Highest
+    Hosanna in the Highest / The Angels are Singing
+    (empty)
+  [Verse 1]
+    We are Singing, / We are Jumping,
+    We’re Rejoicing, / We are Waving,
+
+##### 1 file(s)
+=== The angels bow down at the tho.pro | name: The angels bow down at the tho
+  [Group]
+    The angels bow down at the thought of You
+    The darkness gives way to the light for You
+    The price that You paid gives us life brand new
+    Hosanna forever we worship You
+    For You are the joy that my soul longs for
+    The Lamb that was slain for my sins
+    And the One I adore
+    King of kings, ruler of everything
+    Hosanna forever and ever
+    We praise You
+    We love You
+    We need You
+    Gotta have You
+    You’re worthy
+
+##### 2 file(s)
+=== The First Noel the Angels Did Say 1.pro | name: The First Noel the Angels Did Say
+  [Verse 1]
+    The first Noel / the angels did say
+    Was to certain poor shepherds / In fields as they lay
+    In fields where they / Laying their sheep
+    On a cold winter's night / That was so deep
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    They looked up / and saw a star
+    Shining in the East / beyond them far
+    And to the earth / it gave great light
+    And so it continued / both day and night
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    And by the light / of that same star
+    Three wise men came / from country far
+    To seek for a King / was their intent
+    And to follow the star / Wherever it went
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    This star drew nigh / to the northwest
+    Over Bethlehem / it took its rest
+    And there it did / both stop and stay
+    Right over the place / where Jesus lay
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    Then did they know / assuredly
+    Within that house / the King did lie
+    One entered in / then for to see
+    And found the Babe / in poverty:
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    Then entered in / those wise men three
+    Full reverently / upon their knee
+    And offered there / in His presence
+    Their gold, and myrrh / and frankincense
+    Noel Noel Noel Noel! / Born is the King of Israel!
+    Then let us all / with one accord
+    Sing praises to / our heavenly Lord
+    That hath made heaven / And earth of naught
+    And with His blood / Mankind hath bought
+    Noel Noel Noel Noel! / Born is the King of Israel!
+=== The first Nowell the angel did.pro | name: The first Nowell the angel did
+  [Group]
+    The first Nowell the angel did say
+    was to certain poor shepherds in fields as they lay,
+    in fields where they lay keeping their sheep,
+    on a cold winter’s night that was so deep.
+    Nowell, Nowell, Nowell, Nowell,
+    born is the King of Israel.
+     They looked up and saw a star
+    shining in the east beyond them far; / and to the earth it gave great light,
+    and so it continued both day and night.
+    Nowell, Nowell, Nowell, Nowell,
+    And by the light of that same star
+    three wise men came from country far; / to seek for a king was their intent,
+    and to follow the star wherever it went.
+    Nowell, Nowell, Nowell, Nowell,
+    This star drew nigh to the northwest;
+    o’er Bethlehem it took its rest, / and there it did both stop and stay,
+    right over the place where Jesus lay. [Refrain] / 5 Then entered in those wise men three,
+    full reverently upon their knee, / and offered there in his presence
+    their gold, and myrrh, and frankincense. [Refrain] / 6 Then let us all with one accord
+    sing praises to our heavenly Lord, / that hath made heaven and earth of nought,
+    and with his blood our life hath bought. [Refrain]
+
+##### 1 file(s)
+=== The hand of the LORD.pro | name: The hand of the LORD
+  [Group]
+    The hand of the LORD
+    still writes
+    He’ll write again
+    (and) I’ll be here to read it out
+    The writing on the wall.
+    The Spirit of the LORD still hovers
+    Upon the waters.
+    (and) I am here declaring now
+    Let there be light.
+    There are kings
+    There are kingdoms
+    There are mountains and there are thrones…
+    But only Yeshua will reign forever..
+    To His kingdom there’ll be no end
+    For Him are all things
+    And by Him were all things made
+    Oh oh oh
+
+##### 1 file(s)
+=== The king who reigns forever.pro | name: The king who reigns forever
+  [Group]
+    The king who reigns forever / Only You are God
+    El Shaddai, Elohim / You are God
+    Iwo loba awon Oba / Eledumare O
+    Oluwa Oluwa / Etobi l'Oba oh
+
+##### 1 file(s)
+=== The Blessing.pro | name: The Blessing
+  [Verse 1]
+    The Lord bless you and keep you / Make His face shine upon you
+    And be gracious to you / The Lord turn His face toward you
+    And give you peace
+  [Chorus]
+    Amen, amen, amen / Amen, amen, amen
+  [Bridge 1]
+    May His favor be upon you / And a thousand generations
+    And your family and your children / And their children, and their children
+  [Bridge 2]
+    May His presence go before you / And behind you, and beside you
+    All around you, and within you / He is with you, He is with you
+  [Bridge 3]
+    In the morning, in the evening / In your coming, and your going
+    In your weeping, and rejoicing / He is for you, He is for you
+    Refrain / He is for you, He is for you
+    He is for you, He is for you / He is for you, He is for you
+    He is for you, He is for you
+  [Chorus]
+    Amen, amen, amen / Amen, amen, amen
+
+##### 2 file(s)
+=== The King of Glory.pro | name: The King of Glory
+  [Group]
+    The Lord of Host
+    The King of Glory
+    Yahweh Sabaoth
+    Yahweh Sabaoth
+    The King of Glory / Yahweh Sabaoth
+    Yahweh Sabaoth
+    TIRIRI TIRIRI / TIRIRITIRIRI
+=== The Lord of Host.pro | name: The Lord of Host
+  [Group]
+    The Lord of Host / The King of Glory
+    Yahweh Sabaoth
+    Tidi-didi-didi-di
+
+##### 2 file(s)   related: ['Call Wetin I go give to you.pro']
+=== The Lord, our God is King of I.pro | name: The Lord, our God is King of I
+  [Group]
+    The Lord, our God is King of Israel / The Lord our God is Mighty
+    He's full of grace and mercy / He's given us His son, Emmanuel
+    Atonement for all of our sins / A gift to set us all free
+    Oh, let the Lord be praised / Let the Lord be praised
+    With all of my heart I will lift up my voice / And to You I will sing
+    Wetin I go give to You? (My praise)
+    Wetin I go give to You? Eh-eh-eh (my praise) / Wetin I go give to You? (My praise)
+    Wetin I go give to You? (My praise)
+=== Wetin I go give to You_ (My pr.pro | name: Wetin I go give to You_ (My pr
+  [Group]
+    Wetin I go give to You? (My praise) / Wetin I go give to You? Eh-eh-eh (my praise)
+    Wetin I go give to You? (My praise) / Yaweh, wetin I go give to You? (My praise)
+    Oh, let the Lord be praised / Let the Lord be praised
+    With all of my heart I will lift up my voice / And to You I will sing
+    Oh, let the Lord be praised / Let the Lord be praised
+    With all of my heart I will lift up my voice / And to You I will sing
+
+##### 2 file(s)   related: ['HALLELUJAH IS OUR HEAVENLY LAN.pro']
+=== The Lord reigneth let the eart.pro | name: The Lord reigneth let the eart
+  [Group]
+    The Lord reigneth let the earth tremble
+    The Lord reigneth let the earth tremble
+    He reigneth let the tremble
+    He reigns / He reigns
+    He reigns / He reigneth let the earth tremble
+    HALLELUJAH / IS OUR HEAVENLY LANGUAGE
+=== The Lord reigneth-LAPTOP-A36PNDUE.pro | name: The Lord reigneth
+  [Group]
+    The Lord reigneth / Let the earth tremble
+    He reigneth Let the earth tremble
+    Hallelujah is our Heavenly language
+
+##### 1 file(s)
+=== The Lord reigneth.pro | name: THE LORD REIGNETH
+  [Verse]
+    The lord reigneth (x2) / Blessed be the name / of the Lord / For the Lord our God / Omnipotent / He reigneth in MajESTY
+
+##### 1 file(s)
+=== The most excellent King is Jes.pro | name: The most excellent King is Jes
+  [Group]
+    The most excellent King is Jesus / Shout Hallelujah, Amen
+    The most excellent King is Jesus / Shout Hallelujah, Amen
+    AMEN HALLELUJAH AMEN
+
+##### 1 file(s)
+=== The name of Jesus, higher than.pro | name: The name of Jesus, higher than
+  [Group]
+    The name of Jesus, higher than other names, / King of all kings..
+    The name of Jesus higher than other names / King of all Kings, no other name like His
+    The name of Jesus higher than other names / Alpha and Omega, no other name like His
+    The name of Jesus higher than other names / King of all Kings, no other name like His
+    The name of Jesus higher than other names / Alpha and Omega, no other name like His
+    Every other god they are deader than dead / Jesus died and rose again
+    We lift Him higher / In Your name every knee shall bow
+    In Your name all men are saved / We call upon the name
+    Call His name / Jesus
+
+##### 1 file(s)
+=== The name, the name of Jesus.pro | name: The name, the name of Jesus
+  [Group]
+    The name, the name of Jesus / Is greater and higher than all names
+    It is not an ordinary name / It's the name that's full of power and grace
+    At the name, all sickness will bow / Demons tremble at the sound of the name
+    It is not an ordinary name / It's a name that's full of power and grace
+    The name of Jesus, the name of Jesus / That name can set you free of all sins
+    The mighty name of Jesus, the omnipotent name / There's no other name so glorious and great
+    The name, the name of Jesus / Is greater and higher than all names
+    It is not an ordinary name / It's a name that's full of power and grace
+    At the name, all sickness will bow / Demons tremble at the sound of the name
+    It is not an ordinary name / It's a name that's full of power and grace
+    The name of Jesus, the name of Jesus / That name can give you love, joy and peace
+    The precious name of Jesus, the victorious name / There's no other name so glorious and great
+    There is more to the name of Jesus than we all know / The name of Jesus brings joy and comfort
+    The name of Jesus is a strong tower / The righteous runs into it and is saved
+    The name, the name of Jesus / Is greater and higher than all names
+    It is not an ordinary name / It's a name that's full of power and grace
+    At the name, all sickness will bow / Demons tremble at the sound of the name
+    It is not an ordinary name / It's a name that's full of power and grace
+    The name, the name of Jesus
+
+##### 2 file(s)
+=== The son of God is lifted high 1.pro | name: The son of God is lifted high 1
+  [The son of God is lifted high]
+    The son of God is lifted high / (The son of God is lifted high)
+  [Verse]
+    Oh, wonderful and glorious / Jesus the son of God is lifted high
+    Oh, wonderful and glorious
+    Jesus the son of God is lifted
+  [Chorus]
+    The son of God is magnified / (The son of God is magnified)
+    We lift your name high / Jesus you be lifted higher
+    Higher / We lift your name higher
+    The son of God is GLORIFIED
+=== The son of God is lifted high.pro | name: The son of God is lifted high
+  [Group]
+    The son of God is lifted high
+  [The son of God is lifted high]
+    The son of God is lifted high / (The son of God is lifted high)
+  [Verse]
+    Oh, wonderful and glorious / Jesus the son of God is lifted high
+    Oh, wonderful and glorious / Jesus the son of God is lifted (His name is Jesus Christ)
+    The son of God is magnified
+  [The son of God is magnified]
+    The son of God is magnified / (The son of God is magnified)
+    Oh, wonderful and glorious / Jesus the son of God is glorified
+    we lift your name higher
+    shout hallelujah
+
+##### 1 file(s)
+=== The steadfast love of the Lord.pro | name: The steadfast love of the Lord
+  [Group]
+    The steadfast love of the Lord never ceases
+    His mercies never come to an end
+    They are new every morning
+    New every morning
+    Great is Thy faithfulness O Lord
+    Great is Thy faithfulness
+
+##### 2 file(s)
+=== The thing Jesus dey do-LAPTOP-A36PNDUE.pro | name: The thing Jesus dey do
+  [Group]
+    The thing Jesus dey do / Dey sweet  for body
+    Like sugar, like honey / Make me dey wonder eee
+    Hallelujah! Hosanna eee! / Halle Halle hallelujah
+    Hallelujah Hosanna eeee
+=== The thing Jesus dey do.pro | name: the thing JESUS dey DO
+  [Group]
+    the thing Jesus dey do / Dey sweet me for body / Like sugar, like honey / Make me dey wonder eee
+    Hallelujah! Hosanna Halle Halle Hallelujaheee... / Hallelujah! Hosanna amen
+
+##### 1 file(s)
+=== The throne of mercy is where w.pro | name: The throne of mercy is where w
+  [Group]
+    The throne of mercy is where we've come to bow down
+    The throne of mercy is where we've come to bow down / The throne of mercy is where we've come to bow down
+    so we worship Yeshua
+    so we worship the great I am
+    Yes we worship Yahweh / Yes we worship the great I am
+
+##### 2 file(s)
+=== The victory is ours as we sing.pro | name: The victory is ours as we sing
+  [Group]
+    The victory is ours as we sing unto Jesus / He rejoices when we give worthy praise
+    With a shout and a dance, Because the devil is defeated / Our God is worthy to be praised.
+    The victory is our as we sing unto Jesus / He rejoices when we give worthy praise
+    With a shout and a dance, Because the devil is defeated / Our God is worthy to be praised.
+    Now Jesus bled and died for our iniquities / He gave His grace and His mercy - Paid the price for me
+    Oh how I love Him - How I love Him yes I do / Our God is worthy to be praised.
+    Come on and shout Halleluja / It's the highest praise - Dance the devil is defeated
+    He's under my feet - Lift your hand to the heavens / I have been set free - Clap for my Jesus in victory
+    Come on and shout Halleluja / It's the highest praise - Dance the devil is defeated
+    He's under my feet - Lift hand to the heavens / I have been set free - Clap for my Jesus in victory
+    Come on and shout Halleluja / It's the highest praise - Dance the devil is defeated
+    He's under my feet - Lift hand to the heavens / I have been set free - Clap for my Jesus in victory
+    Clap your hands if you love Jesus / Clap your hands if you really love Jesus
+    Clap your hands if you love Jesus / Clap your hands if you really love Jesus
+    Yes I love Him - I really really love Him / Yes I love Him - I really really love Him
+    Yes I love Him - I really really love Him / Whoa
+    Clap Clap
+    I am going to shout Hallelujah / To the King of kings
+    I am going to shout Hallelujah / to the Prince of Peace
+    I am going to shout Hallelujah / To the Lord of lords
+    Shout Hallelujah / Be of one accord
+    Shout Hallelujah
+    Glory glory - Glory glory / Glory glory - Glory glory
+    Sing Hallelujah Hallelujah / Hallelujah Hallelujah
+    Hallelujah Hallelujah / Hallelujah Hallelujah
+=== The victory is ours as we sing unto Jesus,.pro | name: The victory is ours as we sing unto Jesus,
+  [Verse 1]
+    The victory is ours as we sing unto Jesus, / He rejoices when we give worthy praise.
+    With a shout and a dance, / because the devil is defeated,
+    our God is worthy to be praised.
+  [Verse 2]
+    Now Jesus bled and died for our iniquities, / His grace and His mercy paid the price for me.
+    Oh, how I love Him, how I love Him ,yes, I do, / our God is worthy to be praised.
+  [Chorus]
+    Shout hallelujah, it's the highest praise. / Dance, the devil is defeated,
+    He's under my feet.
+    Lift those hands to the heavens, / I have been set free;
+    clap for my Jesus in victory.
+    Vamp 1: / Shout.
+    Vamp 2: / Dance.
+    Vamp 3: / Lift those hands.
+    Vamp 4: / Clap.
+    Vamp 5: / Clap your hands if you love Jesus,
+    clap your hands if you really love Jesus.
+    Clap your hands if you love Jesus, / Clap your hands if you really love Jesus.
+    Yes, I love Him, I really, really love Him. / Yes, I love Him, I really, really love Him.
+    Yes, I love Him, I really, really love You, Lord,
+    buiyahkah , buiyahkah , buiyahkah , buiyahkah , whoo.
+
+##### 1 file(s)
+=== The word of God in my mouth (e.pro | name: The word of God in my mouth (e
+  [Group]
+    The word of God in my mouth (e dey work) / The Spirit of the Lord in my heart (e dey work)
+    When I speak in tongues (e dey work) / Even my tithe and offering (e dey work)
+    The Name of Jesus in my mouth (e dey work) / E dey work, e dey work (e dey work)
+    You say "e dey work" (e dey work) / E dey work, e dey work (e dey work)
+
+##### 1 file(s)
+=== The Word of God Never Fails.pro | name: The Word of God Never Fails
+  [Verse 1]
+    The word of God never fails / The word of God never falls
+    The word of God is the truth / It always comes to pass
+    Be at rest for with God all things are possible / With God all things are possible
+  [Chorus]
+    Have you seen the Lord fail? No / Have you seen the Lord fail? No
+    Have you seen the Lord lose? / Have you seen the Lord fail?
+  [Verse 2]
+    Surely, surely, surely, it has come to pass / Surely, surely, surely, it is already done
+    Have you seen the word of the king, return to him void? / Have you seen the word of the king, return to him void?
+  [Verse 3]
+    Your word is yea and amen, it is the only say / Your word is yea and amen, it is the only say
+    When you say yes no man can say no!
+  [Bridge]
+    You won’t fail me, No, No / You won’t fail me, No, No
+    You don’t know how to fail / Nothing is hard for Jesus
+  [Outro]
+    Have you seen my Lord lie? / Have you seen my Lord disappoint?
+    Take your Glory, Jesus / Take your Glory, Jesus
+
+##### 1 file(s)
+=== There comes a time when we hee.pro | name: There comes a time when we hee
+  [Group]
+    There comes a time when we heed a certain call / When the world must come together as one
+    There are people dying / Oh, when it's time to lend a hand to life
+    The greatest gift of all
+    (empty)
+    We can't go on pretending day by day / That someone somewhere will soon make a change
+    We're all a part of God's great big family / And the truth, you know
+    Love is all we need
+    (empty)
+    We are the world / We are the children
+    We are the ones who make a brighter day / So, let's start giving
+    There's a choice we're making / We're saving our own lives
+    It's true we'll make a better day / Just you and me
+    (empty)
+    Well, send them your heart so they'll know that someone cares / And their lives will be stronger and free
+    As God has shown us by turning stone to bread / And so we all must lend a helping hand
+    (empty)
+    We are the world / We are the children
+    We are the ones who make a brighter day / So, let's start giving
+    Oh, there's a choice we're making / We're saving our own lives
+    It's true we'll make a better day / Just you and me
+    When you're down and out / And there seems no hope at all
+    But if you just believe / There's no way we can fall
+    Well, well, well / Let's realize, oh, that a change can only come
+    When we stand together as one
+  [Repeat with ad-libs until the end:]
+    We are the world / We are the children
+    We are the ones who make a brighter day / So, let's start giving
+    There's a choice we're making / We're saving our own lives
+    It's true we'll make a better day / Just you and me
+
+##### 1 file(s)   related: ['HALLELUJAH IS OUR HEAVENLY LAN.pro']
+=== There is a word, it means Prai.pro | name: There is a word, it means Prai
+  [Group]
+    There is a word, it means Praise the Lord / It′s just one word, the same in every tongue
+    There is a word, it means Praise the Lord / It's just one word, the same in every tongue
+    Hallelujah / Is our heavenly language
+    Is our heavenly language / Hallelujah
+    Is our heavenly language / Is our heavenly language
+    Hallelujah / Is our heavenly language
+    Is our heavenly language / Hallelujah
+    Is our heavenly language / Is our heavenly language
+    Hallelujah / Is our heavenly language
+    Is our heavenly language / Hallelujah
+    Is our heavenly language / Hallelujah Oh!
+    Hallelujah is a weapon of warfare / When we sing Hallelujah
+    Demons tremble / Hallelujah is a weapon of warfare
+    When we sing Hallelujah / Demons tremble
+    Oh-oh, Oh-oh / Oh-oh, Oh-oh
+    Oh-oh, Oh-oh / Oh-oh
+    Hallelujah Oh!
+
+##### 1 file(s)
+=== There is no name so sweet.pro | name: There is no name so sweet
+  [Group]
+    There is no name so sweet / Like Jesus name
+    The son of God / Who died on the cross
+    Hallelujah / Hallelujah
+    Hallelujah / Hallelujah
+    Hallelujah
+
+##### 1 file(s)
+=== There is none Holy as the Lord 1.pro | name: There is none Holy as the Lord 1
+  [Group]
+    There is none Holy as the Lord / There is none beside Him
+    Neither is there any rock like our God / There is none Holy as the Lord
+
+##### 1 file(s)
+=== THERE IS POWER.pro | name: THERE IS POWER
+  [Group]
+    THERE IS POWER / There is power in the name of Jesus Christ
+    Demons tremble at the mention of Your name / At the mention of Your name
+    Every knee must bow / Some trust in chariots, some trust in horses
+    But I put my trust in the name of Jesus / 'Cause every time we call on You
+    You always answer / You no dey fail
+    To them that believe / He has given the power
+    The power to trample upon serpents and scorpions / They will run and not be weary
+    They will soar up in the sky
+
+##### 1 file(s)
+=== There is prophecy over me 1.pro | name: There is prophecy over me 1
+  [Group]
+    There is prophecy over me
+    I cannot give up now
+    I cannot fail my Lord
+    I must fulfill his cause
+    There is prophecy over me
+    I cannot fail this one
+    I cannot fail my Lord
+    I must fulfill his cause
+    There's a spirit inside me
+    He's the holy ghost
+    I cannot fail my Lord
+    I must fulfill his cause
+
+##### 1 file(s)
+=== There is something that makes.pro | name: There is something that makes
+  [Group]
+    There is something that makes me come into your presence / My Helper
+  [X2]
+    (empty)
+    My helper, / Oh, My helper
+    My Helper / Oh, My Helper
+    There is something that makes me come into your presence, / My Helper.
+
+##### 1 file(s)   related: ['Jesu Afayo (Iye Iye).pro', 'Joy overflows in my heart, Sin.pro', 'The Lord, our God is King of I.pro']
+=== Call Wetin I go give to you.pro | name: Call Wetin I go give to you
+  [Group]
+    Wetin I go give to you / My Praise   (moved here from batch 33)

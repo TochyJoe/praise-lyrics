@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Band listener test</title>
+<style>
+  :root { --bg: #0e0f13; --panel: #171922; --line: #2a2d3a; --text: #e9ebf2; --dim: #8b90a3; --gold: #f2b84b; --hot: #ff5a3c; --cool: #4fb4ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 14px/1.4 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 16px; margin: 0 12px 0 0; font-weight: 600; }
+  button, select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 7px 12px; font: inherit; cursor: pointer; }
+  button.on { border-color: var(--gold); color: var(--gold); }
+  #play { min-width: 84px; font-weight: 600; }
+  #clock { font-variant-numeric: tabular-nums; color: var(--dim); }
+  main { padding: 14px 16px 24px; max-width: 1400px; margin: 0 auto; }
+  /* the mock LED wall: 2560 x 768 */
+  #wall { position: relative; width: 100%; aspect-ratio: 2560 / 768; background: #000; overflow: hidden; border-radius: 6px; }
+  #wall video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 50%; }
+  #wall canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  #lyric { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+  #lyric span { font-family: Bahnschrift, "Segoe UI Black", Impact, sans-serif; font-weight: 800; text-transform: uppercase;
+                color: #fff; font-size: clamp(28px, 9vw, 150px); letter-spacing: .02em; line-height: 1; white-space: nowrap;
+                text-shadow: 0 4px 0 rgba(0,0,0,.35); will-change: transform; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+  .row { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 14px; margin-top: 14px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .card h2 { margin: 0 0 8px; font-size: 12px; font-weight: 600; color: var(--dim); text-transform: uppercase; letter-spacing: .06em; }
+  #scene { font-size: 34px; font-weight: 700; line-height: 1.1; }
+  #family { color: var(--dim); }
+  #does { margin-top: 8px; color: var(--dim); min-height: 40px; }
+  .lamps { display: flex; gap: 8px; flex-wrap: wrap; }
+  .lamp { flex: 1 1 70px; text-align: center; padding: 10px 4px; border-radius: 8px; background: #20222d; color: var(--dim); font-weight: 600; font-size: 12px; transition: background .25s, color .25s; }
+  .lamp.lit { transition: none; color: #111; }
+  .meter { margin: 6px 0; }
+  .meter label { display: flex; justify-content: space-between; color: var(--dim); font-size: 12px; }
+  .bar { height: 8px; background: #20222d; border-radius: 4px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--gold); border-radius: 4px; }
+  #tempo { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  #trend { color: var(--dim); }
+  #strip { position: relative; height: 46px; margin-top: 14px; border-radius: 6px; overflow: hidden; cursor: pointer; background: #20222d; }
+  #strip canvas { width: 100%; height: 100%; display: block; }
+  #head { position: absolute; top: 0; bottom: 0; width: 2px; background: #fff; pointer-events: none; }
+  .legend { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; color: var(--dim); font-size: 12px; }
+  .legend b { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+  #moments { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  #moments button { padding: 4px 9px; font-size: 12px; }
+  .note { color: var(--dim); font-size: 12px; margin-top: 10px; }
+  @media (max-width: 800px) { .row { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Band listener test</h1>
+  <select id="rec">
+    <option value="Afro Praise Medley">Praise: Afro Praise Medley (12.6 min)</option>
+    <option value="Worship">Worship: your church's worship (36.9 min)</option>
+  </select>
+  <button id="play">Play</button>
+  <span id="clock">0:00 / 0:00</span>
+  <button id="clicks" title="Plays a short click on every detected kick, snare and hi-hat, so you can hear if they land on the music">Hear the hits</button>
+  <button id="fx" class="on" title="The mock effects on the wall">Effects on</button>
+</header>
+<main>
+  <div id="wall">
+    <video id="bg" muted loop playsinline></video>
+    <canvas id="fxc"></canvas>
+    <div id="lyric"><span id="word">Hallelujah</span></div>
+    <div id="flash"></div>
+  </div>
+
+  <div id="strip"><canvas id="stripc"></canvas><div id="head"></div></div>
+  <div class="legend" id="legend"></div>
+  <div id="moments"></div>
+
+  <div class="row">
+    <div class="card">
+      <h2>What the band is doing</h2>
+      <div id="scene">Waiting</div>
+      <div id="family">Press Play</div>
+      <div id="does"></div>
+    </div>
+    <div class="card">
+      <h2>Hits</h2>
+      <div class="lamps">
+        <div class="lamp" id="L-kick">KICK</div>
+        <div class="lamp" id="L-snare">SNARE / CLAP</div>
+        <div class="lamp" id="L-hat">HI-HAT</div>
+        <div class="lamp" id="L-crash">CRASH</div>
+        <div class="lamp" id="L-fill">FILL</div>
+      </div>
+      <div class="meter"><label><span>Kicks a second</span><span id="v-kick">0</span></label><div class="bar"><i id="b-kick"></i></div></div>
+      <div class="meter"><label><span>Snares / claps a second</span><span id="v-snare">0</span></label><div class="bar"><i id="b-snare"></i></div></div>
+      <div class="meter"><label><span>Hi-hats a second</span><span id="v-hat">0</span></label><div class="bar"><i id="b-hat"></i></div></div>
+    </div>
+    <div class="card">
+      <h2>Energy and tempo</h2>
+      <div><span id="tempo">--</span> <span id="trend"></span></div>
+      <div class="meter"><label><span>Energy now</span><span id="v-fast">0</span></label><div class="bar"><i id="b-fast"></i></div></div>
+      <div class="meter"><label><span>Energy, slow</span><span id="v-slow">0</span></label><div class="bar"><i id="b-slow"></i></div></div>
+      <div class="meter"><label><span>Sustained sound (pads, organ)</span><span id="v-sus">0</span></label><div class="bar"><i id="b-sus"></i></div></div>
+      <div class="meter"><label><span>Brightness (cymbals, strums)</span><span id="v-bri">0</span></label><div class="bar"><i id="b-bri"></i></div></div>
+      <div class="meter"><label><span>Beat steadiness</span><span id="v-std">0</span></label><div class="bar"><i id="b-std"></i></div></div>
+    </div>
+  </div>
+  <p class="note">Everything here is what the listener heard from the recording alone, using only the sound before each moment, as it would live. The wall is a mock of what Resolume and the lyrics would do; nothing is sent to Resolume or the LED wall.</p>
+</main>
+<audio id="audio" preload="auto"></audio>
+<script>
+"use strict";
+const SCENES = {
+  Groove:     { c: "#3f8f5a", does: "Background punches on the kick, colour jolts on the snare, lyrics bounce on the beat." },
+  Build:      { c: "#d79a2b", does: "Build-up: the picture slowly brightens, warms and zooms in, the hits get stronger." },
+  Jubilation: { c: "#ff5a3c", does: "The drop: lightning flash, a new picture, the strongest punches and the biggest lyrics." },
+  Peak:       { c: "#e0612f", does: "Full band: strong punches, rich colour, lyrics hit on every beat." },
+  Breakdown:  { c: "#6d6f86", does: "Breakdown: colour drains, the picture slows down, the lyrics hold still." },
+  Stop:       { c: "#2c2e3a", does: "The band stopped: the wall fades down and holds." },
+  Calm:       { c: "#3b6fb0", does: "Calm worship: a dim, slow picture; the lyrics stay still." },
+  Swell:      { c: "#5d8fe0", does: "Swell: the picture breathes brighter with the sound, warm colour drift, lyrics slowly grow." },
+  "Cry-out":  { c: "#9a5cf0", does: "Cry-out: the peak of worship. Bright, big lyrics; at its arrival after a swell, a thunderstorm moment." },
+  Prayer:     { c: "#1f2433", does: "Prayer / quiet: almost black, very slow drift." },
+};
+const BG = { "Afro Praise Medley": "Gangan drum - amber (spare).mp4", "Worship": "Adire - blue (spare).mp4" };
+const WORD = { "Afro Praise Medley": "Hallelujah", "Worship": "Holy, Holy" };
+const $ = id => document.getElementById(id);
+const audio = $("audio"), bg = $("bg"), wall = $("wall"), fxc = $("fxc"), fx = fxc.getContext("2d"), word = $("word"), flashEl = $("flash");
+let D = null, rows = [], events = [], lastT = 0, fxOn = true, clicks = false, actx = null;
+const C = {};   // column name -> index in the timeline rows
+
+function mmss(t) { t = Math.max(0, t); return Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0"); }
+
+async function load(name) {
+  audio.pause(); $("play").textContent = "Play";
+  D = await (await fetch(`/media/rec/${encodeURIComponent(name + " - scenes.json")}`)).json();
+  D.cols.forEach((c, i) => C[c] = i);
+  rows = D.timeline; events = D.events;
+  audio.src = `/media/rec/${encodeURIComponent(name + " - sound.wav")}`;
+  bg.src = `/media/bg/${encodeURIComponent(BG[name])}`; bg.play().catch(() => {});
+  word.textContent = WORD[name];
+  lastT = 0;
+  drawStrip(); moments();
+  $("scene").textContent = "Ready"; $("family").textContent = "Press Play";
+}
+
+// ---------------------------------------------------------------- the strip: the whole recording, by scene
+const stripc = $("stripc"), sx = stripc.getContext("2d");
+function drawStrip() {
+  const w = stripc.width = stripc.clientWidth * devicePixelRatio, h = stripc.height = stripc.clientHeight * devicePixelRatio;
+  const dur = D.duration;
+  for (let i = 0; i < rows.length; i++) {
+    const a = rows[i][0], b = i + 1 < rows.length ? rows[i + 1][0] : dur;
+    sx.fillStyle = (SCENES[rows[i][C.scene]] || {}).c || "#333";
+    sx.fillRect(a / dur * w, 0, Math.ceil((b - a) / dur * w) + 1, h);
+  }
+  // energy as a line on top
+  sx.strokeStyle = "rgba(255,255,255,.55)"; sx.lineWidth = devicePixelRatio; sx.beginPath();
+  rows.forEach((r, i) => { const x = r[0] / dur * w, y = h - 4 - r[C.fast] * (h - 8); i ? sx.lineTo(x, y) : sx.moveTo(x, y); });
+  sx.stroke();
+  for (const [t, k] of events) {
+    if (k === "drop" || k === "thunder") {
+      sx.fillStyle = k === "drop" ? "#fff" : "#e2c4ff";
+      sx.fillRect(t / dur * w - devicePixelRatio, 0, 2 * devicePixelRatio, h);
+    }
+  }
+  $("legend").innerHTML = Object.entries(SCENES).filter(([s]) => rows.some(r => r[C.scene] === s))
+    .map(([s, v]) => `<span><b style="background:${v.c}"></b>${s}</span>`).join("") +
+    `<span><b style="background:#fff"></b>Drop</span><span><b style="background:#e2c4ff"></b>Thunder</span><span>White line: energy</span>`;
+}
+$("strip").addEventListener("click", e => {
+  const r = e.currentTarget.getBoundingClientRect();
+  seek((e.clientX - r.left) / r.width * D.duration);
+});
+function moments() {
+  const pick = [];
+  const want = { drop: "Drop", thunder: "Thunder", "tempo up": "Speeds up", "tempo down": "Slows down" };
+  for (const [t, k] of events) if (want[k]) pick.push([t, want[k]]);
+  let prev = null;
+  rows.forEach(r => { if (r[C.scene] !== prev && (r[C.scene] === "Build" || r[C.scene] === "Breakdown" || r[C.scene] === "Swell")) pick.push([r[0], r[C.scene]]); prev = r[C.scene]; });
+  pick.sort((a, b) => a[0] - b[0]);
+  $("moments").innerHTML = "<span class='note' style='margin:4px 6px 0 0'>Jump to:</span>" +
+    pick.slice(0, 40).map(([t, n]) => `<button data-t="${t}">${n} ${mmss(t)}</button>`).join("");
+  $("moments").querySelectorAll("button").forEach(b => b.onclick = () => { seek(+b.dataset.t - 4); if (audio.paused) toggle(); });
+}
+function seek(t) { audio.currentTime = Math.max(0, t); lastT = audio.currentTime; }
+
+// ---------------------------------------------------------------- playing
+function toggle() {
+  if (audio.paused) { audio.play(); $("play").textContent = "Pause"; if (clicks) ensureAudio(); }
+  else { audio.pause(); $("play").textContent = "Play"; }
+}
+$("play").onclick = toggle;
+$("rec").onchange = () => load($("rec").value);
+$("clicks").onclick = () => { clicks = !clicks; $("clicks").classList.toggle("on", clicks); if (clicks) ensureAudio(); };
+$("fx").onclick = () => { fxOn = !fxOn; $("fx").classList.toggle("on", fxOn); $("fx").textContent = fxOn ? "Effects on" : "Effects off"; };
+document.addEventListener("keydown", e => { if (e.code === "Space" && e.target === document.body) { e.preventDefault(); toggle(); } });
+
+function ensureAudio() { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === "suspended") actx.resume(); }
+function blip(kind) {
+  if (!actx) return;
+  const t = actx.currentTime, g = actx.createGain(); g.connect(actx.destination);
+  if (kind === "kick") {
+    const o = actx.createOscillator(); o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(45, t + 0.08);
+    g.gain.setValueAtTime(0.5, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.12); o.connect(g); o.start(t); o.stop(t + 0.13);
+  } else {
+    const n = actx.createBufferSource(), len = kind === "hat" ? 0.03 : 0.08, buf = actx.createBuffer(1, actx.sampleRate * len, actx.sampleRate);
+    const d = buf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
+    const f = actx.createBiquadFilter(); f.type = "highpass"; f.frequency.value = kind === "hat" ? 7000 : 1500;
+    n.buffer = buf; g.gain.value = kind === "hat" ? 0.15 : 0.3; n.connect(f); f.connect(g); n.start(t);
+  }
+}
+
+// ---------------------------------------------------------------- the mock reactions
+let punch = 0, jolt = 0, bounce = 0, flash = 0, sparks = [], bolts = [], storm = 0, flashes = [];
+const lamps = {};
+function light(kind, s) {
+  const el = $("L-" + kind); if (!el) return;
+  el.classList.add("lit"); el.style.background = kind === "crash" ? "#fff" : kind === "fill" ? "#f2b84b" : kind === "kick" ? "#ff7a4f" : kind === "snare" ? "#4fb4ff" : "#c8f06a";
+  clearTimeout(lamps[kind]); lamps[kind] = setTimeout(() => { el.classList.remove("lit"); el.style.background = ""; }, 90);
+}
+function canFlash(now) {           // the photosensitive-safety limit: never more than 3 flashes in any second
+  flashes = flashes.filter(t => now - t < 1000);
+  if (flashes.length >= 3) return false;
+  flashes.push(now); return true;
+}
+function onEvent(kind, s, row, now) {
+  const fam = row ? row[C.family] : "-", scene = row ? row[C.scene] : "";
+  light(kind, s);
+  if (clicks && (kind === "kick" || kind === "snare" || kind === "hat")) blip(kind);
+  if (!fxOn) return;
+  const praise = fam === "p";
+  const strong = scene === "Jubilation" || scene === "Peak" ? 1.6 : scene === "Build" ? 1.2 : scene === "Breakdown" || scene === "Stop" ? 0.2 : 1;
+  if (praise) {
+    if (kind === "kick") { punch = Math.max(punch, 0.05 * s * strong); bounce = Math.max(bounce, s * strong); }
+    if (kind === "snare") jolt = Math.max(jolt, s * strong);
+    if (kind === "hat" && scene !== "Breakdown") for (let i = 0; i < 4; i++) sparks.push({ x: 0.25 + Math.random() * 0.5, y: 0.3 + Math.random() * 0.4, a: 1 });
+  }
+  if (kind === "lightning" && canFlash(now)) { flash = 0.85; bolts.push({ x: 0.15 + Math.random() * 0.7, a: 1, seed: Math.random() }); }
+  if (kind === "thunder") storm = 1;
+}
+function boltPath(x, seed, w, h) {
+  let r = seed * 9301 + 49297, rnd = () => ((r = (r * 9301 + 49297) % 233280) / 233280);
+  const pts = [[x * w, 0]]; let cx = x * w;
+  for (let y = 0; y < h; y += h / 10) { cx += (rnd() - 0.5) * w * 0.05; pts.push([cx, y]); }
+  return pts;
+}
+function frame(nowMs) {
+  requestAnimationFrame(frame);
+  if (!D) return;
+  const t = audio.currentTime;
+  // the moment: the timeline row at t (rows are 4 a second)
+  let lo = 0, hi = rows.length - 1;
+  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (rows[m][0] <= t) lo = m; else hi = m - 1; }
+  const row = rows[lo];
+  // hits and moments since the last frame
+  if (t < lastT || t - lastT > 1) lastT = t;
+  if (!audio.paused) {
+    let a = 0, b = events.length;
+    while (a < b) { const m = (a + b) >> 1; if (events[m][0] <= lastT) a = m + 1; else b = m; }
+    for (let i = a; i < events.length && events[i][0] <= t; i++) onEvent(events[i][1], events[i][2], row, nowMs);
+  }
+  lastT = t;
+  $("clock").textContent = mmss(t) + " / " + mmss(D.duration);
+  $("head").style.left = (t / D.duration * 100) + "%";
+  const scene = row[C.scene], fam = row[C.family], fast = row[C.fast], slow = row[C.slow];
+  $("scene").textContent = scene; $("scene").style.color = (SCENES[scene] || {}).c;
+  $("family").textContent = fam === "p" ? "Praise (steady beat)" : fam === "w" ? "Worship (no steady beat)" : "Listening... (deciding Praise or Worship)";
+  $("does").textContent = (SCENES[scene] || {}).does || "";
+  const bpm = row[C.bpm], steady = row[C.steady], trend = row[C.trend];
+  $("tempo").textContent = steady >= 0.2 && bpm ? Math.round(bpm) + " BPM" : "no steady beat";
+  $("trend").textContent = trend > 0.04 ? "speeding up " + Math.round(trend * 100) + "%" : trend < -0.04 ? "slowing down " + Math.round(-trend * 100) + "%" : "";
+  const setM = (k, v, max) => { $("v-" + k).textContent = typeof v === "number" ? (max ? v.toFixed(1) : Math.round(v * 100) + "%") : v; $("b-" + k).style.width = Math.min(100, (max ? v / max : v) * 100) + "%"; };
+  setM("fast", fast); setM("slow", slow); setM("sus", row[C.sustain]); setM("bri", row[C.bright]); setM("std", steady);
+  setM("kick", row[C.kick], 5); setM("snare", row[C.snare], 5); setM("hat", row[C.hat], 5);
+
+  // the wall
+  const w = fxc.width = fxc.clientWidth * devicePixelRatio, h = fxc.height = fxc.clientHeight * devicePixelRatio;
+  fx.clearRect(0, 0, w, h);
+  const dt = 1 / 60;
+  punch *= Math.exp(-dt / 0.09); jolt *= Math.exp(-dt / 0.08); bounce *= Math.exp(-dt / 0.12); flash *= Math.exp(-dt / 0.09);
+  storm = Math.max(0, storm - dt / 7);
+  let bright = 1, sat = 1, hue = 0, zoom = 1, rate = 1, wordScale = 1, wordY = 0;
+  if (fxOn) {
+    const since = row[0];
+    if (fam === "p" || fam === "-") {
+      rate = bpm && steady >= 0.2 ? Math.min(1.4, Math.max(0.7, bpm / 120)) : 1;
+      if (scene === "Build") { bright = 1 + 0.25 * fast; sat = 1.2; hue = -10; zoom = 1 + 0.08 * fast; }
+      else if (scene === "Jubilation") { bright = 1.25; sat = 1.45; hue = -15; }
+      else if (scene === "Peak") { bright = 1.15; sat = 1.3; }
+      else if (scene === "Breakdown") { bright = 0.7; sat = 0.3; rate = 0.6; }
+      else if (scene === "Stop") { bright = 0.15; sat = 0.5; rate = 0.4; }
+      zoom += punch; wordScale = 1 + 0.035 * bounce; wordY = -10 * bounce;
+    } else {
+      rate = scene === "Prayer" ? 0.3 : 0.55;
+      if (scene === "Calm") { bright = 0.55; sat = 0.85; }
+      else if (scene === "Swell") { bright = 0.5 + 0.55 * fast; sat = 1; hue = -12 * fast; wordScale = 1 + 0.04 * fast; }
+      else if (scene === "Cry-out") { bright = 1.1; sat = 1.15; hue = -18; wordScale = 1.06; }
+      else if (scene === "Prayer") { bright = 0.12; sat = 0.6; }
+    }
+  }
+  bg.playbackRate = rate;
+  bg.style.filter = `brightness(${bright * (1 - 0.6 * storm)}) saturate(${sat}) hue-rotate(${hue}deg)` +
+    (jolt > 0.05 ? ` drop-shadow(${8 * jolt}px 0 0 rgba(255,40,90,.7)) drop-shadow(${-8 * jolt}px 0 0 rgba(0,220,255,.7))` : "");
+  bg.style.transform = `scale(${zoom})`;
+  word.style.transform = `translateY(${wordY}px) scale(${wordScale})`;
+  word.style.opacity = fam === "w" && scene === "Prayer" ? 0.6 : 1;
+  // hi-hat sparkles near the words (Praise only)
+  sparks = sparks.filter(p => (p.a -= dt * 4) > 0).slice(-80);
+  for (const p of sparks) { fx.fillStyle = `rgba(255,240,200,${p.a})`; fx.fillRect(p.x * w, p.y * h, 3 * devicePixelRatio, 3 * devicePixelRatio); }
+  // the thunderstorm moment: dark rolling clouds and distant lightning, a few seconds, used rarely
+  if (storm > 0) {
+    const g = fx.createLinearGradient(0, 0, 0, h);
+    g.addColorStop(0, `rgba(10,10,25,${0.75 * storm})`); g.addColorStop(1, `rgba(10,10,25,${0.25 * storm})`);
+    fx.fillStyle = g; fx.fillRect(0, 0, w, h);
+    if (Math.random() < 0.025 && canFlash(nowMs)) { flash = 0.5 * storm; bolts.push({ x: 0.1 + Math.random() * 0.8, a: 0.8, seed: Math.random() }); }
+  }
+  bolts = bolts.filter(b => (b.a -= dt * 3) > 0);
+  for (const b of bolts) {
+    const pts = boltPath(b.x, b.seed, w, h);
+    fx.strokeStyle = `rgba(235,240,255,${b.a})`; fx.lineWidth = 3 * devicePixelRatio; fx.beginPath();
+    pts.forEach(([x, y], i) => i ? fx.lineTo(x, y) : fx.moveTo(x, y)); fx.stroke();
+  }
+  flashEl.style.opacity = flash;
+}
+requestAnimationFrame(frame);
+addEventListener("resize", () => D && drawStrip());
+load($("rec").value);
+</script>
+</body>
+</html>

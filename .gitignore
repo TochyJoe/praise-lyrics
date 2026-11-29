@@ -1,0 +1,21 @@
+# Python's own cache
+__pycache__/
+*.pyc
+
+# Videos and sound: kept on this laptop only (too big for GitHub)
+*.mp4
+*.mov
+*.wav
+
+# Still frames and mockups made while designing the looks
+Background previews/
+Concept mockups (26 Nov)/
+New Name wall/
+Praise Lyrics 3.4 looks/
+Praise Lyrics 3.5 looks/
+Praise Lyrics 3.7 looks/
+Praise Lyrics 3.10 looks/
+Worship without glow/
+
+# Personal Claude Code settings
+.claude/settings.local.json

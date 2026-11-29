@@ -1,0 +1,9 @@
+{
+ "left_out": {
+  "You are good 1.pro": "a copy of the bridge of \"All Other Gods\" (batch 2: \"You are good and Your mercy is forever, Hallelujah\"); it adds nothing; not copied twice",
+  "You are good, you are kind, yo.pro": "a much fuller copy of \"Olorun Agbaye O (God of the Universe)\" (batch 28): Nathaniel Bassey's \"Olorun Agbaye (You Are Mighty)\" with its two verses; not copied twice; waiting for the user (REVIEW.md, batch 35)"
+ },
+ "review": [
+  "\"You are good, you are kind, yo.pro\" is Nathaniel Bassey's \"Olorun Agbaye (You Are Mighty)\" (with Chandler Moore and Oba, 2020): two verses (\"You are good, you are kind...\" and \"By the blood that You shed...\") and the \"Olorun agbaye o, You are mighty o\" chorus. \"Olorun Agbaye O (God of the Universe)\" (batch 28) has only the chorus lines, from four short copies. I did not make it twice and did not change the batch-28 file. Tell me if I should rebuild \"Olorun Agbaye O\" as the full song with these verses (it would replace that file, keeping its place in the library)."
+ ]
+}

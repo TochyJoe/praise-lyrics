@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worship Designs Preview</title>
+<style>
+:root { --bg: #0a0c12; --panel: #151821; --line: #2a2f3d; --text: #eceef4; --soft: #a2a8b8; --accent: #f3d27a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 1600px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 18px; font-weight: 600; margin: 0; display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+h1 a { color: var(--soft); font-size: 13px; font-weight: 400; }
+.sub { color: var(--soft); font-size: 13px; margin: 2px 0 12px; }
+.stage { position: relative; width: 100%; aspect-ratio: 10 / 3; background: #04050a; overflow: hidden; border-radius: 8px; border: 1px solid var(--line); }
+.stage > * { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stage .fallback { background: radial-gradient(120% 140% at 50% 120%, #10284a 0%, #0a1426 45%, #04050a 100%); }
+.stage video { object-fit: cover; transform-origin: 50% 50%; }
+.stage .shade { background: #000; opacity: 0; pointer-events: none; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.label { color: var(--soft); font-size: 13px; margin-right: 2px; min-width: 86px; }
+button { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; font: inherit; cursor: pointer; }
+button:hover { border-color: #4a5168; }
+button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); }
+button.play { background: var(--accent); color: #1a1406; border-color: var(--accent); font-weight: 600; min-width: 92px; }
+input[type=range] { flex: 1; min-width: 180px; accent-color: var(--accent); }
+.time { font-variant-numeric: tabular-nums; color: var(--soft); font-size: 13px; min-width: 96px; }
+.meter { display: flex; align-items: center; gap: 8px; min-width: 220px; }
+.meter .bar { width: 120px; height: 8px; border-radius: 4px; background: #232838; overflow: hidden; }
+.meter .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #7fa8ff, #f3d27a); }
+.meter b { font-weight: 600; color: var(--accent); min-width: 64px; }
+.info { margin-top: 10px; padding: 10px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+.info b { color: var(--accent); font-weight: 600; }
+.info span { color: var(--soft); }
+.note { color: var(--soft); font-size: 12px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Worship designs: preview <a href="praise.html">Praise preview →</a></h1>
+  <p class="sub">Music: your church's worship recording. Its beat is not steady (free worship), so these designs move slowly and swell with the music instead of hitting beats. Big uppercase lyrics. Words: sample lines. Shape: your 10 by 3 LED wall (2560 × 768).</p>
+
+  <div class="stage">
+    <div class="fallback"></div>
+    <video id="bg" muted loop playsinline preload="auto"></video>
+    <div class="shade" id="shade"></div>
+    <canvas id="cv" width="2560" height="768"></canvas>
+  </div>
+
+  <div class="row">
+    <button class="play" id="play">Play</button>
+    <input type="range" id="seek" min="0" max="2213" step="0.1" value="0" aria-label="Position in the recording">
+    <span class="time" id="time">0:00 / 0:00</span>
+    <span class="meter" aria-label="How full the music is"><span class="bar"><i id="meterBar"></i></span><b id="meterName">–</b></span>
+  </div>
+  <div class="row" id="jumps">
+    <span class="label">Jump to</span>
+    <button data-j="calm">A calm part</button>
+    <button data-j="rise">Where it rises</button>
+    <button data-j="peak">The cry-out peak</button>
+  </div>
+
+  <div class="row" id="designs">
+    <span class="label">Design</span>
+    <button data-d="auto" aria-pressed="true">Smart</button>
+    <button data-d="majesty">Majesty</button>
+    <button data-d="horizon">Horizon</button>
+    <button data-d="word">One word</button>
+    <button data-d="rising">Rising</button>
+    <button data-d="stack">Stack</button>
+    <button data-d="holy">Holy name</button>
+    <button data-d="cry">Cry-out</button>
+  </div>
+  <div class="info" id="info"><b>Smart</b> <span></span></div>
+
+  <div class="row" id="bgs">
+    <span class="label">Background</span>
+    <button data-bg="Adire - blue (spare).mp4" aria-pressed="true">Adire</button>
+    <button data-bg="Gele - green (spare).mp4">Gele</button>
+    <button data-bg="Akwete - wine (spare).mp4">Akwete</button>
+    <button data-bg="">None</button>
+  </div>
+  <div class="row">
+    <span class="label">Options</span>
+    <button id="optTop" aria-pressed="true">Small lyrics on top</button>
+    <button id="optFx" aria-pressed="true">Resolume effects (pretend)</button>
+  </div>
+  <p class="note">"Smart" picks the design for each slide from how full the music is: One word when it is very quiet, Cry-out when the church and band rise up, and the others in between. "Resolume effects (pretend)": the background stays dim in quiet moments and slowly brightens as the worship rises. Never any flashing in worship. Slides change every 15 seconds here, as an operator might.</p>
+</main>
+
+<audio id="audio" preload="auto" src="/media/rec/Worship%20-%20sound.wav"></audio>
+
+<script>
+'use strict';
+const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const lerp = (a, b, t) => a + (b - a) * t;
+const smooth = x => (x = clamp(x), x * x * (3 - 2 * x));
+const outCubic = x => 1 - Math.pow(1 - clamp(x), 3);
+const frac = x => x - Math.floor(x);
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+/* ---------- words (sample lines: scripture and simple worship, no song lyrics) ---------- */
+const LINES = [
+  'Holy, holy, holy\nLord God Almighty', 'Abba Father\nI worship You', 'Chineke, ị dị nsọ', 'Ubangiji mai tsarki',
+  'Be still, and know\nthat I am God', 'Jesus, You are worthy', 'Ẹni mímọ́, Olúwa',
+  'I will lift up mine eyes to the hills\nFrom whence cometh my help', 'My soul waits for You, Lord',
+];
+const NAMES = ('God Lord Jesus Christ Jehovah Yahweh Messiah Emmanuel Abba Father King Baba Oluwa Olorun Chineke Chukwu ' +
+  'Eze Nna Ubangiji Yesu Abasi').split(' ');
+const norm = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}]/gu, '').toLowerCase();
+const NAMESET = new Set(NAMES.map(norm));
+const isName = w => NAMESET.has(norm(w));
+const STOP = new Set(['the', 'and', 'you', 'to', 'for', 'my', 'of', 'a', 'i', 'is', 'am', 'that', 'from', 'up', 'will', 'mine', 'mai', 'ị', 'dị']);
+const UP = s => s.toLocaleUpperCase();
+const segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+const graphemes = s => Array.from(segmenter.segment(s), x => x.segment);
+
+/* ---------- look ---------- */
+const W = 2560, H = 768, CAP = 0.7;
+const IVORY = '#F7F2E8', GOLD = '#F3D27A', WARM = '#FFE0A0';
+/* Fonts checked on this PC for Igbo, Yoruba and Hausa marks (Sitka falls back to Cambria for Hausa hooks). */
+const FONT = {
+  majesty: fs => `700 ${fs}px "Sitka Banner",Cambria,serif`,
+  cond: (fs, w = 600) => `${w} condensed ${fs}px Bahnschrift,"Segoe UI",sans-serif`,
+  top: fs => `600 ${fs}px "Segoe UI",sans-serif`,
+};
+const cv = document.getElementById('cv');
+const ctx = cv.getContext('2d');
+const probe = new OffscreenCanvas(8, 8).getContext('2d');
+function measure(text, font, trackPx = 0) { probe.font = font; probe.letterSpacing = `${trackPx}px`; return probe.measureText(text).width; }
+/* The biggest size at which every line fits the given box. */
+function fit(lines, fontFn, maxW, maxH, lead, maxFs, track = 0) {
+  const widest = Math.max(...lines.map(l => measure(l, fontFn(100), 100 * track))) / 100;
+  return Math.max(24, Math.floor(Math.min(maxFs, maxW / widest, maxH / (lines.length * lead))));
+}
+
+/* Each word is drawn once into its own small fixed picture (its shade, its soft light and its face); every frame
+   then only places those pictures. The light and the shade are made at a quarter size, since they are soft anyway. */
+const SPR = new Map();
+function sprite(text, font, trackPx, fs, kind, color) {
+  const key = `${kind}|${color}|${font}|${trackPx}|${text}`;
+  let s = SPR.get(key);
+  if (s) return s;
+  const q = kind === 'face' ? 1 : 0.25;
+  probe.font = font; probe.letterSpacing = `${trackPx}px`;
+  const m = probe.measureText(text);
+  const asc = Math.max(m.actualBoundingBoxAscent, fs * 0.8), desc = Math.max(m.actualBoundingBoxDescent, fs * 0.3);
+  const pad = kind === 'glow' ? fs * 0.45 : kind === 'shade' ? fs * 0.3 : 6;
+  const c = new OffscreenCanvas(Math.ceil((m.width + pad * 2) * q) + 2, Math.ceil((asc + desc + pad * 2) * q) + 2), g = c.getContext('2d');
+  g.scale(q, q);
+  g.font = font; g.letterSpacing = `${trackPx}px`; g.textBaseline = 'alphabetic';
+  if (kind === 'face') { g.fillStyle = color; g.fillText(text, pad, pad + asc); }
+  else {
+    const OFF = 30000;   // only the shadow lands here: the letters themselves are drawn far to the left
+    g.shadowColor = color; g.shadowBlur = fs * q * (kind === 'glow' ? 0.28 : 0.12);
+    g.shadowOffsetX = OFF * q; g.shadowOffsetY = kind === 'shade' ? fs * q * 0.035 : 0;
+    g.fillStyle = '#000'; g.fillText(text, pad - OFF, pad + asc);
+  }
+  s = { c: c.transferToImageBitmap(), ox: pad, oy: pad + asc, q };
+  if (SPR.size > 700) SPR.clear();
+  SPR.set(key, s);
+  return s;
+}
+function put(s, x, y, a) {
+  if (a <= 0.004) return;
+  ctx.globalAlpha = Math.min(1, a);
+  if (s.q === 1) ctx.drawImage(s.c, x - s.ox, y - s.oy);
+  else ctx.drawImage(s.c, x - s.ox, y - s.oy, s.c.width / s.q, s.c.height / s.q);
+}
+/* A run of text with its baseline starting at (x, y): shade, soft light (0..1), face, and a second face faded in on top. */
+function run(text, font, trackPx, fs, x, y, fill, glow, light, alpha, fill2 = null, mixT = 0, shade = true) {
+  if (alpha <= 0.004) return;
+  if (shade) put(sprite(text, font, trackPx, fs, 'shade', 'rgba(0,0,12,0.7)'), x, y, alpha);
+  if (glow && light > 0.01) put(sprite(text, font, trackPx, fs, 'glow', glow), x, y, alpha * light);
+  put(sprite(text, font, trackPx, fs, 'face', fill), x, y, alpha);
+  if (fill2 && mixT > 0.01) put(sprite(text, font, trackPx, fs, 'face', fill2), x, y, alpha * mixT);
+  ctx.globalAlpha = 1;
+}
+/* Words of each line with their places. align: 'center', 'left' or 'right' inside R. */
+function layout(lines, font, fs, track, lead, R, align = 'center', margin = 0) {
+  const tp = fs * track, sp = measure(' ', font, tp), out = [];
+  lines.forEach((ln, li) => {
+    const ws = ln.split(/\s+/).filter(Boolean), wd = ws.map(w => measure(w, font, tp));
+    const total = wd.reduce((a, b) => a + b, 0) + sp * (ws.length - 1);
+    let x = align === 'left' ? R.x + margin : align === 'right' ? R.x + R.w - margin - total : R.x + (R.w - total) / 2;
+    const base = R.y + R.h / 2 + (li - (lines.length - 1) / 2) * fs * lead + fs * CAP / 2;
+    ws.forEach((w, i) => { out.push({ w, x, base, wd: wd[i], li, k: out.length, name: isName(w) }); x += wd[i] + sp; });
+  });
+  return out;
+}
+/* Letters placed one by one, for when the letter spacing itself moves. */
+function layoutLetters(lines, font, fs, trackPx, lead, R) {
+  const sp = measure(' ', font), out = [];
+  lines.forEach((ln, li) => {
+    const items = [];
+    ln.split(/\s+/).filter(Boolean).forEach((w, wi) => graphemes(w).forEach(g => items.push({ g, gw: measure(g, font), name: isName(w), wi })));
+    const gap = i => i ? (items[i].wi !== items[i - 1].wi ? sp + trackPx : trackPx) : 0;
+    const total = items.reduce((s, it, i) => s + it.gw + gap(i), 0);
+    let x = R.x + (R.w - total) / 2;
+    const base = R.y + R.h / 2 + (li - (lines.length - 1) / 2) * fs * lead + fs * CAP / 2;
+    items.forEach((it, i) => { x += gap(i); it.x = x; it.base = base; x += it.gw; out.push(it); });
+  });
+  return out;
+}
+/* Scale everything drawn by fn about a point. */
+function about(cx, cy, s, fn) { ctx.save(); ctx.translate(cx, cy); ctx.scale(s, s); ctx.translate(-cx, -cy); fn(); ctx.restore(); }
+
+/* ---------- the designs ---------- */
+/* S: lines (uppercase), sT (seconds into the slide), sLeft, e (how full the music is, 0..1, slow), br (slow breath 0..1), t. */
+const fade = (S, a = 1.4, b = 1.1) => smooth(S.sT / a) * smooth(S.sLeft / b);
+const DESIGNS = {
+  majesty: {
+    name: 'Majesty',
+    desc: 'Big serif capitals fill the wall, like words carved in stone. The whole wall very slowly moves closer, with a warm light that breathes.',
+    draw(S, R) {
+      const tr = 0.06, lead = 1.06, fs = fit(S.lines, FONT.majesty, R.w * 0.92, R.h * 0.9, lead, 340, tr);
+      const font = FONT.majesty(fs), tp = +(fs * tr).toFixed(1), words = layout(S.lines, font, fs, tr, lead, R);
+      const zoom = 1 + 0.055 * smooth(S.sT / SLIDE_SEC) + 0.01 * S.br, light = 0.25 + 0.3 * S.br + 0.45 * S.e, a = fade(S);
+      about(W / 2, R.y + R.h / 2, zoom, () => {
+        for (const o of words) run(o.w, font, tp, fs, o.x, o.base + (1 - smooth(S.sT / 1.6)) * 18, o.name ? GOLD : IVORY, 'rgb(255,222,160)', light, a);
+      });
+    },
+  },
+  horizon: {
+    name: 'Horizon',
+    desc: 'A designed, magazine-like layout: the first half of the line stands huge at the top left, the answer huge at the bottom right. The two drift slowly apart while a soft light passes through.',
+    draw(S, R) {
+      const all = S.lines.join(' ').split(/\s+/);
+      let A, B;
+      const comma = S.lines[0].indexOf(',');
+      if (S.lines.length >= 2) { A = S.lines[0]; B = S.lines.slice(1).join(' '); }
+      else if (comma > 0 && comma < S.lines[0].length - 1) { A = S.lines[0].slice(0, comma + 1); B = S.lines[0].slice(comma + 1).trim(); }   // split where the singer breathes
+      else { const h = Math.ceil(all.length / 2); A = all.slice(0, h).join(' '); B = all.slice(h).join(' '); }
+      if (!B) return DESIGNS.majesty.draw(S, R);
+      const tr = 0.035, f = w => FONT.cond(w, 300);
+      const fsA = fit([A], f, R.w * 0.8, R.h * 0.5, 1, 560, tr), fsB = fit([B], f, R.w * 0.8, R.h * 0.5, 1, 560, tr);
+      const drift = W * 0.018 * smooth(S.sT / SLIDE_SEC), m = W * 0.035;
+      const beam = lerp(-0.2, 1.2, frac(S.t / 9)) * W, a = fade(S);
+      const part = (text, fs, align, dx, where, inX) => {
+        const font = f(fs), tp = +(fs * tr).toFixed(1);
+        // placed by its real height, accents and dots included
+        probe.font = font; probe.letterSpacing = `${tp}px`;
+        const mm = probe.measureText(text), up = Math.max(mm.actualBoundingBoxAscent, fs * 0.72), down = mm.actualBoundingBoxDescent;
+        const baseY = where === 'top' ? R.y + R.h * 0.03 + up : R.y + R.h * 0.97 - down;
+        const words = layout([text], font, fs, tr, 1, { x: R.x, y: 0, w: R.w, h: 0 }, align, m);
+        for (const o of words) {
+          const near = smooth(1 - Math.abs(beam - (o.x + o.wd / 2)) / 700);
+          run(o.w, font, tp, fs, o.x + dx + inX, baseY, o.name ? GOLD : IVORY, 'rgb(255,214,150)', 0.2 + 0.6 * near + 0.3 * S.e, a, o.name ? null : '#FFFFFF', near);
+        }
+      };
+      const enter = 1 - outCubic(S.sT / 2.2);
+      part(A, fsA, 'left', drift, 'top', -enter * W * 0.04);
+      part(B, fsB, 'right', -drift, 'bottom', enter * W * 0.04);
+    },
+  },
+  word: {
+    name: 'One word',
+    desc: 'One word at a time fills the whole wall, slowly giving way to the next, like meditating on each word. The names of God shine gold.',
+    draw(S, R) {
+      const raw = S.lines.join(' ').split(/\s+/).filter(Boolean), tokens = [];
+      for (let i = 0; i < raw.length; i++) {   // little words join the next one, so each moment carries meaning
+        if (graphemes(raw[i].replace(/[^\p{L}]/gu, '')).length <= 2 && i + 1 < raw.length) { tokens.push(raw[i] + ' ' + raw[i + 1]); i++; }
+        else tokens.push(raw[i]);
+      }
+      const D = clamp((SLIDE_SEC - 1.2) / tokens.length, 1.3, 3.2);
+      const idx = Math.min(tokens.length - 1, Math.floor(S.sT / D)), u = (S.sT - idx * D) / D, last = idx === tokens.length - 1;
+      const text = tokens[idx].replace(/[,!.?]+$/g, ''), tr = 0.03, f = w => FONT.cond(w, 500);
+      // as big as the wall allows, measured with its accents and dots (Ú, Ẹ, Ị), so no mark is ever cut off
+      probe.font = f(100); probe.letterSpacing = `${100 * tr}px`;
+      const mm = probe.measureText(text), up = Math.max(mm.actualBoundingBoxAscent, 72) / 100, down = Math.max(mm.actualBoundingBoxDescent, 0) / 100;
+      const fs = Math.floor(Math.min(R.w * 0.9 / (mm.width / 100), R.h * 0.92 / (up + down), 1000)), font = f(fs), tp = +(fs * tr).toFixed(1);
+      const w = measure(text, font, tp), name = text.split(' ').some(isName);
+      const inA = idx === 0 ? smooth(S.sT / 1) : smooth((u - 0.08) * D / 0.6), outA = last ? smooth(S.sLeft / 1.1) : smooth((1 - u) * D / 0.45);
+      const s = 0.97 + 0.03 * smooth(u), cy = R.y + R.h / 2, baseY = R.y + (R.h - (up + down) * fs) / 2 + up * fs;
+      about(W / 2, cy, s, () => run(text, font, tp, fs, (W - w) / 2, baseY, name ? GOLD : IVORY, name ? 'rgb(243,200,110)' : 'rgb(210,220,255)', 0.35 + 0.4 * S.e + 0.15 * S.br, inA * outA));
+    },
+  },
+  rising: {
+    name: 'Rising',
+    desc: 'Like prayer going up to God: big lines rise slowly from below, one after another, and keep drifting gently upward until they fade.',
+    draw(S, R) {
+      const tr = 0.03, lead = 1.08, f = w => FONT.cond(w, 500), fs = fit(S.lines, f, R.w * 0.9, R.h * 0.84, lead, 380, tr);
+      const font = f(fs), tp = +(fs * tr).toFixed(1), words = layout(S.lines, font, fs, tr, lead, R);
+      const out = 1 - smooth(S.sLeft / 1.6);
+      for (const o of words) {
+        const st = S.sT - o.li * 1.3;
+        if (st <= 0) continue;
+        const dy = (1 - outCubic(st / 2.6)) * R.h * 0.55 - S.sT * 4 - out * R.h * 0.3;
+        run(o.w, font, tp, fs, o.x, o.base + dy, o.name ? GOLD : IVORY, 'rgb(225,225,255)', 0.3 + 0.4 * S.e, smooth(st / 1.4) * (1 - out));
+      }
+    },
+  },
+  stack: {
+    name: 'Stack',
+    desc: 'The line shines big in the middle while faint copies of it fill the wall above and below, drifting slowly upward behind it, like many voices rising together.',
+    draw(S, R) {
+      const text = S.lines.join('   '), tr = 0.04, f = w => FONT.cond(w, 600);
+      const fs = fit([text], f, R.w * 0.92, R.h * 0.4, 1, 300, tr), font = f(fs), tp = +(fs * tr).toFixed(1);
+      const w = measure(text, font, tp), x = (W - w) / 2, cy = R.y + R.h / 2, pitch = fs * 0.98, a = fade(S);
+      const shift = frac(S.t / 7) * pitch;
+      ctx.save(); ctx.beginPath(); ctx.rect(R.x, R.y, R.w, R.h); ctx.clip();
+      for (let k = -3; k <= 3; k++) {
+        const y = cy + fs * CAP / 2 + k * pitch - shift, d = Math.abs(y - fs * CAP / 2 - cy) / pitch;
+        if (d < 0.6) continue;
+        put(sprite(text, font, tp, fs, 'face', '#BFD0F0'), x, y, a * 0.2 * clamp(1.6 - d * 0.45));
+      }
+      ctx.restore();
+      const words = layout([text], font, fs, tr, 1, R);
+      for (const o of words) run(o.w, font, tp, fs, o.x, o.base, o.name ? GOLD : IVORY, 'rgb(210,225,255)', 0.3 + 0.45 * S.e + 0.15 * S.br, a);
+    },
+  },
+  holy: {
+    name: 'Holy name',
+    desc: 'The name of God fills the whole wall behind in soft gold, breathing slowly; the line stands big and clear in front of it.',
+    draw(S, R) {
+      const all = S.lines.join(' ').split(/\s+/).map(w => w.replace(/[,!.?]+$/g, ''));
+      const key = all.find(isName) || all.filter(w => !STOP.has(norm(w))).sort((p, q) => q.length - p.length)[0] || all[0];
+      const f = w => FONT.cond(w, 700), gfs = fit([key], f, W * 1.02, R.h * 1.25 / CAP, 1, 1200, 0.02), gfont = f(gfs), gtp = +(gfs * 0.02).toFixed(1);
+      const gw = measure(key, gfont, gtp), a = fade(S, 2, 1.2), cy = R.y + R.h / 2;
+      ctx.save(); ctx.beginPath(); ctx.rect(R.x, R.y, R.w, R.h); ctx.clip();
+      about(W / 2, cy, 1 + 0.03 * S.br + 0.04 * smooth(S.sT / SLIDE_SEC), () =>
+        put(sprite(key, gfont, gtp, gfs, 'face', '#E9C46A'), (W - gw) / 2 + Math.sin(S.t * 0.12) * W * 0.012, cy + gfs * CAP / 2, a * (0.2 + 0.1 * S.e)));
+      ctx.restore();
+      const tr = 0.04, lead = 1.08, ff = w => FONT.cond(w, 600), fs = fit(S.lines, ff, R.w * 0.8, R.h * 0.62, lead, 260, tr);
+      const font = ff(fs), tp = +(fs * tr).toFixed(1);
+      for (const o of layout(S.lines, font, fs, tr, lead, R)) run(o.w, font, tp, fs, o.x, o.base, o.name ? GOLD : '#FFFFFF', 'rgb(255,214,150)', 0.25 + 0.4 * S.e, fade(S));
+    },
+  },
+  cry: {
+    name: 'Cry-out',
+    desc: 'For the moments when the church and band rise up: huge capitals open wide, grow and turn warm gold with the swell, and the light around them grows. Powerful, but never jumpy.',
+    draw(S, R) {
+      const lead = 1.06, fs = fit(S.lines, FONT.majesty, R.w * 0.9, R.h * 0.9, lead, 340, 0.16), font = FONT.majesty(fs);
+      const L = layoutLetters(S.lines, font, fs, fs * (0.03 + 0.13 * S.e), lead, R);
+      const sc = 0.95 + 0.07 * S.e + 0.015 * S.br, cx = W / 2, cy = R.y + R.h / 2, a = fade(S);
+      if (S.e > 0.6) {   // at the strongest moments, a faint wave of the words spreads outward
+        const p = frac(S.t / 4), es = 1 + 0.18 * outCubic(p);
+        about(cx, cy, sc * es, () => { for (const it of L) put(sprite(it.g, font, 0, fs, 'face', '#FFD98A'), it.x, it.base, a * (1 - p) * 0.14 * smooth((S.e - 0.6) / 0.2)); });
+      }
+      about(cx, cy, sc, () => { for (const it of L) run(it.g, font, 0, fs, it.x, it.base, it.name ? GOLD : '#FFFFFF', 'rgb(255,196,110)', 0.35 + 0.65 * S.e, a, it.name ? null : WARM, S.e); });
+    },
+  },
+};
+const MIDDLE = ['majesty', 'horizon', 'rising', 'stack', 'holy'];
+const SLIDE_SEC = 15;
+
+/* ---------- the music ---------- */
+let RAW = null, EN = [];
+/* How full the music is, second by second, smoothed over about 8 seconds and scaled 0..1 within this recording. */
+function prepare(j) {
+  const e = j.energy, n = e.length, k = 4, sm = e.map((_, i) => { let s = 0, c = 0; for (let d = -k; d <= k; d++) if (e[i + d] !== undefined) { s += e[i + d]; c++; } return s / c; });
+  const sorted = [...sm].sort((a, b) => a - b), lo = sorted[Math.floor(n * 0.1)], hi = sorted[Math.floor(n * 0.95)];
+  EN = sm.map(v => clamp((v - lo) / (hi - lo)));
+}
+const energyAt = t => { if (!EN.length) return 0; const i = clamp(t, 0, EN.length - 1.001), a = Math.floor(i); return lerp(EN[a], EN[Math.min(a + 1, EN.length - 1)], i - a); };
+const CRY = 0.8, STILL = 0.15;   // Cry-out stays special: only the strongest moments
+const levelName = e => e > CRY ? 'Cry-out' : e < STILL ? 'Still' : 'Swell';
+
+/* ---------- page state ---------- */
+const audio = document.getElementById('audio'), vid = document.getElementById('bg'), shade = document.getElementById('shade');
+let design = 'auto', topOn = true, fxOn = true;
+function slideFor(t) {
+  const n = Math.floor(t / SLIDE_SEC), sT = t - n * SLIDE_SEC;
+  let key = design;
+  if (design === 'auto') { const e0 = energyAt(n * SLIDE_SEC + 2); key = e0 > CRY ? 'cry' : e0 < STILL ? 'word' : MIDDLE[n % MIDDLE.length]; }
+  const text = LINES[n % LINES.length];
+  return { n, key, d: DESIGNS[key], top: text.split('\n'), lines: text.split('\n').map(UP), sT, sLeft: SLIDE_SEC - sT, t, e: energyAt(t), br: 0.5 - 0.5 * Math.cos(t * 2 * Math.PI / 4.8) };
+}
+function drawTop(lines) {
+  const font = FONT.top(52);
+  lines.forEach((r, i) => run(r, font, 0, 52, (W - measure(r, font)) / 2, 64 + i * 62, '#FFFFFF', null, 0, 1));
+}
+
+let lastAT = -1, lastPT = 0, shownT = 0, seeking = false;
+function audioTime() {
+  const at = audio.currentTime, now = performance.now();
+  if (audio.paused || seeking) { lastAT = at; lastPT = now; shownT = at; return at; }
+  if (at !== lastAT) { lastAT = at; lastPT = now; }
+  let t = at + Math.min(0.1, (now - lastPT) / 1000);
+  if (t < shownT && shownT - t < 0.25) t = shownT;
+  return (shownT = t);
+}
+
+const seekEl = document.getElementById('seek'), timeEl = document.getElementById('time');
+const meterBar = document.getElementById('meterBar'), meterName = document.getElementById('meterName'), info = document.getElementById('info');
+function drawFrame(t) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
+  ctx.clearRect(0, 0, W, H);
+  const S = slideFor(t);
+  const R = topOn ? { x: 0, y: 150, w: W, h: H - 150 } : { x: 0, y: 0, w: W, h: H };
+  if (topOn) drawTop(S.top);
+  S.d.draw(S, R);
+  ctx.globalAlpha = 1;
+  return S;
+}
+function frame() {
+  const t = audioTime();
+  if (RAW) {
+    const S = drawFrame(t);
+    meterBar.style.width = `${Math.round(S.e * 100)}%`;
+    meterName.textContent = levelName(S.e);
+    const label = design === 'auto' ? `Smart · now: ${S.d.name}` : S.d.name;
+    if (info.dataset.k !== label) { info.dataset.k = label; info.innerHTML = `<b>${label}</b> <span>${S.d.desc}</span>`; }
+    shade.style.opacity = fxOn ? (0.5 - 0.42 * S.e).toFixed(3) : 0;
+    vid.style.transform = fxOn ? `scale(${(1.02 + 0.04 * frac(t / 90)).toFixed(4)})` : '';
+    if (vid.src && audio.paused !== vid.paused) audio.paused ? vid.pause() : vid.play().catch(() => {});
+  }
+  if (!seeking) seekEl.value = t;
+  timeEl.textContent = `${mmss(t)} / ${mmss(audio.duration || 0)}`;
+  requestAnimationFrame(frame);
+}
+
+/* ---------- controls ---------- */
+const playBtn = document.getElementById('play');
+playBtn.onclick = () => { if (audio.paused) audio.play(); else audio.pause(); };
+audio.onplay = () => { playBtn.textContent = 'Pause'; };
+audio.onpause = () => { playBtn.textContent = 'Play'; };
+audio.onloadedmetadata = () => { seekEl.max = audio.duration; };
+seekEl.oninput = () => { seeking = true; audio.currentTime = +seekEl.value; };
+seekEl.onchange = () => { seeking = false; };
+const press = (group, el) => group.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === el));
+const designsEl = document.getElementById('designs');
+designsEl.onclick = e => { const b = e.target.closest('button'); if (!b) return; design = b.dataset.d; press(designsEl, b); };
+const bgsEl = document.getElementById('bgs');
+function setBg(name) {
+  if (!name) { vid.removeAttribute('src'); vid.load(); vid.style.display = 'none'; return; }
+  vid.style.display = ''; vid.src = '/media/bg/' + encodeURIComponent(name);
+  vid.onloadeddata = () => { vid.playbackRate = 0.6; };
+}
+vid.onerror = () => { vid.style.display = 'none'; };
+bgsEl.onclick = e => { const b = e.target.closest('button'); if (!b) return; press(bgsEl, b); setBg(b.dataset.bg); };
+const toggle = (id, fn) => { const b = document.getElementById(id); b.onclick = () => { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); fn(on); }; };
+toggle('optTop', on => { topOn = on; });
+toggle('optFx', on => { fxOn = on; });
+
+/* Jump points found in the recording: the quietest stretch, the strongest 30 seconds, and where it climbs before that. */
+let JUMPS = {};
+function findJumps() {
+  const n = EN.length, avg = (a, b) => { let s = 0; for (let i = a; i < b; i++) s += EN[i]; return s / (b - a); };
+  let peak = 30, best = -1, calm = 30, low = 2;
+  for (let i = 30; i < n - 40; i += 2) { const v = avg(i, i + 30); if (v > best) { best = v; peak = i; } if (v < low) { low = v; calm = i; } }
+  let rise = Math.max(0, peak - 60);
+  for (let i = peak; i > 30; i--) if (avg(i - 10, i) < 0.45) { rise = Math.max(0, i - 15); break; }
+  JUMPS = { calm, rise, peak };
+}
+document.getElementById('jumps').onclick = e => { const b = e.target.closest('button'); if (!b || !(b.dataset.j in JUMPS)) return; audio.currentTime = JUMPS[b.dataset.j]; };
+
+fetch('/media/rec/worship-beats.json').then(r => r.json()).then(j => { RAW = j; prepare(j); findJumps(); });
+setBg('Adire - blue (spare).mp4');
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,629 @@
+[
+ {
+  "title": "Shout to the Lord (My Jesus, My Saviour)",
+  "from": [
+   "My Jesus, my Saviour,.pro"
+  ],
+  "base": "My Jesus, my Saviour,.pro",
+  "details": {
+   "author": "Darlene Zschech",
+   "year": "1993",
+   "number": "1406918"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My Jesus, my Saviour\nLord, there is none like You",
+     "All of my days I want to praise\nThe wonders of Your mighty love",
+     "My comfort, my shelter\nTower of refuge and strength",
+     "Let every breath, all that I am\nNever cease to worship You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Shout to the Lord, all the earth, let us sing\nPower and majesty, praise to the King",
+     "Mountains bow down and the seas will roar\nAt the sound of Your name",
+     "I sing for joy at the work of Your hands\nFor ever I'll love You, for ever I'll stand",
+     "Nothing compares to the promise I have in You"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Named Verse 1 and Chorus; lines split over two slides (\"all of my days / I want to praise / the wonders...\") put together.",
+   "\"You\" and \"Your\" with capitals for the Lord; full stops, colons and semicolons at line ends taken out.",
+   "Title, writer and CCLI number from hymnary.org (\"Shout to the Lord\", Darlene Zschech, 1993, CCLI 1406918); the church's first line in brackets."
+  ],
+  "check": []
+ },
+ {
+  "title": "My Jesus Today, My Jesus Tomorrow",
+  "from": [
+   "My Jesus today, 1.pro",
+   "My Jesus today,.pro"
+  ],
+  "base": "My Jesus today, 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My Jesus today\nMy Jesus tomorrow",
+     "My Jesus forever\nYou are a wonderful God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Made from the copy that sings \"You are a wonderful God\"."
+  ],
+  "check": [
+   "One copy ends \"He is wonderful God\", the other \"You are a wonderful God\". I used \"You are a wonderful God\".",
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "My Soul, Bless the Lord",
+  "from": [
+   "My soul bless the Lord x3.pro"
+  ],
+  "base": "My soul bless the Lord x3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My soul bless the Lord\nOh my soul bless the Lord",
+     "You've been good, so good\nOh my soul bless the Lord"
+    ],
+    "notes": [
+     "First line sung 3 times, second line 2 times",
+     "First line sung 3 times, second line 2 times"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I will bless the Lord\nOh my soul",
+     "And all that is within me\nMy soul bless the Lord",
+     "Oh my soul bless the Lord!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"x3\" and \"x2\" taken off the slides and put in the notes.",
+   "Named Chorus and Bridge."
+  ],
+  "check": [
+   "The part names (Chorus, Bridge) are my reading of your copy.",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "My Soul Now Magnifies the Lord",
+  "from": [
+   "My soul now magnifies the Lord.pro"
+  ],
+  "base": "My soul now magnifies the Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My soul now magnifies the Lord\nAnd my spirit praise His name",
+     "Even death could not hold Him captive\nEven in the grave, He is Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Full stops at line ends and the empty slide taken out."
+  ],
+  "check": [
+   "\"And my spirit praise His name\" kept as typed. Should it be \"praises\"?",
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "My Victory Is in Your Blood (Ese)",
+  "from": [
+   "My victory is in Your Blood.pro",
+   "My victory is in Your Blood-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "My victory is in Your Blood.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My victory is in Your blood\nMy confidence is in Your name",
+     "You took the shame so I can shine\nSo much You did without a price"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ese ese, ese oo\nEma se",
+     "Ese Olugbala, ese oo\nEma se"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "This is not just a lovely song\nThis is the story of my days",
+     "I'm a product of Your grace\nI wouldn't be here without Your love",
+     "That's why I sing"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Ese ese, ese oo\nEma se"
+    ],
+    "notes": [
+     "Sung as the leader leads (1 to 4 times in your copies)"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "I just want to thank You for Your love\nFor the perfect sacrifice",
+     "You made for me on the cross\nI just want to thank You",
+     "Lord, I just want to thank You\nFor the blood You shed",
+     "That set me free and made me live\nO Lord I'm grateful",
+     "Lord, where would I be without You\nLord, where would we be without You",
+     "O I'm grateful, I'm grateful\nEse o"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "After all is said and done\nI'm who I am because of You",
+     "What can I give for all this love\nWhat can I say, but give You thanks"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Vamp",
+   "Verse 3",
+   "Vamp",
+   "Bridge",
+   "Vamp"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Made from the copy without empty slides (LAPTOP); each part written once, and the sung order saved as the song order. The other copy sings the \"Ese ese\" vamp more times, as the notes say.",
+   "Normal capitals (\"Your blood\", \"Your name\", \"a price\", \"Your grace\", \"the perfect sacrifice\", \"the cross\")."
+  ],
+  "check": [
+   "The part names (Verse 1, Chorus, Verse 2, Vamp, Verse 3, Bridge) are my reading of your copies, which had one part.",
+   "Your copies have no English meaning for \"Ese ese, ese oo, Ema se\". Please give it if it should be on the screens.",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Na Ba Ka Tuwo Ba Ka Chi",
+  "from": [
+   "Na ba ka tuwo ba ka chi,Har sh.pro"
+  ],
+  "base": "Na ba ka tuwo ba ka chi,Har sh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na ba ka tuwo ba ka chi\nHar shinkafa ma ba ka so ba",
+     "Hadda koko ma habba sam-sam\nSai godiya kake so!",
+     "Sai godiya Yesu\nZan kawo, zan kawo maka lallai"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Full stops and commas at line ends and the dots after \"Yesu\" taken out."
+  ],
+  "check": [
+   "Your copy has no English meanings for these Hausa lines. Please give them if they should be on the screens.",
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Na Me Know Wetin God Do for Me",
+  "from": [
+   "Na me know wetin God do for me.pro",
+   "Na me know wetin God do for me 1.pro"
+  ],
+  "base": "Na me know wetin God do for me 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na me know wetin God do for me\nThat's why I dey praise am",
+     "Na me know wetin God do for me\nThat's why I dey praise am o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Made from the fuller copy; the last two one-line slides were the second slide again, so they are left out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Na So So Wonder",
+  "from": [
+   "Na so so wonder.pro"
+  ],
+  "base": "Na so so wonder.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na so so wonder\nJesus dey do"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "E butter my bread\nE sugar my tea"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "The chorus, typed three times, written once and the order saved as the song order; the stray \"?\" after the first \"Jesus Dey do\" taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Na Wetin I Do Wey Make You Love Me So",
+  "from": [
+   "Na wetin I do wey make you love me so.pro"
+  ],
+  "base": "Na wetin I do wey make you love me so.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Na wetin I do wey make You love me so\n(Wetin I do wey make You love me so)",
+     "You died on the cross just because of me\n(You died on the cross because of me)",
+     "You shared Your blood just because of me\n(Oh yea, because of me)",
+     "You are bigger than what people say\nAnd forever You will be my God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You too dey bless me ooh\nNa so You love me ooh, eh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "An empty line inside a slide taken out; \"You\" and \"Your\" with capitals for the Lord."
+  ],
+  "check": [
+   "\"You shared Your blood just because of me\" kept as typed. Should it be \"shed\"?",
+   "The lines in brackets are the singers' answers. They stay on the slides as in your copy.",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Na Wetin I Go Give Back",
+  "from": [
+   "Na Wetin I Go Give Back.pro"
+  ],
+  "base": "Na Wetin I Go Give Back.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Na wetin I go give back to my God?\nI go praise Am well well"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "My God is good o, eh\nE good o, well well"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Double double\nYour blessings double double"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "The \"My God is good o\" slide, typed three times, written once and the order saved as the song order; named Verse 1, Chorus and Verse 2."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Na Who Be the Mighty God",
+  "from": [
+   "Na who be the mighty God (say).pro"
+  ],
+  "base": "Na who be the mighty God (say).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na who be the mighty God\nJesus na Jesus",
+     "Who be the mighty mighty God\nJesus na Jesus"
+    ],
+    "notes": [
+     "The leader adds \"(say)\" to call the answer",
+     "Sung 3 times"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Call am oga (oga)\nCall am oga eh (oga)",
+     "Call am oga (oga)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"(say)\", the leader's call, moved off the slide into the notes; the slide typed three times written once with \"Sung 3 times\" in the notes.",
+   "Named Chorus and Vamp."
+  ],
+  "check": [
+   "Is \"Na You Be the Mighty God\" (a one-line file) part of this song?",
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Na Wonder, Na Wonder",
+  "from": [
+   "Na wonder, Na Wonder.pro"
+  ],
+  "base": "Na wonder, Na Wonder.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na wonder, na wonder\nNa wonder, na wonder"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The two one-line slides put on one slide; normal capitals."
+  ],
+  "check": [
+   "Your copy has only these words. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Na You Be the Mighty God",
+  "from": [
+   "Na you be the mighty God.pro"
+  ],
+  "base": "Na you be the mighty God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na you be the mighty God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": [
+   "Your copy has only this one line. Is the rest of the song missing, or is it part of \"Na Who Be the Mighty God\"?"
+  ]
+ },
+ {
+  "title": "Nanowei Nanowei (God Our Owner)",
+  "from": [
+   "Nanowei Nanowei.pro"
+  ],
+  "base": "Nanowei Nanowei.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nanowei Nanowei\n(God our owner)",
+     "Ogonomo kiri mose\n(The owner of the heaven and the earth)",
+     "Nanowei\n(The owner of everything)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part names were the English meanings again (already on the slides): taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Ndi M'ozi Na Madu Nenye Ekele (I Will Enter His Gates)",
+  "from": [
+   "Ndi M'ozi _ I Will Enter His Gates.pro"
+  ],
+  "base": "Ndi M'ozi _ I Will Enter His Gates.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ndi m'ozi na madu nenye ekele\nNdi m'ozi na madu nenye ekele",
+     "Ndi m'ozi na madu nenye ekele\nWorthy, worthy, worthy is the Lamb"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will enter His gates with thanks\nI will enter His courts with praise",
+     "I will say this is the day\nThis is the day that the Lord has made"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part names (Verse 1, Verse 2) named Chorus and Verse 1; the title from the first line, with the second song's first line in brackets."
+  ],
+  "check": [
+   "Your copy joins two songs (\"Ndi m'ozi na madu nenye ekele\" and \"I will enter His gates\"). Kept as one, as in your copy. Tell me if they should be two songs.",
+   "\"I will enter His gates with thanks\" kept as typed (the published song has \"with thanksgiving in my heart\").",
+   "Your copy has no English meaning for the Igbo line. Please give it if it should be on the screens."
+  ]
+ },
+ {
+  "title": "Nearer, My God, to Thee",
+  "from": [
+   "Nearer, my God, to Thee,.pro"
+  ],
+  "base": "Nearer, my God, to Thee,.pro",
+  "details": {
+   "author": "Sarah Flower Adams",
+   "year": "1840"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Nearer, my God, to Thee\nNearer to Thee",
+     "E'en though it be a cross\nThat raiseth me",
+     "Still all my song shall be\nNearer, my God, to Thee"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nearer, my God, to Thee\nNearer to Thee"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Though, like a wanderer\nThe sun gone down",
+     "Darkness comes over me\nMy rest a stone",
+     "Yet in my dreams I'd be\nNearer, my God, to Thee"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "There let me see the sight\nAn open heaven",
+     "All that Thou sendest me\nIn mercy given",
+     "Angels to beckon me\nNearer, my God, to Thee"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Then, with my waking thoughts\nBright with Thy praise",
+     "Out of my stony griefs\nBethel I'll raise",
+     "So by my woes to be\nNearer, my God, to Thee"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Verse 4",
+   "Chorus"
+  ],
+  "changes": [
+   "Each verse written as three 2-line slides, and the \"Nearer, my God, to Thee, nearer to Thee\" ending as the Chorus; the song order saved.",
+   "The stray \"4\" before \"Then, with my waking thoughts\", the empty slide, and commas, semicolons and full stops at line ends taken out.",
+   "Words checked on hymnary.org (Sarah Flower Adams, 1840): verses 1 and 4 and the rest of verses 2 and 3 match."
+  ],
+  "check": [
+   "Three lines in your copy differ from hymnary.org's text. Your words are kept: \"Though, like a wanderer\" (hymnary: \"like the wanderer\"), \"Darkness comes over me\" (\"Darkness be over me\"), and verse 3 \"There let me see the sight, an open heaven\" (\"There let the way appear, steps unto heaven\"). Tell me if your hymnbook has the other words."
+  ]
+ },
+ {
+  "title": "N'ime Chineke Mpim Adiwo Elu (In God I Make My Boast)",
+  "from": [
+   "N’ime Chineke mpim adiwo elu.pro"
+  ],
+  "base": "N’ime Chineke mpim adiwo elu.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "N'ime Chineke mpim adiwo elu\n(In God I make my boast)",
+     "Onum asa wa mbara\n(My mouth is filled with praise)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part name was the English meaning again (already on the slide): taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "No Be Say I Dey Craze",
+  "from": [
+   "No be say I dey craze 1.pro"
+  ],
+  "base": "No be say I dey craze 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "No be say I dey craze\nNa God I dey praise oo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The \"1\" at the end of the old file name taken out."
+  ],
+  "check": [
+   "Your copy has only this one slide. Is the rest of the song missing?"
+  ]
+ }
+]

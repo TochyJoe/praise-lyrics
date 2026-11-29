@@ -1,0 +1,1356 @@
+[
+ {
+  "title": "Yesu Mungo De Halleluyah",
+  "from": [
+   "Yesu mungo de halleluyah.pro"
+  ],
+  "base": "Yesu mungo de halleluyah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Yesu mungo de halleluyah\n(Jesus we are grateful)",
+     "Domin Kaunar ka zuwa gare mu\n(For your love towards u)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are Able",
+  "from": [
+   "You are able.pro"
+  ],
+  "base": "You are able.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are able\nGreat and mighty God",
+     "You are able, Jesus\nThere is nothing",
+     "Nothing You cannot do\nNothing You cannot change",
+     "Nothing You cannot turn around"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are Alpha and Omega",
+  "from": [
+   "You are Alpha and Omega,.pro"
+  ],
+  "base": "You are Alpha and Omega,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are Alpha and Omega\nWe worship You, our Lord",
+     "You are worthy to be praised\nWe give You all the glory",
+     "We worship You, our Lord"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are worthy to be praised",
+     "You are Alpha and Omega\nWe worship You, our Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are worthy to be praised",
+     "We give You all the glory\nWe worship You, our Lord"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "You are worthy to be praised"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Verse 3"
+  ],
+  "changes": [
+   "26 slides became 8: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (36)",
+   "one-line slides joined into 2-line slides (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Beautiful Beyond Description",
+  "from": [
+   "You are beautiful beyond description.pro"
+  ],
+  "base": "You are beautiful beyond description.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are beautiful beyond description\nToo marvelous for words",
+     "To wonderful for comprehension\nLike nothing ever seen or heard",
+     "Who can grasp your infinite wisdom?\nWho can fathom the depths of your love?",
+     "You are beautiful beyond description majesty enthroned on high"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord I stand\nI stand in awe of you",
+     "Holy God to whom all praise is due\nLord I stand in awe of you"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "For thou oh Lord\nArt a shield for me",
+     "YOU\nAnd the lifter of\nMy head",
+     "Thank you for lifting\n(Respond)\nMy head"
+    ]
+   },
+   {
+    "name": "Verse 5",
+    "slides": [
+     "When the terror of\nThe enemy",
+     "Seems to rise around me\nStill I\nI will not be afraid",
+     "For there is a guardian\nHe is my shield and\nMy defender",
+     "And he will stand beside\nTill the end"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (28)",
+   "full stops and commas at line ends removed (3)",
+   "slides of 4 lines or more cut into 2-line slides (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Beautiful Beyond Description",
+  "from": [
+   "You are beautiful beyond description-LAPTOP-A36PNDUE.pro",
+   "You are beautiful beyond descr.pro"
+  ],
+  "base": "You are beautiful beyond descr.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are beautiful beyond description\nToo marvelous for words",
+     "Too wonderful for comprehension\nLike nothing ever seen or heard",
+     "Who can grasp Your infinite wisdom?\nWho can fathom the depth of Your love?",
+     "You are beautiful beyond description\nMajesty, enthroned above"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "And I stand, I stand in awe of You\nI stand, I stand in awe of You",
+     "Holy God, to whom all praise is due\nI stand in awe of You"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are beautiful beyond description\nYet God crushed You for my sin",
+     "In agony and deep affliction\nCut off that I might enter in",
+     "Who can grasp such tender compassion?\nWho can fathom this mercy so free?",
+     "You are beautiful beyond description\nLamb of God who died for me"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: You are beautiful beyond descr.pro).",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are God",
+  "from": [
+   "Chorus 1.pro"
+  ],
+  "base": "Chorus 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are God\nYou are not just big oh",
+     "You are not just large oh\nYou are a Great God",
+     "You are big, big, big, big, big, big, big\nLarge, large, large, large, large, large, large",
+     "Great, great, great, great, great\nYou are a Great God"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Put your hands in the air\nPut your hands in the air",
+     "There's something in the air\nBlessing in the air",
+     "Blessing in the air\nFavour in the air",
+     "Mercy in the air",
+     "Put your hands in the air\nPut your hands up in the air",
+     "Lift your heads o ye gates\nAnd be lifted up, Everlasting door",
+     "And the king of glory\nAnd the king of glory shall come",
+     "Who is the king of glory?\nWho is the king of glory?",
+     "The Lord Strong and Mighty\nHealer, Redeemer, Defender, Deliverer",
+     "Olowo ina (the one with hand of fire)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are God, Elohim",
+  "from": [
+   "You are God, Elohim.pro",
+   "Accient of Days.pro"
+  ],
+  "base": "Accient of Days.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are god\nElohim",
+     "Ancient of days\nReign reign"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "There is none like you lord",
+     "Ancient of days\nReign reign"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Accient of Days.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are God from Beginning to the End",
+  "from": [
+   "You are God from beginning to.pro"
+  ],
+  "base": "You are God from beginning to.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are God from beginning to the end\nThere's no place for argument",
+     "You are God all by yourself\nYou are God from beginning to the end",
+     "There's no place for argument\nYou are God all by yourself",
+     "You've got times and seasons in your hands\nYou called for light out of darkness",
+     "You don't need a man to be the God you are\nBut you have chosen to call me your own",
+     "You are God from beginning to the end\nThere's no place for argument",
+     "You are God all by yourself",
+     "You are God from beginning to the end",
+     "There's no place for argument\nYou are God all by yourself",
+     "You've got times and seasons in your hands\nYou called for light out of darkness",
+     "You don't need a man to be the God you are\nBut in your mercy, you've called us your own"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are God from beginning to the end\nThere's no place for argument",
+     "You are God all by yourself\nYou are God from beginning to the end",
+     "There's no place for argument\nYou are God all by yourself"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "20 slides became 14: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Good",
+  "from": [
+   "You are good 1.pro"
+  ],
+  "base": "You are good 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are good\nAnd your mercy is forever",
+     "Hallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are Good, You Are Kind",
+  "from": [
+   "You are good, you are kind, yo.pro"
+  ],
+  "base": "You are good, you are kind, yo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are good, you are kind\nYou are more than these",
+     "I'm lost for words trying to describe you",
+     "Elohim Elyon Aleselewi\nYour greatness is all I see",
+     "There is nothing you cannot do\nThere's no mountain you cannot move",
+     "If you have said it, then you will do it\nYou have a track record of keeping your word",
+     "And you are not about to stop doing it now"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Olorun agbaye o\nYou are Mighty o",
+     "Sebiwo lo f'oju orun\nS'aso bora",
+     "Seb'eyin lo f'oju orun\nS'aso bora",
+     "Olorun agbaye o\nYou are mighty o"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "By the blood that you shed we have overcome\nDischarged and acquitted for life",
+     "Then you gave us the right to your holy name\nThe scepter of power and strength",
+     "There is nothing you cannot change\nThere's no bondage you cannot break",
+     "If you have said it, then you will do it\nYou have a track record of keeping your word"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "And you're not about to stop doing it now"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Olorun agbaye o\nYou are mighty o | 4 times",
+     "Sebiwo lo f'oju orun\nS'aso ibora | 4 times",
+     "You are mighty o o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)",
+   "empty slides removed (3)",
+   "part names typed into slides removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Good, You Are Kind",
+  "from": [
+   "You are good, You are kind.pro"
+  ],
+  "base": "You are good, You are kind.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are good, You are kind\nI have never seen YouR kind",
+     "I'm devoted to Your praise\nAnd forever to Your name",
+     "You are love, You are light\nYou make everything alright",
+     "I'm devoted to Your praise\nAnd forever to Your name",
+     "You're my King, You're my Lord\nYou're the mighty man of war",
+     "I'm devoted to Your praise\nAnd forever to Your name",
+     "You're my joy, You're my hope\nI will never be ashamed",
+     "I'm devoted to Your praise\nAnd forever to Your name"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are Here",
+  "from": [
+   "You are here-LAPTOP-A36PNDUE.pro",
+   "You are here.pro"
+  ],
+  "base": "You are here-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are here\nYou are here",
+     "You are here",
+     "In this place\nAnd we worship",
+     "And adore Your holy name",
+     "You are here"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are here\nYou are here, in this place",
+     "And we worship\nAnd adore Your holy name",
+     "You are here\nYou are here",
+     "You are here, in this place\nAnd we worship",
+     "And adore Your holy name\nYou are here"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are here\nYou are here, in this place",
+     "And we worship\nAnd adore Your holy name",
+     "You are here\nYou are here",
+     "You are here, in this place\nAnd we worship, we worship",
+     "And adore Your holy name\nYou are here",
+     "You are here\nThank You for being here",
+     "In this place\nAnd we worship",
+     "And adore Your holy name\nYou are here",
+     "You are here\nYou are here, in this place",
+     "And we worship\nAnd adore Your holy name",
+     "You are here\nYou are here",
+     "You are here, in this place\nAnd we worship",
+     "And adore Your holy name\nYou are here",
+     "You are here\nYou are here, in this place",
+     "And we worship\nAnd adore Your holy name"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: You are here-LAPTOP-A36PNDUE.pro).",
+   "35 slides became 25: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Highly Lifted Up",
+  "from": [
+   "You Are Highly Lifted Up 2.pro",
+   "You are highly lifted up 1.pro"
+  ],
+  "base": "You Are Highly Lifted Up 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are highly lifted up\nThere is no one like you",
+     "Halle Halle Halle Hallelujah",
+     "Hallelujah Hallelujah, Amen",
+     "Hallelujah, Hallelujah, Amen"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: You Are Highly Lifted Up 2.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Holy",
+  "from": [
+   "You are holy-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "You are holy-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are holy\nYou are holy",
+     "You are holy\nHoly, wonderful and kind"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "4 slides became 2: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Holy, Holy, You Are Holy",
+  "from": [
+   "You are holy, holy, you are ho.pro"
+  ],
+  "base": "You are holy, holy, you are ho.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are holy, holy, you are holy\nLamb of God sitteth at the right hand of the father"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are holy, holy, you are holy",
+     "Great is the Lord, great is the Lord\nGreat is the Lord, for He is good",
+     "And his mercy abounds",
+     "Worship the Lord, worship the Lord\nWorship the Lord, for He is good",
+     "And his mercy abounds"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "7 slides became 6: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Jesus",
+  "from": [
+   "you are jesus.pro"
+  ],
+  "base": "you are jesus.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are jesus\nYou are Emmanuel",
+     "You are the son of god\nYou are the living one",
+     "You are saviors\nThe everlasting father",
+     "You are the one\nWho was and, who is who is to come"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ou Are Mighty and Holy",
+  "from": [
+   "You are holy.pro",
+   "ou are mighty and holy.pro"
+  ],
+  "base": "You are holy.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are mighty and holy you are lifted up above all",
+     "You are holy\nAnd worthy",
+     "You are lifted up\nAbove all",
+     "So we worship you\nAlmighty GOD\nYou are lifted high above all",
+     "So we honor you\nAlmighty GOD\nYou are lifted high above all"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: You are holy.pro).",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are My Daddy",
+  "from": [
+   "You are my daddy.pro"
+  ],
+  "base": "You are my daddy.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are my daddy\nMy daddy, my daddy",
+     "Your baby is singing",
+     "I will be singing and dancing and chanting for the rest of eternity",
+     "My Jesus, My Jesus\nYour beloved is singing",
+     "I will be singing and dancing and chanting for the rest of eternity",
+     "My daddy, my daddy\nYour baby is singing",
+     "I will be singing and dancing and chanting for the rest of eternity",
+     "Only You, Only You\nTill we meet only You",
+     "Only You\nOnly You I love",
+     "My darling, my darling\nYour honey is singing",
+     "I will be singing and dancing and chanting for the rest of eternity\nLa la la la la la La la la la la la La la la la la la La la la la la"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are My Strength When I Am Weak",
+  "from": [
+   "You are my strength when I am.pro"
+  ],
+  "base": "You are my strength when I am.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are my strength when I am weak\nYou are the treasure that I seek",
+     "You are my all in all\nI'm seeking You like a precious jewel",
+     "Lord, to give up I'd be a fool\nYou are my all in all",
+     "Jesus, Lamb of God\nWORTHY is Your name",
+     "Jesus, Lamb of God\nHoly is Your name",
+     "Taking my cross my sin my shame\nRaising again I praise Your name",
+     "You are my all in all\nWhen I fall down You pick me up",
+     "When I run dry You fill my cup\nYou are my all in all"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, Lamb of God\nHoly is Your name"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are my strength when I am weak\nYou are the treasure that I seek",
+     "You are my all in all\nWhen I fall down You pick me up",
+     "When I run dry You fill my cup\nYou are my all in all",
+     "Jesus, Lamb of God\nHoly is Your name, lets go"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "17 slides became 13: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Not a God Created by Human Hands",
+  "from": [
+   "VERSE 1-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "VERSE 1-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are not a god created by human hands\nYou are not a god dependent on any mortal man",
+     "You are not a god in need of anything we can give\nBy Your plan, that's just the way it is"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are God alone from before time began\nYou were on Your throne, You are God alone!",
+     "And right now in the good times and bad\nYou are on Your throne, You are God alone"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You're the only God Whose power none can contend\nYou're the only God Whose name and praise will never end",
+     "You're the only God Who's worthy of everything we can give\nYou are God and that's just the way it is"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Unchangeable, unshakable, unstoppable, that's what You are!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Bridge",
+   "Chorus"
+  ],
+  "changes": [
+   "11 slides became 7: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (10)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the Beginning and Ending",
+  "from": [
+   "You are the beginning and endi.pro"
+  ],
+  "base": "You are the beginning and endi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the beginning and ending\nAlpha and Omega",
+     "You seated in the circle of the earth\nYou are the God who made the universe",
+     "Out of void and emptiness\nYou spoke the word and it fell into place",
+     "You're deeper than my mind can grasp\nAnd what my eyes can see",
+     "Eternity won't be enough to tell of you",
+     "As long as I've got breath in me\n, and through the great beyond",
+     "I'll declare the greatness of your name",
+     "Awamaridi ooh",
+     "You are a mystery\nReveal to me your own",
+     "So I've come to worship you\nI've come to worship you",
+     "The heavens of the heavens cannot contain your majesty\nAnd yet you made my heart your dwelling place",
+     "I find it hard to understand\nThe reason for this kind of love",
+     "For mortal man who sometimes doesn't care",
+     "You took the journey to the cross\nAnd never looking back",
+     "You died the sinners' death so I can live again",
+     "If this is not the greatest love\nI wonder what it is",
+     "It can only take a God who is like you! (Jesus)",
+     "Awamaridi, ooh",
+     "You are a mystery\nReveal to me your own",
+     "Awamaridi, are you",
+     "So I've come to worship you (Awanaridi)\nI've come to worship you (Awanaridi)",
+     "Cause I live to worship you (Awanaridi)\nI live to worship you (Awanaridi) ooh",
+     "Awamaridi, Ooh",
+     "Awamaridi, you're a mystery, reveal to me your own",
+     "Awamaridi\nA waa, a o ma ridi e",
+     "Awamaridi ooh\nOoh ohh ohhh ohh ohhh",
+     "Aile tuwo\nAtuudi",
+     "Imole laarin okunkun birimu birimu\nAileridi",
+     "Awamaridi ni o\nOoko re naa nu",
+     "O san ara o\nO ru omi okun",
+     "Oro taa so di ara to n bawa gbe\nApata to ga ju wa lo ti a ko ri o",
+     "Ti ise re n han o\nTa lo fe tuu",
+     "A tuu di\nA lee ba",
+     "Akanko Awamaridi o\nIbere ta o ridi re",
+     "Aarin to lo lai lopin o\nOpin tenikeni ko le mo",
+     "Awamaridi o\nAwamaridi o",
+     "Awamaridi o o o\nOluwa ni o",
+     "Olorun ni o\nOre ni o",
+     "Alagbawi eda\nOlugbeja, omo orukan",
+     "Omomo to mopori aye, mopori orun\nOlowo to na aye ja",
+     "Awa amaaaridi\nEru re baniyan o",
+     "Ife re ma po lori aye\nAya re n janiyan o",
+     "Awamaridi\nTa lo fe wa o",
+     "Ta lo fe to o na\nKo see tu",
+     "Ko see di\nBo ba wa idi re",
+     "Ko seni to le moo\nEhh ehh ehh",
+     "O ma ti poju o (Awamaridi)\nO ti poju lo (Awamaridi)",
+     "Ologo to dan o\nAwamaridi iba o",
+     "Iba\nIba o",
+     "Ohh ohh ohh ohh\nIba o"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Speaking in tongues",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (4)",
+   "empty slides removed (1)",
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the God",
+  "from": [
+   "You are the God.pro"
+  ],
+  "base": "You are the God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are the God\nWho was, Who is and is to come",
+     "Jesus, Jesus\nAnd in You I trust",
+     "My life is Your Hands\nJesus, You are the Miracle working God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are Yahweh, eh eh eh\nYou are Yahweh"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are Yahweh\nAlpha and Omega"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2"
+  ],
+  "changes": [
+   "7 slides became 5: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the God That Changeth Not",
+  "from": [
+   "You are the God that changeth.pro"
+  ],
+  "base": "You are the God that changeth.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the God that changeth not\nYou are the God that changeth not"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "So Mighty Are Works",
+  "from": [
+   "So mighty are works.pro"
+  ],
+  "base": "So mighty are works.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the great i am\nSo mighty are your works",
+     "You're always going around doing good",
+     "You are, the I am that I am",
+     "Ebube dike o (Glorious warrior)\nOke mmunwu n'eti onwe ya (The masquerade that flaunt itself)",
+     "You are the I AM that I AM",
+     "E to dike na nke omere eme\n(When You thank God for what He has done)",
+     "Ya eme kwa kwa ya ozo\n(He does more)",
+     "Aha, The hand of God is doing wonders for me\nAlways, always going around doing good",
+     "You are the I AM that I AM",
+     "Oke osisi ana m' etu igi o\n(The tree of life, l give you praise)",
+     "Alanga na ato agbu (God, the bondage breaker)\nMmuo n'eri mmuo (The Spirit over all spirits)",
+     "Dike na dimkpa na'agha (Mighty Man in Battle)\nYou are the I AM that I AM",
+     "O ma ta mara echi ana m'etu gi o\n(The one that knows today and tomorrow, I give You praise)",
+     "O ma ta mara echi (The one who knows today and tomorrow)\nO wara uzo nikpa (Waymaker in the darkness)",
+     "Echeta obi esie m' ike\n(My confidence is renewed when I remember God)",
+     "You are I AM that I AM"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Repeat",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (1)",
+   "repeat marks like (x2) moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the Great I AM",
+  "from": [
+   "You are the great I AM So migh.pro"
+  ],
+  "base": "You are the great I AM So migh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the great I AM\nSo mighty are Your words",
+     "You're always going around doing good\nYou are, The I AM that I AM",
+     "You are, The I AM that I AM"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the Lord That Changeth Not",
+  "from": [
+   "You Are The Lord That Changeth.pro"
+  ],
+  "base": "You Are The Lord That Changeth.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You Are The Lord That Changeth Not"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are the Master",
+  "from": [
+   "You are the Master.pro",
+   "You are the Master 1.pro"
+  ],
+  "base": "You are the Master.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the Master\nMaster of the Universe",
+     "Conqueror and King, Lord!\nMaster of the Universe",
+     "You are the Emperor always",
+     "You are the Heir\nOver Principalities",
+     "You are the Heir\nOver Powers",
+     "You are the Heir\nOver Rulers",
+     "You are the Master\nMaster of the Universe"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: You are the Master.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the Mighty God",
+  "from": [
+   "You are the mighty God 1.pro"
+  ],
+  "base": "You are the mighty God 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the mighty God\nThe great I am",
+     "Hallelujah\nHallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are the Reason Why I Lift My Hands",
+  "from": [
+   "You Are the Reason Why I Lift My Hands 1.pro"
+  ],
+  "base": "You Are the Reason Why I Lift My Hands 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are the reason why I lift my hands\nYou are the reason why I sing",
+     "You are the reason why I'm alive today\nI am here to give you praise",
+     "You are the reason, You are the reason\nYou are the reason, You are the reason",
+     "You are the reason why I lift my hands\nI am here to give you praise",
+     "You are the reason"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are the Same, Yesterday, T",
+  "from": [
+   "You are the same, yesterday, t.pro",
+   "You are the same, yesterday, t 1.pro",
+   "You are the same, yesterday to.pro"
+  ],
+  "base": "You are the same, yesterday, t.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the same, yesterday, today, forever\nNobody is like You",
+     "You never change, yesterday, today, forever\nNobody loves me like You",
+     "You are the same, yesterday, today, forever\nNobody is like You",
+     "You never change, Lord, yesterday, today, forever\nNobody loves me like You",
+     "Say, I worship You, ooh, ooh\nI worship You",
+     "I worship You",
+     "You are the living God",
+     "(Somebody wave your hands to Jesus!)\nHey, hey, hey, You are the living God"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Chorus: Sinach",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: You are the same, yesterday, t.pro).",
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are the Treasure That I Seek",
+  "from": [
+   "You are the treasure that I se.pro"
+  ],
+  "base": "You are the treasure that I se.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the treasure that I seek\nLord you mean everything to me",
+     "That's why I love you Lord\nAll that I have you gave to me",
+     "All that I am is found in you\nThat's why I praise your name",
+     "Ibu onye dinma eh\nOnye dinma eh",
+     "Nara ekele!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Are Worthy to Be Glorified",
+  "from": [
+   "You are worthy to be glorified 1.pro",
+   "You are worthy to be glorified 2.pro"
+  ],
+  "base": "You are worthy to be glorified 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are worthy to be glorified\nYou are worthy JEHOVAH",
+     "You are worthy to be glorified",
+     "You are worthy Lord",
+     ". Give HIM praise!\nAll reactions",
+     "35"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: You are worthy to be glorified 2.pro).",
+   "full stops and commas at line ends removed (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ou Are Worthy to Be Praised",
+  "from": [
+   "ou are worthy to be praised.pro",
+   "ou are worthy to be praised-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "ou are worthy to be praised.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are worthy to be praised\nYou are worthy to be praised",
+     "My Redeemer, You are worthy to be praised"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: ou are worthy to be praised.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "You Call Me Out Upon the Waters",
+  "from": [
+   "VERSE 1.pro"
+  ],
+  "base": "VERSE 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You call me out upon the waters\nThe great unknown where feet may fail",
+     "And there I find You in the mystery\nIn oceans deep my faith will stand"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will call upon Your Name\nAnd keep my eyes above the waves",
+     "When oceans rise\nMy soul will rest in Your embrace",
+     "For I am Yours and You are mine"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Your grace abounds in deepest waters\nYour sovereign hand will be my guide",
+     "Where feet may fail and fear surrounds me\nYou've never failed and You won't start now"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Spirit lead me where my trust is without borders\nLet me walk upon the waters",
+     "Wherever You would call me\nTake me deeper than my feet could ever wander",
+     "And my faith will be made stronger\nIn the presence of my Saviour",
+     "Last Chorus\nI will call upon Your Name",
+     "Keep my eyes above the waves\nMy soul will rest in Your embrace",
+     "I am Yours and You are mine"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "slides of 4 lines or more cut into 2-line slides (5)"
+  ],
+  "check": []
+ },
+ {
+  "title": "You Carried Me Through the Fir",
+  "from": [
+   "You carried me through the fir.pro",
+   "Emmanuel, Emmanuel.pro",
+   "You carried me through the fir 1.pro"
+  ],
+  "base": "You carried me through the fir.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You carried me through the fire\nYou held my hand in the storm",
+     "When I was weak and weary\nYour love kept me strong"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Emmanuel, Emmanuel\nI have come to say Eșé"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "From the rising of the morning"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "To the setting of the sun\nAll my days I will be singing",
+     "Of the wonders You have done",
+     "Emmanuel, Emmanuel\nI have come to say Eșé",
+     "Emmanuel, Emmanuel\nI have come to say Eșé"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "You turned my pain into dancing\nYou filled my heart with peace",
+     "Every breath within me shouting\nYour mercy will never cease"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Hallelujah to the Saviour\nGlory, honour to the King",
+     "Every nation, every people\nLift your voice and sing",
+     "Chorus –\nEmmanuel, Emmanuel",
+     "I have come to say Eșé\nEmmanuel, Emmanuel",
+     "I have come to say Eșé"
+    ],
+    "notes": [
+     "",
+     "",
+     "Repeat",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Emmanuel, forever near\nEmmanuel, Your love is here",
+     "Thank You, Lord, for all You've done\nMy song of praise goes on and on"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus 1",
+   "Chorus 1",
+   "Verse 2",
+   "Chorus 2",
+   "Verse 3",
+   "Chorus 1",
+   "Chorus 1",
+   "Bridge",
+   "Outro"
+  ],
+  "changes": [
+   "3 copies made into one (best copy: You carried me through the fir.pro).",
+   "20 slides became 17: each part written once, the sung order saved as the song order.",
+   "part names typed into slides removed (1)",
+   "repeat marks like (x2) moved to the slide notes (1)",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "title": "Unending Joy",
+  "from": ["list:unending-joy"],
+  "list_file": "service-list-2026-11-29.txt",
+  "details": {"artist": "Moses Bliss (feat. Greatman Takit)"},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Unending joy\nUnspeakable",
+     "Dey my heart oh\nDey my life oh",
+     "I've got so much joy\nOverflowing joy",
+     "Cos Jehovah God\nDey my heart oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "New song from the first-service praise list the user pasted on 28 Nov 2026 (not in DCHQ Songs v2 before).",
+   "Title and artist confirmed online (notjustok.com, gmusicplus.com: Moses Bliss feat. Greatman Takit). The list's words kept; \"so much joy, overflowing joy\" split over two lines."
+  ],
+  "check": [
+   "Made from the praise list only (the list has just the chorus). Are there verses the team sings too?"
+  ]
+ },
+ {
+  "title": "Anchor of My Strength",
+  "from": ["list:anchor"],
+  "list_file": "service-list-2026-11-29.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Anchor of my strength\nHealer of soul",
+     "Center of my joy\nJesus, You are enough, yeee",
+     "Anchor of my strength\nHealer of soul",
+     "Center of my joy\nMy God, Jesus"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "New song from the first-service praise list the user pasted on 28 Nov 2026.",
+   "Title from the first line (no source online named this song). \"You\" with a capital for the Lord.",
+   "The first slide is written twice on purpose: the chorus ends differently the second time (\"My God, Jesus\"), so the operator clicks straight through."
+  ],
+  "check": [
+   "Made from the praise list only. \"Healer of soul\" as in the list (not \"Healer of my soul\")?"
+  ]
+ },
+ {
+  "title": "Na So We Dey Hail You (Oba Awon Oba)",
+  "from": ["list:hail"],
+  "list_file": "service-list-2026-11-29.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na so we dey hail You oh!\nWe dey hail You oh!",
+     "We dey hail You oh!\nWe dey hail You oh!",
+     "We dey hail You oh!\nWe go dey hail You"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Oba won ba, awon Oba\nKing of kings and Lord of lords",
+     "Alagbara aye\nTo Him all power belongs"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Ate wo, nimo fi amo\nBio ba more"
+    ],
+    "notes": ["Echo: the congregation sings it back"]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Clap your hands if you love Jesus\nClap your hands if you really love Jesus",
+     "Everybody gbe soke, gbe soke\nEverybody gbe soke"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "New song from the first-service praise list the user pasted on 28 Nov 2026 (the list calls it \"(oba awon ba) na so we Dey hail\").",
+   "Title from the first line, with the Yoruba part in brackets so the operator finds it either way. No source online named it.",
+   "Parts named by the lyrics: Chorus (na so we dey hail), Verse 1 (Oba won ba, Alagbara aye), Bridge (Ate wo, echo), Vamp (clap your hands, gbe soke). \"(echo)\" moved into the slide's notes. Full stops and the comma at line ends taken out."
+  ],
+  "check": [
+   "Yoruba spelling as in the list, no tone marks: \"Oba won ba, awon Oba\", \"Ate wo, nimo fi amo / Bio ba more\". Confirm or correct.",
+   "Part names (Verse 1, Bridge, Vamp) chosen from the lyrics: is that how the team leads it?"
+  ]
+ },
+ {
+  "title": "I Will Declare (The Only God I Know)",
+  "from": ["list:declare"],
+  "list_file": "service-list-2026-11-29.txt",
+  "added_words": ["Hallelujah"],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will declare You are the only God\nThe only God, the only God",
+     "I will declare You are the only God\nThe only God I know"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Hallelujah, hallelujah\nHallelujah oo",
+     "The only God I know"
+    ],
+    "notes": ["Sung stretched: \"Haallee-lujah\""]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "New song from the second-service praise list the user pasted on 28 Nov 2026.",
+   "Title from the first line plus the hook (no source online named it).",
+   "The list writes \"Haallee lujah\" (how it is sung, stretched); the screens show \"Hallelujah\" and the operator's note says it is sung stretched."
+  ],
+  "check": [
+   "Made from the praise list only. Should the screens show the stretched \"Haallee lujah\" instead of \"Hallelujah\"?"
+  ]
+ },
+ {
+  "title": "More Than Anything (This Is My Favorite Place)",
+  "from": ["list:favourite-place"],
+  "list_file": "service-list-2026-11-29.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "More than anything, this is my favorite place\nTo always stand before You",
+     "You are everything and I love You, Lord\nI'll always worship before You"
+    ]
+   }
+  ],
+  "order": ["Chorus", "Chorus"],
+  "changes": [
+   "New song from the second-service praise list the user pasted on 28 Nov 2026.",
+   "Title from the first line and the hook (no source online named it; it is not Kari Jobe's \"Favorite Place\").",
+   "The list has the five lines twice: written once, and the song order sings it twice."
+  ],
+  "check": [
+   "Made from the praise list only. Is there a verse as well?"
+  ]
+ },
+ {
+  "title": "Ina Eme Ka Mmadu Nile Tuo Gi Egwu (You Make Every Man Tremble)",
+  "from": ["list:egwu"],
+  "list_file": "service-list-2026-11-29.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ina eme ka mmadu nile tuo gi egwu\n(You make every man tremble)",
+     "You're the God who breaks impossibility\nIna eme ka mmadu nile tuo gi egwu\n(You make every man tremble)"
+    ],
+    "notes": ["Sung 2 times", ""]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Anyi na atu gi egwu\n(We tremble before You)",
+     "Jesus, ihe imere mu oh\n(What You do for me)",
+     "Ka eji atu gi egwu\n(Makes men tremble)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "New song from the second-service praise list the user pasted on 28 Nov 2026 (the list's heading spells it \"Ihen ineme ka mmadu ni le twogiegwu\"; the lyrics' spelling is used).",
+   "Each Igbo line keeps its English meaning on the same slide. The full stop at the end taken out."
+  ],
+  "check": [
+   "Igbo spelling as in the list, no tone marks. Confirm or correct."
+  ]
+ }
+]

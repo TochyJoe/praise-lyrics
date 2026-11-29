@@ -1,0 +1,403 @@
+[
+ {
+  "title": "Jesus Shall Reign Forevermore",
+  "from": [
+   "esus shall reign forevermore.pro",
+   "jesus shall reign forever he s.pro"
+  ],
+  "base": "esus shall reign forevermore.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus shall reign forevermore\nHe shall reign forevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one slide; \"forevermore\" as one word, as in both copies once."
+  ],
+  "check": [
+   "Your copies have only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesus, the Owner of My Life",
+  "from": [
+   "Jesus, the owner of my life.pro"
+  ],
+  "base": "Jesus, the owner of my life.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, the owner of my life\nWith You all things are made possible",
+     "Oh, Jesus anya na ele uwa",
+     "If You do nothing else for me\nYou have done enough, oh",
+     "Ome mma, ome mma\nOmere mu mma",
+     "Jesus, omeworo mu mma, eh",
+     "Jesus, You are good\nYou have done it all"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The lines regrouped so each slide ends at the end of a phrase."
+  ],
+  "check": [
+   "Your copy has only these lines and no English meanings for the Igbo. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesus the Son of God",
+  "from": [
+   "Jesus the son of God 1.pro"
+  ],
+  "base": "Jesus the son of God 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus the Son of God\nI believe in You, I believe in You"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "In my darkest time\nYou became my light",
+     "With Your healing arms\nYou redeemed my sight"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "You redeemed my sight\nYou redeemed my sight"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I believe You Jesus\nI believe yes Lord, I believe yes Lord",
+     "I believe You are the Son of God",
+     "I believe You Saviour\nI believe yes Lord, I believe yes Lord"
+    ],
+    "notes": [
+     "",
+     "",
+     "Then \"I believe You are the Son of God\" again"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Tag",
+   "Bridge",
+   "Chorus"
+  ],
+  "changes": [
+   "Your copy typed every part out (the chorus 5 times, the verse 4 times): each part written once, and the sung order saved as the song order.",
+   "\"Son\" and \"Your\" with capitals for the Lord; trailing dots taken out."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1, Tag, Bridge) are my reading of your copy, which had one part."
+  ]
+ },
+ {
+  "title": "Jesus, You Are a Wonder",
+  "from": [
+   "Jesus, you are a wonder.pro"
+  ],
+  "base": "Jesus, you are a wonder.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, You are a wonder\nJesus, You are a wonder",
+     "Jesus, You are a wonder\nYou're a wonder to my soul",
+     "Glory hallelujah\nGlory hallelujah",
+     "Glory hallelujah\nYou're a wonder to my soul"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"You\" with a capital for the Lord; the full stop taken out."
+  ],
+  "check": []
+ },
+ {
+  "title": "Jesus, You Are So Good",
+  "from": [
+   "Jesus, you are so good (x2).pro"
+  ],
+  "base": "Jesus, you are so good (x2).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, You are so good\nJesus, You are so good",
+     "What no man can do, You have done for me\nWhat no man can do, You have done for me"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"(x2)\" taken off the slide and the line written out twice; the line typed 4 times put on one slide sung twice; full stops taken out.",
+   "Title without \"(x2)\"."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesus You Are Worthy",
+  "from": [
+   "esus you are worthy,.pro"
+  ],
+  "base": "esus you are worthy,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus You are worthy\nSaviour Thou art worthy",
+     "(Thou alone art worthy to be praised)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Chukwu o, iyufuluni o\n(Savior, You are worthy)",
+     "Iyufuluni o nya inayejegele\n(You alone are worthy of praise)",
+     "Iyufulunio nya ina jamma\n(You alone are worthy of honor)",
+     "Kene nu Jesu o (Give Jesus thanks)\nKene numeya ya o (Give Him thanks)"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Lift up Jesus (higher, higher)\nLift Him up, He alone is worthy",
+     "Lift Jesus higher, lift Him up\nKeep praising Him, don't stop",
+     "He alone is worthy, keep praising Jesus\nBless the Lord O my soul",
+     "All that is within me, praise His holy name\nKene numeya ya o (Give Him thanks)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 1",
+   "Bridge"
+  ],
+  "changes": [
+   "Your copy's empty \"Repeat\" part became the song order (the first two parts twice); a stray \"(\" and trailing dots taken out.",
+   "Title from the first line (the file name had lost its \"J\"); \"Him\" and \"His\" with capitals for the Lord."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1, Bridge) are my reading of your copy. Tell me if \"Repeat\" meant something else."
+  ]
+ },
+ {
+  "title": "Joy Overflows in My Heart",
+  "from": [
+   "Joy overflows in my heart, Sin.pro"
+  ],
+  "base": "Joy overflows in my heart, Sin.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Joy overflows in my heart\nSing a new song to the Lord",
+     "I will praise Your name\nI will worship You",
+     "Glory, hallelujah\nSing a new song to the Lord",
+     "Wetin I go give to You?\n(My praise)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Each long line split in two at the comma; \"You\" with a capital for the Lord; the full stop taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Judah, Judah, Judah, Eh",
+  "from": [
+   "Judah, Judah, Judah, eh.pro"
+  ],
+  "base": "Judah, Judah, Judah, eh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Judah, Judah, Judah, eh\nJudah, Judah, Judah, eh\nJudah, Judah, Judah, eh"
+    ],
+    "notes": [
+     "Your copy: (Repeat)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I won't have to fight\nI won't lift a sword",
+     "The battle formation\nIs the mystery of praise",
+     "I go with my Judah\nI will never look back",
+     "The battle is the Lord's\nThe victory is mine"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I will stand still and know\nThe salvation of the Lord",
+     "I go with my Judah\nI will never look back",
+     "The battle is the Lord's\nThe victory is mine"
+    ],
+    "notes": [
+     "",
+     "",
+     "Your copy: (Repeat)"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "The battle is the Lord's, the victory is mine"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 1",
+   "Bridge",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "Your copy's \"From the Top\" part became the song order (Chorus and Verse 1 again before the Bridge); \"(Repeat)\" moved to the notes.",
+   "The last line lost the \"'s\" of \"Lord's\" after its apostrophe: put back from the same copy's other lines; a lone \"Oh\" slide left out."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1, Bridge, Outro) are my reading of your copy."
+  ]
+ },
+ {
+  "title": "Ka Anyi Si Ya Mma Mma (Let Us Give Him the Praise)",
+  "from": [
+   "Ka anyi si ya mma mma (Let us.pro",
+   "Siya mma mma (Give him the pra.pro"
+  ],
+  "base": "Ka anyi si ya mma mma (Let us.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ka anyi si ya mma mma (Let us give Him the praise)\nMma mma (Praise Him)",
+     "Mma mma (Praise Him)\nMma mma (Praise Him)",
+     "Mma mma imela (Giving Him all the praise)\nKa anyi si ya mma mma (Let us give Him the praise)",
+     "Mma mma\nImela",
+     "Si ya mma mma (Give Him the praise)\nMma mma (Praise Him)"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one; the \"Mma mma (Praise Him)\" slides typed many times written once with a note; normal capitals (\"IMELA\").",
+   "\"Him\" with a capital for the Lord."
+  ],
+  "check": [
+   "One copy spells it \"Siya mma mma\", the other \"Si ya mma mma\". I used \"Si ya\"."
+  ]
+ },
+ {
+  "title": "Ka Ha Mara N'etiti Mba Nile (Let Them Know in Every Nation)",
+  "from": [
+   "Ka Ha Mara N’etiti Mba Nile (L.pro",
+   "Ka ha mara n’etiti mba nile.pro"
+  ],
+  "base": "Ka Ha Mara N’etiti Mba Nile (L.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ka ha mara n'etiti mba nile\n(Let them know in every nation)",
+     "Jehova bu Eze\n(Jehovah is King)",
+     "Jehova bu Eze oha"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one; normal capitals; a missing \")\" added."
+  ],
+  "check": [
+   "One copy sings the first line the second time as \"Ka ha mara na etiti mba nile\", and only one copy has \"Jehova bu Eze oha\"."
+  ]
+ },
+ {
+  "title": "Kabio Osi O",
+  "from": [
+   "Kabi-o osi o.pro",
+   "Kabio Osi O.pro"
+  ],
+  "base": "Kabi-o osi o.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kabio osi o\nYou are the God of heaven and the earth",
+     "Kabio osi o\nKabio osi, Kabio osi o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one; one line per slide made two; \"GOd\" put right; normal capitals."
+  ],
+  "check": [
+   "The copies spell it \"Kabi-o osi o\" and \"Kabio osi o\". I used \"Kabio\". Your copies have only these lines."
+  ]
+ }
+]

@@ -1,0 +1,11 @@
+{
+ "left_out": {
+  "Aay aay, aay, aay.pro": "a fuller copy of \"Now Unto the Lamb Upon the Throne\" (batch 5): one song, not a medley; it adds a verse (\"Now unto the Lamb upon the throne ... over the nations of the earth\"); not copied twice; waiting for the user (REVIEW.md, batch 37: now-unto-the-lamb-full)",
+  "My God e good oh.pro": "a much fuller copy of \"E Get One Time Oh, for My Life\" (batch 5): one song, not a medley; not copied twice; waiting for the user (REVIEW.md, batch 37: e-get-one-time-full)",
+  "E get one time oh, for my life oh eh.pro": "a much fuller copy of \"E Get One Time Oh, for My Life\" (batch 5): one song, not a medley; not copied twice; waiting for the user (REVIEW.md, batch 37: e-get-one-time-full)"
+ },
+ "review": [
+  "[now-unto-the-lamb-full] \"Aay aay, aay, aay.pro\" (in the medleys) is one song: a copy of \"Now Unto the Lamb Upon the Throne\" (batch 5) with one more verse that the batch-5 song does not have (\"Now unto the Lamb upon the throne, we raise a sound, over the nations of the earth\"). I did not make it twice and did not change the batch-5 file. Tell me if I should add this verse to \"Now Unto the Lamb Upon the Throne\" (it would replace that file, keeping its place in the library).",
+  "[e-get-one-time-full] \"My God e good oh.pro\" and \"E get one time oh, for my life oh eh.pro\" (in the medleys) are one song: much fuller copies of \"E Get One Time Oh, for My Life\" (batch 5). They add the \"You come dey celebrate, you come dey jubilate\" chorus, a second verse (\"When I dey sick o, e heal my body...\"), a bridge, the \"Luwe luwe\" vamp and an outro, with the sung order. I did not make it twice and did not change the batch-5 file. Tell me if I should rebuild \"E Get One Time Oh, for My Life\" from these copies (it would replace that file, keeping its place in the library)."
+ ]
+}

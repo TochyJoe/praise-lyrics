@@ -1,0 +1,15 @@
+{
+ "left_out": {
+  "The King of Glory.pro": "another copy of Yahweh Sabaoth (This Is How We Fight Our Battles) (batch 37): \"The Lord of Host / The King of Glory / Yahweh Sabaoth\" and the \"Tidi-didi-didi-di\" refrain are all in \"This is how we fight our battles.pro\"",
+  "The Lord of Host.pro": "another copy of Yahweh Sabaoth (This Is How We Fight Our Battles) (batch 37): \"The Lord of Host / The King of Glory / Yahweh Sabaoth\" and the \"Tidi-didi-didi-di\" refrain are all in \"This is how we fight our battles.pro\"",
+  "Countdown Timer 1.pro": "\"Countdown Timer\" (two copies): a countdown-timer slide that says \"Thank you for joining us!\", not a song",
+  "Countdown Timer.pro": "\"Countdown Timer\" (two copies): a countdown-timer slide that says \"Thank you for joining us!\", not a song",
+  "The Word of God Never Fails.pro": "a much fuller copy of \"Have You Seen the Lord Fail\" (batch 8: its chorus and bridge are that song); not copied twice; waiting for the user (REVIEW.md, batch 31, \"seen-the-lord-fail-full\")",
+  "There is a word, it means Prai.pro": "a much fuller copy of \"Hallelujah Is Our Heavenly Language\" (batch 8 has only that one line; this copy has the verse and the \"weapon of warfare\" part); not copied twice; waiting for the user (REVIEW.md, batch 31, \"heavenly-language-full\")"
+ },
+ "review": [
+  "seen-the-lord-fail-full: \"The Word of God Never Fails.pro\" is a much fuller copy of \"Have You Seen the Lord Fail\" (batch 8, which has only the \"Have you seen the Lord fail? No / You won't fail me\" lines). This copy also has three verses (\"The word of God never fails...\", \"Surely, surely...\", \"Your word is yea and amen...\"), a bridge and an outro. I did not make it twice and did not change the batch-8 file. Tell me if I should rebuild \"Have You Seen the Lord Fail\" with this fuller copy (it would replace that file, keeping its place in the library).",
+  "heavenly-language-full: \"There is a word, it means Prai.pro\" is the full song of \"Hallelujah Is Our Heavenly Language\" (batch 8 has only that one line). This copy has the verse (\"There is a word, it means Praise the Lord\"), the chorus and the \"Hallelujah is a weapon of warfare\" part. I did not make it twice and did not change the batch-8 file. Tell me if I should rebuild \"Hallelujah Is Our Heavenly Language\" with this copy (it would replace that file, keeping its place in the library).",
+  "\"The King of Glory.pro\" and \"The Lord of Host.pro\" are short copies of Nathaniel Bassey's \"Yahweh Sabaoth (This Is How We Fight Our Battles)\" (batch 37), so they are not copied. They add no lines: only \"The King of Glory.pro\" types the \"Tidi-didi-didi-di\" refrain as \"TIRIRI TIRIRI / TIRIRITIRIRI\". Nothing to do unless the church wants that spelling."
+ ]
+}

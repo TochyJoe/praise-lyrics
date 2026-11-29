@@ -1,0 +1,15 @@
+{
+ "left_out": {
+  "Onye gemerem ihe neme (who can.pro": "a copy of \"Abba Father (Okemuoo)\" (batch 2) with English meanings; not copied twice; waiting for the user (REVIEW.md, batch 29, \"abba-father-meanings\")",
+  "Onye Nwe anyi ezitewo (Our God.pro": "the full song \"Ekwueme\"; batch 6's \"Ekwueme, Ekwueme\" is its chorus; not copied twice; waiting for the user (REVIEW.md, batch 29, \"ekwueme-full\")",
+  "Ooh, ooh, ooh-ooh, ah-ah-ah.pro": "a fuller copy of \"From the Rising of the Sun\" (batch 7); not copied twice; waiting for the user (REVIEW.md, batch 29, \"from-the-rising-full\")",
+  "Osuba Re ma re o eh (This is Y.pro": "a copy of \"Osuba Re Mare O\" (batch 5) with English meanings; not copied twice; joins the question asked in batch 28 (\"osuba-meanings\")",
+  "Olorun t’O l’agbara oh (The Al.pro": "a copy of \"Osuba Re Mare O\" (batch 5) with English meanings; not copied twice; joins the question asked in batch 28 (\"osuba-meanings\")"
+ },
+ "review": [
+  "abba-father-meanings: \"Onye gemerem ihe neme (who can\" is the same song as \"Abba Father (Okemuoo)\" (batch 2, from \"abba father OKEMUOO.pro\"), with English meanings for most of the Igbo lines (\"who can do the things you do\", \"you are the great spirit\", \"God that gives children, God that gives peace\"...) that the batch-2 song does not have. I did not make it twice and did not change the batch-2 file. Tell me if I should add these meanings to \"Abba Father (Okemuoo)\" (it would replace that file, keeping its place in the library).",
+  "ekwueme-full: \"Onye Nwe anyi ezitewo (Our God\" is the full song \"Ekwueme\" (the verse, the chorus, the long Igbo praise section with English meanings, and the outro). \"Ekwueme, Ekwueme\" (batch 6, from \"Ekwueme, Ekwueme (x2).pro\") has only its chorus. I did not make it twice and did not change the batch-6 file. Tell me if I should rebuild \"Ekwueme, Ekwueme\" from this full copy (it would replace that file, keeping its place in the library).",
+  "from-the-rising-full: \"Ooh, ooh, ooh-ooh, ah-ah-ah\" is a fuller copy of \"From the Rising of the Sun\" (batch 7, from \"FROM THE RISING OF THE SUN-LAPTOP-A36PNDUE.pro\"): it adds the lines \"Jesus, Your name is greater than all names / Your name is higher than all names\" and the backing-vocal echoes, but not the batch-7 song's \"There is no argument\" verse. I did not make it twice and did not change the batch-7 file. Tell me if I should add these lines to \"From the Rising of the Sun\" (it would replace that file, keeping its place in the library).",
+  "osuba-meanings: \"Osuba Re ma re o eh (This is Y\" (14 slides) and \"Olorun t'O l'agbara oh (The Al\" (2 slides) are two more copies of \"Osuba Re Mare O\" (batch 5), with English meanings (\"This is Your worship, Lord, it's for You\", \"To God who owns my life\", \"The King who judges silently\", \"The King, my protector\", \"I give You worship\", \"I bow before You\", \"The Almighty God\"). They join the question asked in batch 28 (\"osuba-meanings\"): if you say yes, their meanings go into the batch-5 song too."
+ ]
+}

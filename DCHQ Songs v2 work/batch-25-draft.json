@@ -1,0 +1,377 @@
+[
+ {
+  "title": "O Holy Night",
+  "from": [
+   "O Holy Night 1.pro"
+  ],
+  "base": "O Holy Night 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "O holy night\nThe stars are brightly shining",
+     "It is the night of our dear Savior's birth\nLong lay the world in sin and error pining",
+     "Till he appeared and the soul felt it's worth",
+     "The thrill of hope, the weary world rejoices\nFor yonder brinks a new and glorious morn",
+     "Fall on Your knees",
+     "O hear the angel voices\nO night divine",
+     "O night when Christ was born\nO night divine",
+     "O night, O night divine"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1"
+  ],
+  "changes": [
+   "16 slides became 8: each part written once, the sung order saved as the song order.",
+   "part names typed into slides removed (5)"
+  ],
+  "check": []
+ },
+ {
+  "title": "O Holy Night, the Stars Are Brightly Shining",
+  "from": [
+   "O holy night, the stars are br.pro"
+  ],
+  "base": "O holy night, the stars are br.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "O holy night, the stars are brightly shining\nIt is the night of the dear Savior's birth",
+     "Long lay the world in sin and error pining\nTill He appeared and the soul felt its worth",
+     "A thrill of hope, the weary world rejoices",
+     "For yonder breaks a new and glorious morn!",
+     "Fall on your knees! O hear the angel voices!",
+     "O night divine! O night when Christ was born!",
+     "O night divine! O night, O night divine!",
+     "Led by the light of faith serenely beaming",
+     "With glowing hearts by His cradle we stand",
+     "So led by light of a star sweetly gleaming",
+     "There came the wise men from Orient land",
+     "The King of kings lay thus in lowly manger",
+     "In all our trials born to be our friend",
+     "He knows our need, to our weakness is no stranger"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Behold your King; before Him lowly bend!"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "3 Truly He taught us to love one another\nHis law is love and His gospel is peace",
+     "Chains shall He break, for the slave is our brother\nAnd in His name all oppression shall cease",
+     "Sweet hymns of joy in grateful chorus raise we\nLet all within us praise His holy name",
+     "Christ is the Lord! O praise His name forever!\nHis pow'r and glory evermore proclaim!",
+     "His pow'r and glory evermore proclaim!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "21 slides became 20: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (18)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "O Lord My God",
+  "from": [
+   "O Lord my God 1.pro",
+   "O Lord my God.pro"
+  ],
+  "base": "O Lord my God 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "O Lord my God\nWhen I in awesome wonder",
+     "Consider all the works\nThy hands have made",
+     "I see the stars\nI hear the rolling thunder",
+     "Thy pow'r throughout\nThe universe displayed!"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Then sings my soul\nMy Savior God, to Thee",
+     "How great Thou art\nHow great Thou art!"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "When thru the woods\nAnd forest glades I wander",
+     "And hear the birds\nSing sweetly in the trees",
+     "When I look down\nFrom lofty mountain grandeur",
+     "And hear the brook\nAnd feel the gentle breeze"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "And when I think\nThat God, His Son not sparing",
+     "Sent Him to die\nI scarce can take it in -",
+     "That on the cross\nMy burden gladly bearing",
+     "He bled and died\nTo take away my sin!"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "When Christ shall come\nWith shout of acclamation",
+     "And take me home\nWhat joy shall fill my heart!",
+     "Then I shall bow\nIn humble adoration",
+     "And there proclaim\nMy God, how great Thou art!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Chorus",
+   "Verse 4",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: O Lord my God 1.pro).",
+   "32 slides became 18: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (35)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oba Ni O (3x)",
+  "from": [
+   "OBA NI O (3X).pro"
+  ],
+  "base": "OBA NI O (3X).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oba ni o\nOba ni",
+     "Egbega o\nEgbega"
+    ],
+    "notes": [
+     "Sung 3 times",
+     "Sung 3 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (2)",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oba Ni O, Oba Ni O, Oba Ni O",
+  "from": [
+   "Oba ni o, Oba ni o, Oba ni o.pro"
+  ],
+  "base": "Oba ni o, Oba ni o, Oba ni o.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oba ni o, Oba ni o, Oba ni o\nOba ni",
+     "Egbega o, Egbega o, Egbega o\nEgbega"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Oba T'o J'oba Lo",
+  "from": [
+   "Oba t’o J’oba lo.pro"
+  ],
+  "base": "Oba t’o J’oba lo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oba t'o J'oba lo\nOba t'o J'oba lo",
+     "Olori Aiye J'oba lo\nYour excellency Kabiyesi o",
+     "Oba t'o J'oba lo\nYour supremacy Kabiyesi o",
+     "Oba t'o Joba lo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Obata Obie Okwu",
+  "from": [
+   "Obata obie okwu.pro"
+  ],
+  "base": "Obata obie okwu.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Obata obie okwu\n(When God arrives, prayers are answered)",
+     "Obata obuo agha\n(When God arrives, He fights my battles)",
+     "Obatara be nwanyi aga, anu akwa nwa\n(When He visits a barren woman, a baby's cry is heard)",
+     "Obata ihe adi mma\n(When He arrives, things become good)",
+     "Okechi na-eme mma\n(The Great God who does wonders)",
+     "Akpolie Chukwu ebube, ihe ebube eme\n(When you call the God of miracles, miracles happen)",
+     "Eze abata\n(The King has come)",
+     "Obatara na ndum, ihe ebube eme\n(He entered my life and wonders happened)",
+     "Okechi abata ogbo\n(The Great God has arrived)",
+     "Akpolie Chukwu ebube, ihe ebube eme\n(Call on Him and miracles happen)"
+    ],
+    "notes": [
+     "",
+     "Meaning: When God arrives, prayers are answered",
+     "",
+     "Meaning: When He visits a barren woman, a baby's cry is heard",
+     "",
+     "Meaning: The Great God who does wonders",
+     "",
+     "Meaning: The King has come",
+     "",
+     "Meaning: The Great God has arrived"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (5)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Obata Obie Okwu M",
+  "from": [
+   "obata obie okwu m.pro"
+  ],
+  "base": "obata obie okwu m.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Obata obie okwu m\n(When he arrives, my worries stop)",
+     "Obata obu agha m\n(When he comes, my battles end)",
+     "Obatara be nwanyi aga anụ akwa nwa\n(When he enters a woman's home, she will give birth safely)",
+     "Obata ihe adị nma\n(When he arrives, good things begin to happen)",
+     "Oke chi na eme nma eeeh\n(The great God who does good things)",
+     "Akpolie chukwu ebube ihe ebube emee\n( When we call on the glorious God, miracles happen)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Obata Obie Okwu M",
+  "from": [
+   "Obata obie okwu m 1.pro"
+  ],
+  "base": "Obata obie okwu m 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Obata obie okwu m\nObata obuo agha",
+     "Obatara be nwanyi aga anu akwa nwa\nObata ihe adi nma",
+     "Oke Chi na-eme nma eh\nAkpolie Chukwu ebube, ihe ebube eme",
+     "Eh eh Eze abata eh\nEh eh Eze abata eh",
+     "Obatara na ndum o, ihe ebube eme\nOkechi abata ogbo",
+     "Akpolie Chukwu ebube, ihe ebube eme"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Obi Na Tom Uto",
+  "from": [
+   "Obi na tom uto.pro"
+  ],
+  "base": "Obi na tom uto.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Obi na tom uto\n(My heart is glad)",
+     "Jesus biara na mbala ezi bem taa\n(Jesus visited my home today)"
+    ],
+    "notes": [
+     "",
+     "Meaning: My heart is glad"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Obim Jawa Jehovah Mma",
+  "from": [
+   "Obim jawa Jehovah mma.pro"
+  ],
+  "base": "Obim jawa Jehovah mma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Obim jawa Jehovah mma\n(My soul praises the Lord)",
+     "Obu nkwa m kwere Ya\n(It is the promise I made to Him)"
+    ],
+    "notes": [
+     "",
+     "Meaning: My soul praises the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ }
+]

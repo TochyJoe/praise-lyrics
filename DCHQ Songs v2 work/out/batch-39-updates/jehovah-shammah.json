@@ -1,0 +1,49 @@
+[
+ {
+  "title": "Jehovah Shammah, Jehovah Nissi",
+  "from": [
+   "Jehovah Shammah 1.pro",
+   "list:jehovah-shammah"
+  ],
+  "base": "Jehovah Shammah 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah Shammah\nJehovah Nissi",
+     "You are my Ebenezer\nYou are my Adonai",
+     "We give You glory, honour, power and majesty\nYou are the Lord, forever more"
+    ],
+    "notes": [
+     "As the praise list of 29 Nov 2026 sings it",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Jehovah Shammah\nJehovah Nissi",
+     "Jehovah Elohim\nJehovah Ebenezer",
+     "We give You glory, honour, power and majesty\nYou are the Lord, forever more"
+    ],
+    "notes": [
+     "The church's older copy: \"Jehovah Elohim, Jehovah Ebenezer\" in the second slide",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"You\" with a capital for the Lord; the full stop taken out.",
+   "28 Nov 2026: the praise list's words added as Chorus (\"You are my Ebenezer / You are my Adonai\"); the older copy's words kept as Chorus 2."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ],
+  "list_file": "service-list-2026-11-29.txt",
+  "replaces": true
+ }
+]

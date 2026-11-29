@@ -1,0 +1,635 @@
+[
+ {
+  "title": "I Will Lift Up My Voice",
+  "from": [
+   "I will lift up my voice.pro",
+   "I will lift up my voice 1.pro"
+  ],
+  "base": "I will lift up my voice.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will lift up my voice\nI will joyfully sing",
+     "Not for what You have done\nBut for who You are",
+     "You are the reason I sing\nMelody in my heart",
+     "You are the song that I sing\nI will praise You Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "He reigns, He reigns\nHe reigns, He reigns",
+     "Forevermore\nForevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: I will lift up my voice.pro).",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Never Be Ungrateful to You Lord",
+  "from": [
+   "I will never be ungrateful to.pro"
+  ],
+  "base": "I will never be ungrateful to.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will never be ungrateful to you Lord\nI will never be ungrateful to you Lord"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will never be ungrateful to you Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "3 slides became 2: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (5)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Praise Him",
+  "from": [
+   "I will praise him 1.pro"
+  ],
+  "base": "I will praise him 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise him\nI will praise him",
+     "I will praise him\nForevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Will Praise Him from Everlasting",
+  "from": [
+   "I Will Praise Him From Everlasting 1.pro"
+  ],
+  "base": "I Will Praise Him From Everlasting 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise Him for everlasting\nEverlasting to Everlasting",
+     "I will praise Him for everlasting\nEverlasting to Everlasting",
+     "A gam aja gi nma\nSi na-ebighebi, ebighebi ruo na-ebighebi"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Winner Man (I Will Praise You Lord)",
+  "from": [
+   "Winner Man (I Will Praise You Lord).pro"
+  ],
+  "base": "Winner Man (I Will Praise You Lord).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will praise You Lord\nFor Your grace on my life",
+     "You have blessed me oh Father\nNow I dance like a Winner Man"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "When you see me dance, I dance like a Winner Man\nWhen you see me dance, I dance like a Winner Man",
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man",
+     "Come on, Come on\nCan I hear You"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "When you see me dance, I dance like a Winner Man\nWhen you see me dance, I dance like a Winner Man",
+     "When you see me dance, I dance like a Winner Man\nWhen you see me dance, I dance like a Winner Man",
+     "When you see me dance, I dance like a Winner Man\nWhen you see me dance, I dance like a Winner Man",
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man",
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man",
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man",
+     "Oh oh oh Winner Man, oh oh Winner Man\nOh oh oh Winner Man, oh oh Winner Man",
+     "Oh oh oh Winner Man"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Verse 1",
+   "Verse 1",
+   "Chorus 1",
+   "Verse 1",
+   "Verse 1",
+   "Chorus 2"
+  ],
+  "changes": [
+   "23 slides became 13: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Praise You. Oh My Sa",
+  "from": [
+   "_  I will praise you. Oh my sa 1.pro",
+   "_  I will praise you. Oh my sa.pro",
+   "I will praise you oh my saviou.pro"
+  ],
+  "base": "I will praise you oh my saviou.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will praise you oh my saviour\nI will praise you forever more"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: I will praise you oh my saviou.pro).",
+   "2 slides became 1: each part written once.",
+   "full stops and commas at line ends removed (1)",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Sing of the Lords Great Love Forever More",
+  "from": [
+   "1. I will sing of the Lords gr.pro",
+   "I WILL SING OF THE LORDS GREAT.pro"
+  ],
+  "base": "1. I will sing of the Lords gr.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will sing of the Lords great Love forever more"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "With my mouth I will shout for joy forever more"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: 1. I will sing of the Lords gr.pro).",
+   "3 slides became 2: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I Will Sing of Your Mercy and Your Love",
+  "from": [
+   "I will sing of your mercy and.pro"
+  ],
+  "base": "I will sing of your mercy and.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will sing of your mercy and your love\nOf your goodness and your grace",
+     "Hallelujah",
+     "I will sing of your mercy and your love",
+     "Of your goodness and your grace\nHallelujah",
+     "Oh oh oh oh\nOh oh oh glory to your name",
+     "I shout it loud\nGlory to your name",
+     "Oh oh oh glory to your name\nI shout it loud",
+     "Glory to your name"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I Will Sing Unto the Lord a Joyful Song",
+  "from": [
+   "2. I will sing unto the Lord a.pro"
+  ],
+  "base": "2. I will sing unto the Lord a.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will sing unto the Lord a Joyful Song\nI will Praise His name",
+     "For the Lord is good"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "You Are the Great and Mighty God",
+  "from": [
+   "verse 3.pro",
+   "You Are the Great and Mighty God.pro",
+   "Heaven sings of your glory.pro"
+  ],
+  "base": "verse 3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will speak of your glory\nI will show forth your beauty",
+     "If I dance, it should be enough\nAnd if I shout, it should be enough",
+     "I will speak of your glory\nI will show forth your beauty",
+     "If I dance, it should be enough\nAnd if I shout, it should be enough",
+     "For you are the great and mighty King\nYou rule in every nation",
+     "Oh, praise this Holy God\nYou are worthy to be praised",
+     "You are alpha and omega\nI worship you today",
+     "In you, I put my trust\nYour name, I will extol",
+     "Heaven speaks of your glory\nAnd the Earth of your beauty",
+     "Your love is new every morning\nAnd your faithfulness is ever sure",
+     "I say, heaven speaks of your glory\nAnd the Earth of your beauty",
+     "Your love is new every morning\nAnd your faithfulness is ever sure"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "For you are the great and mighty God"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "So worthy to be praised\nYour beautiful for all situation",
+     "You are the joy of the whole world\nFor you are the great and mighty God",
+     "So worthy to be praised\nYour beautiful for all situation",
+     "For you are the great and mighty God\nSo worthy to be praised",
+     "Your beautiful for all situation\nFor you are the great and mighty God",
+     "So worthy to be praised\nYour beautiful for all situation",
+     "You are the joy of the whole world\nFor you are the great and mighty God",
+     "So worthy to be praised\nYour beautiful for all situation",
+     "You are the joy of the whole world"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: verse 3.pro).",
+   "part names typed into slides removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ia Fo Mu Tieghe Nte Owo Etiede",
+  "from": [
+   "ia fo mu tieghe nte owo etiede.pro"
+  ],
+  "base": "ia fo mu tieghe nte owo etiede.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ia fo mu tieghe nte owo etiede\n(Because you are not like how other people)",
+     "Bo ekoM\n(Receive praise/thanks.)",
+     "Halle halle hallelujah\nHalle halle hallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ibu Chukwu Onyedike",
+  "from": [
+   "Ibu Chukwu Onyedike.pro"
+  ],
+  "base": "Ibu Chukwu Onyedike.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ibu Chukwu Onyedike\nIbu Chukwu Onye dinma",
+     "Ibu alpha na Omega mo\nOnye nbu na Onye Ikpazu",
+     "N'ma lite na Ogbugbu\nYa Ka ji na si n'buchi mo",
+     "Idiebube\nN'marama",
+     "Ibu alpha na Omega mo\nOnye nbu na Onye Ikpazu",
+     "N'ma lite na Ogbugbu\nYa Ka ji na si ni buchi mo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ibu O Lileanya",
+  "from": [
+   "Ibu o lileanya — You are my st.pro",
+   "Ibu o lileanya, papa na ibu eb.pro"
+  ],
+  "base": "Ibu o lileanya — You are my st.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ibu o lileanya\n(You are my strong tower))",
+     "Papa na ibu ebe m zoro ndi mo\n(Father, You are where I hide from the enemy)",
+     "Ebe ndabere mo o — My place of refuge\nOkay gi bu onu na ekwuru mo oo — Your word is what You have spoken concerning me",
+     "Chineke mu, nke ikwu eziokwu — My God, who speaks the truth\nI burum ihe niile — You are everything to me",
+     "Lord, I confess my love for You\nYou are all that I have"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Okpara Chineke mo — Son of my God\nObi gi bu o lileanya — Your heart is a strong tower",
+     "Agu nche mba — Lion who protects the nation\nNa gi kam zoro ndu mu — In You I hide my life",
+     "Chineke mu, nke ikwu eziokwu — My God, who speaks the truth\nI burum ihe niile — You are"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: Ibu o lileanya — You are my st.pro).",
+   "11 slides became 8: each part written once, the sung order saved as the song order.",
+   "slides of 4 lines or more cut into 2-line slides (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Idi Ebube",
+  "from": [
+   "Idi ebube 1.pro"
+  ],
+  "base": "Idi ebube 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Idi ebube\n(You are glorious)",
+     "Idi omimi\n(You are mysterious)",
+     "Idikwa itu anya\n(You are awesome)",
+     "I kariri echiche mmadu\n(You are beyond human comprehension)",
+     "Odighi onye di ka Gi\n(There is no one like You)",
+     "Odighi onye yiri Gi\n(No one matches You)"
+    ],
+    "notes": [
+     "",
+     "Meaning: You are glorious",
+     "",
+     "Meaning: You are awesome",
+     "",
+     "Meaning: There is no one like You"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Idi Nma",
+  "from": [
+   "Idi nma 1.pro"
+  ],
+  "base": "Idi nma 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Idi nma",
+     "Idi ukwu\n(You are big)",
+     "Oh Chineke\n(Oh Our Creator)"
+    ],
+    "notes": [
+     "",
+     "Meaning: You are good",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "If I Start to Count 123 E No Go Reach Oh",
+  "from": [
+   "If i start to count 123 e no g.pro"
+  ],
+  "base": "If i start to count 123 e no g.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If i start to count 123 e no go reach oh\nE too plenty oh",
+     "Too many reasons oh",
+     "Iheoma Imerem oh\n(The good things you've done)",
+     "Onu m apughi ikochaya\n(My mouth can't tell it all)",
+     "Ekpere izaram oh\n(The prayer you answered)",
+     "Onu m apugi ikocha ya\n(My mouth can't tell it all)",
+     "Too many reasons to give you praise Oh God, you are good"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (1)",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "If to Say My Body",
+  "from": [
+   "If to say my body.pro"
+  ],
+  "base": "If to say my body.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If to say my body\nNa mouth full am o",
+     "Nanoiwei\nNanoiwei",
+     "Nanoiwei",
+     "Ogonomo kiri mose\nNanowei"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ìga Asim Efela Ya",
+  "from": [
+   "Ìga asim efela ya( are you goi.pro"
+  ],
+  "base": "Ìga asim efela ya( are you goi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ìga asim efela ya\n( Are you going to tell me not to worship him)",
+     "Obu gi ń emerem ihe ona emerm\n( Are you the one that does the things that he does for me)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ihe I Na-emere M Di Mma",
+  "from": [
+   "Ihe I Na-emere M Di Mma 1.pro"
+  ],
+  "base": "Ihe I Na-emere M Di Mma 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ihe I na-emere m di mma\nIhe I na-emere m di mma",
+     "Ihe I na-emere m di mma\nIhe I na-emere m di mma",
+     "Aah ah ah Aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "On the old Rugged Cross\nYou bled and you died for me",
+     "On the old Rugged Cross\nYou Paid a heavy Price for me",
+     "Aah ah ah Aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "What is man that you're mindful of\nWho am I that you're mindful of",
+     "What is man that you're mindful of\nWho am I that you're mindful of",
+     "Aah ah ah Aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "When I look back over my Life\nI see your hand, I see your Glory",
+     "When I look back over my Life\nI see your goodness all around",
+     "Aah ah ah Aah\nIhe I na-emere m di mma"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Oh! I'm bought with the Price of the Blood\nWhat you've done for me",
+     "My mouth can't tell it all\nAah ah ah Aah",
+     "Ihe I na-emere m di mma"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Verse 2",
+   "Verse 3",
+   "Verse 4",
+   "Chorus"
+  ],
+  "changes": [
+   "18 slides became 15: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ikóng Kóng Kóng Kóng.... Ikóng Kóng Abasi Ibom",
+  "from": [
+   "Ikóng kóng kóng kóng.... Ikóng.pro"
+  ],
+  "base": "Ikóng kóng kóng kóng.... Ikóng.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ikóng kóng kóng kóng.... Ikóng kóng Abasi Ibom"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ }
+]

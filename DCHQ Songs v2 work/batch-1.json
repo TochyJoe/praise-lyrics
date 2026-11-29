@@ -1,0 +1,166 @@
+[
+  {
+    "title": "Above All",
+    "from": ["ABOVE ALL.pro", "Above all powers,.pro"],
+    "details": {"author": "Paul Baloche, Lenny LeBlanc", "artist": "Michael W. Smith", "publisher": "Integrity's Hosanna! Music, LenSongs Publishing", "year": 1999, "number": 2672885},
+    "parts": [
+      {"name": "Verse 1", "slides": [
+        "Above all powers, above all kings\nAbove all nature and all created things",
+        "Above all wisdom and all the ways of men\nYou were here before the world began"]},
+      {"name": "Verse 2", "slides": [
+        "Above all kingdoms, above all thrones\nAbove all wonders the world has ever known",
+        "Above all wealth and treasures of the earth\nThere's no way to measure what You're worth"]},
+      {"name": "Chorus", "slides": [
+        "Crucified, laid behind a stone\nYou lived to die, rejected and alone",
+        "Like a rose, trampled on the ground\nYou took the fall and thought of me",
+        "Above all"]}
+    ],
+    "order": null,
+    "changes": [
+      "Two copies made into one: the all-capitals copy had the last line of Verse 2 cut down to \"There ... what You worth\"; the full line comes from your other copy.",
+      "Verse 1 line 1 ends \"above all kings\" (confirmed: it is the song's listed first line); the capitals copy had \"thrones\".",
+      "\"?\" in place of apostrophes fixed (There's, You're).",
+      "\"Group\" named Verse 1 and Verse 2; \"Above all\" now has its own slide, the last line of the chorus."
+    ],
+    "check": [
+      "Verse 2: your copies say \"the world has ever known\" and \"this world has ever known\". I used \"the world\".",
+      "Chorus: your copies say \"behind a stone\" and \"behind the stone\". I used \"a stone\"."
+    ]
+  },
+  {
+    "title": "Onise Iyanu",
+    "from": ["Onise Iyanu-LAPTOP-A36PNDUE.pro", "Onise Iyanu.pro"],
+    "details": {"artist": "Nathaniel Bassey"},
+    "parts": [
+      {"name": "Chorus", "slides": [
+        "Onise Iyanu\nYou are the God of awesome wonders\nI've tasted of Your power",
+        "Onise Iyanu\nYou have shown me so much mercy\nMuch more than I deserve"]},
+      {"name": "Verse 1", "slides": [
+        "My eyes have seen, my ears have heard\nThe wonders of Your grace",
+        "Creation bows in awe of You\nAnd we join to give You praise"]},
+      {"name": "Pre-Chorus", "slides": [
+        "The words You speak turns things around\nYour outstretched arm has lifted me",
+        "You took away the chains and cords\nThat held me bound"]},
+      {"name": "Verse 2", "slides": [
+        "Omniscient, Omnipotent\nThe One who does great things",
+        "When I behold the things You do\nI just can't hold back my praise"]},
+      {"name": "Instrumental", "slides": [""]},
+      {"name": "Vamp", "slides": [
+        "Iyanu, Iyanu\nIyanu, Iyanu",
+        "Onise, Onise\nOnise, Onise, Onise, Onise"]},
+      {"name": "Outro", "slides": [
+        "Oh oh oh oh oh oh oh\nOh oh oh oh oh oh oh"]}
+    ],
+    "order": ["Chorus", "Chorus", "Verse 1", "Verse 1", "Pre-Chorus", "Pre-Chorus", "Chorus", "Verse 2", "Pre-Chorus", "Pre-Chorus", "Chorus", "Chorus", "Instrumental", "Vamp", "Chorus", "Chorus", "Outro", "Outro"],
+    "changes": [
+      "Your two \"Onise Iyanu\" files made into one. The newer-looking file had cut-off words (a lone \"I\", \"I just can\") and is the weaker copy; the October 2025 copy is complete and was used.",
+      "46 slides became 12: each part written once, and the sung order from your copy saved as the arrangement (Chorus twice, Verse 1 twice, and so on).",
+      "Each chorus slide now holds a whole sung phrase (3 lines) instead of breaking it across slides.",
+      "The \"Instruments\" slide (that word would have shown on the screens) is now a blank Instrumental slide that clears the words."
+    ],
+    "check": [
+      "Verse 1: your copies say \"the wonders of Your grace\" and \"the wonders of Your praise\". I used \"grace\".",
+      "Pre-Chorus: your copies say \"chains and cords\" and \"chains and colts\". I used \"cords\".",
+      "Online lyric sites disagree on both lines, and no source names the writer, so the writer is left blank."
+    ]
+  },
+  {
+    "title": "You Are Great",
+    "from": ["You Are Great - Steve Crown.pro", "You are great, yes you are.pro"],
+    "details": {"artist": "Steve Crown"},
+    "parts": [
+      {"name": "Verse 1", "slides": [
+        "You are great, yes You are\nHoly One",
+        "Walked upon the sea\nRaise the dead",
+        "Reign in majesty\nMighty God"]},
+      {"name": "Tag", "slides": [
+        "Everything written about You is great"]},
+      {"name": "Chorus", "slides": [
+        "You are great, You are great\nYou are great, You are great"]},
+      {"name": "Verse 2", "slides": [
+        "Worship You today\nGive You all the praise",
+        "Mighty, mighty God\nWorship You today",
+        "Give You all the praise\nAs we lift our hands to You",
+        "With pleasure in our heart\nWe raise our voice to say"]},
+      {"name": "Verse 3", "slides": [
+        "Isi ike'ndu\nWorship You today",
+        "Give You all the praise\nAs we lift our hands to You",
+        "With pleasure in our heart\nRaise our voice to say"]},
+      {"name": "Verse 4", "slides": [
+        "Demon trembles at Your presence\nWhat a mighty God we serve",
+        "Glory, glory, hallelujah"]},
+      {"name": "Outro", "slides": [
+        "You are great, so great\nWe worship You, Lord, King of kings",
+        "And Lord of lords\nOh, so great You are",
+        "Doing marvelous things"]}
+    ],
+    "order": ["Verse 1", "Tag", "Chorus", "Tag", "Verse 2", "Tag", "Verse 3", "Tag", "Verse 4", "Tag", "Chorus", "Tag", "Outro", "Tag"],
+    "changes": [
+      "Two copies made into one; the order of parts is the one both copies share.",
+      "\"Everything written about You is great\", typed 6 times in the old file, is written once as a Tag and comes after every part through the arrangement.",
+      "The two identical chorus slides became one slide with the same four \"You are great\".",
+      "Clean-up: \"!!!\" and the comma in \"about you, is great\" removed, \"HAllelujah\" fixed, empty \"Repeat\" parts removed."
+    ],
+    "check": [
+      "The words of this song could not be checked online, so they are exactly as in your copies.",
+      "Please confirm the Igbo line spelling \"Isi ike'ndu\" (no tone marks added)."
+    ]
+  },
+  {
+    "title": "Great Is Thy Faithfulness",
+    "from": ["Great is thy faithfulness,.pro"],
+    "details": {"author": "Thomas O. Chisholm (words), William M. Runyan (music)", "publisher": "Public domain", "year": 1923},
+    "parts": [
+      {"name": "Verse 1", "slides": [
+        "Great is thy faithfulness, O God, my Father\nThere is no shadow of turning with thee",
+        "Thou changest not, thy compassions, they fail not\nAs thou hast been, thou forever wilt be"]},
+      {"name": "Chorus", "slides": [
+        "Great is thy faithfulness! Great is thy faithfulness!\nMorning by morning new mercies I see",
+        "All I have needed thy hand hath provided\nGreat is thy faithfulness, Lord, unto me!"]},
+      {"name": "Verse 2", "slides": [
+        "Summer and winter and springtime and harvest\nSun, moon, and stars in their courses above",
+        "Join with all nature in manifold witness\nTo thy great faithfulness, mercy, and love"]},
+      {"name": "Verse 3", "slides": [
+        "Pardon for sin and a peace that endureth\nThine own dear presence to cheer and to guide",
+        "Strength for today and bright hope for tomorrow\nBlessings all mine, with ten thousand beside!"]}
+    ],
+    "order": ["Verse 1", "Chorus", "Verse 2", "Chorus", "Verse 3", "Chorus"],
+    "changes": [
+      "Checked word by word against hymnary.org (public domain).",
+      "Fixed: \"thy hand hast provided\" is \"hath provided\"; \"Blessings all mine, ten thousand beside\" was missing \"with\".",
+      "The chorus was split over odd slides (\"Great is thy faithfulness,\" alone, \"Lord unto me.\" alone); now 2 full slides.",
+      "\"[Refrain]\" typed into the verses and 2 empty slides removed; the chorus now comes after every verse through the arrangement."
+    ],
+    "check": []
+  },
+  {
+    "title": "To God Be the Glory",
+    "from": ["To God be the glory, great thi.pro"],
+    "details": {"author": "Fanny Crosby (words), William H. Doane (music)", "publisher": "Public domain"},
+    "parts": [
+      {"name": "Verse 1", "slides": [
+        "To God be the glory, great things He hath done\nSo loved He the world that He gave us His Son",
+        "Who yielded His life an atonement for sin\nAnd opened the life-gate that all may go in"]},
+      {"name": "Chorus", "slides": [
+        "Praise the Lord, praise the Lord\nLet the earth hear His voice!",
+        "Praise the Lord, praise the Lord\nLet the people rejoice!",
+        "O come to the Father through Jesus the Son\nAnd give Him the glory, great things He hath done"]},
+      {"name": "Verse 2", "slides": [
+        "O perfect redemption, the purchase of blood\nTo ev'ry believer the promise of God",
+        "The vilest offender who truly believes\nThat moment from Jesus a pardon receives"]},
+      {"name": "Verse 3", "slides": [
+        "Great things He hath taught us, great things He hath done\nAnd great our rejoicing through Jesus the Son",
+        "But purer, and higher, and greater will be\nOur wonder, our transport, when Jesus we see"]}
+    ],
+    "order": ["Verse 1", "Chorus", "Verse 2", "Chorus", "Verse 3", "Chorus"],
+    "changes": [
+      "Hymn structure (3 verses, chorus after each) confirmed on hymnary.org; the words match your copy.",
+      "Removed broken bits typed into the slides: a stray \"e.\", a \"3\" in front of verse 3, and \"[Refrain]\" twice.",
+      "Verses 2 and 3 were run together over half slides; now 2 clean slides each.",
+      "The chorus was 6 one-line slides; now 3 two-line slides."
+    ],
+    "check": [
+      "The year is left blank: sources give both 1870 and 1875."
+    ]
+  }
+]

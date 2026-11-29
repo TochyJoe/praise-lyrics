@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Praise Lyrics output</title>
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; background: transparent; }
+canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+</style>
+</head>
+<body>
+<script src="/engine.js"></script>
+<script>
+(() => {
+  const ndi = new URLSearchParams(location.search).has('ndi');
+  const es = new EventSource('/events?role=' + (ndi ? 'ndi' : 'view'));
+
+  if (!ndi) {
+    const engine = new PraiseEngine.Engine(1920, 1080);
+    const canvas = document.body.appendChild(document.createElement('canvas')), g = canvas.getContext('2d');
+    canvas.width = 1920; canvas.height = 1080;
+    es.onmessage = e => {
+      const s = JSON.parse(e.data), now = Date.now();
+      engine.setConfig(s.cfg);
+      if (canvas.width !== engine.W || canvas.height !== engine.H) { canvas.width = engine.W; canvas.height = engine.H; }
+      engine.setSlide(s.slide, now);
+      engine.next(s.next, now);
+    };
+    const loop = () => { engine.render(g, Date.now()); requestAnimationFrame(loop); };
+    requestAnimationFrame(loop);
+    return;
+  }
+
+  /* NDI mode: every worker runs the same engine on the same clock and draws one
+     strip of the frame, so the work is shared between processor cores. */
+  const parts = navigator.hardwareConcurrency >= 8 ? 4 : 2;
+  const waiting = new Array(parts).fill(0);
+  let busy = true, ready = false, lastIdle = 0, seq = 0;
+  const workers = waiting.map((_, i) => {
+    const w = new Worker(`/strip.js?part=${i}&parts=${parts}`);
+    w.onmessage = e => { waiting[i]--; busy = e.data.busy; };
+    return w;
+  });
+  es.onmessage = e => {
+    const msg = { state: JSON.parse(e.data), now: Date.now() };
+    for (const w of workers) w.postMessage(msg);
+    ready = busy = true;
+  };
+  /* A timer keeps a steadier 60 frames a second here than requestAnimationFrame does in a hidden browser. */
+  const STEP = 1000 / 60;
+  let due = performance.now();
+  const tick = () => {
+    const now = Date.now();
+    if (ready && Math.max(...waiting) < 3 && (busy || now - lastIdle > 200)) {
+      if (!busy) lastIdle = now;
+      const n = ++seq;
+      workers.forEach((w, i) => { waiting[i]++; w.postMessage({ n, now }); });
+    }
+    due += STEP;
+    const late = performance.now() - due;
+    if (late > STEP) due += late;
+    setTimeout(tick, Math.max(0, due - performance.now()));
+  };
+  tick();
+})();
+</script>
+</body>
+</html>

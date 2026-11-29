@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Praise Lyrics</title>
+<style>
+:root {
+  --bg: #0c0e12; --card: #15181e; --well: #0f1116; --line: #242933; --line2: #313744;
+  --text: #eef0f4; --mute: #8c94a3; --gold: #f5c22b; --ink: #1b1603;
+  --ok: #34d399; --warn: #fbbf24; --bad: #f87171; --r: 14px;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); }
+body { font: 15px/1.4 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+button, input, select, textarea { font: inherit; color: inherit; }
+[hidden] { display: none !important; }
+
+/* top bar */
+header { position: sticky; top: 0; z-index: 10; background: rgba(12, 14, 18, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1480px; margin: 0 auto; padding: 10px 18px; display: flex; align-items: center; gap: 12px 18px; flex-wrap: wrap; }
+.brand { font: 700 23px/1 Bahnschrift, "Segoe UI", sans-serif; font-stretch: condensed; letter-spacing: .01em; white-space: nowrap; }
+.tabs { display: flex; gap: 2px; background: var(--well); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.tabs button { border: 0; background: none; min-height: 34px; padding: 0 18px; border-radius: 999px; color: var(--mute); font-weight: 600; cursor: pointer; }
+.tabs button[aria-selected=true] { background: var(--text); color: var(--bg); }
+.pills { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.pill { display: flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 13px; color: var(--mute); white-space: nowrap; cursor: default; }
+.pill b { color: var(--text); font-weight: 600; }
+.dot { width: 9px; height: 9px; border-radius: 50%; background: #4a515e; flex: none; }
+.dot.ok { background: var(--ok); box-shadow: 0 0 8px rgba(52, 211, 153, .55); }
+.dot.warn { background: var(--warn); }
+.dot.bad { background: var(--bad); }
+.banner { max-width: 1480px; margin: 12px auto 0; padding: 12px 16px; border-radius: 12px; background: #3d1813; border: 1px solid var(--bad); color: #ffe2dd; font-weight: 600; }
+
+/* layout */
+main { max-width: 1480px; margin: 0 auto; padding: 16px 18px 40px; }
+.live { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(320px, 1fr); grid-template-areas: "prev ctrl" "test ctrl"; gap: 16px; align-items: start; }
+#cardPrev { grid-area: prev; } #ctrl { grid-area: ctrl; } #cardTest { grid-area: test; }
+.col { display: grid; gap: 16px; min-width: 0; }
+.setup { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; align-items: start; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; min-width: 0; }
+h2 { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--mute); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+h2 em { font-style: normal; text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--gold); }
+
+/* preview */
+.stage { position: relative; aspect-ratio: 10 / 3; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #07080b; }
+.stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; color-scheme: light; }
+.stage[data-bg=grid] { background: repeating-conic-gradient(#2f343e 0 25%, #23272f 0 50%) 0 0 / 32px 32px; }
+.stage[data-bg=bright] { background: linear-gradient(120deg, #ffe66d, #ff8fb1 40%, #8be9ff 75%, #fff); }
+.stage[data-bg=busy] { background: conic-gradient(from 0deg at 50% 60%, #ff2e63, #ffb400, #00d27f, #0aa2ff, #a02bff, #ff2e63); }
+.bgs { display: flex; gap: 6px; align-self: center; }
+.bgs button { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .55); padding: 0; cursor: pointer; }
+.bgs button[aria-pressed=true] { border-color: #fff; box-shadow: 0 0 0 2px rgba(0, 0, 0, .5); }
+.bgs [data-bg=dark] { background: #07080b; }
+.bgs [data-bg=grid] { background: repeating-conic-gradient(#666 0 25%, #333 0 50%) 0 0 / 8px 8px; }
+.bgs [data-bg=bright] { background: linear-gradient(120deg, #ffe66d, #8be9ff); }
+.bgs [data-bg=busy] { background: conic-gradient(#ff2e63, #ffb400, #00d27f, #0aa2ff, #ff2e63); }
+.now { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 12px; min-height: 24px; }
+.now b { font-size: 18px; font-weight: 700; }
+.now span { color: var(--mute); }
+.now .sep::before { content: "·"; margin-right: 10px; color: var(--line2); }
+.chip { margin-left: auto; padding: 3px 10px; border-radius: 999px; background: var(--well); border: 1px solid var(--line); font-size: 13px; color: var(--text) !important; font-weight: 600; }
+
+/* controls */
+.seg { display: flex; gap: 4px; padding: 4px; background: var(--well); border: 1px solid var(--line); border-radius: 12px; }
+.seg button { flex: 1 1 0; min-width: 0; border: 0; background: none; color: var(--mute); border-radius: 9px; min-height: 40px; padding: 0 8px; font-weight: 600; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.seg button:hover { color: var(--text); background: #1d212a; }
+.seg button[aria-pressed=true] { background: var(--gold); color: var(--ink); }
+.seg.lg button { min-height: 58px; font-size: 18px; }
+.btn { min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line2); background: #1f232c; font-weight: 600; cursor: pointer; }
+.btn:hover { background: #272c37; }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: .35; cursor: not-allowed; transform: none; }
+.btn.gold { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.row > .btn { flex: 1 1 0; }
+.field { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: center; margin-top: 12px; }
+.field > span { color: var(--mute); font-size: 14px; }
+.field output { font-variant-numeric: tabular-nums; color: var(--text); min-width: 44px; text-align: right; }
+.slider { display: flex; gap: 10px; align-items: center; }
+select, input[type=text], input[type=number], textarea { width: 100%; background: var(--well); border: 1px solid var(--line2); border-radius: 10px; padding: 9px 11px; }
+select { cursor: pointer; }
+textarea { resize: vertical; }
+input[type=range] { width: 100%; accent-color: var(--gold); }
+:focus-visible { outline: 2px solid #7db7ff; outline-offset: 2px; }
+.hint { margin-top: 10px; color: var(--mute); font-size: 13px; }
+.dim { opacity: .45; }
+
+/* switches */
+.sw { display: flex; align-items: center; gap: 12px; margin-top: 12px; cursor: pointer; user-select: none; }
+.sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.sw i { width: 42px; height: 24px; border-radius: 999px; background: #2a2f3a; position: relative; flex: none; transition: background .15s; }
+.sw i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #cfd4dc; transition: transform .15s; }
+.sw input:checked + i { background: var(--gold); }
+.sw input:checked + i::after { transform: translateX(18px); background: var(--ink); }
+.sw input:focus-visible + i { outline: 2px solid #7db7ff; outline-offset: 2px; }
+
+/* wall on/off */
+.toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tog { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 14px; min-height: 76px; border-radius: 12px; border: 1px solid var(--line2); background: var(--well); cursor: pointer; text-align: left; }
+.tog span { color: var(--mute); font-size: 13px; font-weight: 600; }
+.tog b { font-size: 20px; }
+.tog[aria-pressed=true] { border-color: var(--gold); background: rgba(245, 194, 43, .1); }
+.tog[aria-pressed=true] b { color: var(--gold); }
+
+/* tempo */
+.tempo { display: flex; align-items: center; gap: 12px; }
+.bpm { font: 700 54px/1 Bahnschrift, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
+.bpm small { font: 600 13px "Segoe UI"; color: var(--mute); margin-left: 4px; }
+.beats { display: flex; gap: 8px; margin-left: auto; }
+.beats i { width: 16px; height: 16px; border-radius: 50%; background: #2a2f3a; }
+.beats i.on { background: var(--text); }
+.beats i.on:first-child { background: var(--gold); }
+#tap { width: 100%; min-height: 84px; font-size: 22px; margin-top: 12px; }
+.small { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
+.small .btn { min-height: 40px; padding: 0; }
+
+/* meters */
+.meter { display: grid; grid-template-columns: 84px 1fr 64px; gap: 10px; align-items: center; margin-top: 10px; font-size: 13px; color: var(--mute); }
+.meter .track { height: 8px; border-radius: 4px; background: #232833; overflow: hidden; }
+.meter .track i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--ok), var(--gold)); transition: width .2s; }
+.meter output { text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+.keys { color: var(--mute); font-size: 13px; line-height: 2; }
+kbd { font: 600 12px/1 "Segoe UI", sans-serif; color: var(--text); border: 1px solid var(--line2); border-bottom-width: 2px; border-radius: 5px; padding: 2px 6px; margin-right: 4px; }
+
+@media (max-width: 980px) {
+  .live { grid-template-columns: minmax(0, 1fr); grid-template-areas: "prev" "ctrl" "test"; }
+  .pills { margin-left: 0; width: 100%; }
+}
+@media (max-width: 520px) {
+  .bar, main { padding-left: 12px; padding-right: 12px; }
+  .setup { grid-template-columns: minmax(0, 1fr); }
+  .field { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .seg button { font-size: 13px; padding: 0 4px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand">Praise Lyrics</div>
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tabLive" aria-selected="true" data-view="live">Live</button>
+      <button role="tab" id="tabSetup" aria-selected="false" data-view="setup">Setup</button>
+    </div>
+    <div class="pills">
+      <div class="pill" id="pPP"><span class="dot"></span><b>ProPresenter</b></div>
+      <div class="pill" id="pRS"><span class="dot"></span><b>Resolume</b><span></span></div>
+      <div class="pill" id="pWall"><span class="dot"></span><b>Wall</b><span></span></div>
+      <div class="pill" id="pBand"><span class="dot"></span><b>Band</b><span></span></div>
+    </div>
+  </div>
+</header>
+<div class="banner" id="old" hidden>Another Praise Lyrics is still running. Close every Praise Lyrics window, then start it again.</div>
+
+<main>
+  <!-- ======================= LIVE ======================= -->
+  <section class="view live" id="live">
+    <div class="card" id="cardPrev">
+      <div class="stage" id="stage" data-bg="dark"><iframe src="/output.html" title="What the wall shows"></iframe></div>
+      <div class="now">
+        <b id="nSong">Nothing on screen</b><span class="sep" id="nPart" hidden></span><span class="sep" id="nLook" hidden></span>
+        <span class="chip" id="nMode">–</span>
+        <span class="bgs" aria-label="Preview background">
+          <button data-bg="dark" aria-pressed="true" title="Preview over dark"></button><button data-bg="grid" aria-pressed="false" title="Preview over transparent"></button><button data-bg="bright" aria-pressed="false" title="Preview over bright"></button><button data-bg="busy" aria-pressed="false" title="Preview over busy"></button>
+        </span>
+      </div>
+    </div>
+    <div class="card" id="cardTest">
+      <h2>Test a line</h2>
+      <textarea id="text" rows="2" placeholder="Type a line to see it on the wall"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn" id="show">Show</button><button class="btn" id="clear">Clear</button><button class="btn" id="demo">Demo</button></div>
+    </div>
+    <div class="col" id="ctrl">
+      <div class="card">
+        <h2>Mode <em id="modeNow"></em></h2>
+        <div class="seg lg" data-key="mode"><button value="auto">Auto</button><button value="praise">Praise</button><button value="worship">Worship</button></div>
+      </div>
+      <div class="card">
+        <h2>On the wall</h2>
+        <div class="toggles">
+          <button class="tog" id="big"><span>Big lyrics</span><b>On</b></button>
+          <button class="tog" id="top"><span>Top line</span><b>On</b></button>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Tempo <em id="tempoBy"></em></h2>
+        <div class="tempo"><div class="bpm" id="bpm">120<small>BPM</small></div><div class="beats" id="beats"><i></i><i></i><i></i><i></i></div></div>
+        <button class="btn gold" id="tap">Tap</button>
+        <div class="small">
+          <button class="btn" id="slower" title="1 slower">−1</button><button class="btn" id="faster" title="1 faster">+1</button>
+          <button class="btn" id="half" title="Half">½</button><button class="btn" id="double" title="Double">×2</button>
+          <button class="btn" id="one" title="Beat one is now">1</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= SETUP ======================= -->
+  <section class="view setup" id="setup" hidden>
+    <div class="card">
+      <h2>Looks</h2>
+      <div class="seg" data-key="family"><button value="mix">Mix</button><button value="classic">Classic</button></div>
+      <label class="field"><span>Energy</span><select data-key="energy"><option value="auto">Auto</option><option value="0">Calm</option><option value="1">Warm</option><option value="2">Hot</option><option value="3">Fire</option><option value="4">Celebration</option></select></label>
+      <label class="field"><span>Praise look</span><select data-key="pattern" id="selPattern"></select></label>
+      <label class="field"><span>Long slides</span><select data-key="layout" id="selLayout"></select></label>
+      <label class="field"><span>Worship look</span><select data-key="wlook" id="selWlook"></select></label>
+      <div id="classicRows">
+        <label class="field"><span>Style</span><select data-key="style" id="selStyle"></select></label>
+        <label class="field"><span>Font</span><select data-key="font" id="selFont"></select></label>
+        <label class="field"><span>Colour</span><select data-key="palette"><option value="gold">Gold</option><option value="fire">Fire</option><option value="naija">Naija</option><option value="white">White</option></select></label>
+      </div>
+      <div class="hint">Auto chooses by the song, the words and the music.</div>
+    </div>
+
+    <div class="card">
+      <h2>Inside the letters <em id="insideNow"></em></h2>
+      <div class="seg" data-key="inside"><button value="auto">Auto</button><button value="resolume">Resolume loop</button><button value="app">App picture</button></div>
+      <label class="field" id="picRow"><span>Picture</span><select data-key="theme" id="selTheme"></select></label>
+      <label class="field" id="lightRow"><span>Extra light</span><span class="slider"><input type="range" id="letterLight" min="0" max="1" step="0.05"><output></output></span></label>
+      <label class="sw"><input type="checkbox" id="wDark"><i></i><span>Worship: letters only</span></label>
+      <label class="sw"><input type="checkbox" id="dimWall"><i></i><span>Darken around the letters</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Long slides</h2>
+      <div class="seg" data-key="lines"><button value="off">Whole</button><button value="auto">Line by line</button></div>
+      <div id="endRow">
+        <div class="hint">At the end</div>
+        <div class="seg" data-key="linesEnd" style="margin-top:6px"><button value="hold">Hold slide</button><button value="last">Hold line</button><button value="loop">Repeat</button></div>
+        <div class="hint">Click the slide again in ProPresenter to restart.</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Band <em id="bandNow"></em></h2>
+      <div class="seg" data-key="music"><button value="off">Off</button><button value="live">Live input</button><button value="rehearsal">Rehearsal</button></div>
+      <label class="field" id="devRow"><span>Input</span><select id="musicDevice"></select></label>
+      <label class="field" id="fileRow"><span>Recording</span><select id="musicFile"></select></label>
+      <label class="sw" id="soundRow"><input type="checkbox" id="musicSound"><i></i><span>Play out loud</span></label>
+      <label class="sw" id="recRow"><input type="checkbox" id="record"><i></i><span>Record services</span></label>
+      <div class="meter"><span>Level</span><span class="track"><i id="mLevel"></i></span><output id="mBpm">–</output></div>
+      <div class="meter"><span>Fullness</span><span class="track"><i id="mEnergy"></i></span><output id="mSteady">–</output></div>
+    </div>
+
+    <div class="card">
+      <h2>Resolume</h2>
+      <div class="seg" data-key="resolume"><button value="off">By hand</button><button value="auto">App runs it</button></div>
+      <div class="row" style="margin-top:12px"><button class="btn" id="rsSetup" style="flex:none">Set up Resolume</button></div>
+      <div class="hint" id="rsdNote"></div>
+      <label class="sw"><input type="checkbox" id="rsFx"><i></i><span>Beat effects</span></label>
+      <label class="sw"><input type="checkbox" id="rsStrobe"><i></i><span>Safe strobe at the peak</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Tempo</h2>
+      <div class="seg" data-key="tempo"><button value="tap">Tap</button><button value="music">Band</button><button value="resolume">Resolume</button></div>
+      <div class="seg" data-key="feel" style="margin-top:10px"><button value="straight">Straight</button><button value="triplet">6/8</button></div>
+      <div class="hint" id="rsNote"></div>
+    </div>
+
+    <div class="card">
+      <h2>Screen</h2>
+      <div class="seg" id="screens"><button data-size="2560x768">LED wall</button><button data-size="1920x576">LED light</button><button data-size="1920x1080">16:9</button></div>
+      <label class="field"><span>Width × height</span><span class="slider"><input type="number" id="width" min="640" max="4096" step="2"><input type="number" id="height" min="360" max="2160" step="2"></span></label>
+      <label class="field"><span>Big size</span><span class="slider"><input type="range" id="bigScale" min="0.5" max="1.05" step="0.05"><output></output></span></label>
+      <label class="field"><span>Top line size</span><span class="slider"><input type="range" id="topSize" min="36" max="110" step="2"><output></output></span></label>
+    </div>
+
+    <div class="card">
+      <h2>Names in highlight</h2>
+      <textarea id="names" rows="4"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn" id="saveNames" style="flex:none">Save</button></div>
+    </div>
+
+    <div class="card">
+      <h2>Connection</h2>
+      <label class="field"><span>ProPresenter</span><span class="slider"><input type="text" id="ppHost" aria-label="Computer"><input type="number" id="ppPort" min="0" max="65535" aria-label="Port" style="max-width:110px"></span></label>
+      <div class="hint">Port 0 finds it by itself.</div>
+      <label class="sw"><input type="checkbox" id="gpu"><i></i><span>Draw on the graphics card</span></label>
+    </div>
+
+    <div class="card">
+      <h2>Keys</h2>
+      <div class="keys">
+        <kbd>Space</kbd>tap &nbsp; <kbd>D</kbd>beat one &nbsp; <kbd>B</kbd>big lyrics<br>
+        <kbd>A</kbd>auto look &nbsp; <kbd>1</kbd>–<kbd>9</kbd>pick a look<br>
+        <kbd>R</kbd>auto energy &nbsp; <kbd>[</kbd><kbd>]</kbd>energy down, up
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="/engine.js"></script>
+<script>
+const PAGE_VERSION = '3.7.2';
+const $ = id => document.getElementById(id);
+const post = (path, body = {}) => fetch('/api/' + path, { method: 'POST', body: JSON.stringify(body) }).catch(() => {});
+const set = body => post('set', body);
+const E = globalThis.PraiseEngine || {};
+const THEMES = E.THEMES || {};
+
+/* ---------- names ---------- */
+const LOOKS = { drum: 'Drum', answer: 'Answer', flip: 'Flip', wave: 'Wave', clap: 'Clap', echo: 'Echo', stomp: 'Stomp', shout: 'Shout', rise: 'Rise',
+  slam: 'Slam', jump: 'Jump', giant: 'Giant word', stadium: 'Stadium run', drop: 'The drop',
+  columns: 'Columns', ribbons: 'Ribbons', hero: 'Hero word', plain: 'Neat slide', build: 'Build-up',
+  majesty: 'Majesty', horizon: 'Horizon', word: 'One word', rising: 'Rising', stack: 'Stack', holy: 'Holy name', cry: 'Cry-out',
+  lines: 'Line by line',
+  window: 'Window', party: 'Block party', speed: 'Speed', karaoke: 'Karaoke', callresp: 'Call & answer', giantname: 'Giant name', cutbar: 'Cut-out',
+  dropmix: 'The drop', slice: 'Slice', namewall: 'Name wall', posterlong: 'Poster',
+  glowwin: 'Glow window', majgold: 'Majesty gold', risefocus: 'Rising', holymix: 'Holy name',
+  breath: 'Breath', dawn: 'Dawn', bow: 'Bow', lift: 'Lift', depth: 'Depth', cloud: 'Glory', engraved: 'Engraved' };
+const WLOOKS = { ...LOOKS, echo: 'Answer row' };   // the same key is a Classic praise pattern too
+const SETS = {
+  pattern: { mix: ['window', 'party', 'speed', 'karaoke', 'callresp', 'giantname', 'cutbar', 'dropmix', 'slice'],
+    classic: ['drum', 'answer', 'flip', 'wave', 'clap', 'echo', 'stomp', 'shout', 'rise', 'slam', 'jump', 'giant', 'stadium', 'drop'] },
+  layout: { mix: ['posterlong', 'namewall'], classic: ['build', 'columns', 'ribbons', 'hero'] },
+  wlook: { mix: ['breath', 'dawn', 'bow', 'lift', 'depth', 'cloud', 'engraved', 'echo', 'glowwin', 'majgold', 'risefocus', 'holymix'],
+    classic: ['majesty', 'horizon', 'word', 'rising', 'stack', 'holy', 'cry'] },
+};
+const STYLES = [['auto', 'Auto'], ['bold', 'Clean'], ['gold', 'Gold'], ['royal', 'Royal'], ['glow', 'Halo'], ['signboard', 'Poster'], ['sticker', 'Caption'], ['hollow', 'Outline'], ['ankara', 'Ankara']];
+const LEVELS = ['Calm', 'Warm', 'Hot', 'Fire', 'Celebration'];
+
+const fill = (sel, pairs) => {
+  const sig = JSON.stringify(pairs);
+  if (sel.dataset.sig === sig) return;
+  sel.dataset.sig = sig;
+  sel.innerHTML = '';
+  for (const [v, t] of pairs) { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.appendChild(o); }
+};
+fill($('selStyle'), STYLES);
+fill($('selFont'), [['auto', 'Auto'], ...(E.FONT_CHOICES || []).map(f => [f.key, f.name])]);
+fill($('selTheme'), [['auto', 'Auto (two per song)'], ...Object.entries(THEMES).map(([k, t]) => [k, t.name])]);
+
+/* ---------- tabs ---------- */
+const showView = v => {
+  for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', String(b.dataset.view === v));
+  $('live').hidden = v !== 'live'; $('setup').hidden = v !== 'setup';
+  try { localStorage.setItem('pl-view', v); } catch (e) { /* the tab is only remembered when the browser allows it */ }
+};
+for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => showView(b.dataset.view);
+try { if (localStorage.getItem('pl-view') === 'setup') showView('setup'); } catch (e) { /* first tab */ }
+
+/* ---------- live state ---------- */
+let S = null, described = '';
+const es = new EventSource('/events?role=control');
+es.onmessage = e => { S = JSON.parse(e.data); paint(); };
+es.onerror = () => {
+  for (const id of ['pPP', 'pRS', 'pWall', 'pBand']) pill(id, 'bad', id === 'pPP' ? 'Praise Lyrics stopped' : '');
+};
+function pill(id, state, text, title) {
+  const p = $(id);
+  p.querySelector('.dot').className = 'dot' + (state ? ' ' + state : '');
+  const s = p.querySelector('span:not(.dot)');
+  if (s) s.textContent = text || '';
+  p.title = title || text || '';
+}
+
+function paintNow() {
+  const sl = S.slide || {}, c = S.cfg;
+  const key = JSON.stringify([sl.id, sl.text, sl.look, sl.mode, sl.level, sl.theme, c.energy, c.pattern, c.layout, c.wlook, c.style, c.font, c.width, c.height, c.top, c.family, c.theme, c.holes, c.loopTheme]);
+  if (key === described) return;
+  described = key;
+  let d = null;
+  try { d = sl.text ? E.describe(sl, c) : null; } catch (err) { d = null; }
+  $('nSong').textContent = sl.text ? (sl.song || 'Test line') : 'Nothing on screen';
+  $('nPart').hidden = !sl.text || !sl.section; $('nPart').textContent = sl.section || '';
+  const pic = c.holes ? 'Resolume loop' : (THEMES[c.loopTheme] || (d && d.style === 'mix' && THEMES[d.theme]) || {}).name;
+  $('nLook').hidden = !sl.text;
+  $('nLook').textContent = d ? ((d.worship ? WLOOKS : LOOKS)[d.look] || d.look) + (pic && d.style === 'mix' ? ' · ' + pic : '') : sl.text ? 'Too long for big lyrics' : '';
+  $('nMode').textContent = !sl.text ? (S.mode === 'worship' ? 'Worship' : 'Praise') : d && d.worship ? 'Worship' : 'Praise · ' + (d ? LEVELS[d.level] : '–');
+}
+
+function paint() {
+  const c = S.cfg, m = S.music || {};
+  $('old').hidden = S.version === PAGE_VERSION;
+
+  // status lights
+  pill('pPP', S.pp.ok ? 'ok' : 'bad', '', S.pp.note);
+  const rsd = S.rsd || {};
+  pill('pRS', c.resolume !== 'auto' ? '' : rsd.ok ? 'ok' : 'warn', c.resolume !== 'auto' ? 'By hand' : rsd.ok ? '' : 'Check', rsd.note || '');
+  const late = S.ndi.late || 0, live = S.ndi.ok && S.ndi.viewers > 0;
+  const smooth = S.ndi.fps >= 57 && late <= 3 ? 'ok' : S.ndi.fps >= 50 && late <= 60 ? 'warn' : 'bad';
+  pill('pWall', !S.ndi.ok ? 'bad' : !live ? 'warn' : smooth, !S.ndi.ok ? 'Off' : live ? S.ndi.fps + ' fps' : 'Not received',
+    !S.ndi.ok ? S.ndi.note : `${S.ndi.fps} fps, ${late} skipped in the last minute` + (live ? '' : ' (nothing is receiving it)'));
+  const hearing = c.music !== 'off' && m.ok && m.on && !m.silent;
+  pill('pBand', c.music === 'off' ? '' : hearing ? 'ok' : 'warn', c.music === 'off' ? 'Off' : hearing ? (m.bpm && m.steady >= 0.2 ? Math.round(m.bpm) + ' BPM' : 'On') : 'No sound', m.note || '');
+
+  // every choice: segmented buttons and lists
+  for (const g of document.querySelectorAll('.seg[data-key]')) for (const b of g.querySelectorAll('button')) b.setAttribute('aria-pressed', String(String(c[g.dataset.key]) === b.value));
+  const fam = c.family === 'mix' ? 'mix' : 'classic';
+  fill($('selPattern'), [['auto', 'Auto'], ...SETS.pattern[fam].map(k => [k, LOOKS[k]])]);
+  fill($('selLayout'), [['auto', 'Auto'], ...SETS.layout[fam].map(k => [k, LOOKS[k]])]);
+  fill($('selWlook'), [['auto', 'Auto'], ...SETS.wlook[fam].map(k => [k, WLOOKS[k]])]);
+  for (const s of document.querySelectorAll('select[data-key]')) if (document.activeElement !== s) s.value = String(c[s.dataset.key]);
+  $('classicRows').hidden = fam === 'mix';
+
+  // live
+  $('modeNow').textContent = c.mode === 'auto' ? 'now ' + (S.mode === 'worship' ? 'Worship' : 'Praise') : '';
+  for (const id of ['big', 'top']) { $(id).setAttribute('aria-pressed', String(!!c[id])); $(id).querySelector('b').textContent = c[id] ? 'On' : 'Off'; }
+  $('demo').textContent = S.demo ? 'Stop demo' : 'Demo';
+  $('demo').classList.toggle('gold', !!S.demo);
+  $('bpm').firstChild.textContent = Math.round(c.bpm);
+  const rsOn = c.tempo === 'resolume' && !!(S.rs && S.rs.ok), musicOn = c.tempo === 'music' && hearing;
+  for (const id of ['slower', 'faster', 'half', 'double']) $(id).disabled = rsOn || musicOn;
+  $('tempoBy').textContent = c.tempo === 'music' ? 'from the band' : c.tempo === 'resolume' ? 'from Resolume' : '';
+  $('tap').textContent = musicOn ? 'Tap the “1”' : 'Tap';
+  $('rsNote').textContent = c.tempo === 'resolume' ? (S.rs && S.rs.note) || '' : c.tempo === 'music' ? 'Bar start: ' + ({ you: 'set by you', slides: 'learned from the slides' }[S.bar] || 'from the drums') : '';
+
+  // inside the letters
+  const loopPic = THEMES[c.loopTheme];
+  $('insideNow').textContent = c.holes ? 'loop' : loopPic ? loopPic.name : '';
+  $('picRow').hidden = c.inside === 'resolume';
+  $('lightRow').hidden = c.inside !== 'resolume';
+  if (document.activeElement !== $('letterLight')) $('letterLight').value = c.letterLight ?? 0.45;
+  $('letterLight').nextElementSibling.value = Math.round((c.letterLight ?? 0.45) * 100) + '%';
+  $('wDark').checked = c.wDark !== false; $('dimWall').checked = c.dimWall !== false;
+  $('endRow').hidden = c.lines !== 'auto';
+
+  // band
+  $('bandNow').textContent = c.music === 'off' ? '' : hearing ? 'hearing' : 'no sound';
+  $('devRow').hidden = $('recRow').hidden = c.music !== 'live';
+  $('fileRow').hidden = $('soundRow').hidden = c.music !== 'rehearsal';
+  $('record').checked = c.record !== false; $('musicSound').checked = !!c.musicSound;
+  if (document.activeElement !== $('musicDevice')) $('musicDevice').value = String(c.musicDevice);
+  if (document.activeElement !== $('musicFile')) $('musicFile').value = c.musicFile;
+  $('mLevel').style.width = Math.round((hearing ? m.level || 0 : 0) * 100) + '%';
+  $('mEnergy').style.width = Math.round((hearing ? m.energy || 0 : 0) * 100) + '%';
+  $('mBpm').textContent = hearing && m.bpm && m.steady >= 0.2 ? Math.round(m.bpm) + ' BPM' : '–';
+  $('mSteady').textContent = !hearing ? '–' : m.steady >= 0.3 ? 'steady' : m.steady >= 0.2 ? 'loose' : 'free';
+
+  // Resolume
+  if (!rsBusy) $('rsdNote').textContent = c.resolume === 'auto' ? rsd.note || '' : '';
+  $('rsFx').checked = c.rsFx !== false; $('rsStrobe').checked = !!c.rsStrobe;
+
+  // screen, names, connection
+  for (const k of ['topSize', 'bigScale', 'width', 'height', 'ppHost', 'ppPort']) if (document.activeElement !== $(k)) $(k).value = c[k];
+  $('topSize').nextElementSibling.value = c.topSize; $('bigScale').nextElementSibling.value = Math.round(c.bigScale * 100) + '%';
+  for (const b of document.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === c.width + 'x' + c.height));
+  $('stage').style.aspectRatio = c.width + ' / ' + c.height;
+  if (document.activeElement !== $('names')) $('names').value = c.names.join(' ');
+  $('gpu').checked = !!c.gpu;
+  paintNow();
+}
+
+/* ---------- actions ---------- */
+for (const g of document.querySelectorAll('.seg[data-key]')) g.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (b) set({ [g.dataset.key]: b.value });
+});
+for (const s of document.querySelectorAll('select[data-key]')) s.addEventListener('change', () => set({ [s.dataset.key]: s.value }));
+for (const b of document.querySelectorAll('.bgs button')) b.onclick = () => {
+  $('stage').dataset.bg = b.dataset.bg;
+  for (const x of document.querySelectorAll('.bgs button')) x.setAttribute('aria-pressed', String(x === b));
+};
+$('screens').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const [width, height] = b.dataset.size.split('x').map(Number); set({ width, height });
+});
+$('tap').addEventListener('pointerdown', () => post('tap', { t: Date.now() }));
+$('tap').addEventListener('keydown', e => { if (e.key === 'Enter') post('tap', { t: Date.now() }); });
+$('one').onclick = () => post('downbeat', { t: Date.now() });
+$('slower').onclick = () => set({ bpm: Math.round(S.cfg.bpm) - 1 });
+$('faster').onclick = () => set({ bpm: Math.round(S.cfg.bpm) + 1 });
+$('half').onclick = () => set({ bpm: S.cfg.bpm / 2 });
+$('double').onclick = () => set({ bpm: S.cfg.bpm * 2 });
+$('big').onclick = () => set({ big: !S.cfg.big });
+$('top').onclick = () => set({ top: !S.cfg.top });
+$('show').onclick = () => post('text', { text: $('text').value });
+$('clear').onclick = () => post('text', { text: '' });
+$('demo').onclick = () => post('demo', { on: !S.demo });
+for (const id of ['wDark', 'dimWall', 'rsFx', 'rsStrobe', 'record', 'musicSound', 'gpu']) $(id).addEventListener('change', () => set({ [id]: $(id).checked }));
+$('letterLight').addEventListener('input', () => set({ letterLight: +$('letterLight').value }));
+for (const k of ['topSize', 'bigScale']) $(k).addEventListener('input', () => set({ [k]: +$(k).value }));
+for (const k of ['width', 'height', 'ppPort']) $(k).addEventListener('change', () => { if ($(k).value !== '') set({ [k]: +$(k).value }); });
+$('ppHost').addEventListener('change', () => set({ ppHost: $('ppHost').value.trim() }));
+$('saveNames').onclick = () => set({ names: $('names').value.split(/[\s,]+/).filter(Boolean) });
+$('musicDevice').addEventListener('change', () => set({ musicDevice: +$('musicDevice').value }));
+$('musicFile').addEventListener('change', () => set({ musicFile: $('musicFile').value }));
+
+// the recording devices and rehearsal recordings this computer has (rebuilt only when they change, so an open list stays open)
+let listSig = '';
+async function fillMusicLists() {
+  try {
+    const dv = await (await fetch('/api/music/devices')).json(), fl = await (await fetch('/api/music/files')).json();
+    const sig = JSON.stringify([dv.devices, fl.files]);
+    if (sig === listSig) return;
+    listSig = sig;
+    fill($('musicDevice'), [['-1', 'Windows default'], ...dv.devices.map(d => [String(d.id), d.name])]);
+    fill($('musicFile'), [['', 'Choose a recording'], ...fl.files.map(f => [f, f])]);
+    if (S) { $('musicDevice').value = String(S.cfg.musicDevice); $('musicFile').value = S.cfg.musicFile; }
+  } catch (err) { /* the lists stay as they were */ }
+}
+fillMusicLists();
+$('musicDevice').addEventListener('focus', fillMusicLists);
+$('musicFile').addEventListener('focus', fillMusicLists);
+
+let rsBusy = false;
+$('rsSetup').onclick = async () => {
+  rsBusy = true; $('rsSetup').disabled = true; $('rsdNote').textContent = 'Setting up…';
+  try { $('rsdNote').textContent = (await (await fetch('/api/resolume/setup', { method: 'POST', body: '{}' })).json()).note; }
+  catch (err) { $('rsdNote').textContent = 'Praise Lyrics did not answer.'; }
+  $('rsSetup').disabled = false;
+  setTimeout(() => { rsBusy = false; }, 8000);
+};
+
+// keys (not while typing in a box or choosing in a list)
+addEventListener('keydown', e => {
+  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !/range|checkbox/.test(e.target.type)) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || !S) return;
+  const k = e.key.toLowerCase(), lv = S.cfg.energy === 'auto' ? (S.slide.level ?? 2) : +S.cfg.energy;
+  if (k === ' ' && e.target.type !== 'checkbox') { e.preventDefault(); post('tap', { t: Date.now() }); }
+  else if (k === 'd') post('downbeat', { t: Date.now() });
+  else if (k === 'b') set({ big: !S.cfg.big });
+  else if (k === 'a') set({ pattern: 'auto' });
+  else if (k === 'r') set({ energy: 'auto' });
+  else if (k === '[') set({ energy: String(Math.max(0, lv - 1)) });
+  else if (k === ']') set({ energy: String(Math.min(4, lv + 1)) });
+  else if (/^[1-9]$/.test(k)) set({ pattern: SETS.pattern[S.cfg.family === 'mix' ? 'mix' : 'classic'][+k - 1] });
+});
+addEventListener('keyup', e => { if (e.key === ' ' && e.target.tagName === 'BUTTON') e.preventDefault(); });
+
+// the beat lights
+const lights = [...$('beats').children];
+(function blink() {
+  if (S) {
+    const b = (Date.now() - S.cfg.anchor) * S.cfg.bpm / 60000, i = ((Math.floor(b) % 4) + 4) % 4;
+    lights.forEach((l, n) => l.classList.toggle('on', n === i && b - Math.floor(b) < .45));
+  }
+  requestAnimationFrame(blink);
+})();
+</script>
+</body>
+</html>

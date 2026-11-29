@@ -1,0 +1,809 @@
+[
+ {
+  "title": "Lift Up Jesus, He is King of Kings",
+  "from": [
+   "Lift up Jesus, He is King of K.pro"
+  ],
+  "base": "Lift up Jesus, He is King of K.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lift up Jesus, He is King of Kings\nLift up Jesus, He is Lord of Lords",
+     "Lift up Jesus, He is King of Kings\nKing of Kings, and Lord of Lords"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Lift Your Hands There",
+  "from": [
+   "Lift your hands there.pro"
+  ],
+  "base": "Lift your hands there.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Lift your hands there\nGlory to God in the Highest"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Glory to God in the Highest\nGlory to God in the Highest"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hallelujah, hallelujah\nGlory to God in the Highest",
+     "Glory to God in the Highest\nHallelujah, hallelujah"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Hallelujah, hallelujah\nGlory to God in the Highest",
+     "Hallelujah",
+     "You are the light in the darkness\nYou are thе light in the darkness",
+     "Hallelujah, spеak hallelujah\nYou are the light in the darkness",
+     "You are the light in the darkness\nHallelujah, sing hallelujah",
+     "You are the light in the darkness\nHallelujah",
+     "He's the fourth man in the fire\nYou're the fourth man in the fire",
+     "You are the fourth man in the fire\nHallelujah, hallelujah",
+     "You are the Lion of Judah\nYou are the Lion of Judah",
+     "Hallelujah, sing hallelujah\nYou are the Lion of Judah",
+     "Hallelujah",
+     "You will never, ever fail me\nYou will never, ever fail me",
+     "Hallelujah, hallelujah\nYou will never, ever fail me",
+     "Your mercy is forever\nYour mercy is forever",
+     "Hallelujah\nYour mercy is forever"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3"
+  ],
+  "changes": [
+   "21 slides became 19: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Here I Am to Worship",
+  "from": [
+   "Light of the world-LAPTOP-A36PNDUE.pro",
+   "HERE I AM TO WORSHIP 2.pro"
+  ],
+  "base": "HERE I AM TO WORSHIP 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Light of the world\nYou stepped down into darkness",
+     "Opened my eyes, let me see\nBeauty that made this heart adore You",
+     "Hope of a life spent with You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "So, here I am to worship\nHere I am to bow down",
+     "Here I am to say that You're my God!\nYou're altogether lovely, altogether worthy",
+     "Altogether wonderful to me!"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "King of all days\nOh so highly exalted",
+     "Glorious in Heaven above\nHumbly You came to the earth You created",
+     "All for love's sake became poor"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I'll never know how much it cost\nTo see my sin upon that cross!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: HERE I AM TO WORSHIP 2.pro).",
+   "17 slides became 10: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (13)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Here I Am to Worship",
+  "from": [
+   "Here I Am To Worship 1.pro",
+   "Light of the world.pro"
+  ],
+  "base": "Here I Am To Worship 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Light of the world\nYou stepped down into darkness",
+     "Open my eyes\nLet me see",
+     "Beauty that makes\nThis heart adore thee",
+     "Hope of a life\nSpent with you",
+     "Here I am to worship\nHere I am to bow down",
+     "Here I am to say that\nYou ARE MY God",
+     "You are all together worthy\nAll together lovely",
+     "All together wonderful to me",
+     "I'll never know\nHow much it costs",
+     "To seal my sins upon\nThe cross"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Here I Am To Worship 1.pro).",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (18)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lion of Judah",
+  "from": [
+   "Lion of Judah-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "Lion of Judah-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lion of Judah\nThe mighty Healer",
+     "He's here in our praise\nThe Rose of Sharon",
+     "Mighty in battle\nHe's here in our praise",
+     "Halle, halle, halle, hallelujah",
+     "The Lord is in this place"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Lion of Judah",
+  "from": [
+   "Lion of Judah.pro"
+  ],
+  "base": "Lion of Judah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lion of Judah is here in our midst\nHallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord, How Are They Increased That Trouble Me",
+  "from": [
+   "Lord, how are they increased t.pro"
+  ],
+  "base": "Lord, how are they increased t.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord, how are they increased that trouble me\nMany are they that rise up against me",
+     "Many there be which say of my soul\nThere is no help for him in God",
+     "But Thou o Lord art a shield for me\nMy glory, You lift my head",
+     "But Thou o Lord art a shield for me\nYou're my glory, the lifter up of my head",
+     "I cried to the Lord with my voice\nAnd He heard me out of His Holy Hill",
+     "I'd laid me down and I slept\nI awaked, for the Lord sustained me",
+     "But Thou o Lord art a shield for me\nMy glory, You lift my head",
+     "But Thou o Lord art a shield for me\nMy glory, the lifter up of my head",
+     "I will not be afraid of ten thousands of people",
+     "God is not giving you the spirit of fear\n(I will not) but power (be afraid of) love",
+     "And a sound (ten) mind (thousands of people)\n(That set themselves against me roundabout)",
+     "Oh, oh-oh-oh, oh-oh-oh-oh, oh\nMy glory, yeah",
+     "(My glory, You lift my head)\nCan I get a witness that knows that He is your shield",
+     "But Thou o Lord art a shield for me\nMy glory, the lifter up of my head",
+     "Thank You for lifting\n(Thank You for lifting) thank You for lifting, MY HEAD",
+     "(Thank You for lifting my head) when I cried\n(Thank You for lifting) when I prayed",
+     "Thank You for lifting) didn't understand\n(Thank You for lifting), You lifted, (my head)"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: That set themselves against me roundabout",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord, I Just Wanna Thank You",
+  "from": [
+   "Lord, I just wanna thank You.pro"
+  ],
+  "base": "Lord, I just wanna thank You.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Lord, I just wanna thank You\nOoh eeh",
+     "How could I ever repay You\nJesus, You've taken the pains away from me",
+     "And You have given me victory, eh\nEverywhere I go, blessings follow",
+     "Follow, follow, follow\nEverything I do, favour follow am o",
+     "Kings are coming to my rising\nI'm going higher by the grace of God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oil on my head\nOil on my head"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Increase in my hands\nIncrease in my hands"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Speed on my feet\nSpeed on my feet"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Everywhere I go\nEverywhere I go"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2",
+   "Verse 3",
+   "Verse 3",
+   "Verse 4",
+   "Verse 4"
+  ],
+  "changes": [
+   "13 slides became 9: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord, I Lift Your Name on High",
+  "from": [
+   "Lord, I lift Your name on high 1.pro",
+   "Lord, I lift Your name on high.pro"
+  ],
+  "base": "Lord, I lift Your name on high 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Lord, I lift Your name on high\nLord, I love to sing Your praises",
+     "I'm so glad You're in my life\nI'm so glad You came to save us"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You came from heaven to earth\nTo show the way",
+     "From the earth to the cross\nMy debt to pay",
+     "From the cross to the grave\nFrom the grave to the sky",
+     "Lord, I lift Your name on high"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Lord, I lift Your name on high 1.pro).",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord I Will Worship You and Give Praise Unto Your Name",
+  "from": [
+   "Lord I will worship you and gi.pro"
+  ],
+  "base": "Lord I will worship you and gi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord I will worship you and give praise unto your name\nI'll offer up a sacrifice of praise",
+     "Humbly kneel before your throne\nI worship I adore",
+     "Lamb of God be glorified",
+     "You're so Holy\nThe Lamb who was once slain",
+     "All creations magnifies your name\nHumbly kneel before your throne",
+     "I worship I adore\nLamb of God be glorified",
+     "I will worship you in spirit\nI will worship you in truth",
+     "Lamb of God I worship You\nBe Exalted in this place",
+     "As we stand in awe and worship\nLamb of God be glorified"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "God is Good",
+  "from": [
+   "Lord is good. He has done me w.pro",
+   "God is good.pro"
+  ],
+  "base": "God is good.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "God is good\nHe has done me well",
+     "Oh my soul\nRise up and praise the Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: God is good.pro).",
+   "4 slides became 2: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord Jehovah, We Give You Praise",
+  "from": [
+   "Lord Jehovah, we give you prai.pro"
+  ],
+  "base": "Lord Jehovah, we give you prai.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Lord Jehovah, we give you praise\nYou are wonderful in all your ways",
+     "Jehovah rapha, you are my healer\nJehovah jireh, my provider",
+     "You are God in all circumstance\nYou are God in every respect",
+     "You are God deserving of praise\nWe love you God",
+     "We love you\nNara ekele (Receive my thanks)",
+     "Nara otuto (Receive my worship)\nOnye dika gi (Who is like you)",
+     "Chi ka dibia (God greater than all healers)\nEze ndi eze (King of kings)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mma mma (Praise him)\nMma mma (Praise him)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Mma mma e (Praise him)\nMma mma (Praise him)",
+     "Nara otuto nwoke oma (Receive my worship great God)\nNara ekele nwoke oma (Receive my praise great God)",
+     "Yeah yeah\nYou are my glory, the lifter of my head",
+     "You are my God, you're my strong tower\nThe righteous run into you",
+     "Lord they are safe\nI honor you",
+     "I worship you\nMma mma imela (You've been so good)",
+     "Mma mma imela (You've been so good)\nMma mma imela (You've been so good)",
+     "Mma mma imela (You've been so good)\nHey Hey Hey",
+     "Be exalted o God\nBe exalted o God",
+     "Be ye magnified\nWe love you Jesus",
+     "We love you God\nIn every circumstance",
+     "You remain faithful\nYou are good",
+     "Lord you are kind\nMma mma imela (You've been so good)",
+     "Mma mma imela (You've been so good)\nMma mma imela (You've been so good)",
+     "Yeah yeah yeah yeah yeah yeah yeah"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "24 slides became 23: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord You Are Good",
+  "from": [
+   "Lord you are good 1.pro"
+  ],
+  "base": "Lord you are good 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord you are good\nLord you are kind",
+     "Everyday",
+     "I'm here to worship your Name\nOh oh oh",
+     "I'm here to worship your Name"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Lord, You Are More Precious Than Silver",
+  "from": [
+   "Lord, You are more precious th.pro"
+  ],
+  "base": "Lord, You are more precious th.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord, You are more precious than silver\nLord, You are more costly than gold",
+     "Lord, You are more beautiful than diamonds\nThere nothing I desire compares with You",
+     "And who can weigh the value of knowing You?\nWho can judge the worth of who You are?",
+     "Who can count the blessings of loving You?\nWho can say just how great You are?",
+     "There is nothing I desire compares with You",
+     "Nothing I desire"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Lord, You're Worthy",
+  "from": [
+   "Lord, You're worthy.pro"
+  ],
+  "base": "Lord, You're worthy.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lord, You're worthy\nOf the glory",
+     "And the honor\nHallelu",
+     "Can't stop praising\nCan't stop dancing",
+     "Been too good, Lord\nHallelu"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Luwe Luwe Luwe",
+  "from": [
+   "12. Luwe luwe luwe.pro"
+  ],
+  "base": "12. Luwe luwe luwe.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Luwe luwe luwe\n( Praise him )"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ma Joba Lo Oluwa",
+  "from": [
+   "Ma joba lo Oluwa,.pro"
+  ],
+  "base": "Ma joba lo Oluwa,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ma joba lo Oluwa\nMa joba lo Oluwa",
+     "Oba ta kole rooloye!\nAlagbara ta ko le segun ni",
+     "Ijoba Re dun mo mi ye ye o\nMa joba lo Oluwa"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Madunilee Nasi (Everybody Testify)",
+  "from": [
+   "Madunilee Nasi (Everybody test.pro"
+  ],
+  "base": "Madunilee Nasi (Everybody test.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Madunilee Nasi (Everybody testify)",
+     "Ebu bee Jehovah Marama\n(You a\nRe good Jehovah, You are good)",
+     "God Immortal, God Invisible\nThe Beginning, You are the Very End",
+     "Jehovah Jireh – My provider\nJehovah Rapha – You're my healer"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (1)"
+  ],
+  "check": [
+   "Chorus: a line is cut off in your copy after \"(You a\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "Magnify the Lord with Me",
+  "from": [
+   "Magnify the Lord with me, let.pro"
+  ],
+  "base": "Magnify the Lord with me, let.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Magnify the Lord with me\nLet us exalt his name together",
+     "Come on, magnify the Lord with me\nLet us exalt his name together",
+     "King of all kings, Lord of all lords",
+     "Magnify Him, magnify Him, magnify Him\nMagnify Him, magnify Him, magnify Christ the Lord",
+     "Halleluyah, Hallelujah, Halleluyah",
+     "We bow before the throne of grace\nBefore the throne of grace",
+     "Before the throne of grace\nWe bow before the throne of grace",
+     "Before the throne of grace\nBefore the throne of grace",
+     "Praise to the Lion and the Lamb\nThe Lion and the Lamb",
+     "The Lion and the Lamb\nPraise to the Lion and the Lamb",
+     "The Lion and the Lamb\nThe Lion and the Lamb",
+     "We bring the sacrifice of praise\nThe sacrifice of praise",
+     "The sacrifice of praise\nWe bring the sacrifice of praise",
+     "The sacrifice of praise\nThe sacrifice of praise",
+     "Praise to the one who never dies\nThe one who never dies",
+     "We bring the sacrifice of praise\nThe sacrifice of praise",
+     "I bring the sacrifice, I bring the sacrifice of praise\nThe sacrifice of praise"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (7)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Majesty, Worship His Majesty",
+  "from": [
+   "Majesty, worship His Majesty..pro",
+   "Majesty, worship His Majesty 1.pro"
+  ],
+  "base": "Majesty, worship His Majesty..pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Majesty, worship His Majesty\nUnto Jesus be all glory, honor and praise!",
+     "Majesty, Kingdom Authority\nFlow from His throne, unto His own",
+     "His anthem raise!",
+     "So exalt, lift up on high the Name of Jesus!\nMagnify, come glorify, Christ Jesus the King",
+     "Majesty, worship His Majesty\nJesus who died, now glorified, King of all kings!"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: Majesty, worship His Majesty..pro).",
+   "10 slides became 5: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (8)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Marvelous God",
+  "from": [
+   "Marvelous God.pro"
+  ],
+  "base": "Marvelous God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Marvelous God\nThou alone art worthy to be praised",
+     "You're the melody in my heart today"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Mary, Did You Know",
+  "from": [
+   "Mary, did you know.pro",
+   "Mary, Did You Know_.pro"
+  ],
+  "base": "Mary, did you know.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mary, did you know\nThat your baby boy",
+     "Would one day walk on water?",
+     "Mary, did you know",
+     "That your baby boy\nWould save our sons and daughters?",
+     "Did you know\nThat your baby boy",
+     "Has come to make you new?\nThis Child that you delivered",
+     "Will soon deliver you",
+     "Mary, did you know",
+     "That your baby boy\nWill give sight to the blind man?",
+     "Mary, did you know",
+     "That your baby boy",
+     "Would calm a storm with His hand?\nDid you know",
+     "That your baby boy\nHas walked where angels trod?",
+     "And when you kiss your little baby\nYou've kissed the face of God?",
+     "Mary, did you know?\nOo, Mary, did you know?",
+     "The blind will see\nThe deaf will hear",
+     "The dead will live again!\nThe lame will leap",
+     "The dumb will speak\nThe praises of the Lamb!",
+     "Mary, did you know\nThat your baby boy",
+     "Is the Lord of all creation?",
+     "Mary, did you know",
+     "That your baby boy\nWill one day rule the nations?",
+     "Did you know\nThat your baby boy",
+     "Was heaven's perfect Lamb?\nAnd the sleeping Child you're holdin'",
+     "Is the Great I Am!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Mary, did you know.pro).",
+   "full stops and commas at line ends removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "May I Never Lose My Song",
+  "from": [
+   "May I never lose my song.pro"
+  ],
+  "base": "May I never lose my song.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "May I never lose my song\nMay I never lose my chant",
+     "You are worthy of my worship\nWorthy of my praise",
+     "Halllelujah",
+     "You are worthy of my worship\nWorthy of my praise"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "May Our Home Be with Dancing",
+  "from": [
+   "_ May our home be with dancing.pro"
+  ],
+  "base": "_ May our home be with dancing.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "May our home be with dancing\nMay our street be filled with joy",
+     "From the heavens to the nation\nMay our praises rise to you",
+     "May our homes be filled with dancing\nMay our streets be filled with joy",
+     "May injustice bow to Jesus\nAs the people turn to pray",
+     "From the mountains to the valleys\nHear our praises rise to You (from the heavens)",
+     "From the heavens to the nations\nHear our singing fill the air"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (3)"
+  ],
+  "check": []
+ }
+]

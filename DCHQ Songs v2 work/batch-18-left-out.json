@@ -1,0 +1,8 @@
+{
+ "left_out": {
+  "Jesu christi nwa David, the so.pro": "a fuller copy of \"Jesu Christi, Nwa David (Jesus Christ, Son of David)\" (batch 17), not copied twice; waiting for the user to say whether to rebuild the batch-17 song from it (REVIEW.md, batch 18)"
+ },
+ "review": [
+  "\"Jesu christi nwa David, the son of God\" is a fuller copy of \"Jesu Christi, Nwa David (Jesus Christ, Son of David)\" (made in batch 17 from a shorter copy that has the English meanings). This copy has more lines (\"Agbabaram n'ime Jesus...\", \"I dey shine in the morning...\", the \"Ayo oh oh\" response) but no meanings. I did not make it twice and did not replace the batch-17 file. Tell me if I should rebuild the batch-17 song with these extra lines (it would replace that file, keeping its place in the library)."
+ ]
+}

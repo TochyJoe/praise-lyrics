@@ -1,0 +1,291 @@
+
+##### 1 file(s)
+=== okaka okaka.pro | name: okaka okaka
+  [Group]
+    okaka okaka / Eze idi ebube
+    Aha gi juru elu igwe / Juru uwa
+    odighi onye gi na ya / na azo eze
+    odighi onye gi na ya / na achi elu igwe
+    okaka okaka / Eze idi ebube
+    Aha gi juru elu igwe / Juru uwa
+
+##### 3 file(s)
+=== Okwa gi lori ihe biara ilo m 1.pro | name: Okwa gi lori ihe biara ilo m 1
+  [Group]
+    Okwa gi lori ihe biara ilo m.
+    You make diviner’s mad! /  Frustrate the plans of the enemy!!
+=== Okwa gi lori ihe biara ilo m.%EF%BF%BD.pro | name: Okwa gi lori ihe biara ilo m.�
+  [Group]
+    Okwa gi lori ihe biara ilo m.🎶 You make diviner’s mad! / Frustrate the plans of the enemy!!
+=== Okwa gi lori ihe biara ilo m.?.pro | name: Okwa gi lori ihe biara ilo m.�
+  [Group]
+    Okwa gi lori ihe biara ilo m.
+     You make diviner’s mad
+    Frustrate the plans of the enemy!!
+
+##### 1 file(s)
+=== Ole la ooo.pro | name: Ole la ooo
+  [Group]
+    Ole la ooo / Praise the Lord
+    Ole la ooo / Ole la Bari
+    Praise him oo / Praise the Lord
+    oh / Ole la Bari
+
+##### 1 file(s)
+=== Oloore 2X.pro | name: Oloore 2X
+  [Group]
+    Oloore... / Kabiyesi
+    We raise our voice to say / Oloore
+    We know what say / But it still wouldn’t be enough
+    Oloore
+    We know what to do / But it still wouldn’t be enough
+    Oloore
+
+##### 1 file(s)
+=== Oloru abaye o,.pro | name: Oloru abaye o,
+  [Group]
+    Oloru abaye o, /  You are mighty , mighty mighty o, You are mighty
+    Imaranma , idi ebube , idi omimi , / idi ukwu , idi ngozi You are mighty o
+
+##### 1 file(s)
+=== Olorun Agbaye o [God of the Un.pro | name: Olorun Agbaye o [God of the Un
+  [Group]
+    Olorun Agbaye o [God of the Universe] / You are Mighty o
+    Olorun Agbaye o [God of the Universe] / You are Mighty o
+    Se bi iwo l'ofi oju orun (se aso bora)
+  [You are The One who is wrapped with clouds]
+    Se bi eyin le f'oju orun (se aso bora) / [You are The One who is wrapped with clouds]
+    Olorun Agbaye o [God of the Universe] / You are Mighty o
+
+##### 1 file(s)
+=== Olorun Agbaye o. You are might.pro | name: Olorun Agbaye o. You are might
+  [Group]
+    Olorun Agbaye o. You are mighty
+
+##### 2 file(s)
+=== Olorun Agbaye oo-LAPTOP-A36PNDUE.pro | name: Olorun Agbaye oo-LAPTOP-A36PNDUE
+  [Group]
+    Olorun Agbaye oo / You are mighty oo
+    Olorun Agbaye / You are mighty
+    You are mighty / (Mighty)
+=== Olorun Agbaye oo.pro | name: Olorun Agbaye oo
+  [Group]
+    Olorun Agbaye oo / You are mighty oo
+    Olorun Agbaye / You are mighty
+    You are mighty / (Mighty)
+
+##### 1 file(s)
+=== Olorun t’o da awon Oke Igbani.pro | name: OLORUN T’O DA AWON OKE IGBANI
+  [Chorus]
+    OLORUN T / (THE GOD WHO CREATED THE ANCIENT HILLS)
+    EYIN NI MO FI OPE MI FUN / (YOU ARE THE ONE THAT I GIVE MY PRAISE)
+  [Verse 1]
+    T / (WHO ELSE SHALL I EXALT) / BI KO SE BABA L / (IF NOT MY HEAVENLY FATHER)
+    TANI N / (WHO ELSE SHALL I GIVE ALL MY PRAISE)
+
+##### 2 file(s)
+=== Olorun t’o da awon Oke Igbani 1.pro | name: Olorun t’o da awon Oke Igbani 1
+  [Group]
+    Olorun t’o da awon Oke Igbani / Eyin ni mo fo Ope me fun
+    Olorun t’o da awon Oke Igbani / Eyin ni mo fo Ope me fun
+    T’ani N’wo tun gbe ga 0
+    Bi Ko se Baba l’oke
+    Tani N’wo tun fi gbogbo Ope mi fun
+    Olorun t’o da awon Oke Igbani
+    Eyin ni mo fo Ope me fun
+    My God who created the ancient Hills / I give all my praises to you
+    My God who created the ancient Hills / I give all my praises to you
+    Who else will i exalt if not you O God / Who else will i give my praises to…
+    My God who created the ancient Hills / I give all my praises to you
+=== Olorun t’o da awon Oke Igbani-LAPTOP-A36PNDUE.pro | name: Olorun t’o da awon Oke Igbani
+  [Group]
+    Olorun t’o da awon Oke Igbani / Eyin ni mo fo Ope me fun
+    Olorun t’o da awon Oke Igbani / Eyin ni mo fo Ope me fun
+    T’ani N’wo tun gbe ga o
+    Bi Ko se Baba l’oke
+    Tani N’wo tun fi gbogbo Ope mi fun
+    Olorun t’o da awon Oke Igbani
+    Eyin ni mo fo Ope me fun
+
+##### 2 file(s)
+=== Olorun to lagbara 1.pro | name: Olorun to lagbara 1
+  [Group]
+    Olorun to lagbara (God who is powerful) / Osuba re mare oo (This worship is Yours)
+=== Olorun to lagbara.pro | name: Olorun to lagbara
+  [Group]
+    Olorun to lagbara
+  [God who is powerful]
+    Osuba re mare oo / (This worship is Yours)
+    Osuba re mare oo / (This worship is yours)
+
+##### 1 file(s)
+=== OLUWA.pro | name: OLUWA
+  [Group]
+    OLUWA
+  [My Lord]
+    OLUWA / (My Lord)
+    EMI NA N’DUPE LOWO RE / (I’m praising You too)
+
+##### 1 file(s)
+=== Oluwa ma Seun o( Lord , I will.pro | name: Oluwa ma Seun o( Lord , I will
+  [Group]
+    Oluwa ma Seun o( Lord , I will give you thanks) / Oluwa ma Seun o
+    A o ye o / Oluwa ma Seun o
+    (empty)
+    (empty)
+
+##### 1 file(s)
+=== Oluwa orun oun aye.pro | name: Oluwa orun oun aye
+  [Group]
+    Oluwa orun oun aye / Wo Niyin atope ye fun
+    Bawo la ba ti fe o to / Onibu ore
+  [Chorus]
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore.
+    Orun ti nran atefefe / Gbogbo eweko nso fe re
+    Wo lo nmu irugbin dara / Onibu ore
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore
+    Fun ara lile wa gbogbo / fun gbogbo ibukun aye
+    Awa yin o, a si dupe / onibu ore
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore
+    O ko du wa li omo re / o fi fun aye ese wa
+    o si f'ebun gbogbo pelu / onibu ore
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore
+    O fun wa l'emi Mimo re / Emi iye atagbara
+    O rojo ekun ibukun re / Le wa lori
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore
+    Fun idariji ese wa, / ati fun ireti orun
+    Ki lohun ta fin fun o / Onibu ore
+    Onibu ore / Onibu ore
+    Bawo laba ti fe o to / Onibu ore
+
+##### 1 file(s)
+=== Oma dede timone Teren.pro | name: Oma dede timone Teren
+  [Group]
+    Oma dede timone Teren / All the children that I have are Yours
+    Uwa dede timone Teren / All the wealth that I have is Yours
+    Iloli dede timone oo Teren / All the landed properties that I have are Yours
+    Eh eh, Teren okpe kuyeri Teren / They are all Yours, including my heartfelt Thanksgiving
+
+##### 2 file(s)
+=== Omame Omame Omame Omame (Peopl.pro | name: Omame Omame Omame Omame (Peopl
+  [Group]
+    Omame Omame Omame Omame (People of God) / Uri ya ke ye, oyo yiri kokroko / (Give praise to God for He is a Mighty King)
+=== Omame.pro | name: Omame
+  [Group]
+    Omame / Omame
+    Uri ya ke ye oyo yiri kokroko / (People of God, give praise to God)
+    For He's great
+
+##### 1 file(s)
+=== Omemma (Always).pro | name: Omemma (Always)
+  [Group]
+    Omemma / Always on time
+    You can do no wrong / Omemma
+    Leave the 99 / Always for the one
+
+##### 1 file(s)
+=== Omerem nma.pro | name: Omerem nma
+  [Group]
+    Omerem nma / (He has done me well)
+  [He has done me well]
+    Jesus omeworom nma / (Jesus has done me well)
+
+##### 1 file(s)
+=== Omnipotent God.pro | name: Omnipotent God
+  [Group]
+    Omnipotent God / Omniscience God
+    Among other gods / There is none like you
+    All other gods / They are the works of men
+    You are the only God / There is none like you
+
+##### 1 file(s)
+=== Omo baba (Child of the Father).pro | name: Omo baba (Child of the Father)
+  [Group]
+    Omo baba (Child of the Father) / L'emi se (is who I am)
+    Nipa Igbagbo (by Faith) / Ninu Jesu (In Jesus)
+    Sebi Baba mi (since it is my Father) / L'oni le o (that owns the world)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+    Kima rin fanda (I will walk boldly) / Kima yan fanda (I will boast boldly)
+
+##### 1 file(s)
+=== On a hill far away stood an ol.pro | name: On a hill far away stood an ol
+  [Group]
+    On a hill far away stood an old rugged cross, / the emblem of suffering and shame;
+    and I love that old cross where the dearest and best / for a world of lost sinners was slain.
+    So I'll cherish the old rugged cross,
+    till my trophies at last I lay down; / I will cling to the old rugged cross,
+    and exchange it some day for a crown.
+    O that old rugged cross, so despised by the world,
+    has a wondrous attraction for me; / for the dear Lamb of God left his glory above
+    to bear it to dark Calvary. [Refrain]
+    3 In that old rugged cross, stained with blood so divine,
+    a wondrous beauty I see, / for 'twas on that old cross Jesus suffered and died,
+    to pardon and sanctify me. [Refrain] / 4 To that old rugged cross I will ever be true,
+    its shame and reproach gladly bear; / then he'll call me some day to my home far away,
+    where his glory forever I'll share
+
+##### 1 file(s)
+=== Call On my marks get set.pro | name: Call On my marks get set
+  [Group]
+    on my marks get set / Let us go!
+
+##### 1 file(s)
+=== ONAPUTAWOM, N′ALA APITI.pro | name: ONAPUTAWOM, N′ALA APITI
+  [Group]
+    ONAPUTAWOM, / N′ALA APITI
+    Onaputa wom n'ime uwa ojo n′ile,
+    Omewo ka okwu ya / mia mkpuru n'imem,
+    Otinyewokwa abu uto na /  onum ta, abu otito Hallelujah
+    Onaputawom na ala apiti, / Omewo kam guzo n'elu oke nkume,
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / Ona edum wayo gafe ndagwuruwgwu, ona enyem onu,
+    Ona akasim obi, / Nga abukwuru ya abu otito n′abali, okwesiri otito Halleluja
+    Onaputawom na ala apiti, / Omewo kam guzo n′elu oke nkume,
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / Omatawokwa ndi huru ya anya,
+    Omatawo ndi ji okwukwe n'efe ya,
+    Omatawo ndi nwere Ezi ncheghari, /  okwere ha nkwa udo Hallelujah
+    Onaputawom na ala apiti, / Omewo kam guzo n′elu oke nkume,
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / Ima mma Ckukwu onu apu iko ya, ohunanya okariri anyi na nghota,
+    Udo nke onyere anyi uwa apughu inye ya,okwesiri otito Allelujah / Onaputawom na ala apiti,
+    Omewo kam guzo n'elu oke nkume, / Otiye wo abu uto na onum ta, abu otito Hallelujah
+    Onaputawom na ala apiti, / Omewo kam guzo n′elu oke nkume,
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / Onaputawom na ala apiti,
+    Omewo kam guzo n'elu oke nkume,
+
+##### 2 file(s)
+=== Onaputawom na ala apiti,.pro | name: Onaputawom na ala apiti,
+  [Group]
+    Onaputawom na ala apiti,
+  [He has saved me from the mud]
+    Omewo kam guzo n'elu oke nkume, / (He made me stand on great rock)
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / (He has deposited sweet hymns in my mouth, /  Hymns of praise hallelujah)
+    Ona edum wayo gafe ndagwuruwgwu, /  ona enyem onu,
+  [He gently leads me across bad situations, he gives me joy]
+    Ona akasim obi, / (He consoles me)
+    Nga abukwuru ya abu otito n′abali, / okwesiri otito Halleluja
+=== ‎Onaputawom na ala apiti,.pro | name: ‎Onaputawom na ala apiti,
+  [Group]
+    ‎Onaputawom na ala apiti, / (He has saved me from the mud)
+    Omewo kam guzo n'elu oke nkume, / (He made me stand on great rock)
+    Otiye wo abu uto na onum ta, abu otito Hallelujah / (He has deposited sweet hymns in my mouth, Hymns of praise hallelujah)
+
+##### 1 file(s)
+=== One Thing we ask of You.pro | name: One Thing we ask of You
+  [Group]
+    One Thing we ask of You / One thing that we desire
+    That as we worship You / Lord, come and change our lives
+    Arise, Arise, Arise, Arise
+  [Chorus]
+    Arise, take Your place / Be enthroned on our praise
+    Arise, King of kings / Holy God, as we sing
+    Arise, Arise, Arise, Arise

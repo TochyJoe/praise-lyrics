@@ -1,0 +1,628 @@
+[
+ {
+  "title": "Omekannaya (Jesus Omeka Nnaya)",
+  "from": [
+   "Jesus omeka nnaya.pro"
+  ],
+  "base": "Jesus omeka nnaya.pro",
+  "details": {
+   "artist": "Mercy Chinwo"
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus omeka nnaya\nI worship You today",
+     "Jesus omeka nnaya e\nI bow before Your throne"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Nara nara nara oh\nNara ekelem jiri bia\nOnye di nso"
+    ],
+    "notes": [
+     "Sung 2 times"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Onye di nso\nI lift my hands to You",
+     "Onye di nso\nCause only You deserve it",
+     "Onye di nso\nIhi nemerem ebuka",
+     "Chionye di nso\nTo You I give my all"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Men may not understand\nHow far You've brought me\nThey may not understand"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Onye di nso\nThe doer of all good things",
+     "Onye di nso\nInhe ikwuru ga eme",
+     "Onye di nso\nThe only precious Lamb of God",
+     "Onye di nso\nObata obiye",
+     "I can't imagine what I would be without You\nGo without You, can't live without You",
+     "I can't imagine what I will be without You\nWhere I would go without You",
+     "Can't live without You"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Jesus, omeka nnaya\nOmeka nnaya, obato obiye",
+     "Jesus, omeka nnaya\nInhe ikwuru ga eme"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Oh Jesus\nOmeka nnaya e\nObata obiye",
+     "Omeka nnaya e\nObata obiye",
+     "Omeka nnaya e (men may have written you off)\nOmeka nnaya e (Omeka nnaya will change your story)",
+     "Inhe ikwuru ga eme\nJehovah Ekwueme, oh",
+     "Omeka nnaya e",
+     "Destiny Changer\nWisdom of the wise"
+    ],
+    "notes": [
+     "Then \"Men may not understand\" (Bridge) once, then on",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "I don't know how You do it but I like it\nYou're consistent in all Your ways",
+     "You are closer than a friend\nI worship You",
+     "(The only true God!)\nI don't know how You do it but I like it",
+     "Jesus"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Tag",
+   "Verse 1",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Tag",
+   "Verse 2",
+   "Chorus 2",
+   "Bridge",
+   "Bridge",
+   "Vamp",
+   "Outro"
+  ],
+  "changes": [
+   "Your copy typed the whole song out (48 slides, the chorus 4 times, \"Men may not understand\" 5 times): each part written once, and the sung order saved as the song order.",
+   "Lines that ran across two slides (\"Nara nara nara oh ... Onye di nso\", \"Men may not understand ...\") put together on one slide.",
+   "Trailing dots taken out; the old part name \"The only true God!\" is a line of the song, so it stays on the slide, not in the notes.",
+   "Title: the song is \"Omekannaya\" (Mercy Chinwo, from a lyrics page on cancioneros.com); your first line kept in brackets."
+  ],
+  "check": [
+   "The part names (Chorus, Tag, Verse 1, Bridge, Verse 2, Chorus 2, Vamp, Outro) are my reading of your copy, which had one part.",
+   "Your copy spells it \"obato obiye\" once (in \"Jesus, omeka nnaya, omeka nnaya, obato obiye\") and \"Obata obiye\" everywhere else. I kept both as typed. Which is right?",
+   "The two \"I can't imagine...\" slides differ (\"would be\" / \"will be\"), and the first reads \"Go without You, can't live without You\". Kept as typed: is a word missing there?",
+   "\"(men may have written you off)\" and \"(Omeka nnaya will change your story)\" are in brackets on a slide. Are they sung, or the leader's words that should go in the notes (off the screens)?"
+  ]
+ },
+ {
+  "title": "Kabiyesi Oo, Hosanna Oo (King, Hosanna)",
+  "from": [
+   "Kabiyesi oo,Hosanna oo.pro"
+  ],
+  "base": "Kabiyesi oo,Hosanna oo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kabiyesi oo, Hosanna oo\n(King, Hosanna)",
+     "Eyin Jesu Kristi, oba ayikun"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "A missing \")\" added after \"(King, Hosanna\"; a space put after each comma."
+  ],
+  "check": [
+   "Your copy has only these two lines, and no English meaning for the second. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Kadosh (We Worship You)",
+  "from": [
+   "Kadosh (We Worship You).pro"
+  ],
+  "base": "Kadosh (We Worship You).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Kadosh Kadosh Kadosh\nKadosh we worship You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Halleluyah Halleluyah\nKadosh we worship You"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Yahweh Yahweh Yahweh\nYahweh we worship You"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Halleluyah Halleluyah\nYahweh we worship You"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "That's what we came here for\nThat's what we came here for",
+     "That's what I came here for\nThat's what I came here for"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Bridge",
+   "Chorus 2",
+   "Chorus 2"
+  ],
+  "changes": [
+   "Each slide your copy typed twice written once, and the sung order saved as the song order; \"Chorus 1\" named \"Chorus\"."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ke a Leboga Morena",
+  "from": [
+   "Ke a leboga Morena,.pro"
+  ],
+  "base": "Ke a leboga Morena,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ke a leboga Morena\nKe a leboga Morena"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "For all the so so of things You do for me o\nFor all the so so of things You do for me o"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I wanna thank You, Lord my God\nI wanna thank You, Lord my God"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "The \"For all the so so of things\" slide, typed twice, written once and the sung order saved as the song order.",
+   "\"You\" with a capital for the Lord; the comma at the end of the first line taken out."
+  ],
+  "check": [
+   "The part names (Verse 1, Chorus, Verse 2) are my reading of your copy, which had one part. Your copy has only these lines."
+  ]
+ },
+ {
+  "title": "Kele Chineke (Give Thanks to God)",
+  "from": [
+   "Kele Chineke.pro"
+  ],
+  "base": "Kele Chineke.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kele Chineke\n(Give thanks to God)",
+     "Omeriwo\n(For He has won)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part name \"Give thanks to God\" is the meaning already on the first slide, so it is not repeated in the notes."
+  ],
+  "check": [
+   "Your copy has only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Kele Nu Chineke Nihe Na Odinma (Give Thanks to God for He Is Good)",
+  "from": [
+   "Kele nu Chineke Nihe na odinma.pro"
+  ],
+  "base": "Kele nu Chineke Nihe na odinma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kele nu Chineke nihe na odinma\n(Give thanks to God for He is good)",
+     "Nihe na ru e mgbe ebighebi ka ebere Ya di\n(His mercies endure forever)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part name is the meaning already on the first slide, so it is not repeated in the notes; normal capitals."
+  ],
+  "check": [
+   "Your copy has only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Kelerem Chimo (Thank My God)",
+  "from": [
+   "Kelerem Chimo.pro",
+   "Kelerem chimo na chi me mela..pro"
+  ],
+  "base": "Kelerem Chimo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kelerem Chimo\n(Thank my God)",
+     "Nwannem, kelerem Chimo\n(My brother, thank my God)",
+     "Na Chim emela\n(For my God has done me well)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The one-line copy \"Kelerem chimo na chi me mela\" is the same song: its files joined this one; normal capitals."
+  ],
+  "check": [
+   "The short copy writes \"na chi me mela\" where the fuller one writes \"Na Chim emela\". I used \"Na Chim emela\"."
+  ]
+ },
+ {
+  "title": "Kelerem Chineke Onye M Dabere (Help Me Thank God Whom I Trust)",
+  "from": [
+   "Kelerem Chineke Onye m dabere.pro"
+  ],
+  "base": "Kelerem Chineke Onye m dabere.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kelerem Chineke onye m dabere\n(Help me thank God whom I trust)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "The slide your copy typed twice written once; the song order sings it twice; normal capitals."
+  ],
+  "check": [
+   "Your copy has only this line. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "King of Kings and Lord of Lords",
+  "from": [
+   "King of Kings and Lord of Lord.pro"
+  ],
+  "base": "King of Kings and Lord of Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "King of Kings and Lord of Lords\nLover of my soul Jehovah",
+     "One and only God I am\nJesus Christ the Holy Lamb"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Thy truth reaches the clouds\nYour mercy never runs out",
+     "We give You honor\nBe Thou exalted",
+     "Above the heavens and above the earth\nI give all glory unto Your name"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hills melt in Your presence\nAnd Your foes tremble at Your awesome power",
+     "I will rejoice now and forever\n'Cause You are mine",
+     "So gracious and so divine"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "He's a wonder, He's a wonder\nHe's a wonder, He's a wonder",
+     "He's a wonder, He's a wonder\nHe's a mighty God"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Vamp"
+  ],
+  "changes": [
+   "Your copy's empty \"REPEAT\" and \"Chorus\" parts became the song order (the first part twice, and again after Verse 1).",
+   "\"Tremble at Your / awesome power\" ran across two slides: put together; \"Thou\", \"Your\" and \"He's\" with capitals for the Lord.",
+   "Title: \"Lords\" completed (the file name was cut off)."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1, Verse 2, Vamp) are my reading of your copy.",
+   "\"One and only God I am\" kept as typed. Is that the line?"
+  ]
+ },
+ {
+  "title": "Ko So Ba Bi Re",
+  "from": [
+   "Ko so ba bi re.pro"
+  ],
+  "base": "Ko so ba bi re.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ko so ba bi re\nKosi kosi",
+     "Laiye yi ati lorun\nKo so ba bi re"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Your love is so great\nYou're merciful and gracious",
+     "You redeemed my soul\nFrom every destruction",
+     "I will sing Your praise\nI will dance and lift You up",
+     "You've been so good to me\nNo one like You",
+     "No one like You\nKosi kosi"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The Yoruba lines (the hook) and the English lines made two parts; \"You\" and \"Your\" with capitals for the Lord."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1) are my reading of your copy, which had one part. Your copy has only these lines."
+  ]
+ },
+ {
+  "title": "Kpo Ya Omemma (Call Him the Doer of Good Things)",
+  "from": [
+   "Kpo Ya Omemma.pro"
+  ],
+  "base": "Kpo Ya Omemma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpo Ya Omemma\n(Call Him the Doer of good things)",
+     "Omemma\n(The Doer of good things)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The old part name is the meaning already on the first slide, so it is not repeated in the notes."
+  ],
+  "check": [
+   "Your copy has only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Kpukpru S'abasi (What God Did in My Life Is Marvelous)",
+  "from": [
+   "Kpukpru S’abasi.pro",
+   "Kpukpru S’abasi 1.pro"
+  ],
+  "base": "Kpukpru S’abasi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpukpru S'abasi, anamde ku'wem mi\n(What God did in my life is …)",
+     "Emenyene nyo\n(Marvelous)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Made from the copy with the English meanings; the other copy (no meanings) is the same song.",
+   "Your copy typed the two lines twice: written once, and the song order sings them twice; \"}\" put right as \")\"; normal capitals."
+  ],
+  "check": [
+   "The copy without meanings ends with \"Emenyene Nyo\" sung twice. Tell me if the last line should be repeated."
+  ]
+ },
+ {
+  "title": "Kuwara Ya Aka Mara Nma (Clap for Jesus)",
+  "from": [
+   "Kuwara ya aka Mara nma.pro",
+   "kuwara ya aka maranma.pro"
+  ],
+  "base": "Kuwara ya aka Mara nma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kuwara ya aka mara nma\nAka (Clap)",
+     "Aka eh eh eh\nAka eh eh eh",
+     "Aka eh eh eh\nAka ah ah ah"
+    ],
+    "notes": [
+     "Meaning: Clap those beautiful hands for Him (the other copy: Clap for Jesus)",
+     "All",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one, from the fuller copy (it has the \"Aka eh eh eh\" response); the meanings in the old part names and \"All:\" moved to the notes; normal capitals."
+  ],
+  "check": [
+   "Your copies spell it \"Akaa\" / \"Aka\" and \"Mara nma\" / \"maranma\". I used \"Aka\" and \"mara nma\".",
+   "The shorter copy ends with \"Akaa eeeh\" instead of the \"Aka eh eh eh\" response. I used the response."
+  ]
+ },
+ {
+  "title": "Let Your Kingdom Come",
+  "from": [
+   "Let Your Kingdom come,.pro"
+  ],
+  "base": "Let Your Kingdom come,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Let Your Kingdom come\nLet Your will be done\nAs we worship You today",
+     "Let our lives be changed\nLet Your glory reign\nAs we worship You today"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oh oh oh\nBlessing and honour to Jesus, the Lion",
+     "Oh oh oh\nGlory and power, forever Amen"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "Your copy typed each part twice: each written once, and the sung order saved as the song order.",
+   "The lone \"Oh\" / \"Oh oh oh\" slides at the end of each part left out (they are sung into the next part); normal capitals; commas and dots at line ends taken out."
+  ],
+  "check": [
+   "Is \"Blessing and honour to Jesus, the Lion\" the whole line (for example \"the Lion of Judah\")? Kept as typed.",
+   "Your copy has only these lines. Is a verse missing?"
+  ]
+ },
+ {
+  "title": "Let Your Living Water Flow",
+  "from": [
+   "Let Your living water flow ove.pro",
+   "Let Your living water flow ove 1.pro"
+  ],
+  "base": "Let Your living water flow ove.pro",
+  "details": {
+   "author": "John Watson",
+   "year": "1986"
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Let Your living water flow over my soul\nLet Your Holy Spirit come and take control",
+     "Of every situation that has troubled my mind\nAll my cares and burdens on to You I roll"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Father, Father, Father"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Give your life to Jesus, let Him fill your soul\nLet Him take you in His arms and make you whole",
+     "As you give your life to Him, He'll set you free\nYou will live and reign with Him eternally",
+     "Jesus, Jesus, Jesus"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Come now Holy Spirit and take control\nHold me in Your loving arms and make me whole",
+     "Wipe away all doubt and fear and take my pride\nDraw me to Your love and keep me by Your side",
+     "Spirit, Spirit, Spirit"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Father, Jesus, Spirit"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag",
+   "Verse 1",
+   "Verse 2",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Made from the fuller copy; the \"Let Your living water\" part, sung again at the end, written once and the song order saved.",
+   "\"Your\" and \"You\" with capitals for the Lord; full stops and commas at line ends taken out.",
+   "Title, writer and year from hymnary.org (\"Let Your Living Water Flow\", John Watson, 1986)."
+  ],
+  "check": [
+   "Your copies have \"on to you I roll\" and \"onto you I roll\". I used \"on to You I roll\".",
+   "The shorter copy ends differently (\"Sing to the Father\", \"Holy Spirit\" between the \"Father...\" and \"Spirit...\" lines). Those look like the leader's words; they are not on the slides. Tell me if they should be."
+  ]
+ }
+]

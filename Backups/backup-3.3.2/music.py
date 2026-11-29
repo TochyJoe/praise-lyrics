@@ -1,0 +1,449 @@
+"""Praise Lyrics: listens to the band and finds the beat, the speed and how full the music is.
+
+The sound comes from a live input (the mixer or the ATEM, through any Windows recording device) or, for rehearsal
+at home, from a recording played in real time. Windows' own recording functions are used (winmm), so nothing has
+to be installed. The analysis needs numpy; without it the app works as before and says so.
+"""
+import collections
+import ctypes
+import ctypes.wintypes as wt
+import json
+import os
+import threading
+import time
+import wave
+
+try:
+    import numpy as np
+except ImportError:  # the rest of the app keeps working without it
+    np = None
+
+SR = 11025              # the analysis works on this many samples a second
+N, HOP = 1024, 128      # each look at the sound covers 93 ms and moves on by 11.6 ms
+FPS = SR / HOP
+
+
+# ---------------------------------------------------------------- Windows recording (winmm)
+class WaveFormat(ctypes.Structure):
+    _fields_ = [("tag", wt.WORD), ("channels", wt.WORD), ("rate", wt.DWORD), ("bytes_per_sec", wt.DWORD),
+                ("align", wt.WORD), ("bits", wt.WORD), ("size", wt.WORD)]
+
+
+class WaveHdr(ctypes.Structure):
+    _fields_ = [("data", ctypes.c_void_p), ("length", wt.DWORD), ("recorded", wt.DWORD), ("user", ctypes.c_size_t),
+                ("flags", wt.DWORD), ("loops", wt.DWORD), ("next", ctypes.c_void_p), ("reserved", ctypes.c_size_t)]
+
+
+class WaveInCaps(ctypes.Structure):
+    _fields_ = [("mid", wt.WORD), ("pid", wt.WORD), ("version", wt.UINT), ("name", wt.WCHAR * 32),
+                ("formats", wt.DWORD), ("channels", wt.WORD), ("reserved", wt.WORD)]
+
+
+WAVE_MAPPER = 0xFFFFFFFF
+WHDR_DONE = 1
+
+
+def _winmm():
+    w = ctypes.WinDLL("winmm")
+    w.waveInOpen.argtypes = [ctypes.POINTER(ctypes.c_void_p), wt.UINT, ctypes.POINTER(WaveFormat), ctypes.c_size_t, ctypes.c_size_t, wt.DWORD]
+    for f in ("waveInPrepareHeader", "waveInUnprepareHeader", "waveInAddBuffer"):
+        getattr(w, f).argtypes = [ctypes.c_void_p, ctypes.POINTER(WaveHdr), wt.UINT]
+    for f in ("waveInStart", "waveInStop", "waveInReset", "waveInClose"):
+        getattr(w, f).argtypes = [ctypes.c_void_p]
+    w.waveInGetDevCapsW.argtypes = [ctypes.c_size_t, ctypes.POINTER(WaveInCaps), wt.UINT]
+    return w
+
+
+def devices():
+    """The recording devices Windows knows: [(number, name)]. Names are cut to 31 letters by Windows."""
+    try:
+        w = _winmm()
+    except OSError:
+        return []
+    out = []
+    for i in range(w.waveInGetNumDevs()):
+        caps = WaveInCaps()
+        if w.waveInGetDevCapsW(i, ctypes.byref(caps), ctypes.sizeof(caps)) == 0:
+            out.append((i, caps.name))
+    return out
+
+
+class LiveInput:
+    """A recording device, read in small pieces. Opened at the first sound format the device accepts."""
+
+    def __init__(self, device):
+        self.w = _winmm()
+        self.h = ctypes.c_void_p()
+        dev = WAVE_MAPPER if device is None or device < 0 else device
+        for rate, ch in ((22050, 1), (44100, 1), (44100, 2), (48000, 2), (48000, 1)):
+            fmt = WaveFormat(1, ch, rate, rate * ch * 2, ch * 2, 16, 0)
+            if self.w.waveInOpen(ctypes.byref(self.h), dev, ctypes.byref(fmt), 0, 0, 0) == 0:
+                self.rate, self.ch = rate, ch
+                break
+        else:
+            raise OSError("this recording device would not open")
+        size = int(self.rate * 0.04) * self.ch * 2   # 40 ms each
+        self.bufs = [ctypes.create_string_buffer(size) for _ in range(8)]
+        self.hdrs = [WaveHdr(ctypes.cast(b, ctypes.c_void_p), size, 0, 0, 0, 0, None, 0) for b in self.bufs]
+        for hd in self.hdrs:
+            self.w.waveInPrepareHeader(self.h, ctypes.byref(hd), ctypes.sizeof(hd))
+            self.w.waveInAddBuffer(self.h, ctypes.byref(hd), ctypes.sizeof(hd))
+        self.next = 0
+        self.w.waveInStart(self.h)
+
+    def read(self):
+        """Everything recorded since the last read, as int16 samples (channels mixed)."""
+        out = []
+        for _ in range(len(self.hdrs)):
+            hd = self.hdrs[self.next]
+            if not hd.flags & WHDR_DONE:
+                break
+            out.append(ctypes.string_at(hd.data, hd.recorded))
+            hd.flags &= ~WHDR_DONE
+            self.w.waveInAddBuffer(self.h, ctypes.byref(hd), ctypes.sizeof(hd))
+            self.next = (self.next + 1) % len(self.hdrs)
+        return b"".join(out)
+
+    def close(self):
+        try:
+            self.w.waveInReset(self.h)
+            for hd in self.hdrs:
+                self.w.waveInUnprepareHeader(self.h, ctypes.byref(hd), ctypes.sizeof(hd))
+            self.w.waveInClose(self.h)
+        except OSError:
+            pass
+
+
+class FileInput:
+    """A recording played in real time, for rehearsal at home. It starts again when it ends.
+    With sound on, Windows plays it too (in step, as both start together)."""
+
+    def __init__(self, path, sound=True):
+        self.path, self.sound = path, sound
+        self.f = wave.open(path, "rb")
+        if self.f.getsampwidth() != 2:
+            raise OSError("the recording must be a 16-bit WAV file")
+        self.rate, self.ch = self.f.getframerate(), self.f.getnchannels()
+        self.total = self.f.getnframes()
+        self.start()
+
+    def start(self):
+        self.f.rewind()
+        self.done = 0
+        self.t0 = time.perf_counter()
+        if self.sound:
+            try:
+                import winsound
+                winsound.PlaySound(self.path, winsound.SND_FILENAME | winsound.SND_ASYNC | winsound.SND_NODEFAULT)
+            except (ImportError, RuntimeError):
+                pass
+
+    def position(self):
+        return self.done / self.rate
+
+    def read(self):
+        due = min(self.total, int((time.perf_counter() - self.t0) * self.rate))
+        if self.done >= self.total:
+            self.start()
+            return b""
+        want = due - self.done
+        if want <= 0:
+            return b""
+        data = self.f.readframes(want)
+        self.done += want
+        return data
+
+    def close(self):
+        try:
+            self.f.close()
+            if self.sound:
+                import winsound
+                winsound.PlaySound(None, 0)
+        except (ImportError, RuntimeError, OSError):
+            pass
+
+
+def recordings(folders):
+    """WAV files that can be used for rehearsal: [(name, full path)]."""
+    out = []
+    for d in folders:
+        try:
+            for n in sorted(os.listdir(d)):
+                if n.lower().endswith(".wav") and "click" not in n.lower():
+                    out.append((n, os.path.join(d, n)))
+        except OSError:
+            pass
+    return out
+
+
+# ---------------------------------------------------------------- analysis
+class Analyser:
+    """Turns the sound into: the beat (speed and where the bars start), how steady it is, how full the music is,
+    and whether it has gone quiet. Everything is measured against the last few minutes, so it adapts to any mixer."""
+
+    def __init__(self):
+        self.win = np.hanning(N).astype(np.float32)
+        freqs = np.fft.rfftfreq(N, 1 / SR)
+        self.low = (freqs >= 30) & (freqs < 150)
+        self.buf = np.zeros(0, np.float32)
+        self.prev = None
+        self.frames = 0                       # how many looks so far
+        keep = int(FPS * 12)
+        self.onset = collections.deque(maxlen=keep)
+        self.lowon = collections.deque(maxlen=keep)
+        self.flux = collections.deque(maxlen=int(FPS * 0.4))
+        self.lflux = collections.deque(maxlen=int(FPS * 0.4))
+        self.rms_sec, self.low_sec, self.on_sec = [], [], []
+        self.history = collections.deque(maxlen=900)    # one score a second, 15 minutes
+        self.loud = collections.deque(maxlen=120)       # loudness a second, 2 minutes
+        self.tempos = collections.deque(maxlen=5)
+        self.bpm, self.steady, self.energy, self.fast, self.quiet = 0.0, 0.0, 0.0, 0.0, False
+        self.level = 0.0
+        self.beat_t, self.period = None, None   # time of a beat (seconds, analysis clock) and its length
+        self.beat_n = 0                         # that beat's number, counted from the first beat found
+        self.bars = [0.0] * 4
+        self.bar_phase = 0
+        self.last_tempo = 0.0
+        self.quiet_for = 0.0
+
+    def feed(self, x, t_end):
+        """x: mono float samples at SR, ending at analysis time t_end (seconds)."""
+        if not len(x):
+            return
+        self.level = max(self.level * 0.85, float(np.sqrt(np.mean(x * x))) if len(x) else 0.0)
+        self.buf = np.concatenate([self.buf, x])
+        n = (len(self.buf) - N) // HOP + 1
+        if n <= 0:
+            return
+        idx = np.arange(n)[:, None] * HOP + np.arange(N)[None, :]
+        fr = self.buf[idx]
+        self.buf = self.buf[n * HOP:]
+        mag = np.abs(np.fft.rfft(fr * self.win, axis=1))
+        lm = np.log1p(100 * mag)
+        prev = self.prev if self.prev is not None else lm[:1]
+        d = np.maximum(np.diff(np.vstack([prev, lm]), axis=0), 0)
+        self.prev = lm[-1:]
+        flux, lflux = d.sum(1), d[:, self.low].sum(1)
+        rms = np.sqrt((fr ** 2).mean(1))
+        pw = (mag[:, self.low] ** 2).sum(1)
+        t0 = t_end - (len(self.buf) - N / 2) / SR - n / FPS   # the time of the middle of the first of these looks
+        for k in range(n):
+            self.flux.append(flux[k]); self.lflux.append(lflux[k])
+            o = max(0.0, flux[k] - sum(self.flux) / len(self.flux))
+            ol = max(0.0, lflux[k] - sum(self.lflux) / len(self.lflux))
+            self.onset.append(o); self.lowon.append(ol)
+            self.rms_sec.append(rms[k]); self.low_sec.append(pw[k]); self.on_sec.append(o)
+            self.frames += 1
+            if len(self.rms_sec) >= int(FPS):
+                self.second(t0 + k / FPS)
+        self.t_last = t0 + (n - 1) / FPS
+        if self.t_last - self.last_tempo >= 1.0 and len(self.onset) >= FPS * 6:
+            self.last_tempo = self.t_last
+            self.tempo()
+
+    def second(self, t):
+        """Once a second: how full the music is, and whether it has gone quiet."""
+        r = float(np.sqrt(np.mean(np.square(self.rms_sec))))
+        db = 20 * np.log10(r + 1e-9)
+        # loudness, plus half the loudness of the bass and drums, plus how busy the rhythm is compared with usual
+        low_db = 10 * np.log10(float(np.mean(self.low_sec)) + 1e-12)
+        busy = min(3.0, float(np.mean(self.on_sec)) / (float(np.mean(self.onset)) + 1e-9))
+        score = db + 0.5 * low_db + 6 * busy
+        self.rms_sec, self.low_sec, self.on_sec = [], [], []
+        self.history.append(score)
+        self.loud.append(db)
+        if len(self.history) >= 45:
+            lo, hi = np.percentile(self.history, 10), np.percentile(self.history, 95)
+            now = float(np.clip((score - lo) / max(1e-6, hi - lo), 0, 1))
+        else:   # not enough to compare yet: judge from loudness alone
+            now = float(np.clip((db + 45) / 30, 0, 1))
+        self.fast += (now - self.fast) * (1 - np.exp(-1 / 2.0))
+        self.energy += (now - self.energy) * (1 - np.exp(-1 / 6.0))
+        usual = float(np.median(self.loud)) if len(self.loud) >= 10 else -20.0
+        silent = db < -55 or db < usual - 18
+        self.quiet_for = self.quiet_for + 1 if silent else 0
+        self.quiet = self.quiet_for >= 2
+
+    def tempo(self):
+        """Every second: the speed (from the last 8 seconds), how steady it is, and where the beats fall."""
+        o = np.array(self.onset, np.float64)[-int(FPS * 8):]
+        o = o / (o.std() + 1e-9)
+        W = len(o)
+        seg = o - o.mean()
+        f = np.fft.rfft(seg, 2 * W)
+        ac = np.fft.irfft(f * np.conj(f))[:W]
+        if ac[0] <= 0:
+            return
+        ac /= ac[0]
+        bpms = np.arange(55, 190.5, 0.5)
+        lag = 60 * FPS / bpms
+        grid = np.arange(W)
+        sc = np.interp(lag, grid, ac) + 0.5 * np.interp(2 * lag, grid, ac)
+        prior = np.exp(-0.5 * (np.log2(bpms / 118) / 0.7) ** 2)
+        k = int(np.argmax(np.maximum(sc, 0) * prior))
+        conf = float(max(0.0, sc[k]))
+        self.steady += (min(1.0, conf) - self.steady) * 0.3
+        self.tempos.append(float(bpms[k]))
+        med = float(np.median(self.tempos))
+        # keep the speed we have unless the new one holds for a few seconds (no flapping between 140 and 93)
+        if not self.bpm or abs(med / self.bpm - 1) > 0.03 and sum(abs(b / med - 1) < 0.03 for b in self.tempos) >= 3:
+            self.bpm = med
+        elif abs(med / self.bpm - 1) <= 0.03:
+            self.bpm += (med - self.bpm) * 0.3
+        if self.steady < 0.2:
+            return
+        # where the beats fall: the phase that lines up best with the hits of the last 6 seconds
+        P = 60 * FPS / self.bpm
+        recent = o[-int(FPS * 6):]
+        L = len(recent)
+        phases = np.arange(0, P, 1.0)
+        score = [np.interp(L - 1 - ph - np.arange(0, L - ph, P), np.arange(L), recent).sum() for ph in phases]
+        ph = float(phases[int(np.argmax(score))])
+        beat = self.t_last - ph / FPS
+        period = 60 / self.bpm
+        if self.beat_t is None or self.period is None:
+            self.beat_t, self.period, self.beat_n = beat, period, 0
+        else:
+            # follow gently, like a drummer listening to the band: small corrections, a jump only when far off
+            m = round((beat - self.beat_t) / self.period)
+            pred = self.beat_t + m * self.period
+            err = beat - pred
+            self.period = period
+            self.beat_t = pred + (0.3 * err if abs(err) < 0.3 * period else err)
+            self.beat_n += m
+        # which beat starts the bar: the one where the kick drum hits hardest, over the last bars
+        lo = np.array(self.lowon, np.float64)[-int(FPS * 8):]
+        lo = lo / (lo.std() + 1e-9)
+        n_beats = int(8 / period)
+        strengths = [0.0] * 4
+        for j in range(n_beats):
+            tb = self.beat_t - j * period
+            i = int(round(len(lo) - 1 - (self.t_last - tb) * FPS))
+            if 0 <= i < len(lo):
+                strengths[self.beat_index(tb) % 4] += float(lo[max(0, i - 2):i + 3].max())
+        self.bars = [0.9 * b + s for b, s in zip(self.bars, strengths)]
+        best = int(np.argmax(self.bars))
+        # many Nigerian grooves hit the kick on every beat, so the bar start is only moved on clear evidence
+        if self.bars[best] > 1.3 * self.bars[self.bar_phase]:
+            self.bar_phase = best
+
+    def beat_index(self, t):
+        """The number of the beat nearest to time t."""
+        return self.beat_n + int(round((t - self.beat_t) / self.period)) if self.period else 0
+
+    def downbeat(self):
+        """The time of a beat that starts a bar (analysis clock), or None."""
+        if self.beat_t is None:
+            return None
+        return self.beat_t + ((self.bar_phase - self.beat_n) % 4) * self.period
+
+
+class Listener:
+    """Runs in the background. source: 'live' (device number) or 'rehearsal' (WAV path). report(dict) is called
+    about four times a second with what was heard."""
+
+    def __init__(self, report):
+        self.report = report
+        self.want = ("off", None, True, None)
+        self.lock = threading.Lock()
+        self.rec, self.recording = None, None   # the service being recorded (live input only), so songs can be learned later
+        threading.Thread(target=self.run, daemon=True).start()
+
+    def use(self, source, what=None, sound=True, record=None):
+        """record: a folder to record the live input into (one WAV a service, at the analysis rate), or None."""
+        with self.lock:
+            self.want = (source, what, sound, record)
+
+    def stop_recording(self):
+        if self.rec:
+            try:
+                self.rec.close()
+            except (OSError, wave.Error):
+                pass
+        self.rec, self.recording = None, None
+
+    def record(self, x, folder, t_wall):
+        if self.rec is None:
+            os.makedirs(folder, exist_ok=True)
+            path = os.path.join(folder, time.strftime("%Y-%m-%d %H-%M", time.localtime(t_wall)) + ".wav")
+            self.rec = wave.open(path, "wb")
+            self.rec.setnchannels(1); self.rec.setsampwidth(2); self.rec.setframerate(SR)
+            with open(path[:-4] + ".json", "w", encoding="utf-8") as f:
+                json.dump({"start": t_wall, "rate": SR}, f)
+            self.recording = path
+        self.rec.writeframes((np.clip(x, -1, 1) * 32767).astype("<i2").tobytes())
+
+    def run(self):
+        have, inp, an, clock0, wall0 = None, None, None, 0.0, 0.0
+        last_report, silent_for = 0.0, 0.0
+        while True:
+            with self.lock:
+                want = self.want
+            if want != have:
+                if inp:
+                    inp.close()
+                self.stop_recording()
+                inp, an, have, silent_for = None, None, want, 0.0
+                if want[0] == "off":
+                    self.report({"ok": False, "on": False, "note": "Off"})
+                elif np is None:
+                    self.report({"ok": False, "on": False, "note": "Listening needs numpy (pip install numpy)"})
+                else:
+                    try:
+                        inp = LiveInput(want[1]) if want[0] == "live" else FileInput(want[1], want[2])
+                        an = Analyser()
+                        clock0, wall0 = time.perf_counter(), time.time()
+                        self.report({"ok": True, "on": True, "note": "Listening", "source": want[0]})
+                    except (OSError, EOFError, wave.Error) as e:
+                        inp = None
+                        self.report({"ok": False, "on": False, "note": f"Could not open the sound: {e}"})
+            if not inp:
+                time.sleep(0.2)
+                continue
+            try:
+                raw = inp.read()
+            except (OSError, wave.Error) as e:
+                self.report({"ok": False, "on": False, "note": f"Sound stopped: {e}"})
+                inp.close()
+                inp, have = None, None
+                time.sleep(1)
+                continue
+            if raw:
+                x = np.frombuffer(raw[:len(raw) - len(raw) % (2 * inp.ch)], dtype="<i2").astype(np.float32) / 32768
+                if inp.ch > 1:
+                    x = x.reshape(-1, inp.ch).mean(1)
+                if inp.rate % SR == 0:
+                    f = inp.rate // SR
+                    x = x[:len(x) // f * f].reshape(-1, f).mean(1)
+                else:
+                    x = np.interp(np.arange(0, len(x), inp.rate / SR), np.arange(len(x)), x).astype(np.float32)
+                # the analysis clock is seconds since listening started; live sound is about 40 ms old when read
+                t_end = time.perf_counter() - clock0 - (0.04 if isinstance(inp, LiveInput) else 0)
+                an.feed(x, t_end)
+                if isinstance(inp, LiveInput) and have[3]:
+                    try:
+                        self.record(x, have[3], wall0 + t_end - len(x) / SR)
+                    except (OSError, wave.Error):
+                        self.stop_recording()
+            now = time.perf_counter()
+            if now - last_report >= 0.25:
+                last_report = now
+                db = an.downbeat()   # analysis clock: seconds since listening began, so time of day is wall0 + db
+                # nothing at all for three seconds: no cable, a muted device, or the wrong device chosen
+                silent_for = 0.0 if an.level > 0.002 else silent_for + 0.25
+                silent = silent_for >= 3
+                note = ("Listening, but no sound is coming in: check the device and the cable" if silent else
+                        "Listening" + (f", {an.bpm:.0f} BPM" if an.bpm and an.steady >= 0.2 else ", no steady beat" if an.frames > FPS * 8 else ""))
+                self.report({
+                    "ok": True, "on": True, "source": have[0], "silent": silent,
+                    "note": note,
+                    "bpm": round(an.bpm, 2), "steady": round(an.steady, 2), "energy": round(an.energy, 3),
+                    "fast": round(an.fast, 3), "quiet": an.quiet, "level": round(min(1.0, an.level * 4), 3),
+                    "downbeat": int((wall0 + db) * 1000) if db is not None and an.steady >= 0.2 else 0,
+                    # a beat and its number, so the app can keep the bar start a person chose
+                    "beat": int((wall0 + an.beat_t) * 1000) if an.beat_t is not None and an.steady >= 0.2 else 0, "beatN": an.beat_n,
+                    "recording": os.path.basename(self.recording) if self.recording else "",
+                    "pos": round(inp.position(), 1) if isinstance(inp, FileInput) else None,
+                    "t": int(time.time() * 1000),
+                })
+            time.sleep(0.01)

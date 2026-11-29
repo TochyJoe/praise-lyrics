@@ -1,0 +1,1649 @@
+[
+ {
+  "title": "Tambira Jehovah",
+  "from": [
+   "Tambira Jehovah.pro"
+  ],
+  "base": "Tambira Jehovah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Tambira Jehovah\nTambira Jehovah"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Iyelele yelele\nIyelele yelele",
+     "Iyelele yelele\nTambira Jehovah"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "4 slides became 3: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Tamuno Be",
+  "from": [
+   "Tamuno Be.pro"
+  ],
+  "base": "Tamuno Be.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Tamuno Be",
+     "Tamuno Be Sikima\n(Beside (our) God)",
+     "Jein Tamuno ofori eh",
+     "Eiye, ye wo oboma\n(Yes (it's true), let's praise Him)"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Meaning: There’s no other God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (1)",
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Tamuno Boma Eh",
+  "from": [
+   "8. Tamuno boma eh.pro"
+  ],
+  "base": "8. Tamuno boma eh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Tamuno boma eh\nTe te tamuno"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Tamuno Eh (God)",
+  "from": [
+   "Tamuno eh (God).pro"
+  ],
+  "base": "Tamuno eh (God).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Tamuno eh (God)\nTamuno eh(God)",
+     "Tamuno(God)\nYou've done so much",
+     "I cannot tell it Tamuno(God)\nTamuno eh(God)",
+     "Tamuno eh(God)\nTamuno(God)",
+     "You′ve done so much\nI cannot tell it Tamuno(God)",
+     "Ayiba eh(God)\nAyiba eh(God)",
+     "Ayiba(God)\nYou've done so much",
+     "I cannot tell it Ayiba(God)\nAyiba eh(God)",
+     "Ayiba eh(God)\nAyiba(God)",
+     "You′ve done so much\nI cannot tell it Ayiba(God)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Tell Am,tell Am,tell Am",
+  "from": [
+   "Tell am,tell am,tell am-LAPTOP-A36PNDUE.pro",
+   "Tell am,tell am,tell am.pro"
+  ],
+  "base": "Tell am,tell am,tell am.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Tell am, tell am, tell am\nI go tell Baba God",
+     "Thank You\nTell am, tell am, tell am",
+     "I go tell Baba God\nThank you",
+     "E she o Baba",
+     "Uwese Oghene me\n(Thank you God)",
+     "Imela o, Chineke mu o\n(Thank you God)",
+     "I go tell Baba God\nThank you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Tell am,tell am,tell am.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Thank You for Fighting My Batt",
+  "from": [
+   "Thank you for fighting my batt 1.pro",
+   "Thank you for fighting my batt.pro"
+  ],
+  "base": "Thank you for fighting my batt 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank you for fighting my battles for me\nJehovah Olugbeja",
+     "Thank you for fighting my battles for me\nJehovah Olugbeja (Jehovah my Defender )"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Thank you for fighting my batt 1.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Countdown Timer",
+  "from": [
+   "Countdown Timer 1.pro",
+   "Countdown Timer.pro"
+  ],
+  "base": "Countdown Timer 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank you for joining us!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Countdown Timer 1.pro).",
+   "empty slides removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Thank You for the Cross, Lord",
+  "from": [
+   "Thank You for the cross, Lord; 1.pro",
+   "Thank You for the cross, Lord;.pro"
+  ],
+  "base": "Thank You for the cross, Lord; 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank You for the cross, Lord\nThank You for the price You paid",
+     "Bearing all my sin and shame\nIn love You came",
+     "And gave amazing grace\nThank You for this love, Lord",
+     "Thank You for the nail-pierced hands\nWashed me in Your cleansing flow",
+     "Now all I know\nYour forgiveness and embrace",
+     "Worthy is the Lamb, seated on the throne\nCrown You now with many crowns",
+     "You reign victorious\nHigh and lifted up, Jesus Son of God",
+     "The Darling of Heaven crucified\nWorthy is the Lamb, Worthy is the Lamb"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Thank You for the cross, Lord; 1.pro).",
+   "16 slides became 8: each part written once.",
+   "full stops and commas at line ends removed (15)",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Thank You Jesus",
+  "from": [
+   "Thank you Jesus.pro"
+  ],
+  "base": "Thank you Jesus.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Thank you Jesus",
+     "C'mon Let your worship rise",
+     "Lift your hands where you are",
+     "And just say thank you Jesus",
+     "We are thank you Lord",
+     "Not just for the things that you do",
+     "But necessarily for who you are",
+     "You are the melodious monarch of the universe",
+     "The heavens and earth adore you",
+     "Eh Olorun Oluwa",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Not just for what you do",
+     "But for who you are",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Eh Olorun",
+     "Oluwa (Oluwa)",
+     "Emi ko",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Not just for what you do",
+     "But for who you are",
+     "Emi Kole",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Say Olorun",
+     "Oluwa (Oluwa)",
+     "Emi ko",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Not just for what you do",
+     "But for who you are",
+     "If you know what you are saying",
+     "C'mon lift it up",
+     "Lift it up",
+     "Lift your hands and mean it",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Eh Olorun",
+     "Jesu o(Oluwa)",
+     "Emi ko",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Not just for what you do",
+     "But for who you are",
+     "Jesu oro godo gan",
+     "Ala fun fun gbo",
+     "Emi Kole",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Eh Olorun",
+     "Oluwa (Oluwa)",
+     "Emi ko",
+     "Emi ko le sai S'ope",
+     "(I cannot do without giving you thanks))",
+     "Not just for what you do",
+     "But for who you are"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Not just for what you do",
+     "Meaning: But for who you are",
+     "Meaning: I can't",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Not just for what you do",
+     "Meaning: But for who you are",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Not just for what you do",
+     "Meaning: But for who you are",
+     "",
+     "Meaning: The God clothed in clean white garment",
+     "Meaning: I can't",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Not just for what you do"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "The things you do are great but I see you"
+    ],
+    "notes": [
+     "Meaning: But for who you are"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Emi Kole"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Emi ko le sai S'ope"
+    ],
+    "notes": [
+     "Meaning: I can't"
+    ]
+   },
+   {
+    "name": "Verse 5",
+    "slides": [
+     "Emi Kole Sai S'ope\nKabiyesi oro godo gan",
+     "Emi Kole Sai S'ope o\nKabiyesi Ala funfun gboo",
+     "Emi Kole Sai S'ope o\nOro mo nise faya tii",
+     "Ye"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Emi Kole Sai S'ope"
+    ]
+   },
+   {
+    "name": "Verse 6",
+    "slides": [
+     "Wo bi ti o ti lo mu mi jade\nIranlowo mi",
+     "Wo bi o se so Egan mi d'ogo o\nIranlowo mi",
+     "Wo bi o se gbekun Loju mi\nTo f'erin ropo",
+     "Iwo ni\nOba awon Oba Olori aye",
+     "Olokun ajobo\nMogaji awon alagbara",
+     "Eni mimo o\nTo'mo iye awon irawo",
+     "(That knows the number of the stars\nOko mi",
+     "Baba mi oko mi\nNot just for what you do",
+     "But for who you are"
+    ],
+    "notes": [
+     "Meaning: See where you brought me out from",
+     "Meaning: My help; Meaning: See how you turned my shame to glory",
+     "Meaning: My help; Meaning: See how you wiped my tears",
+     "Meaning: And replaced with a smile; Meaning: It's all you",
+     "Meaning: King of kings ruler of the earth; Meaning: The river that we worship",
+     "Meaning: The head over all powerful people; Meaning: The holy one",
+     "",
+     "Meaning: My groom; Meaning: My father ,my groom",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 7",
+    "slides": [
+     "When men gave up on me\nI saw your hand",
+     "I saw your hand oo"
+    ]
+   },
+   {
+    "name": "Verse 8",
+    "slides": [
+     "When men shot their doors on me\nI saw you opening gates",
+     "You were opening gates"
+    ]
+   },
+   {
+    "name": "Verse 9",
+    "slides": [
+     "Not just for what you do\nBut for who you are"
+    ],
+    "notes": [
+     "Meaning: I cannot do without giving you thanks"
+    ]
+   },
+   {
+    "name": "Verse 10",
+    "slides": [
+     "Not just for what you do"
+    ]
+   },
+   {
+    "name": "Verse 11",
+    "slides": [
+     "But for who you are"
+    ]
+   },
+   {
+    "name": "Verse 12",
+    "slides": [
+     "Not just for what you do\nBut for who you are",
+     "Emi kole Sai S'ope"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Verse 2",
+   "Verse 3",
+   "Verse 4",
+   "Verse 4",
+   "Verse 5",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 6",
+   "Verse 4",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 7",
+   "Chorus",
+   "Verse 8",
+   "Chorus",
+   "Verse 9",
+   "Chorus",
+   "Verse 10",
+   "Verse 10",
+   "Verse 11",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 12",
+   "Verse 12",
+   "Verse 12"
+  ],
+  "changes": [
+   "122 slides became 84: each part written once, the sung order saved as the song order.",
+   "empty slides removed (35)",
+   "English meanings from the old part names moved to the slide notes (27)",
+   "one-line slides joined into 2-line slides (6)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": [
+   "Verse 6: a line is cut off in your copy after \"s the number of the stars\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "Thank You Jesus",
+  "from": [
+   "Thank you Jesus the owner of m.pro"
+  ],
+  "base": "Thank you Jesus the owner of m.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank you Jesus\nThe owner of my soul",
+     "Alpha and Omega\nYou are worthy to be praised",
+     "In all generation\nThere is no one like you",
+     "Alpha and omega\nYou are worthy to be praised",
+     "You are worthy to be praised oh Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Thank You Lord",
+  "from": [
+   "Thank you Lord 1.pro"
+  ],
+  "base": "Thank you Lord 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank you Lord\nThank you Lord",
+     "For your goodness\nAnd your mercy",
+     "And protection",
+     "Awan DC angels lo tunde\nAwan DC angels lo tunde oo",
+     "For your goodness\nAnd your mercy",
+     "And protection\nAnd provision",
+     "Joy\nPeace",
+     "Grace\nLove"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "That Wonderful Name, Jesus",
+  "from": [
+   "That wonderful Name, Jesus!.pro"
+  ],
+  "base": "That wonderful Name, Jesus!.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "That wonderful Name, Jesus!\nThat wonderful Name, Jesus!",
+     "That wonderful Name, Jesus!\nThere is no other name I know",
+     "The Great Redeemer, Jesus!\nHis blood washed me clean, Jesus!",
+     "And now I am saved, Jesus!\nThere is no other name I know",
+     "The Great Physician, Jesus!\nHis stripes health me, Jesus!",
+     "And now I am whole, Jesus!\nThere is no other name I know",
+     "The Great Lord of host, Jesus!\nHis truth set me free, Jesus!",
+     "I am free indeed, Jesus!\nThere is no other name I know",
+     "5. The Great Provider, Jesus!\nHe supplies my needs, Jesus!",
+     "And now I am full, Jesus!\nThere is no other name I know",
+     "My Great Companion, Jesus!\nAlways by my side, Jesus!",
+     "I have a sure Friend, Jesus!\nThere is no other name I know",
+     "The Soon Coming King, Jesus!\nComing back for me, Jesus!",
+     "I will reign with Him, Jesus!\nThere is no other Name I know",
+     "Let us praise His Name, Jesus!\nName above all names, Jesus!",
+     "Let us shout His Name, Jesus!\nI will sing I will shout, JESUS!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (6)",
+   "empty slides removed (6)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Air I Breathe You Gave",
+  "from": [
+   "The air I breathe you gave 1.pro",
+   "The air I breathe you gave 2.pro"
+  ],
+  "base": "The air I breathe you gave 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The air I breathe you gave\nThe sunlight and the rain",
+     "Vegetation great and small\nNecessities of life",
+     "You gave them all for free\nOghene me do",
+     "See the mountains and the hills\nThe oceans and the caves",
+     "All creation great and small\nThe wonders of your hands",
+     "You gave them all to man\nOghene me do",
+     "So I ask Who am Who am I\nThat you are so mindful of me",
+     "Who am I That you gave your life for me Oghene me do",
+     "Once a wretched soul I was\nA disaster bound to happen",
+     "Lawful captive of the mighty\nHeavy laden with the yoke of sin and shame",
+     "What a tragedy I was\nBut you did something amazing",
+     "You left your throne and glory\nYou paid the price so dearly",
+     "To make me pure and holy\nThis is too good to be real",
+     "But you did it anyway\nOghene me do",
+     "So I ask Who am I\nThat you are so mindful of me",
+     "Who am I That you gave your life for me Oghene me do",
+     "Do do do do\nOghene me do"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The air I breathe you gave 2.pro).",
+   "repeat marks like (x2) moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Angels Are Singing",
+  "from": [
+   "The Angels are Singing 1.pro"
+  ],
+  "base": "The Angels are Singing 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The Angels are Singing\nHosanna in the Highest",
+     "Hosanna in the Highest\nThe Angels are Singing"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "We are Singing\nWe are Jumping",
+     "We're Rejoicing\nWe are Waving"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (1)",
+   "full stops and commas at line ends removed (4)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Angels Bow Down at the Thought of You",
+  "from": [
+   "The angels bow down at the tho.pro"
+  ],
+  "base": "The angels bow down at the tho.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The angels bow down at the thought of You",
+     "The darkness gives way to the light for You",
+     "The price that You paid gives us life brand new",
+     "Hosanna forever we worship You",
+     "For You are the joy that my soul longs for",
+     "The Lamb that was slain for my sins",
+     "And the One I adore",
+     "King of kings, ruler of everything",
+     "Hosanna forever and ever",
+     "We praise You",
+     "We love You",
+     "We need You",
+     "Gotta have You",
+     "You're worthy"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The First Noel the Angels Did Say",
+  "from": [
+   "The First Noel the Angels Did Say 1.pro",
+   "The first Nowell the angel did.pro"
+  ],
+  "base": "The First Noel the Angels Did Say 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The first Noel\nThe angels did say",
+     "Was to certain poor shepherds\nIn fields as they lay",
+     "In fields where they\nLaying their sheep",
+     "On a cold winter's night\nThat was so deep",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "They looked up\nAnd saw a star",
+     "Shining in the East\nBeyond them far",
+     "And to the earth\nIt gave great light",
+     "And so it continued\nBoth day and night",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "And by the light\nOf that same star",
+     "Three wise men came\nFrom country far",
+     "To seek for a King\nWas their intent",
+     "And to follow the star\nWherever it went",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "This star drew nigh\nTo the northwest",
+     "Over Bethlehem\nIt took its rest",
+     "And there it did\nBoth stop and stay",
+     "Right over the place\nWhere Jesus lay",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "Then did they know\nAssuredly",
+     "Within that house\nThe King did lie",
+     "One entered in\nThen for to see",
+     "And found the Babe\nIn poverty",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "Then entered in\nThose wise men three",
+     "Full reverently\nUpon their knee",
+     "And offered there\nIn His presence",
+     "Their gold, and myrrh\nAnd frankincense",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!",
+     "Then let us all\nWith one accord",
+     "Sing praises to\nOur heavenly Lord",
+     "That hath made heaven\nAnd earth of naught",
+     "And with His blood\nMankind hath bought",
+     "Noel Noel Noel Noel!\nBorn is the King of Israel!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The First Noel the Angels Did Say 1.pro).",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Hand of the LORD",
+  "from": [
+   "The hand of the LORD.pro"
+  ],
+  "base": "The hand of the LORD.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The hand of the LORD\nStill writes",
+     "He'll write again\n(And) I'll be here to read it out",
+     "The writing on the wall\nThe Spirit of the LORD still hovers",
+     "Upon the waters\n(And) I am here declaring now",
+     "Let there be light\nThere are kings",
+     "There are kingdoms\nThere are mountains and there are thrones",
+     "But only Yeshua will reign forever\nTo His kingdom there'll be no end",
+     "For Him are all things\nAnd by Him were all things made",
+     "Oh oh oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "17 slides became 9: each part written once.",
+   "full stops and commas at line ends removed (5)",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The King Who Reigns Forever",
+  "from": [
+   "The king who reigns forever.pro"
+  ],
+  "base": "The king who reigns forever.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The king who reigns forever\nOnly You are God",
+     "El Shaddai, Elohim\nYou are God",
+     "Iwo loba awon Oba\nEledumare O",
+     "Oluwa Oluwa\nEtobi l'Oba oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The Blessing",
+  "from": [
+   "The Blessing.pro"
+  ],
+  "base": "The Blessing.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The Lord bless you and keep you\nMake His face shine upon you",
+     "And be gracious to you\nThe Lord turn His face toward you",
+     "And give you peace"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Amen, amen, amen\nAmen, amen, amen"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "May His favor be upon you\nAnd a thousand generations",
+     "And your family and your children\nAnd their children, and their children",
+     "May His presence go before you\nAnd behind you, and beside you",
+     "All around you, and within you\nHe is with you, He is with you",
+     "In the morning, in the evening\nIn your coming, and your going",
+     "In your weeping, and rejoicing\nHe is for you, He is for you"
+    ],
+    "notes": [
+     "Meaning: Bridge 1",
+     "",
+     "Meaning: Bridge 2",
+     "",
+     "Meaning: Bridge 3",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "He is for you, He is for you"
+    ]
+   },
+   {
+    "name": "Verse 2 (2)",
+    "slides": [
+     "He is for you, He is for you\nHe is for you, He is for you",
+     "He is for you, He is for you"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus 1",
+   "Verse 2",
+   "Chorus 2",
+   "Verse 2 (2)",
+   "Chorus 1"
+  ],
+  "changes": [
+   "14 slides became 13: each part written once, the sung order saved as the song order.",
+   "English meanings from the old part names moved to the slide notes (3)",
+   "part names typed into slides removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The King of Glory",
+  "from": [
+   "The King of Glory.pro",
+   "The Lord of Host.pro"
+  ],
+  "base": "The Lord of Host.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The Lord of Host\nThe King of Glory",
+     "Yahweh Sabaoth",
+     "Tidi-didi-didi-di"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The Lord of Host.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "The Lord, Our God is King of Israel",
+  "from": [
+   "The Lord, our God is King of I.pro",
+   "Wetin I go give to You_ (My pr.pro"
+  ],
+  "base": "The Lord, our God is King of I.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The Lord, our God is King of Israel\nThe Lord our God is Mighty",
+     "He's full of grace and mercy\nHe's given us His son, Emmanuel",
+     "Atonement for all of our sins\nA gift to set us all free",
+     "Oh, let the Lord be praised\nLet the Lord be praised",
+     "With all of my heart I will lift up my voice\nAnd to You I will sing",
+     "Wetin I go give to You? (My praise)",
+     "Wetin I go give to You? Eh-eh-eh (my praise)\nWetin I go give to You? (My praise)",
+     "Wetin I go give to You? (My praise)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The Lord, our God is King of I.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "The Lord Reigneth",
+  "from": [
+   "The Lord reigneth let the eart.pro",
+   "The Lord reigneth-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "The Lord reigneth let the eart.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The Lord reigneth let the earth tremble"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He reigneth let the tremble",
+     "He reigns\nHe reigns",
+     "He reigns\nHe reigneth let the earth tremble",
+     "Hallelujah\nIs our heavenly language"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: The Lord reigneth let the eart.pro).",
+   "6 slides became 5: each part written once, the sung order saved as the song order.",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Lord Reigneth",
+  "from": [
+   "The Lord reigneth.pro"
+  ],
+  "base": "The Lord reigneth.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse",
+    "slides": [
+     "The lord reigneth\nBlessed be the name",
+     "Of the Lord\nFor the Lord our God",
+     "Omnipotent\nHe reigneth in MajESTY"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (1)",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Most Excellent King is Jesus",
+  "from": [
+   "The most excellent King is Jes.pro"
+  ],
+  "base": "The most excellent King is Jes.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The most excellent King is Jesus\nShout Hallelujah, Amen"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Amen Hallelujah amen"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "3 slides became 2: each part written once, the sung order saved as the song order.",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Name of Jesus, Higher Than Other Names",
+  "from": [
+   "The name of Jesus, higher than.pro"
+  ],
+  "base": "The name of Jesus, higher than.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The name of Jesus, higher than other names\nKing of all kings"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "The name of Jesus higher than other names\nKing of all Kings, no other name like His",
+     "The name of Jesus higher than other names\nAlpha and Omega, no other name like His"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Every other god they are deader than dead\nJesus died and rose again",
+     "We lift Him higher\nIn Your name every knee shall bow",
+     "In Your name all men are saved\nWe call upon the name",
+     "Call His name\nJesus"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "9 slides became 7: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Name, the Name of Jesus",
+  "from": [
+   "The name, the name of Jesus.pro"
+  ],
+  "base": "The name, the name of Jesus.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The name, the name of Jesus\nIs greater and higher than all names",
+     "It is not an ordinary name\nIt's the name that's full of power and grace",
+     "At the name, all sickness will bow\nDemons tremble at the sound of the name",
+     "It is not an ordinary name\nIt's a name that's full of power and grace",
+     "The name of Jesus, the name of Jesus\nThat name can set you free of all sins",
+     "The mighty name of Jesus, the omnipotent name\nThere's no other name so glorious and great",
+     "The name, the name of Jesus\nIs greater and higher than all names",
+     "It is not an ordinary name\nIt's a name that's full of power and grace",
+     "At the name, all sickness will bow\nDemons tremble at the sound of the name",
+     "It is not an ordinary name\nIt's a name that's full of power and grace",
+     "The name of Jesus, the name of Jesus\nThat name can give you love, joy and peace",
+     "The precious name of Jesus, the victorious name\nThere's no other name so glorious and great",
+     "There is more to the name of Jesus than we all know\nThe name of Jesus brings joy and comfort",
+     "The name of Jesus is a strong tower\nThe righteous runs into it and is saved",
+     "The name, the name of Jesus\nIs greater and higher than all names",
+     "It is not an ordinary name\nIt's a name that's full of power and grace",
+     "At the name, all sickness will bow\nDemons tremble at the sound of the name",
+     "It is not an ordinary name\nIt's a name that's full of power and grace",
+     "The name, the name of Jesus"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The Son of God is Lifted High",
+  "from": [
+   "The son of God is lifted high 1.pro",
+   "The son of God is lifted high.pro"
+  ],
+  "base": "The son of God is lifted high.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The son of God is lifted high",
+     "The son of God is lifted high\n(The son of God is lifted high)"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "Oh, wonderful and glorious\nJesus the son of God is lifted high",
+     "Oh, wonderful and glorious\nJesus the son of God is lifted (His name is Jesus Christ)",
+     "The son of God is magnified"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "The son of God is magnified\n(The son of God is magnified)",
+     "Oh, wonderful and glorious\nJesus the son of God is glorified",
+     "We lift your name higher",
+     "Shout hallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The son of God is lifted high.pro).",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Steadfast Love of the Lord Never Ceases",
+  "from": [
+   "The steadfast love of the Lord.pro"
+  ],
+  "base": "The steadfast love of the Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The steadfast love of the Lord never ceases",
+     "His mercies never come to an end",
+     "They are new every morning",
+     "New every morning",
+     "Great is Thy faithfulness O Lord",
+     "Great is Thy faithfulness"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The Thing Jesus Dey Do",
+  "from": [
+   "The thing Jesus dey do-LAPTOP-A36PNDUE.pro",
+   "The thing Jesus dey do.pro"
+  ],
+  "base": "The thing Jesus dey do.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The thing Jesus dey do\nDey sweet me for body",
+     "Like sugar, like honey\nMake me dey wonder eee",
+     "Hallelujah! Hosanna Halle Halle Hallelujaheee\nHallelujah! Hosanna amen"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: The thing Jesus dey do.pro).",
+   "full stops and commas at line ends removed (1)",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Throne of Mercy is Where We've Come to Bow Down",
+  "from": [
+   "The throne of mercy is where w.pro"
+  ],
+  "base": "The throne of mercy is where w.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The throne of mercy is where we've come to bow down",
+     "The throne of mercy is where we've come to bow down\nThe throne of mercy is where we've come to bow down",
+     "So we worship Yeshua",
+     "So we worship the great I am",
+     "Yes we worship Yahweh\nYes we worship the great I am"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The Victory is Ours As We Sing Unto Jesus",
+  "from": [
+   "The victory is ours as we sing.pro",
+   "The victory is ours as we sing unto Jesus,.pro"
+  ],
+  "base": "The victory is ours as we sing.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The victory is ours as we sing unto Jesus\nHe rejoices when we give worthy praise",
+     "With a shout and a dance, Because the devil is defeated\nOur God is worthy to be praised",
+     "The victory is our as we sing unto Jesus\nHe rejoices when we give worthy praise",
+     "With a shout and a dance, Because the devil is defeated\nOur God is worthy to be praised",
+     "Now Jesus bled and died for our iniquities\nHe gave His grace and His mercy - Paid the price for me",
+     "Oh how I love Him - How I love Him yes I do\nOur God is worthy to be praised",
+     "Come on and shout Halleluja\nIt's the highest praise - Dance the devil is defeated",
+     "He's under my feet - Lift your hand to the heavens\nI have been set free - Clap for my Jesus in victory"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Come on and shout Halleluja\nIt's the highest praise - Dance the devil is defeated",
+     "He's under my feet - Lift hand to the heavens\nI have been set free - Clap for my Jesus in victory"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Clap your hands if you love Jesus\nClap your hands if you really love Jesus"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Yes I love Him - I really really love Him\nYes I love Him - I really really love Him",
+     "Yes I love Him - I really really love Him\nWhoa",
+     "Clap Clap",
+     "I am going to shout Hallelujah\nTo the King of kings",
+     "I am going to shout Hallelujah\nTo the Prince of Peace",
+     "I am going to shout Hallelujah\nTo the Lord of lords",
+     "Shout Hallelujah\nBe of one accord",
+     "Shout Hallelujah",
+     "Glory glory - Glory glory\nGlory glory - Glory glory",
+     "Sing Hallelujah Hallelujah\nHallelujah Hallelujah",
+     "Hallelujah Hallelujah\nHallelujah Hallelujah"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 2",
+   "Verse 3"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: The victory is ours as we sing.pro).",
+   "25 slides became 22: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (3)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "The Word of God in My Mouth (E Dey Work)",
+  "from": [
+   "The word of God in my mouth (e.pro"
+  ],
+  "base": "The word of God in my mouth (e.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "The word of God in my mouth (e dey work)\nThe Spirit of the Lord in my heart (e dey work)",
+     "When I speak in tongues (e dey work)\nEven my tithe and offering (e dey work)",
+     "The Name of Jesus in my mouth (e dey work)\nE dey work, e dey work (e dey work)",
+     "You say \"e dey work\" (e dey work)\nE dey work, e dey work (e dey work)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "The Word of God Never Fails",
+  "from": [
+   "The Word of God Never Fails.pro"
+  ],
+  "base": "The Word of God Never Fails.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The word of God never fails\nThe word of God never falls",
+     "The word of God is the truth\nIt always comes to pass",
+     "Be at rest for with God all things are possible\nWith God all things are possible"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Have you seen the Lord fail? No\nHave you seen the Lord fail? No",
+     "Have you seen the Lord lose?\nHave you seen the Lord fail?"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Surely, surely, surely, it has come to pass\nSurely, surely, surely, it is already done",
+     "Have you seen the word of the king, return to him void?\nHave you seen the word of the king, return to him void?"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Your word is yea and amen, it is the only say\nYour word is yea and amen, it is the only say",
+     "When you say yes no man can say no!"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "You won't fail me, No, No\nYou won't fail me, No, No",
+     "You don't know how to fail\nNothing is hard for Jesus"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Have you seen my Lord lie?\nHave you seen my Lord disappoint?",
+     "Take your Glory, Jesus\nTake your Glory, Jesus"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "There Comes a Time When We Heed a Certain Call",
+  "from": [
+   "There comes a time when we hee.pro"
+  ],
+  "base": "There comes a time when we hee.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "There comes a time when we heed a certain call\nWhen the world must come together as one",
+     "There are people dying\nOh, when it's time to lend a hand to life",
+     "The greatest gift of all",
+     "We can't go on pretending day by day\nThat someone somewhere will soon make a change",
+     "We're all a part of God's great big family\nAnd the truth, you know",
+     "Love is all we need",
+     "We are the world\nWe are the children",
+     "We are the ones who make a brighter day\nSo, let's start giving",
+     "There's a choice we're making\nWe're saving our own lives",
+     "It's true we'll make a better day\nJust you and me",
+     "Well, send them your heart so they'll know that someone cares\nAnd their lives will be stronger and free",
+     "As God has shown us by turning stone to bread\nAnd so we all must lend a helping hand",
+     "We are the world\nWe are the children",
+     "We are the ones who make a brighter day\nSo, let's start giving",
+     "Oh, there's a choice we're making\nWe're saving our own lives",
+     "It's true we'll make a better day\nJust you and me",
+     "When you're down and out\nAnd there seems no hope at all",
+     "But if you just believe\nThere's no way we can fall",
+     "Well, well, well\nLet's realize, oh, that a change can only come",
+     "When we stand together as one",
+     "We are the world\nWe are the children",
+     "We are the ones who make a brighter day\nSo, let's start giving",
+     "There's a choice we're making\nWe're saving our own lives",
+     "It's true we'll make a better day\nJust you and me"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "There is a Word, It Means Praise the Lord",
+  "from": [
+   "There is a word, it means Prai.pro"
+  ],
+  "base": "There is a word, it means Prai.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "There is a word, it means Praise the Lord\nIt′s just one word, the same in every tongue",
+     "There is a word, it means Praise the Lord\nIt's just one word, the same in every tongue"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah\nIs our heavenly language",
+     "Is our heavenly language\nHallelujah",
+     "Is our heavenly language\nIs our heavenly language"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hallelujah\nIs our heavenly language",
+     "Is our heavenly language\nHallelujah",
+     "Is our heavenly language\nHallelujah Oh!",
+     "Hallelujah is a weapon of warfare\nWhen we sing Hallelujah",
+     "Demons tremble\nHallelujah is a weapon of warfare",
+     "When we sing Hallelujah\nDemons tremble",
+     "Oh-oh, Oh-oh\nOh-oh, Oh-oh",
+     "Oh-oh, Oh-oh\nOh-oh",
+     "Hallelujah Oh!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "17 slides became 14: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "There is No Name So Sweet",
+  "from": [
+   "There is no name so sweet.pro"
+  ],
+  "base": "There is no name so sweet.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "There is no name so sweet\nLike Jesus name",
+     "The son of God\nWho died on the cross"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah\nHallelujah"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hallelujah"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "5 slides became 4: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "There is None Holy As the Lord",
+  "from": [
+   "There is none Holy as the Lord 1.pro"
+  ],
+  "base": "There is none Holy as the Lord 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "There is none Holy as the Lord\nThere is none beside Him",
+     "Neither is there any rock like our God\nThere is none Holy as the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "There is Power",
+  "from": [
+   "THERE IS POWER.pro"
+  ],
+  "base": "THERE IS POWER.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "There is power\nThere is power in the name of Jesus Christ",
+     "Demons tremble at the mention of Your name\nAt the mention of Your name",
+     "Every knee must bow\nSome trust in chariots, some trust in horses",
+     "But I put my trust in the name of Jesus\n'Cause every time we call on You",
+     "You always answer\nYou no dey fail",
+     "To them that believe\nHe has given the power",
+     "The power to trample upon serpents and scorpions\nThey will run and not be weary",
+     "They will soar up in the sky"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "There is Prophecy Over Me",
+  "from": [
+   "There is prophecy over me 1.pro"
+  ],
+  "base": "There is prophecy over me 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "There is prophecy over me\nI cannot give up now",
+     "I cannot fail my Lord\nI must fulfill his cause",
+     "There is prophecy over me\nI cannot fail this one",
+     "I cannot fail my Lord\nI must fulfill his cause",
+     "There's a spirit inside me\nHe's the holy ghost",
+     "I cannot fail my Lord\nI must fulfill his cause"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "12 slides became 6: each part written once.",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "There is Something That Makes Me Come Into Your Presence",
+  "from": [
+   "There is something that makes.pro"
+  ],
+  "base": "There is something that makes.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "There is something that makes me come into your presence\nMy Helper"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My helper\nOh, My helper"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "4 slides became 2: each part written once, the sung order saved as the song order.",
+   "empty slides removed (1)",
+   "full stops and commas at line ends removed (3)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Call Wetin I Go Give to You",
+  "from": [
+   "Call Wetin I go give to you.pro"
+  ],
+  "base": "Call Wetin I go give to you.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Wetin I go give to you\nMy Praise"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ }
+]

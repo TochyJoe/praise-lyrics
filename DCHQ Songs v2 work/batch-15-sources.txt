@@ -1,0 +1,419 @@
+
+##### 1 file(s)
+=== I’ll be Here.pro | name: I’ll be Here
+  [Group]
+    I’ll be Here / Worshiping…
+    All of the days of my life
+    I’ll be Here / Lifting Hands
+    Even when It isn’t easy / I’ll be Here
+    Lifting Hands / Even when It isn’t easy
+    I’ll be Here / Lifting Hands
+    Even when It isn’t easy
+    I’ll be Here / Lifting Hands
+    Even when It isn’t easy / I’ll be Here
+    Lifting Hands / Even when It isn’t easy
+    I’ll be Here / Bowing Down
+    All of the days of my life
+
+##### 1 file(s)
+=== (Verse Solo).pro | name: (Verse Solo)
+  [Verse: Solo]
+    I'll just say yes / You lead the way
+    I'm not afraid of what it means for me to say / That this life You gave is not my own
+    I'm trusting You to hear my yes and lead me on
+  [Chorus]
+    Yes Lord, yes Lord, my life is Yours
+  [Verse: Choir]
+    I'll just say yes (yes Lord) / You lead the way (yes Lord)
+    I'm not afraid of what it means for me to say / (that this life You gave) this life You gave
+    (is not my own) is not my own / I'm trusting You to hear my yes and lead me on
+  [Chorus]
+    Yes Lord, yes Lord, my life is Yours / Yes Lord, yes Lord, my life is Yours
+  [Bridge]
+    And there is peace when I say yes
+    I might not see it now but You save the best
+    For all who trust You and obey
+    There is an answer no more delay
+    (empty)
+    (empty)
+    I'll just say yes, yes Lord / Yes Lord, yes Lord, my life is Yours
+    Yes Lord, yes Lord, my life is Yours
+
+##### 4 file(s)
+=== 4. I'll praise in the valley.pro | name: 4. I'll praise in the valley
+  [Group]
+    I'll praise in the valley / Praise on the mountain
+    I'll praise when I'm sure / Praise when I'm doubting
+    I'll praise when outnumbered / Praise when surrounded
+    'Cause praise is the water / My enemies drown in
+    As long as I'm breathing / I've got a reason to
+    Praise the Lord / Oh, my soul
+    Praise the Lord / Oh, my soul
+    I'll praise when I feel it / And I'll praise when I don't
+    I'll praise 'cause I know / You're still in control
+    'Cause my praise is a weapon / It's more than a sound
+    Oh, my praise is the shout / That brings Jericho down
+    I won't be quiet / My God is alive
+    So how could I keep it inside? / Praise the Lord
+    Oh, my soul / Praise the Lord
+=== I'll praise in the valley 3.pro | name: I'll praise in the valley 3
+  [Group]
+    I'll praise in the valley / Praise on the mountain (yeah)
+    I'll praise when I'm sure / And praise when I'm doubting (yes, sir)
+    … I'll praise when outnumbered / Praise when surrounded
+    'Cause praise is the water / My enemies drown in
+    … As long as I'm breathing / I've got a reason to
+    … Praise the Lord / Oh, my soul (c'mon)
+    Praise the Lord / Oh, my soul (hey)
+    I won't be quiet, my God is alive / So how could I keep it inside?
+    Praise the Lord / Oh, my soul
+  [Praise the Lord]
+    (empty)
+=== I'll praise in the valley 1.pro | name: I'll praise in the valley 1
+  [Group]
+    I'll praise in the valley / Praise on the mountain
+    I'll praise when I'm sure / And praise when I'm doubting
+    I'll praise when outnumbered / Praise when surrounded
+    Cause praise is the water / My enemies drown in
+    As long as I'm breathing / I've got a reason to
+    Praise the Lord / Oh, my soul
+    Praise the Lord / Oh, my soul
+    I won't be quiet, my God is alive / So how could I keep it inside?
+=== I'll praise in the valley 2.pro | name: I'll praise in the valley 2
+  [Group]
+    I'll praise in the valley / Praise on the mountain (yeah)
+    I'll praise when I'm sure / And praise when I'm doubting
+    I'll praise when outnumbered / Praise when surrounded
+    'Cause praise is the water / My enemies drown in
+    As long as I'm breathing / I've got a reason to
+    … Praise the Lord / Oh, my soul
+    Praise the Lord / Oh, my soul
+
+##### 1 file(s)
+=== I'll sing your praise.pro | name: I'll sing your praise
+  [Group]
+    I'll sing your praise / Your praise
+    I'll dance and lift you high /  High, high
+  [Chorus]
+    Kosobabire /  Kosi, kosi
+    Komasobabire /  Kosi, kosi
+    Laye yi ati lorun, Jesu mi / Kosobabire
+    Kosoba, Kosobabire / Kosi, kosi
+    Komasobabire / Kosi, kosi
+  [Verse]
+    Your love is so great / You are merciful and gracious
+    You redeem my soul / From every destruction
+    I'll sing Your praise / (Response) Your praise
+    I will dance and lift You high / (Response) High, high
+    You mean so much to me, Jesus / No one like You
+    No one like You / No one like You
+
+##### 2 file(s)
+=== I’m Amazed by what you do.pro | name: I’m Amazed by what you do
+  [Group]
+    I’m Amazed by what you do / I’m Amazed
+    You came Through for Me / Even in my Darkest Moment
+    Baba, you Lit up my World
+    I’m Amazed by how you Care / I’m Amazed
+    You’re so Full of Love / You’ve been Good
+    From Distant Past / And yet, You’re Still doing Good
+    Obinigwe, Obinigwe / Obinigwe
+    Two, Four, Seven / Everyday you come
+    You come through for Me / I had no Essence
+    Had no Meaning / Lord, You Showed up for Me
+    What did I do / To Deserve this kind of Love
+    What did I Do / To Sit at your Right Hand
+    What did I Do / To Deserve this Kind of Love O
+=== Two-four, seven every day you.pro | name: Two-four, seven every day you
+  [Group]
+    Two-four, seven every day you come / You come through for me
+    I had no essence, had no meaning Lord / You showed up for me
+    What did I do to deserve this kind of love / What did I do to sit at your right hand?
+    What did I do to deserve this kind of love
+    Obinigwe( the one who lives in the heavens) / You have done me well
+
+##### 1 file(s)
+=== I’m the one that you love.pro | name: I’m the one that you love
+  [Group]
+    I’m the one that you love / I’m the one that you’ve saved
+    Jesus I am here to say / Thank you
+    For everything you have done / For the battles you have won
+    Oh lord I am here to say / Thank you
+    Thank you Jesus / Thank you Jesus
+    For how you love me Lord / I am here to say
+    Thank you / I am here to say
+     thank you
+    I’m the one that you love / I’m the one that you’ve saved
+    Jesus I am here to say / Thank you
+    For not letting me to fall / For leading me by the hand
+    I and here to say / thank you
+    Thank you Jesus / Thank you Jesus
+    For all you’ve done Lord / I am here to say
+    Thank you / I am here to say
+     thank you
+
+##### 1 file(s)
+=== I’m too oiled to fail.pro | name: I’m too oiled to fail
+  [Group]
+    I’m too oiled to fail / I’m too oiled to fall
+    I’m too oiled to be small / I’m too oiled to be bound
+    I’m too oiled to fear / I’m too oiled to faint
+    I’m too oiled to be caged / I’m too oiled to be stopped
+    He anoints me with oil / My cup runs over
+    He anoints you with oil / Your cup runs over
+  [Refrain]
+    (empty)
+    The Spirit of the Lord is upon me / He has anointed me, to preach the good news
+    The Spirit of the Lord is upon me / He has anointed me, to set the captives free
+    The Spirit of the Lord is upon me / He has anointed me, to mend the broken hearts
+    The Spirit of the Lord is upon me / He has anointed me, to give beauty for asheS
+  [Refrain]
+    (empty)
+    He anoints me with oil / My cup runs over
+    All over you / The oil is flowing
+    The oil is flowing (The oil is flowing) ?
+    You anoint me with oil / My cup runs over
+
+##### 1 file(s)
+=== Trading My Sorrows.pro | name: Trading My Sorrows
+  [Group]
+    I’m trading my sorrows
+    I’m trading my shame / I’m laying them down for the joy of the Lord
+    I’m trading my sickness / I’m trading my pain
+    I’m laying them down for the joy of the Lord / Yes Lord, yes Lord, yes yes Lord
+    Yes Lord, yes Lord, yes yes Lord / Yes Lord, yes Lord, yes yes Lord, Amen
+    I am pressed but not crushed persecuted / not abandoned
+    Struck down but not destroyed / I am blessed beyond the curse for His
+    promise will endure / That his joy’s gonna be my strength
+    Though the sorrow may last for the night / His joy comes with the morning
+    (empty)
+    Trading My Sorrows / I’m trading my sorrows
+    I’m trading my shame / I’m laying them down for the joy of the Lord
+    I’m trading my sickness / I’m trading my pain
+    I’m laying them down for the joy of the Lord
+    Yes Lord, yes Lord, yes yes Lord / Yes Lord, yes Lord, yes yes Lord
+    Yes Lord, yes Lord, yes yes Lord, Amen
+    I am pressed but not crushed persecuted / not abandoned / Struck down but not destroyed / I am blessed beyond the curse for His / promise will endure / That his joy’s gonna be my strength / Though the sorrow may last for the night / His joy comes with the morning
+
+##### 1 file(s)
+=== Imela Chineke mu o.pro | name: Imela Chineke mu o
+  [Group]
+    Imela Chineke mu o
+  [Thank you my God]
+    Imela Onye nwem o / (Thank you my Owner)
+    Imela Chineke,Onye na eme nma / (Thank you Lord,Our good God)
+    Nna imela ooo / (Father Thank you
+
+##### 1 file(s)
+=== mela Imela Imela Okaka Imela C.pro | name: mela Imela Imela Okaka Imela C
+  [Group]
+    Imela OOO / Chineke Imela
+
+##### 2 file(s)
+=== Imela ooo( thank you Lord ) 1.pro | name: Imela ooo( thank you Lord ) 1
+  [Group]
+    Imela ooo( thank you Lord ) / Imela ooo
+    Imela ooo / Imela oo
+=== Imela ooo( thank you Lord ).pro | name: Imela ooo( thank you Lord )
+  [Group]
+    Imela ooo( thank you Lord ) / Imela ooo
+    Imela ooo / Imela oo
+
+##### 2 file(s)
+=== Immortal, invisible, God only wise.pro | name: Immortal, invisible, God only wise
+  [Group]
+    Immortal, invisible, God only wise, / In light inaccessible hid from our eyes,
+    Most blessed, most glorious, the Ancient of Days, / Almighty, victorious, Thy great name we praise.
+    Unresting, unhasting, and silent as light, / Nor wanting, nor wasting, Thou rulest in might;
+    Thy justice like mountains high soaring above / Thy clouds which are fountains of goodness and love.
+    To all life Thou givest, to both great and small; / In all life Thou livest, the true life of all;
+    We blossom and flourish as leaves on the tree, / And wither and perish, but nought changeth Thee.
+    Great Father of Glory, pure Father of Light / Thine angels adore Thee, all veiling their sight;
+  [All laud we would render, O help us to see]
+    ’
+    Immortal, invisible, God only wise, / In light inaccessible hid from our eyes,
+    Most blessed, most glorious, the Ancient of Days, / Almighty, victorious, Thy great name we praise.
+=== Immortal, invisible, God only wise-LAPTOP-A36PNDUE.pro | name: Immortal, Invisible, God Only Wise
+  [Group]
+    Immortal, invisible, God only wise,
+    in light inaccessible hid from our eyes,
+    most blessed, most glorious, / the Ancient of Days,
+    almighty, victorious, / thy great name we praise
+    Unresting, unhasting, and silent as light,
+    nor wanting, nor wasting, thou rulest in might;
+    thy justice like mountains high soaring above / thy clouds, which are fountains of goodness and love.
+    To all life thou givest, to both great and small; / in all life thou livest, the true life of all;
+    we blossom and flourish as leaves on the tree,
+    and wither and perish but naught changeth thee.
+    Great Father of glory, pure Father of light,
+    thine angels adore thee, all veiling their sight;
+    (empty)
+    (empty)
+
+##### 1 file(s)
+=== ODIGI ONYE – Lyrics.pro | name: ODIGI ONYE – Lyrics
+  [Group]
+    In all the earth
+    No one like you / You are good
+    You are great / In all the earth
+    No one like you / You are good
+    You’re the great and mighty God
+  [Sing 2x]
+    (empty)
+    Ancient of days
+    We give you praise / You are good
+    You are great / Ancient of days
+    We give you praise / You are good
+    You’re the great and mighty God
+  [Sing 2x]
+    (empty)
+  [Chorus]
+    Odigi onye gi na ya na chi eze (there is no one with whom you are ruling with oh king) / Onwe gi onye gi na ya na chi n’eligwe (there is no one with whom you are ruling with in heaven)
+    Odigi onye gi na ya na chi eze (there is no one with whom you are ruling with oh king)
+    Onwe gi onye gi na ya na chi n’eligwe (there is no one with whom you are ruling with in heaven)
+    You’re the king of kings and / the lord of lords
+    Eze agu n’echemba (Oh king, The tiger that protects a nation)
+
+##### 2 file(s)
+=== In Christ alone my hope is fou-LAPTOP-A36PNDUE.pro | name: In Christ alone my hope is fou-LAPTOP-A36PNDUE
+  [Group]
+    In Christ alone my hope is found, / He is my light, my strength, my song;
+    This Cornerstone, this solid Ground, / Firm through the fiercest drought and storm.
+    What heights of love, what depths of peace, / When fears are stilled, when strivings cease!
+    My Comforter, my All in All, / Here in the love of Christ I stand.
+    In Christ alone! – who took on flesh, / Fullness of God in helpless babe.
+    This gift of love and righteousness, / Scorned by the ones He came to save:
+    Till on that cross as Jesus died, / The wrath of God was satisfied –
+    For every sin on Him was laid; / Here in the death of Christ I live.
+    There in the ground His body lay, / Light of the world by darkness slain:
+    Then bursting forth in glorious day / Up from the grave He rose again!
+    And as He stands in victory / Sin’s curse has lost its grip on me,
+    For I am His and He is mine – / Bought with the precious blood of Christ.
+    No guilt in life, no fear in death, / This is the power of Christ in me;
+    From life’s first cry to final breath, / Jesus commands my destiny.
+    No power of hell, no scheme of man, / Can ever pluck me from His hand:
+    Till He returns or calls me home, / Here in the power of Christ I’ll stand.
+=== In Christ alone my hope is fou.pro | name: In Christ alone my hope is fou
+  [Group]
+    In Christ alone my hope is found, / He is my light, my strength, my song;
+    This Cornerstone, this solid Ground, / Firm through the fiercest drought and storm.
+    What heights of love, what depths of peace, / When fears are stilled, when strivings cease!
+    My Comforter, my All in All, / Here in the love of Christ I stand.
+    In Christ alone! – who took on flesh, / Fullness of God in helpless babe.
+    This gift of love and righteousness, / Scorned by the ones He came to save:
+    Till on that cross as Jesus died, / The wrath of God was satisfied –
+    For every sin on Him was laid; / Here in the death of Christ I live.
+    There in the ground His body lay, / Light of the world by darkness slain:
+    Then bursting forth in glorious day / Up from the grave He rose again!
+    And as He stands in victory / Sin’s curse has lost its grip on me,
+    For I am His and He is mine – / Bought with the precious blood of Christ.
+    No guilt in life, no fear in death, / This is the power of Christ in me;
+    From life’s first cry to final breath, / Jesus commands my destiny.
+    No power of hell, no scheme of man, / Can ever pluck me from His hand:
+    Till He returns or calls me home, / Here in the power of Christ I’ll stand.
+
+##### 1 file(s)
+=== In humble adoration we bow bef.pro | name: In humble adoration we bow bef
+  [Group]
+    In humble adoration we bow before your throne / As we come before your presence we honour you alone / So we lift up our voices as trumpets heralding you / You are the king of glory so this is what we do
+    We Worship You Today / Father how we love you today and we worship you just because of who you are / o-o-o-o-o-o-o-o-o-h.
+    In humble adoration we bow before your throne / As we come before your presence we honour you alone / So we lift up our voices as trumpets heralding you / You are the king of glory so this is what we do
+    We Worship You Today / We honour you today / We love you today / We seek your face today / We need you today / Hosanna today
+
+##### 1 file(s)
+=== In moments like these, I sing.pro | name: In moments like these, I sing
+  [Group]
+    In moments like these, I sing out a song / I sing out a love song to Jesus
+    In moments like these, I lift up my hands / I lift up my hands to the Lord
+  [Chorus]
+    Singing, "I love You, Lord" / Singing, "I love You, Lord"
+    Singing, "I love You, Lord" / I love You
+
+##### 1 file(s)
+=== In Your presence 1.pro | name: In Your presence 1
+  [Group]
+    In Your presence / That's where I belong
+    In Your presence / O Lord my God
+    Seeking Your face / Touching Your grace
+    In the cleft of the Rock / In Your presence O God
+    In Your presence / That's where I am strong
+    In Your presence / That's where I belong
+    I want to go / Where the rivers
+    Cannot overflow me / Where my feet are
+    On the rock / I want to hide
+    Where the blazing / Fire cannot burn me
+    In Your presence O God
+    I want to hide / Where the flood of
+    Evil cannot reach me / Where I'm covered by the blood
+    I want to be where / The schemes of darkness
+    Cannot touch me / In Your presence O God
+    You might also like / Story of My Life
+    One Direction / Port Antonio
+    J. Cole / Suburban Legends (Taylor’s Version) [From the Vault]
+    Taylor Swift / You are my firm foundation
+    I trust in You all day long / I am Your child
+    And Your servant / And You are my
+    Strength and my song / You're my song
+    Seeking Your face / Touching Your grace
+    In the cleft of the Rock / In Your presence O God
+    In Your presence
+
+##### 1 file(s)
+=== In Your presence I am content.pro | name: In Your presence I am content
+  [Group]
+    In Your presence I am content / In Your presence I am content
+    In Your presence there is light / Expressions of Your life
+    Revelations of Your power and might / In Your presence I can bring
+    My love song offering / I'm in the presence of my King
+    In Your presence I am content / In Your presence I am content
+    In Your presence there is light / Expressions of Your life
+    Revelations of Your power and might / In Your presence I can bring
+    My love song offering / I'm in the presence of my King
+    In Your presence I can bring / My love song offering
+    I'm in the presence of my King / In Your presence there is light
+    Expressions of Your life / Revelations of Your power and might
+    In Your presence I can bring / My love song offering
+    I'm in the presence of my King
+
+##### 3 file(s)
+=== Incredible can’t describe just 1.pro | name: Incredible can’t describe just 1
+  [Group]
+    Incredible can’t describe / just how awesome you are
+    And Awesome’s not enough /  to show how incredible you are
+    Incredible can’t describe just how awesome you are / And Awesome’s not enough to show how incredible you are
+    Ah ah, ah, ah,ah,ah, ah / That’s how great you are
+    You lift me high / You stretch me wide
+    I am greater because of you / You lift me high
+    You stretch me wide / I am bigger because you
+    Ah ah, ah, ah,ah,ah, ah / That’s how great you are
+    You lift me high / You stretch me wide
+    I am greater because of you / You lift me high
+    You stretch me wide / I am bigger because you
+=== Incredible can’t describe just.pro | name: Incredible can’t describe just
+  [Group]
+    Incredible can’t describe just how awesome you are / And Awesome’s not enough to show how incredible you are
+    Incredible can’t describe just how awesome you are
+    And Awesome’s not enough to show how incredible you are
+    Ah ah, ah, ah, ah, ah, ah
+    That’s how great you are
+    You lift me high / You stretch me wide
+    I am greater because of you / You lift me high
+    You stretch me wide / I am bigger because you
+=== Incredible Can't Describe.pro | name: Incredible Can't Describe
+  [Verse 1]
+    Incredible can't describe just how awesome you are / And Awesome's not enough to show how incredible you are
+    Incredible can't describe just how awesome you are / And Awesome's not enough to show how incredible you are
+  [Chorus]
+    Ah ah, ah, ah, ah, ah, ah / That's how great you are
+
+##### 1 file(s)
+=== You have done what no man can.pro | name: You have done what no man can
+  [Group]
+    Is there anything You cannot do / Is there anything too hard for you
+    There′s no mountain You cannot move / Alewileshe
+    Lord is there any sick You cannot heal / Is there any burden You cannot lift
+    There's no battle You cannot win / Oh God
+    You are Alewileshe
+    My Father, my Maker / You never fail me
+    My Cover, Strong tower / You never fail me
+    You have done what no man can do / Alewileshe, Aleshelewi

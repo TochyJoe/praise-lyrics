@@ -1,0 +1,1553 @@
+[
+ {
+  "title": "Chukwu Ihe Nile Ikere Dinma (God, All That You Created Is Good)",
+  "from": [
+   "Chukwu ihe nile ikere dinma (c.pro"
+  ],
+  "base": "Chukwu ihe nile ikere dinma (c.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chukwu ihe nile ikere dinma\nIhe nile ikere, dinma",
+     "Chukwu, ihe niile ikere di mma\n(God, all that you created is good)",
+     "Chukwu ihe niile ikere\nIhe niile ikere, ihe niile ikere di nma"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Odi nma",
+     "Chukwu, ihe niile ikere di nma\n(God, all that you created is good)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "Title completed with the English meaning (the file name was cut off at \"(c\").",
+   "The all-capitals slide that repeated the first line is left out; one-line slides joined; the empty slide removed."
+  ],
+  "check": [
+   "Your copy spells the words several ways (\"nile\" / \"niile\", \"dinma\" / \"di mma\" / \"di nma\", \"ikere\" / \"I kere\"). Left as typed: please confirm the spelling.",
+   "Your copy sings \"Chukwu, ihe niile ikere di mma\" once more just before \"Odi nma\". Go back to the Chorus there if it is sung."
+  ]
+ },
+ {
+  "title": "Chukwu Kere Igwe Na Uwa (God, Creator of Heaven and Earth)",
+  "from": [
+   "Chukwu kere igwe na uwa.pro",
+   "Chukwu kere igwe na uwa 2.pro",
+   "Chukwu kere igwe na uwa 1.pro"
+  ],
+  "base": "Chukwu kere igwe na uwa.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chukwu kere igwe na uwa\n(God, Creator of heaven and earth)",
+     "What you can not do for me does not exist\nAaamen\nHallelujah"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Iloro ihe, ihe loro ihe biara ilom\nOkwa gi loro ihe, ihe loro ihe biara ilom",
+     "I kwusiri ihe biara ikwusi mo\nOkwa gi loro ihe, ihe loro ihe biara ilom",
+     "You make diviners mad\nFrustrate the plans of the enemy\nIloro ihe, ihe loro ihe biara ilom"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies are the same song: made from the fullest one. Its first slide had 5 lines; split so the chorus line typed twice is one slide, sung twice."
+  ],
+  "check": []
+ },
+ {
+  "title": "Chukwu Na No N'elu Igwe (God Who Lives in Heaven)",
+  "from": [
+   "Chukwu na no n’elu igwe 1.pro",
+   "Chukwu na no n’elu igwe.pro",
+   "Chukwu Nna no na eligwe 1.pro",
+   "Chukwu Nna no na eligwe.pro"
+  ],
+  "base": "Chukwu na no n’elu igwe 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chukwu na no n'elu igwe\n(God who lives in heaven)",
+     "Nara ekele mjiri bia\n(We have come to give You thanks)",
+     "Ndimozi nara ekele\n(The angels give you praise)",
+     "Nara ekele mjiri biaaaaa\n(We have come to give You thanks)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "4 copies made into one.",
+   "\"Chukwu na no n'elu igwe\" (2 files) and \"Chukwu Nna no na eligwe\" (2 files) are the same song: made into one from the first, which has an English meaning for every line.",
+   "The English meaning of line 1 (a part name in your copy) is under it, in brackets."
+  ],
+  "check": [
+   "Your other two copies sing it differently: \"Chukwu Nna no na eligwe\" (God in heaven), \"Nara ekele'm jiri bia\" (accept my praises), \"Ndi nmuozi na e ye ekele\". I used \"Chukwu na no n'elu igwe\". Tell me if they should be two songs."
+  ]
+ },
+ {
+  "title": "Medley: Come Let Us Adore Him, O Come All Ye Faithful, Joy to the World and More",
+  "from": [
+   "Come......pro"
+  ],
+  "base": "Come......pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Come\nCome let us adore Him",
+     "Kneel down before Him\nWorship and adore Him"
+    ],
+    "notes": [
+     "Song: Come Let Us Adore Him"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Emmanuel, Emmanuel\nEmmanuel, Emmanuel"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "We worship You"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "O come all ye faithful\nJoyful and triumphant",
+     "O come ye, O come ye\nTo Bethlehem",
+     "Come and behold Him\nBorn the King of angels",
+     "O come let us adore Him\nHim Christ the Lord"
+    ],
+    "notes": [
+     "Song: O Come All Ye Faithful",
+     "",
+     "",
+     "Line 1 sung 3 times"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Joy to the world\nThe Lord is come",
+     "Let earth receive her King\nLet every heart prepare Him room",
+     "And heaven and nature sing"
+    ],
+    "notes": [
+     "Song: Joy to the World",
+     "",
+     "Sung 3 times"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Hark! the herald angels sing\n\"Glory to the newborn King",
+     "Peace on earth, and mercy mild\nGod and sinners reconciled!\"",
+     "Joyful, all ye nations, rise\nJoin the triumph of the skies",
+     "With th'angelic hosts proclaim\n\"Christ is born in Bethlehem!\"",
+     "Hark! the herald angels sing\n\"Glory to the newborn King\""
+    ],
+    "notes": [
+     "Song: Hark! the Herald Angels Sing"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "All hail King Jesus\nAll hail Emmanuel",
+     "He reigns forever\nAnd evermore"
+    ],
+    "notes": [
+     "Song: All Hail King Jesus"
+    ]
+   }
+  ],
+  "order": [
+   "Intro",
+   "Chorus",
+   "Tag",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Tag",
+   "Verse 3",
+   "Outro"
+  ],
+  "changes": [
+   "This file (\"Come.....\") is a Christmas medley: titled as a medley, with \"Song: ...\" in the notes where each song starts.",
+   "The \"Emmanuel\" chant typed 3 times is written once and the song order brings it back; the \"3x\" marks are in the notes.",
+   "\"Let every heart / Prepare him room\" put on one line so the phrase is not split between slides. Normal capitals."
+  ],
+  "check": [
+   "Hark! the Herald Angels Sing: your copy says \"With th'angelic hosts proclaim\"; the hymn is usually sung \"host\". Left as typed.",
+   "O Come All Ye Faithful: your copy ends \"Him Christ the Lord\" (the hymn sings \"Christ the Lord\" after \"O come let us adore Him\"). Left as typed."
+  ]
+ },
+ {
+  "title": "Come and See What the Lord Has Done",
+  "from": [
+   "Come and see what the Lord has.pro",
+   "Come and see what the Lord has-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "Come and see what the Lord has.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Come and see what the Lord has done for me\nHe has taken away my sorrows and now I'm free!"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Agam e buru hallelujah e buru\n(I will carry hallelujah)",
+     "Agam a para hallelujah para o\n(I will carry my praise)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Because of Jesus everyday na shakara I dey do",
+     "Double double heavenly blessings na him I dey receive\n(From Him I receive)",
+     "God Your Grace and mercies always dey follow me"
+    ],
+    "notes": [
+     "Meaning: Because of Jesus everyday I have a life worth showing off"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Aiyee! God has given me victory\nAiyee! He has given me victory",
+     "Hallelujah eh (Halle)"
+    ],
+    "notes": [
+     "",
+     "Repeat"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "If Jesus has given you victory\nCome let's dance, let's give Him praises now"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made into one. Title completed (\"...has done\"). Parts named; the \"[Repeat]\" typed on a slide is in the notes."
+  ],
+  "check": []
+ },
+ {
+  "title": "Come Bless the Lord, All Ye Servants of the Lord",
+  "from": [
+   "Come bless the Lord, all ye se.pro"
+  ],
+  "base": "Come bless the Lord, all ye se.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Come bless the Lord, all ye servants of the Lord\nWho stand by night, in the house of the Lord",
+     "Lift up your hands in the holy place\nAnd bless the Lord, and bless the Lord"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "O taste and see, that the Lord is good\nBlessed is the man, who trusts in Him"
+    ],
+    "notes": [
+     "Line 1 sung 3 times"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "He lifted me up from the miry clay\nHe set my feet on the Rock to stay",
+     "He put a song in my heart to today\nA song of praise, a song of praise"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The \"(3X)\" mark typed on a slide is in the notes. Parts named."
+  ],
+  "check": [
+   "These may be three short songs sung one after another (\"Come bless the Lord\", \"O taste and see\", \"He lifted me up\"). Kept as one, as in your copy.",
+   "\"He put a song in my heart to today\" looks mistyped. Left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "Come Let's Praise the Lord",
+  "from": [
+   "Come let's praise the Lord (Co 1.pro",
+   "Come let's praise the Lord (Co.pro",
+   "Forever and ever my God He is.pro"
+  ],
+  "base": "Come let's praise the Lord (Co 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Come let's praise the Lord\n(Come let's praise the Lord)",
+     "He is Jehovah\n(Talk about His faithfulness)",
+     "He is El-Shaddai\n(Talk about His salvation)",
+     "Spread the news around\n(Talk about of his praise)",
+     "Let us praise the Lord\n(Praise the Lord)"
+    ],
+    "notes": [
+     "Leader sings line 1; everyone answers with the words in brackets"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Forever and ever my God He is the same\nHe'll never change",
+     "From eternity to eternity\nHe'll be my God, ooh, yeah!"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Praise Him!\nThe Lord of lords, Jehovah"
+    ]
+   },
+   {
+    "name": "Vamp 2",
+    "slides": [
+     "Praise Him!\nThe King of kings, Jehovah"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Praise Him, praise Him\nPraise Him, praise Him"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Vamp",
+   "Vamp 2",
+   "Vamp",
+   "Vamp",
+   "Outro",
+   "Outro"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies (one is just the chorus, \"Forever and ever my God He is\") are the same song: made from the fullest.",
+   "The \"Praise Him! / Jehovah\" lines are joined into 2-line slides and the song order sings them as your copy does."
+  ],
+  "check": [
+   "Your copies answer differently: \"Talk about His faithfulness / His salvation / of his praise\" and \"Tell about His faithfulness / Tell the world of His salvation / Tell the world of his praise\". I used the first. Please confirm (\"Talk about of his praise\" looks mistyped)."
+  ]
+ },
+ {
+  "title": "Oluwa E Tobi (Come On, Come On Eh)",
+  "from": [
+   "Come on, come on eh,.pro"
+  ],
+  "base": "Come on, come on eh,.pro",
+  "details": {
+   "artist": "Sammie Okposo"
+  },
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Come on, come on eh\nEverybody clap your hands eh eh clap your hands come on now",
+     "Everybody say clap your hands everybody\nClap your hands everybody eh, eh, eh, eh come on"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Great are you Lord\nThe Universe declares your majesty",
+     "Who can compare we searched all over\nKo seni to dabi re (There no one like you)",
+     "Demons tremble at the mention of your name\nMountains crumble at the sound of your voice",
+     "Our battles are won by the power of your mighty hand\nWe are strong 'cause we have a very big God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwa etobi, etobi o, etobi\nOluwa etobi, etobi o, etobi",
+     "Koseni ta le fi sakawe re o, etobi\nKoseni ta le fi sakawe re o, etobi"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Lord you are great, you are great\nLord you are great, you are great",
+     "There is none compared you with, you are great\nThere is none compared you with, you are great"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Come on, let the horns blow ha ha\nCome on, iyelele, iyelele",
+     "Oluwa etobi ohehe tere sera, sera baba",
+     "You are Alagbada ina\nAlagbada ina that's who you are",
+     "Oba iyanu that's who your name\nEledumare, yes Lord",
+     "Aterere kari Aye come on now\nOlori aye, Olori aye",
+     "Mo juba re o, mo juba re o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Real title Oluwa E Tobi (Sammie Okposo, from Baylor's Nigerian Christian Songs site), with your first words in brackets.",
+   "Parts named (Intro, Verse 1, Chorus, Chorus 2 for its English, Vamp). Your copy shows no repeats, so there is no song order."
+  ],
+  "check": [
+   "\"(There no one like you)\" and \"There is none compared you with\" are left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "Come On Everybody",
+  "from": [
+   "Come on Everybody 1.pro",
+   "Come on Everybody 2.pro"
+  ],
+  "base": "Come on Everybody 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Come on everybody\nCome let's praise the Lord",
+     "For all the things he has done for us"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ka anyi kelee ya\n(Come let us praise him)",
+     "Ka anyi kelee nu ya\n(Come let us praise him now)",
+     "Maka ihe oma\n(For all the good)",
+     "Ihe ahu nke omere\n(The good things he has done)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made from the fuller one. Each Igbo line has its English meaning under it, in brackets.",
+   "Each part typed twice is written once and sung twice by the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Come On, Lift Your Hands in the Holy Temple",
+  "from": [
+   "Come on, lift your hands in th.pro"
+  ],
+  "base": "Come on, lift your hands in th.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Come on, lift your hands in the holy temple\nOf the most high",
+     "We worship you\nWe worship you",
+     "Lift your hands\nAnd say Yahweh"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "He is here, he is here\nHe is here",
+     "Whatever the case is\nWe are seated",
+     "When we cry, you hear us\nYou hear us in the stillness of this worship",
+     "Find your place"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": [
+   "\"Find your place\" (the last slide) may be a leader's cue rather than a sung line. Kept on screen: tell me if it should go to the notes."
+  ]
+ },
+ {
+  "title": "Covenant Keeping God",
+  "from": [
+   "Covenant Keeping God 1.pro"
+  ],
+  "base": "Covenant Keeping God 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Covenant Keeping God\nThere is no one like you",
+     "Alpha and Omega\nThere is no one like you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Crown Him King of Kings",
+  "from": [
+   "CROWN HIM KING OF KINGS 2.pro",
+   "Crown Him King of Kings 1.pro"
+  ],
+  "base": "CROWN HIM KING OF KINGS 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Crown Him King of kings\nCrown Him Lord of lords",
+     "Wonderful, Counselor\nAlmighty God",
+     "Emmanuel\nGod is with us",
+     "He shall reign\nHe shall reign",
+     "He shall reign\nForevermore"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Lord You reign\nLord You reign",
+     "Lord, You reign forevermore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made from the fuller one (it was in capitals), in normal capitals."
+  ],
+  "check": [
+   "Your other copy sings \"The Mighty God\" where this one sings \"Almighty God\", and has no \"Lord You reign\" Tag. I used the fuller copy."
+  ]
+ },
+ {
+  "title": "Daily As I Live",
+  "from": [
+   "Daily as I live.pro"
+  ],
+  "base": "Daily as I live.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Daily as I live\nAs often I breathe",
+     "Let my whole life\nBe expressions of your grace"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "We cry Abba Father\nHallowed be your name",
+     "Hallowed be your name\nHallowed be your name"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Parts named; the empty slide between them removed."
+  ],
+  "check": []
+ },
+ {
+  "title": "Darling Jesus",
+  "from": [
+   "Darling Jesus, darling Jesus.pro"
+  ],
+  "base": "Darling Jesus, darling Jesus.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Darling Jesus, darling Jesus\nOh, my darling Jesus, You are wonderful Lord",
+     "I love You so much, darling Jesus\nOh, my darling Jesus, You are wonderful Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ding Dong Merrily on High",
+  "from": [
+   "Ding-dong, dong.pro"
+  ],
+  "base": "Ding-dong, dong.pro",
+  "details": {
+   "author": "George Ratcliffe Woodward (words)",
+   "publisher": "Public domain"
+  },
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Ding-dong, dong\nDing-dong, dong"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ding-dong, dong\nDing-dong merrily on high",
+     "In heav'n the bells are ringing\nDing-dong verily the sky",
+     "Is riv'n with angel singing\nDing-dong, dong"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Gloria, Hosanna in excelsis!\nGloria, Hosanna in excelsis!"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "E'en so here below, below\nLet steeple bells be swungen",
+     "And \"Io, io, io!\"\nBy priest and people sungen"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Pray you, dutifully prime\nYour matin chime, ye ringers",
+     "May you beautifully rime\nYour evetime song, ye singers"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Gloria\nDing-dong, dong",
+     "Ding-dong, dong\nDing-dong, dong",
+     "Ding-dong, dong\nHosanna in excelsis!"
+    ]
+   }
+  ],
+  "order": [
+   "Intro",
+   "Intro",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Outro",
+   "Chorus"
+  ],
+  "changes": [
+   "Real title Ding Dong Merrily on High (words by George Ratcliffe Woodward, public domain, from hymnary.org). Parts named; the Gloria chorus is written once and the song order brings it back."
+  ],
+  "check": []
+ },
+ {
+  "title": "Do Oghene Do (Thank You Lord)",
+  "from": [
+   "1. Doh ogbene do.........pro"
+  ],
+  "base": "1. Doh ogbene do.........pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Do Oghene Do\n(Thank you Lord)",
+     "Do Oghene Do\nKiri do o",
+     "Iye"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Number \"1.\" and the dots taken out of the title; one-line slides joined."
+  ],
+  "check": []
+ },
+ {
+  "title": "Do You Know the God We Serve",
+  "from": [
+   "Do you know the God we serve.pro",
+   "Do you know the God we serve i.pro",
+   "Do you know the God we serve 1.pro"
+  ],
+  "base": "Do you know the God we serve.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Do you know the God we serve\nIs a mighty God",
+     "Do you know the God we serve\nIs a great great God"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He's the King of kings\nHe's the mighty warrior",
+     "Oh praise His name\nHe's the almighty Father",
+     "This song of praise I bring to You, narekele",
+     "Onyeoma, onyeoma (the good God)\nThat's the God we serve",
+     "Onyeuku, onyeuku (the mighty one)\nThat's the God You are"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "He's a mighty God\nHe's an awesome God",
+     "He's the great deliverer\nWe will praise His name"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 1",
+   "Bridge",
+   "Bridge"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies are the same song: made into one, with the Igbo meanings from your most careful copy.",
+   "\"His the King\" / \"His a mighty God\" written \"He's\", as your careful copy has it. Parts named; the song order is your fullest copy's."
+  ],
+  "check": []
+ },
+ {
+  "title": "Domin Ka Kawo Mu a Wana Rana Yau (Because You've Brought Us Thus Far)",
+  "from": [
+   "Domin ka kawo mu a wana rana y-LAPTOP-A36PNDUE.pro",
+   "Domin ka kawo mu a wana rana y.pro"
+  ],
+  "base": "Domin ka kawo mu a wana rana y-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Domin ka kawo mu a wana rana yau\n(Because You've brought us thus far)"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Mun gode Yesu (Thank You Jesus)\nMun gode Yesu (Thank You Jesus)",
+     "Yesu Sarki (Jesus the King)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made into one. The first line, typed twice, is written once and sung twice by the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Dominion Mandate Is Working",
+  "from": [
+   "Dominion Mandate is working.pro"
+  ],
+  "base": "Dominion Mandate is working.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Dominion Mandate is working\nDominion City is growing",
+     "Everyone is making progress\nAnd that includes me"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "We move forward and upwards\nWe move forward and upwards",
+     "We make progress with giant strides\nWe make progress with giant strides",
+     "We sow seeds in the kingdom\nWe sow seeds in the kingdom",
+     "With testimonies day by day\nWith testimonies day by day"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "The mandate is working\nThe mandate is working",
+     "Dominion Mandate is sweet\nI don taste am see",
+     "Dominion Mandate is working\nThe mandate is working",
+     "E sweet\nE sweet",
+     "Dominion Mandate is sweet\nE sweet"
+    ],
+    "notes": [
+     "Call and response: the leader sings line 1, everyone answers with line 2"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I don taste am see\nI see",
+     "You sef go see\nYou go see",
+     "You go see say e dey sweet\nE dey sweet",
+     "E dey sweet\nE dey sweet",
+     "E sweet\nDominion mandate sweet"
+    ],
+    "notes": [
+     "Call and response: the leader sings line 1, everyone answers with line 2",
+     "",
+     "",
+     "",
+     "\"E sweet\" sung 9 times"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Let me share you a testimony\nWhen I join Dominion City, they took me through Dominion Academy",
+     "Say Dominion City Academy\nDominion City Academy",
+     "Somebody say DCA\nDCA, DCA",
+     "DLI\nDLI",
+     "Encounter\nEncounter",
+     "Maturity\nMaturity",
+     "GLI\nGLI",
+     "And Kairos"
+    ],
+    "notes": [
+     "Leader",
+     "Line 2 is the response",
+     "Line 2 is the response"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Every where you go\nThis mandate go work for you",
+     "Anywhere you go the mandate go work for you!\nAnywhere you go this mandate will work for you"
+    ],
+    "notes": [
+     "",
+     "Line 2 is the response"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Vamp",
+   "Bridge",
+   "Verse 2",
+   "Vamp",
+   "Bridge",
+   "Outro"
+  ],
+  "changes": [
+   "The church's Dominion Mandate song. The \"Call:\", \"Response:\", \"Resp:\" and \":\" labels typed on the slides are in the notes; \"E sweet x9\" is in the notes.",
+   "Lines typed twice in a row are on one 2-line slide; the call-and-response parts are written once and the song order sings them twice, as your copy does.",
+   "\"Dominon city academy\" spelled \"Dominion City Academy\"; the response \"DCA DCA\" is put right after \"Somebody say DCA\" (it was typed after \"DLI\")."
+  ],
+  "check": [
+   "The call-and-response parts were typed twice with small differences (the second time has no \"Dominion Mandate is sweet, I don taste am see\"). Please check the Vamp and Bridge against how they are sung."
+  ]
+ },
+ {
+  "title": "No Higher Calling (Down at Your Feet, Oh Lord)",
+  "from": [
+   "Down at Your feet, oh Lord.pro"
+  ],
+  "base": "Down at Your feet, oh Lord.pro",
+  "details": {
+   "author": "Greg Gulley, Lenny LeBlanc"
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Down at Your feet, oh Lord\nIs the most high place",
+     "In Your presence, Lord\nI seek Your face, seek Your face"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "There is no higher calling, no greater honor\nThan to bow and kneel before Your throne",
+     "I am amazed at Your glory, embraced by Your mercy\nOh Lord, I live to worship You"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "Real title No Higher Calling (writers from Shazam), with your first words in brackets.",
+   "Each part is written once and the song order sings it as your copy does; the small ad libs of the second time (\"Oh, down at\", \"We seek Your face\", \"(Higher calling)\", \"I'm amazed\") are left out."
+  ],
+  "check": []
+ },
+ {
+  "title": "E Ba Mi Gbe Jesu Yi Ga (Join Me to Exalt Jesus)",
+  "from": [
+   "E ba mi gbe Jesu yi ga-LAPTOP-A36PNDUE.pro",
+   "E ba mi gbe Jesu yi ga.pro"
+  ],
+  "base": "E ba mi gbe Jesu yi ga-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "E ba mi gbe Jesu yi ga\n(Join me to Exalt Jesus)",
+     "Een a en\n(Yes pls do)",
+     "Se bi oun l'Oba nla\n(He is the Great King)",
+     "To so 'le aiye ro\n(Who Created the earth)",
+     "Se bi oun L'Oba nla\n(He is the Great King)",
+     "To da gbogbo wa\n(Who created us all)",
+     "Een a en\n(Yes He is)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made from the one whose words were not cut off after the apostrophes. Each Yoruba line has its English meaning under it."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ẹ Ṣé Gan Ni (You Do Well)",
+  "from": [
+   "Ẹ ṣé gan ni.pro"
+  ],
+  "base": "Ẹ ṣé gan ni.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ẹ ṣé gan ni",
+     "Ẹku' ìtọ'jú mí\n(You take care of me)",
+     "Mo m'ore\n(I'm grateful)",
+     "You do well oh\nYou take care of me",
+     "Mo m'ore"
+    ],
+    "notes": [
+     "Meaning: You do well oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning that was a part name is in the notes of the first slide and in the title."
+  ],
+  "check": []
+ },
+ {
+  "title": "E Get One Time Oh, for My Life",
+  "from": [
+   "E get one time oh, for my life.pro",
+   "E get one time oh, for my life 1.pro",
+   "E get one time oh, for my life 2.pro"
+  ],
+  "base": "E get one time oh, for my life.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "E get one time oh, for my life oh eh\n(E be like say my own life no get meaning at all)",
+     "I no get e work oh (work oh)\nI no get money (money eh)",
+     "No food to eat, but when\nI come pray to my God (to my God)",
+     "E come answer my prayer\nE come better my life, butter my bread, sugar my tea",
+     "Now I get work o, I don dey get money\nI don dey chop better food"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I come dey celebrate (hey)\nI come dey jubilate (hey)"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Wetin I go give you back eh (eh I go praise am well well)\nWetin I go give you back eh (eh I go praise am well well)"
+    ]
+   },
+   {
+    "name": "Vamp 2",
+    "slides": [
+     "My God e good o (eh I go praise am well well)\nMy God e good o (eh I go praise am well well)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Vamp 2",
+   "Vamp 2"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies are the same song: made into one. Each part typed several times is written once; the song order sings it as your copies do."
+  ],
+  "check": [
+   "Your copies differ at the end: \"Na wetin I go give you back\" / \"Wetin I go give you back\" (and \"wack\"), and \"(eh e good o well well)\" / \"(eh I go praise am well well)\". I used the two copies that agree. Please confirm.",
+   "One copy sings \"Are you ready, everybody\" and \"You come dey celebrate\" instead of \"I come dey celebrate\". I used \"I\" (two copies)."
+  ]
+ },
+ {
+  "title": "E Ke Eh Eh Eh (Shout Eh Eh Eh)",
+  "from": [
+   "E ke eh eh eh (Shout eh eh eh).pro"
+  ],
+  "base": "E ke eh eh eh (Shout eh eh eh).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "E ke eh eh eh (Shout eh eh eh)\nE ke hallelujah (Shout Hallelujah)",
+     "Ogun orun o (Army of Heaven)\nEsokale wa (come down)",
+     "Ewa bawa se (Come and do it)\nEwo Jesu ninu aiye mi (See Jesus in my life)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "E Mma Mma Imela (Yea You've Been So Good)",
+  "from": [
+   "E mma mma imela (Yea you've be.pro"
+  ],
+  "base": "E mma mma imela (Yea you've be.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "E mma mma imela (Yea you've been so good)\nE mma mma imela (Yea you've been so good)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 slides became 1: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "E Seun Igba Gbogbo (Thank You at All Times)",
+  "from": [
+   "E seun igba gbogbo.pro"
+  ],
+  "base": "E seun igba gbogbo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "E seun igba gbogbo",
+     "E seun ojo gbogbo\n(Thank you every day)"
+    ],
+    "notes": [
+     "Meaning: Thank you at all times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning that was a part name is in the notes of the first slide and in the title."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ebami Gbe Baba Ga (Help Me Lift Our Father Up)",
+  "from": [
+   "Ebami  gbe baba ga ( help me l.pro"
+  ],
+  "base": "Ebami  gbe baba ga ( help me l.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ebami gbe baba ga\n(Help me lift our Father up)",
+     "Egbega Ebami gbe Jesu e gbe ga\n(Lift Him up, help lift Jesus, lift Him up)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning that was on the same line is under its line, in brackets; the title is complete."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ebami Pe Loruke Re (Help Me Call His Name)",
+  "from": [
+   "Ebami pe loruke re.pro",
+   "E ba mi p’oruko re.pro"
+  ],
+  "base": "Ebami pe loruke re.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ebami pe loruke re\n(Help me call His name)",
+     "Emi ni tin je emi ni\n(I am that I am)",
+     "Oloruko nla\n(The one with a mighty name)",
+     "Emi ni ma se beru\n(I am and be not afraid)",
+     "Oloruko nla nla nla nla nla nla nla\n(The one with a mighty mighty mighty mighty name)",
+     "Oyigiyigi yigiyigi kabi o osi\n(Ancient of days you're unquestionable)",
+     "Oba to toto to toto to kari aye\n(The king that rules over the earth)",
+     "Emi ni, Emi ni, Emi ni, mase beru\n(I am, I am, I am, do not be afraid)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "\"Ebami pe loruke re\" and \"E ba mi p'oruko re\" are the same song: made from the fuller one. Each Yoruba line has its English meaning under it, in brackets (they were on the next line, and some slid onto the next slide)."
+  ],
+  "check": [
+   "Your two copies spell it differently (\"Ebami pe loruke re\" / \"E ba mi p'oruko re\", \"tin je\" / \"ti n'je\", \"kabi o osi\" / \"k'abio o si\", \"Oba to toto to\" / \"Oba to to to to\"). I used the fuller copy. Please confirm."
+  ]
+ },
+ {
+  "title": "Ebami Rababa Fun Oba Ogo (Help Turn Around for the King of Glory)",
+  "from": [
+   "Ebami Rababa fun oba Ogo ( hel.pro",
+   "Eba mi rababa fun Oba Ogo oh,.pro"
+  ],
+  "base": "Ebami Rababa fun oba Ogo ( hel.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ebami Rababa fun oba Ogo\n(Help turn around for the King of glory)",
+     "Oba terere terere kariaye\n(The King who stretches across the entire universe\nThe King who is everywhere)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "\"Ebami Rababa fun oba Ogo\" and \"Eba mi rababa fun Oba Ogo oh\" are the same song: made from the one with the fuller English meanings."
+  ],
+  "check": [
+   "Your other copy sings \"Eba mi rababa fun Oba Ogo oh, Oba terere, kari aye\" with the meaning \"(Give God praise, He owns the universe)\". I used the fuller copy. Please confirm."
+  ]
+ },
+ {
+  "title": "Ebube Dike (Glorious Warrior)",
+  "from": [
+   "Ebube dike oh.pro"
+  ],
+  "base": "Ebube dike oh.pro",
+  "details": {
+   "artist": "Chinyere Udoma"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ebube dike oh\n(Glorious warrior)",
+     "Oke mmuo ne ti onwe ya\n(The Great Spirit that flaunts Himself)",
+     "You are, the I am that I am"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are, the great I am\nSo mighty are your works",
+     "You're always turing around doing good\nYou are, the I am that I am",
+     "You are\nYou are, I am that I am"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Oke'osisi ana'm etu gi oh\n(The greatest of all trees, I hail You)",
+     "Alanga na'to agbu\n(The needle that unties knots of bondage)"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Mmuo n'eri mmuo\n(The Spirit that swallows every other spirit)",
+     "Dike na dimkpa n'agha\n(Mighty Man in battle)",
+     "You are, the I am that I am"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Oma taa mara echi, ana'm etu gi oh\n(He who knows today and tomorrow, I salute You)",
+     "O ma taa mara echi\nO wara uzo n'ikpa\n(He who makes a way in the wilderness)",
+     "Echete obi esi'm ike\n(The remembrance of You fills my heart with courage)",
+     "You are, I am that I am"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "You are the great I Am\nSo mighty are works",
+     "You're always turing around doing good\nYou are, the I am that I am"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Verse 3",
+   "Verse 4",
+   "Chorus 2",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Verse 3",
+   "Verse 4",
+   "Chorus 2",
+   "Verse 3",
+   "Verse 4",
+   "Chorus 2"
+  ],
+  "changes": [
+   "Real title Ebube Dike (Glorious Warrior), Chinyere Udoma (from NotJustOk).",
+   "Each part is written once and the song order sings it as your copy does (it was typed out in full, 47 slides).",
+   "The English meanings that were part names are under their Igbo lines, in brackets, like the rest of the song."
+  ],
+  "check": [
+   "\"You're always turing around doing good\" probably means \"turning\". Left as typed: please confirm.",
+   "Chorus 2 says \"So mighty are works\" where the Chorus says \"So mighty are your works\". Left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "Echetaram Ihe Omerem (I Remembered What He Did for Me)",
+  "from": [
+   "Echetaram ihe omerem.pro"
+  ],
+  "base": "Echetaram ihe omerem.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Echetaram ihe omerem\n(I remembered what he did for me)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, onye Obi Oma\n(Jesus, the good God)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "The line typed twice is written once and sung twice by the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "My God Is Good (Double Double)",
+  "from": [
+   "My God Is Good (Double Double).pro",
+   "In the morning when I wake up 1.pro",
+   "In the morning when I wake up.pro"
+  ],
+  "base": "My God Is Good (Double Double).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Eeeh My God is good oh\nEeeh My God is good oh",
+     "Everything na double double oh\nEverything na double double oh",
+     "Promotion double double oh\nYour money double double oh",
+     "Your house double double oh\nYour cars double double oh"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "In the morning when I wake up\nI will sing my praise unto you my Lord",
+     "I will shout I will dance to you\nYou have been my help forever ever"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Eeeh My God is good oh\nEeeh My God is good",
+     "Eeeh your God is good oh\nEeeh your God is good oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies are the same song: made from the one with part names (\"My God Is Good (Double Double)\")."
+  ],
+  "check": [
+   "Your other two copies start with the verse (\"In the morning when I wake up\") and have no \"Your house / Your cars\" line. Start with the Verse if that is how it is sung."
+  ]
+ },
+ {
+  "title": "Eh Eh Eh! (Hallelujah Eh Eh Eh)",
+  "from": [
+   "Eh Eh Eh! x4.pro",
+   "Eh Eh Eh! x4 1.pro"
+  ],
+  "base": "Eh Eh Eh! x4.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Eh Eh Eh!\nHallelujah eh eh eh",
+     "Halle Hallelujah Halle"
+    ],
+    "notes": [
+     "Line 1 sung 4 times, line 2 sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "\"Eh Eh Eh! x4\" and \"Eh Eh Eh! x4 1\" are the same short song: made into one; the \"x4\" / \"x2\" marks are in the notes."
+  ],
+  "check": [
+   "Is this the opening of \"Now Unto the Lamb Upon the Throne\" (which starts the same way)? Kept as its own song."
+  ]
+ },
+ {
+  "title": "Osuba Re Mare O",
+  "from": [
+   "Osuba Re Mare O.pro"
+  ],
+  "base": "Osuba Re Mare O.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Eh, eh, eeh, Osuba Re mare O eh\nOsuba Re mare O eh"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Olorun t'O leh mimi O\nOsuba Re mare O eh"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Oba Adaked'ajo, Oba Oludaabobo mi\nMo gbe iba fun O",
+     "Oh, Oh, Ooh, Mo fori gbale\nMo gbe iba fun O",
+     "Oh, Oh, Ooh, Mo fori gbale"
+    ]
+   },
+   {
+    "name": "Chorus 3",
+    "slides": [
+     "Eh, eeh, Osuba Re mare O eh\nOsuba Re mare O eh",
+     "Osuba Re mare O eh\nEh, eeh, Osuba Re mare O eh",
+     "Osuba Re mare O eh"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Olorun t'O L'agbara O\nOsuba Re mare O eh",
+     "Eh, eeh, Osuba Re mare O eh\nOlorun t'O L'agbara O"
+    ]
+   },
+   {
+    "name": "Bridge 2",
+    "slides": [
+     "O jikan lu'kan pa\nAwokan, Awokan ye O"
+    ]
+   },
+   {
+    "name": "Bridge 3",
+    "slides": [
+     "O jikan lu'kan pa\nOpa kan wo'kan le O"
+    ]
+   },
+   {
+    "name": "Bridge 4",
+    "slides": [
+     "Ojade n'ile Mama tan n'ile O\nOsuba Re mare O eh",
+     "Eh, eeh, Osuba Re mare O eh\nAjinde ati Iye, Emi ni tin je Emi ni"
+    ]
+   },
+   {
+    "name": "Bridge 5",
+    "slides": [
+     "Giga giga giga giga ninu Olola O\nOsuba Re mare O eh",
+     "Eh, eeh, Osuba Re mare O eh"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Osuba Re mare O eh\nEh, eeh, Osuba Re mare O eh"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus 2",
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Chorus 3",
+   "Bridge",
+   "Tag",
+   "Bridge 2",
+   "Tag",
+   "Bridge 3",
+   "Tag",
+   "Bridge 4",
+   "Tag",
+   "Bridge 5",
+   "Tag",
+   "Tag",
+   "Tag",
+   "Tag"
+  ],
+  "changes": [
+   "Each part is written once and the song order sings it as your copy does: the \"Osuba Re mare O eh\" answer that comes after every Bridge line is the Tag.",
+   "Your copy's Bridge 1 / 2 / 3 are now Bridge to Bridge 5, so no slide is typed twice."
+  ],
+  "check": []
+ },
+ {
+  "title": "Now Unto the Lamb Upon the Throne",
+  "from": [
+   "Eh, eh, eh, eh.pro",
+   "Ay ay-ay ay.pro",
+   "_ Eh Eh Eh Eh- now unto the la-LAPTOP-A36PNDUE.pro",
+   "_ Eh Eh Eh Eh- now unto the la.pro",
+   "Now unto the lamb upon the Thr 1.pro",
+   "Now unto the lamb upon the Thr 2.pro"
+  ],
+  "base": "Eh, eh, eh, eh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Eh, eh, eh, eh\nEh, eh, eh, eh",
+     "Eh, eh, eh, eh\nHallelujah eh, eh, eh",
+     "Hallelujah eh, eh, eh"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Now unto the One upon the throne\nWe raise a sound",
+     "We raise a sound\nFor He is God and God alone",
+     "Hallelujah\nHallelujah"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Now unto the One upon the throne\nWe raise a sound",
+     "We raise a sound\nFrom every nation, tribe and tongue",
+     "Hallelujah\nHallelujah"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "For He is worthy\nTo receive glory, honour and praise",
+     "Now unto the One upon the throne\nWe raise a sound",
+     "We raise a sound"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "6 copies made into one.",
+   "Your six copies are the same song: made from the fullest one (\"Eh, eh, eh, eh\", with part names). Its \"Refrain\" is the Chorus."
+  ],
+  "check": [
+   "Your copies differ: two say \"Now unto the One upon the throne\", four say \"the Lamb upon (or unto) the throne\". I used the fullest copy (\"the One\"). Please confirm."
+  ]
+ }
+]

@@ -1,0 +1,337 @@
+[
+ {
+  "title": "Jesu, Iwo L'oni Ogo O",
+  "from": [
+   "Jesu, iwo l’oni ogo o 1.pro",
+   "Awon angeli ti n k’orin (halle.pro",
+   "Jesu, iwo l’oni ogo o.pro"
+  ],
+  "base": "Jesu, iwo l’oni ogo o 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesu, iwo l'oni ogo o\nHallelujah, hallelujah",
+     "Awon angeli ti n k'orin (hallelujah)\nAwon angeli ti n k'orin (hosanna)"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "Each copy had one of the two slides typed twice: each written once, with \"Sung 2 times\" in the notes; a missing \")\" added."
+  ],
+  "check": [
+   "Your copies have only these two slides. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesu Oh, Jesu (Oloruko Aperire)",
+  "from": [
+   "Jesu oh, Jesu 1.pro",
+   "Jesu oh, Jesu.pro",
+   "Jesu Oo Jesu.pro",
+   "Jesu o, Jesu.pro",
+   "Jesu ooo Jesu, Jesu ooo Jesu,.pro",
+   "Jesu oo Jesu. Oloru ko ape.pro"
+  ],
+  "base": "Jesu oh, Jesu 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesu oh, Jesu\nJesu oh, Jesu",
+     "Oloruko aperire, Jesu oh\n(The One whose name opens the way, Jesus oh)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "6 copies made into one.",
+   "Six copies of the one song (typed \"Jesu o\", \"Jesu oh\", \"Jesu ooo\") made into one; the spelling \"Jesu oh\" as in three of them.",
+   "Empty slides and part names that repeat the meaning left out."
+  ],
+  "check": [
+   "Two copies give the meaning of \"Oloruko aperire\" as \"The One whose name opens the way\", one as \"The One whose name brings goodness\". I used the first.",
+   "Your copies have only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesu Yi O (This Jesus)",
+  "from": [
+   "Jesu yi o 1.pro",
+   "Jesu yi o, iwo lo logo mimo.pro"
+  ],
+  "base": "Jesu yi o 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesu yi o\n(This Jesus)",
+     "Iwo lo logo mimo",
+     "Iwo lo logo didan\n(You are the shining glory)",
+     "Iwo lo logo julo\n(You are the most glorious)"
+    ],
+    "notes": [
+     "",
+     "",
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The two copies made one; the meaning \"(This Jesus)\" was a part name: put under the first line; each Yoruba line with its meaning on one slide."
+  ],
+  "check": [
+   "\"Iwo lo logo mimo\" is only in one copy, with no English meaning. Please give its meaning if it should be on the screens."
+  ]
+ },
+ {
+  "title": "Jesus I Love You",
+  "from": [
+   "Jesus I love you.pro"
+  ],
+  "base": "Jesus I love you.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus I love You\nJesus I love You",
+     "Jesus, You're holy, You're beautiful\nNo one dare comes close",
+     "No God can have Your throne\nI say You are holy, You are beautiful"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "One line per slide made two lines per slide; \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "\"No one dare comes close\": kept as typed. Tell me if it should be \"No one dares come close\"."
+  ]
+ },
+ {
+  "title": "Jesus Iye",
+  "from": [
+   "Jesus Iye.pro",
+   "Jesus Iye 1.pro",
+   "Jesus iyeh x3.pro"
+  ],
+  "base": "Jesus Iye.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jesus Iye\nYou have done it again",
+     "Jesus Iye\nIn Your special way",
+     "What was impossible\nYou made possible\nJesus Iye"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus Iye, Jesus Iye, Jesus Iye\nYou have done it for me",
+     "What no man can do\nJesus Iye"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "Three copies (\"Jesus Iye\", \"Jesus Iye 1\", \"Jesus iyeh x3\") made into one: the first gives Verse 1, the second the Chorus (typed twice).",
+   "\"Jesus iyeh... Jesus iyeh!\" (the third copy) is the same words with the dots taken off."
+  ],
+  "check": [
+   "I made the three \"Jesus Iye\" copies one song (Verse 1 from one copy, Chorus from another). Tell me if they are different songs.",
+   "The spelling \"Iye\" (two copies) used; one copy has \"Iyeh\"."
+  ]
+ },
+ {
+  "title": "Jesus, Jesus, I Love Calling Your Name",
+  "from": [
+   "Jesus, Jesus, I love calling Y.pro"
+  ],
+  "base": "Jesus, Jesus, I love calling Y.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, Jesus, I love calling Your name\nJesus, Jesus, everyday Your name is the same"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "When the troubles surround me\nAnd I didn't have to despair",
+     "Lord, You told me that You'd be right there\nSeems like all my problems, they have just begun",
+     "But I'm not gonna worry about it no more\nYou've already won"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I remember the time when I felt so all alone\nWhen I needed You, Jesus, all I had to do was call",
+     "I called You in the morning\nI called You late at night",
+     "But when I went on my knees and called You, Lord\nYou made everything alright"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "Your copy's one part named by the lyrics; the chorus, typed 3 times, written once and the sung order saved as the song order.",
+   "A long line split in two at the comma."
+  ],
+  "check": [
+   "No writer could be confirmed online, so the title is the first line."
+  ]
+ },
+ {
+  "title": "Jesus, Jesus, It Is with Much Pleasure",
+  "from": [
+   "Jesus It Is With Much Pleasure.pro"
+  ],
+  "base": "Jesus It Is With Much Pleasure.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, Jesus, it is with much pleasure\nThat I praise Your name"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "The slide, typed twice, written once and sung twice by the song order; \"Your\" with a capital for the Lord."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesus, Keep Me Near the Cross",
+  "from": [
+   "Jesus, keep me near the cross,.pro"
+  ],
+  "base": "Jesus, keep me near the cross,.pro",
+  "details": {
+   "author": "Fanny Crosby",
+   "year": "1869"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jesus, keep me near the cross\nThere a precious fountain",
+     "Free to all, a healing stream\nFlows from Calv'ry's mountain"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "In the cross, in the cross\nBe my glory ever",
+     "Till my raptured soul shall find\nRest beyond the river"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Near the cross, a trembling soul\nLove and mercy found me",
+     "There the bright and morning star\nSheds its beams around me"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Near the cross! O Lamb of God\nBring its scenes before me",
+     "Help me walk from day to day\nWith its shadows o'er me"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Near the cross I'll watch and wait\nHoping, trusting ever",
+     "Till I reach the golden strand\nJust beyond the river"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Checked word by word against hymnary.org; \"Refrain:\" taken off the slide (the refrain is the Chorus); dashes and punctuation at line ends taken out.",
+   "Your copy types the refrain once and shows no order, so the operator jumps back to the Chorus after each verse."
+  ],
+  "check": [
+   "Hymnals differ on three words; your copy's words are kept: \"raptured soul\" (some hymnals: \"ransomed\"), \"Sheds its beams\" (hymnary.org: \"Shed His beams\"), \"With its shadows\" (hymnary.org: \"shadow\"). Tell me if your hymnbook has the others."
+  ]
+ },
+ {
+  "title": "Jesus, Lover of My Soul",
+  "from": [
+   "Jesus Lover of my soul.pro"
+  ],
+  "base": "Jesus Lover of my soul.pro",
+  "details": {
+   "author": "John Ezzy, Daniel Grul, Stephen McPherson",
+   "artist": "Hillsong Worship",
+   "year": "1992",
+   "number": "1198817"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jesus, lover of my soul\nJesus, I will never let You go",
+     "You've taken me from the miry clay\nSet my feet upon the rock, and now I know"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I love You, I need You\nThough my world may fall, I'll never let You go",
+     "My Saviour, my closest friend\nI will worship You until the very end"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Worship You my Lord\nTill the very end"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "One line per slide made two phrases per slide; \"mirey\" put right as \"miry\" (in added_words).",
+   "Writers, year and CCLI number from hymnary.org and PraiseCharts."
+  ],
+  "check": [],
+  "added_words": [
+   "miry"
+  ]
+ }
+]

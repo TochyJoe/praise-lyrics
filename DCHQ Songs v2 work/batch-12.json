@@ -1,0 +1,648 @@
+[
+ {
+  "title": "Joy Overflow (I Got Joy, Joy, Joy)",
+  "from": [
+   "I got joy, joy, joy.pro"
+  ],
+  "base": "I got joy, joy, joy.pro",
+  "details": {
+   "artist": "Joepraize"
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I got joy, joy, joy\nJoy, joy, joy, joy",
+     "Joy overflow, in my life!"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I come from the kingdom, a beautiful kingdom\nWhere we laugh, and laugh, joy overflow",
+     "There is no sorrow, and there's no weeping\nWe dance, and dance, and dance, joy overflow",
+     "Joy like a river, peace like a fountain\nMy life is greater, greater, greater, joy overflow",
+     "I'm the heritage of God, great things are spoken over me\nMy life is greater, greater, greater, joy overflow"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Ah! I feel alright\nGot the power and the spirit in my life",
+     "Oh, I feel alright\nGot the power and the spirit in my life",
+     "1, 2, I feel alright\nCounting all my blessings, name them one by one by one",
+     "1, 2, 3, 4, I feel alright\nCounting all my blessings, name them one by one by one"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Oh, joy overflow, in my life"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy's one part named by the lyrics: Chorus, Verse 1, Bridge, Outro.",
+   "Title \"Joy Overflow\" and the artist (Joepraize) from Lyreka; the first line kept in brackets."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Have a Father Who Sits in Heaven",
+  "from": [
+   "I have a father who sits in he.pro"
+  ],
+  "base": "I have a father who sits in he.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have a Father who sits in heaven\nA Father who loves me dearly",
+     "A Father who holds my future\nOh oh oh oh",
+     "My Father calls me His baby\nHe said I'm the apple of His eyes oh",
+     "He said I am one with Him forever\nOh oh oh oh"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Father eh eh\nFather eh eh eh eh eh eh",
+     "I hail Your name\nI hail Your name everyday oh",
+     "Everyday oh"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "The chorus, typed twice with the lines paired differently, written once and sung twice in the song order.",
+   "\"Father\" with a capital."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Have a Reason to Praise the Lord",
+  "from": [
+   "I have a reason to praise the.pro"
+  ],
+  "base": "I have a reason to praise the.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I have a reason to praise the Lord\nI have a reason to praise Ebubedike",
+     "I have a reason to praise the Lord\nFor He has taken away my shame",
+     "He's given peace and victory, yeah\nI have a reason to praise the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Have a Very Big God",
+  "from": [
+   "I have a very big God.pro"
+  ],
+  "base": "I have a very big God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I have a very big God\nA very big God Oh",
+     "He no dey fall my hand\nHe's always on my side",
+     "A very big God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Have Come to Give You Back",
+  "from": [
+   "I Have Come To Give You Back.pro"
+  ],
+  "base": "I Have Come To Give You Back.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have come, to give back to You\nYes I have come, to say thank You Lord",
+     "I have to come, to give back to You\nYes, I have come to say thank You Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Take all the praise, take all the praise\nTake all the praise, You deserve",
+     "Take all the praise, take all the praise\nYes, I have come to say thank You Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals; \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Verse 1: the second slide is typed \"I have to come\" (the first \"I have come\"). Left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "I Have More Than a Song",
+  "from": [
+   "I have more than a song 1.pro"
+  ],
+  "base": "I have more than a song 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have more than a song\nToday",
+     "I brought myself\nI am the sacrifice",
+     "I have more than a song\nToday",
+     "I brought myself\nI am Your worship"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Receive this living sacrifice\nI am Your worship",
+     "Accept this living sacrifice\nI am Your worship"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "I am Your worship\nI am Your sacrifice"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Leave me at the altar with my Father\nLeave me at the altar with my Father"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Leave me at the altar with my Father"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Vamp",
+   "Vamp",
+   "Vamp",
+   "Tag",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Vamp"
+  ],
+  "changes": [
+   "Your copy's 59 slides written as parts, each once; the song order sings it as your copy does.",
+   "\"Your\" with a capital for the Lord."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Have Searched Everywhere (There's Nobody to Compare)",
+  "from": [
+   "I have searched everywhere,  t.pro",
+   "I have searched everywhere,  t 1.pro",
+   "I have searched everywhere.pro",
+   "I have searched everywhere 1.pro"
+  ],
+  "base": "I have searched everywhere,  t.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have searched everywhere\nThere's no one more beautiful",
+     "You are beautiful",
+     "I have searched all around\nThere's nobody to compare",
+     "Ah yah yah, ah yah\nNo one be like You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "North to south, east to west\nThere's nobody to compare",
+     "Here and there, everywhere\nThere's nobody to compare",
+     "Left, right, center\nThere's nobody to compare"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Nobody\nNo!"
+    ],
+    "notes": [
+     "\"Nobody\" is sung 16 times, then \"No!\""
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Ayaya o\nAyaya oh",
+     "Abasi Ibom ayah oh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "4 copies made into one.",
+   "Made from the fullest copy (the only one with \"Abasi Ibom ayah oh\"); the lines paired so each slide is one phrase.",
+   "\"(x16)\" taken off the slide and put in the notes."
+  ],
+  "check": [
+   "Your copies sing \"no one more beautiful\" (two), \"no one so beautiful\" and \"nobody so beautiful\". I used \"no one more\": please confirm.",
+   "Two copies sing \"Ah yah yah, ah yah\", two \"Ayaya aya\". I used the first. One copy marks \"Nobody\" x8, the others x16."
+  ]
+ },
+ {
+  "title": "I Have Seen the Lord's Goodness",
+  "from": [
+   "I have seen the Lord’s goodnes.pro"
+  ],
+  "base": "I have seen the Lord’s goodnes.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I have seen the Lord's goodness\nHis mercies and compassion",
+     "I have seen the Lord's goodness\nHallelujah, praise the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The two one-line slides made into one 2-line slide; the commas and full stops at the ends taken out."
+  ],
+  "check": []
+ },
+ {
+  "title": "I Speak Jesus (I Just Wanna Speak the Name of Jesus)",
+  "from": [
+   "I just wanna speak the name of 1.pro",
+   "I just want to speak the name.pro",
+   "I just wanna speak the name of.pro"
+  ],
+  "base": "I just wanna speak the name of 1.pro",
+  "details": {
+   "author": "Jesse Reeves, Dustin Smith, Carlene Prince, Raina Pratt, Kristen Dutton, Abby Benton",
+   "artist": "Charity Gayle",
+   "number": 7136201
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I just wanna speak the name of Jesus\nOver every heart and every mind",
+     "'Cause I know there is peace within Your presence\nI speak Jesus"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I just wanna speak the name of Jesus\n'Til every dark addiction starts to break",
+     "Declaring there is hope and there is freedom\nI speak Jesus"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Your name is power\nYour name is healing",
+     "Your name is life\nBreak every stronghold",
+     "Shine through the shadows\nBurn like a fire"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "I just wanna speak the name of Jesus\nOver fear and all anxiety",
+     "To every soul held captive by depression\nI speak Jesus"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Shout Jesus from the mountains\nJesus in the streets",
+     "Jesus in the darkness, over every enemy\nJesus for my family",
+     "I speak the holy name\nJesus"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "The words as two copies type them (\"wanna\"); the song order from the copy that sings the whole song (\"I just want to speak the name\").",
+   "The backing echoes typed in one copy (\"(oh)\", \"(Jesus)\") left out, as in the other copies.",
+   "Title, writers and CCLI number from PraiseCharts."
+  ],
+  "check": [
+   "One copy sings \"Burn like the fire\" once; the others \"Burn like a fire\". I used \"a fire\"."
+  ]
+ },
+ {
+  "title": "I Know a God Who's Merciful and Kind",
+  "from": [
+   "I know a God, who's merciful a.pro"
+  ],
+  "base": "I know a God, who's merciful a.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I know a God, who's merciful and kind\nFaithful and gracious",
+     "I'm the apple of His eyes\nThe thought that fills His heart",
+     "Every morning, noon and night\nHe loved me when I didn't care",
+     "And was patient till I came\nRunning back into His arms",
+     "Look how He turned my life around\nMade me a shining star",
+     "His glory to reveal"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "I will worship Him forever\nLove Him forever because",
+     "This God is too good oh"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Don't look too far to see\nHow good He is, just look at me",
+     "He took me from the miry clay\nSet my foot upon the rock",
+     "I'm standing in His righteousness\nHe took away my sin and shame",
+     "Gave me a brand new name\nHis beloved and the redeemed",
+     "Look how He turned my life around\nMade me a shining light",
+     "His glory to reveal"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Jesus You're too good oh\nJesus You're too much oh",
+     "His grace is too much oh\nHis love is so deep oh",
+     "I don't deserve You",
+     "But I am grateful\n(Always)",
+     "I don't deserve it\n(No no)",
+     "But You love me anyway\nSo I worship You forever",
+     "Love You forever\nThis God is too good oh",
+     "Look what You've done for me\nSee how You set me free",
+     "How You washed me in Your precious blood Jesus"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "You are too good oooh\nHe's so good Jesus",
+     "You're too good oh\nWonderful",
+     "Glorious Jesus"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "Your copy's 41 slides written as parts, each once; the song order sings it as your copy does.",
+   "\"He\", \"His\" and \"You\" with capitals for the Lord; \"Every Morning\" in normal capitals.",
+   "A part name that was only a line of the song (\"I don't deserve you\") taken out."
+  ],
+  "check": [
+   "Verse 1 ends \"a shining star\", Verse 2 \"a shining light\". Kept as typed: please confirm.",
+   "No title or writer found online; the title is the first line. If you know the song's name, tell me."
+  ]
+ },
+ {
+  "title": "I Love the Lord",
+  "from": [
+   "I love the Lord-LAPTOP-A36PNDUE.pro",
+   "I love the Lord.pro",
+   "I love you Lord 1.pro"
+  ],
+  "base": "I love the Lord-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I love the Lord\nI'm gonna lift up and praise His holy name"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "There was a time, a time when I was hungry\nThere was a time, a time when I was sick",
+     "There was a time, I didn't think that I could take it\nBut you know the Lord He knew, that I would make it!",
+     "Everybody has a story, everybody has a tale\nEverybody has a time when they succeed and they fail",
+     "Everybody has a purpose, everybody has a plan"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Made from the fullest copy; the one-line slides of the verse paired into 2-line slides; normal capitals."
+  ],
+  "check": [
+   "Two copies sing \"I love You Lord ... praise Your holy name\", one \"I love the Lord ... praise His holy name\". I used \"the Lord\" and \"His\": please confirm.",
+   "The verse stops after \"Everybody has a purpose, everybody has a plan\". Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I Love You, I Love You, Jehovah",
+  "from": [
+   "I love You, I love You 1.pro"
+  ],
+  "base": "I love You, I love You 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I love You\nI love You",
+     "Jehovah\nI praise You",
+     "I praise You\nJehovah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals; named with \"Jehovah\" so it is not mixed up with \"I Love You, I Love You (I Love You Lord Today)\"."
+  ],
+  "check": [
+   "Your copy has only these three slides. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I Love You, I Love You (I Love You Lord Today)",
+  "from": [
+   "I love you, I love you.pro"
+  ],
+  "base": "I love you, I love you.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I love You, I love You\nI love You Lord today",
+     "Because You care for me\nIn such special way"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "That's why I praise You\nI lift You up and I magnify Your name",
+     "That's why my heart is filled with praise"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "My heart, my mind, my soul belongs to You\nYou paid the price for me, way back on Calvary"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "The chorus, typed twice, written once and sung twice in the song order; the empty slide taken out.",
+   "\"You\" and \"Your\" with capitals for the Lord; \"That ís\" typed \"That's\"."
+  ],
+  "check": [
+   "Verse 1: \"In such special way\" may be missing \"a\". Left as typed: please confirm.",
+   "The second chorus is typed \"I lift You up, I magnify Your name\" (without \"and\"). I used the first chorus for both."
+  ]
+ },
+ {
+  "title": "Goodness of God (I Love You Lord)",
+  "from": [
+   "2. I love you Lord for Your me.pro",
+   "I love You, Lord 1.pro"
+  ],
+  "base": "2. I love you Lord for Your me.pro",
+  "details": {
+   "author": "Ed Cash, Jason Ingram, Ben Fielding, Jenn Johnson, Brian Johnson",
+   "artist": "Bethel Music, Jenn Johnson",
+   "number": 7117726
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I love You, Lord\nOh, Your mercy never failed me",
+     "And all my days, I've been held in Your hands\nFrom the moment that I wake up",
+     "Until I lay my head\nOh, I will sing of the goodness of God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "All my life You have been faithful\nAll my life You have been so, so good",
+     "With every breath that I am able\nOh, I will sing of the goodness of God"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I love Your voice\nYou have led me through the fire",
+     "In darkest night You are close like no other\nI've known You as a Father",
+     "I've known You as a Friend\nOh, I have lived in the goodness of God"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Made from the copy with the clearer line breaks (\"I love You, Lord 1\"); the chorus, typed twice, written once and sung twice in the song order.",
+   "Title, writers and CCLI number from Bethel Music, hymnary.org and PraiseCharts."
+  ],
+  "check": [
+   "Verse 1: one copy sings \"for Your mercies never fail me\", the other \"Oh, Your mercy never failed me\". I used the second: please confirm."
+  ]
+ }
+]

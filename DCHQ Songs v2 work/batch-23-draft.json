@@ -1,0 +1,680 @@
+[
+ {
+  "title": "My Jesus, My Saviour",
+  "from": [
+   "My Jesus, my Saviour,.pro"
+  ],
+  "base": "My Jesus, my Saviour,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My Jesus, my Saviour\nLord, there is none like you",
+     "All of my days\nI want to praise",
+     "The wonders of your mighty love",
+     "My comfort, my shelter\nTower of refuge and strength",
+     "Let every breath\nAll that I am",
+     "Never cease to worship you",
+     "Shout to the Lord all the Earth, let us sing\nPower and majesty, praise to the King",
+     "Mountains bow down and the seas will roar\nAt the sound of your name",
+     "I sing for joy at the work of your hands\nFor ever I'll love you, for ever I'll stand",
+     "Nothing compares to the promise I have in you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (13)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Jesus Today",
+  "from": [
+   "My Jesus today, 1.pro",
+   "My Jesus today,.pro"
+  ],
+  "base": "My Jesus today, 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My Jesus today\nMy Jesus tomorrow",
+     "My Jesus forever\nYou are a wonderful God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: My Jesus today, 1.pro).",
+   "full stops and commas at line ends removed (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Soul Bless the Lord",
+  "from": [
+   "My soul bless the Lord x3.pro"
+  ],
+  "base": "My soul bless the Lord x3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My soul bless the Lord\nOh my soul bless the Lord",
+     "You've been good, so good\nOh my soul bless the Lord",
+     "I will bless the Lord\nOh my soul",
+     "And all that is within me\nMy soul bless the Lord",
+     "Oh my soul bless the Lord!"
+    ],
+    "notes": [
+     "Sung 3 times; Sung 2 times",
+     "Sung 3 times; Sung 2 times",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Soul Now Magnifies the Lord",
+  "from": [
+   "My soul now magnifies the Lord.pro"
+  ],
+  "base": "My soul now magnifies the Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My soul now magnifies the Lord\nAnd my spirit praise His Name",
+     "Even death could not hold Him captive\nEven in the grave, He is Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)",
+   "empty slides removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Victory is in Your Blood",
+  "from": [
+   "My victory is in Your Blood.pro",
+   "My victory is in Your Blood-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "My victory is in Your Blood.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My victory is in Your Blood\nMy confidence is in Your Name",
+     "You took the shame so I can shine\nSo much You did without a Price",
+     "Ese ese, ese oo\nEma se",
+     "Ese Olugbala, ese oo\nEma se",
+     "This is not just a lovely song\nThis is the story of my days",
+     "I'm a product of Your Grace\nI wouldn't be here without Your Love",
+     "That's why I sing"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ese ese, ese oo\nEma se"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I just want to thank You for Your Love\nFor the Perfect Sacrifice",
+     "You made for me on the Cross\nI just want to thank You",
+     "Lord, I just want to thank You\nFor the blood You shed",
+     "That set me free and made me live\nO Lord I'm grateful",
+     "Lord, where would I be without You\nLord, where would we be without You",
+     "O I'm grateful, I'm grateful\nEse o"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "After all is said and done\nI'm who I am because of You",
+     "What can I give for all this Love\nWhat can I say, but give You thanks"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: My victory is in Your Blood.pro).",
+   "24 slides became 16: each part written once, the sung order saved as the song order.",
+   "empty slides removed (3)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na Ba Ka Tuwo Ba Ka Chi",
+  "from": [
+   "Na ba ka tuwo ba ka chi,Har sh.pro"
+  ],
+  "base": "Na ba ka tuwo ba ka chi,Har sh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na ba ka tuwo ba ka chi\nHar shinkafa ma ba ka so ba",
+     "Hadda koko ma habba sam-sam\nSai godiya kake so!",
+     "Sai godiya Yesu\nZan kawo, Zan kawo maka lallai"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (5)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na Me Know Wetin God Do for Me",
+  "from": [
+   "Na me know wetin God do for me.pro",
+   "Na me know wetin God do for me 1.pro"
+  ],
+  "base": "Na me know wetin God do for me 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na me know wetin God do for me o\nThat's why I dey praise am"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Na me know wetin God do for me 1.pro).",
+   "2 slides became 1: each part written once.",
+   "one-line slides joined into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na So So Wonder",
+  "from": [
+   "Na so so wonder.pro"
+  ],
+  "base": "Na so so wonder.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na so so wonder\nJesus Dey do?"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "E butter my bread\nE Sugar my tea"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "4 slides became 2: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na Wetin I Do Wey Make You Love Me So",
+  "from": [
+   "Na wetin I do wey make you love me so.pro"
+  ],
+  "base": "Na wetin I do wey make you love me so.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse",
+    "slides": [
+     "Na wetin I do wey make you love me so\n(Wetin I do wey make you love me so)",
+     "You died on the cross just because of me\n(You died on the cross because of me)",
+     "You shared your blood just because of me\n(Oh yea, because of me)",
+     "You are bigger than what people say\nAnd forever you will be my God"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You too dey bless me ooh\nNa so you love me ooh, eh"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Na Wetin I Go Give Back",
+  "from": [
+   "Na Wetin I Go Give Back.pro"
+  ],
+  "base": "Na Wetin I Go Give Back.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na wetin I go give back to my God?\nI go praise Am well well",
+     "My God is good o, eh\nE good o, well well",
+     "My God is good o, eh\nE good o, well well",
+     "Double double\nYour blessings double double",
+     "My God is good o, eh\nE good o, well well"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Na Who Be the Mighty God (Say)",
+  "from": [
+   "Na who be the mighty God (say).pro"
+  ],
+  "base": "Na who be the mighty God (say).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Na who be the mighty God (say)\nJesus na Jesus"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Who be the mighty mighty God\nJesus na Jesus"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Call am oga (oga)\nCall am oga eh (oga)",
+     "Call am oga (oga)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "6 slides became 4: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na Wonder, Na Wonder",
+  "from": [
+   "Na wonder, Na Wonder.pro"
+  ],
+  "base": "Na wonder, Na Wonder.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na wonder, Na Wonder"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 slides became 1: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Na You Be the Mighty God",
+  "from": [
+   "Na you be the mighty God.pro"
+  ],
+  "base": "Na you be the mighty God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Na you be the mighty God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Nanowei Nanowei",
+  "from": [
+   "Nanowei Nanowei.pro"
+  ],
+  "base": "Nanowei Nanowei.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nanowei Nanowei\n(God our owner)",
+     "Ogonomo kiri mose\n(The owner of the heaven and the earth)",
+     "Nanowei\n(The owner of everything)"
+    ],
+    "notes": [
+     "",
+     "Meaning: God our owner",
+     "Meaning: The owner of the heaven and the earth"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ndi M'ozi _ I Will Enter His Gates",
+  "from": [
+   "Ndi M'ozi _ I Will Enter His Gates.pro"
+  ],
+  "base": "Ndi M'ozi _ I Will Enter His Gates.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ndi m'ozi na madu nenye ekele\nNdi m'ozi na madu nenye ekele",
+     "Ndi m'ozi na madu nenye ekele\nWorthy, worthy, worthy is the Lamb"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I will enter His gates with thanks\nI will enter His courts with praise",
+     "I will say this is the day\nThis is the day that the Lord has made"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ndi Muozi B'eligwe",
+  "from": [
+   "Ndi muozi b’eligwe.pro"
+  ],
+  "base": "Ndi muozi b’eligwe.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ndi muozi b'eligwe\n(The angels in heaven)",
+     "Ha na asi Hallelujah\n(They are saying Hallelujah)",
+     "Jehovah emeliwo\n(Jehovah has won)",
+     "Omelowo\n(He has done it)"
+    ],
+    "notes": [
+     "",
+     "Meaning: The angels in heaven",
+     "",
+     "Meaning: Jehovah has won"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Glory, Honor, Power",
+  "from": [
+   "Ndi Muozi bi n’igwe ha na asi.pro",
+   "Glory, honor, power.pro"
+  ],
+  "base": "Glory, honor, power.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Glory, honor, power\nTo the one who reigns forever, amen, amen",
+     "Blessings and praises\nTo the lamb of God forever amen",
+     "Amen\nGlory, honor, power",
+     "To the one who reigns forever, amen, amen\nBlessings and praises",
+     "To the Lamb of God forever, amen",
+     "Ndi mo ozi bi n'igwe, ha nasi Halleluyah\n(The Angels in Heaven sing Hallelujah)",
+     "Ha nasi Halleluyah (They sing Hallelujah)",
+     "Jehovah emeliwo",
+     "Omeliwo\n(Jehovah has prevailed, He has Prevailed)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Glory, honor, power.pro).",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ndimozi Binigwe",
+  "from": [
+   "Ndimozi binigwe-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "Ndimozi binigwe-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ndimozi binigwe\nAnasi halleluyah",
+     "Anasi halleluyah\nJehovah meliwo omeliwo",
+     "Ndimozi binigwe\nAnasi halleluyah",
+     "Anasi halleluyah\nJehovah meliwo",
+     "Glory Honor Power\nTo the One who reigns forever Amen Amen",
+     "Blessings and the praise\nTo the Lamb of God forever",
+     "Amen\nGlory Honor Power",
+     "To the One who reigns forever Amen a a Amen\nBlessings and the praise",
+     "To the Lamb of God forever\nAmen",
+     "Ndimozi binigwe\nAnasi hallеluyah",
+     "Anasi halleluyah\nJehovah meliwo omеliwo",
+     "Ndimozi binigwe\nAnasi halleluyah",
+     "Anasi halleluyah\nJehovah meliwo",
+     "Ndimozi binigwe\nAnasi halleluyah",
+     "Anasi halleluyah\nJehovah meliwo oh oh oh meliwo",
+     "Ndimozi binigwe\nAnasi halleluyah",
+     "Anasi halleluyah\nJehovah meliwo",
+     "Why won't I shout Your praise\nWho won't serve a Father like You Ojuluenigwejuwa juwa oh oh oh",
+     "Why won't I jump and shout\nWho won't love a Father like You oh",
+     "Oyoyo chimoma chimoma chimoma chimoma\nWhy won't I shout Your praise ooo",
+     "Who won't serve a Father like You oyoyo oyoyo chim chim chimo\nHeyyyy why won't I sing for joy oh",
+     "Who won't love a Father like You reign King Jesus reign\nAgu Agu Agu",
+     "Ndimozi binigwe\nNdimozi benenigwe",
+     "Anasi halleluyah\nAgunecheobodo",
+     "Oh oh oh melimo oo\nNdimozi binigwe",
+     "Anasi halleluyah\nAnakwu halleluyah",
+     "Jehovah meliwo ayaya niglidi\nPractish keeper omeliwo tohsofristisha",
+     "Nnanika omeliwo nka ka ka\nMbrededisshakratus kibrandeledi gelegedi omeliwo",
+     "Satati dadadinanatosakarh omeliwo\nAaah hah a omeliwo",
+     "Oooh ooo baradiyadiyaonanagrushika omeliwo\nBaladishatosafradadita omeliwo",
+     "Abagadigaiyalolosita omeliwo\nDadadididito sha omeliwo",
+     "Lion of Judah as prevail omeliwo\nYou have prevail oh omeliwo",
+     "I have prevail oh oh Jehovah omeliwo\nAnd so miracles breakout now in the Name of Jesus omeliwo",
+     "Every sickness we cast you out omeliwo\nBarreness out now omeliwo",
+     "Every form of oppression let loose we decree that men begin to burn for Jesus omeliwo\nCause He has prevailed omeliwo",
+     "You have prevailed\nJehovah omeliwo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Ndimozi Binigwe",
+  "from": [
+   "Ndimozi binigwe.pro"
+  ],
+  "base": "Ndimozi binigwe.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ndimozi binigwe\nHAnasi halleluyah",
+     "Jehovah emeriwo, omeriwo\n(Jehovah overcame)",
+     "Ndimozi binigwe\nHAnasi halleluyah",
+     "Jehovah emeriwo\nOmeriwo"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Glory, Honour, Power\nTo the one who reigns forever Amen\nAmen",
+     "Blessings and the praise\nTo the lamb of God forever\nAmen"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "slides of 4 lines or more cut into 2-line slides (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Nearer, My God, to Thee",
+  "from": [
+   "Nearer, my God, to Thee,.pro"
+  ],
+  "base": "Nearer, my God, to Thee,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nearer, my God, to Thee\nNearer to Thee",
+     "E'en though it be a cross\nThat raiseth me",
+     "Still all my song shall be\nNearer, my God, to Thee",
+     "Nearer, my God, to Thee\nNearer to Thee",
+     "Though, like a wanderer",
+     "The sun gone down\nDarkness comes over me",
+     "My rest a stone\nYet in my dreams I'd be",
+     "Nearer, my God, to Thee\nNearer, my God, to Thee",
+     "Nearer to Thee",
+     "There let me see the sight\nAn open heaven",
+     "All that Thou sendest me\nIn mercy given",
+     "Angels to beckon me\nNearer, my God, to Thee",
+     "Nearer, my God, to Thee\nNearer to Thee",
+     "4\nThen, with my waking thoughts",
+     "Bright with Thy praise\nOut of my stony griefs",
+     "Bethel I'll raise\nSo by my woes to be",
+     "Nearer, my God, to Thee\nNearer, my God, to Thee",
+     "Nearer to Thee"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (25)",
+   "empty slides removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "N'ime Chineke Mpim Adiwo Elu",
+  "from": [
+   "N’ime Chineke mpim adiwo elu.pro"
+  ],
+  "base": "N’ime Chineke mpim adiwo elu.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "N'ime Chineke mpim adiwo elu\n(In God I make my boast)",
+     "Onum asa wa mbara\n(My mouth is filled with praise)"
+    ],
+    "notes": [
+     "",
+     "Meaning: In God I make my boast"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "No Be Say I Dey Craze",
+  "from": [
+   "No be say I dey craze 1.pro"
+  ],
+  "base": "No be say I dey craze 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "No be say I dey craze\nNa God I dey praise oo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ }
+]

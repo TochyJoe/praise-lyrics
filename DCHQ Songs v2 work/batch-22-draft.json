@@ -1,0 +1,986 @@
+[
+ {
+  "title": "Me I Don't Know Where to Start",
+  "from": [
+   "Me I don’t know where to start.pro"
+  ],
+  "base": "Me I don’t know where to start.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Me I don't know where to start\nMe I no fit solve the maths",
+     "E dey blow my mind dey go o\nBecause since then",
+     "When my life no make-y sense\nAnyhow You still remain my friend",
+     "Until now na why you love me so",
+     "… Your love dey sing for my head like choir\nDa da da da",
+     "The thing he dey catch-ey my heart like fire\nDa da da da",
+     "Your love dey make my mind e dey wonder\nDa da da da",
+     "Na why You love me so\n… Indeed indeed",
+     "E dey hard me to believe believe\nSay my life fit be like this like this",
+     "And it's all because of You o wooo o\nCos when I need I need",
+     "If I ask You You dey give dey give\nIf I vex You You forgive ehn ehn ehn",
+     "Na why You love me so",
+     "… Your love dey sing for my head like choir\nDa da da da",
+     "The thing he dey catch-ey my heart like fire\nDa da da da",
+     "Your love dey make my mind e dey wonder\nDa da da da",
+     "Na why You love me so\nYour love dey sing for my head like choir",
+     "Da da da da\nThe thing he dey catch-ey my heart like fire",
+     "Da da da da\nYour love dey make my mind e dey wonder",
+     "Da da da da\nNa why You love me so",
+     "… Na why You love me\nNa why You love me so",
+     "Na why You love me so o",
+     "… Your love dey sing for my head like choir\nDa da da da",
+     "The thing he dey catch-ey my heart like fire\nDa da da da",
+     "Your love is taking me higher\nDa da da da",
+     "Na why You love me so o\n… Da da da da da da da da da da",
+     "Ni ni ni ni ni ni ni ni ni ni da da da da\nNa why You love me so"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Messiah",
+  "from": [
+   "Messiah.pro"
+  ],
+  "base": "Messiah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Messiah",
+     "Oloruko Nla\nThe one who bears a Great Name",
+     "Ologo Didan\nShinning Glory",
+     "Kiniun Nla\nThe Great Lion",
+     "Aje Bi Ina\nHe answers by fire",
+     "Alagbara Nla\nThe Mightiest/ The Great Mighty One",
+     "Olugbala\nThe Saviour",
+     "Oluwosan\nThe Healer",
+     "Olugbeja\nThe Defender",
+     "Olugbanila\nThe True And Only Saviour",
+     "Olupese\nThe Provider",
+     "Pari Pari Ola\nPerfect wealth",
+     "Oba Awon Oba\nKing of kings",
+     "Asaju Ogun\nLeader of war/ Commander",
+     "Akehin Ogun\nThe Rear Guard",
+     "Oba Mimo\nHoly King",
+     "To Je Mimo\nHe feast on Holiness",
+     "To Mu Mimo\nDrinks Holiness",
+     "To wo Mimo\nClothed in Holiness",
+     "To Jokosibi Mimo\nWho sits enthroned in Holiness",
+     "Mimo Mimo\nHoly Holy"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Mi De Seko Yowe",
+  "from": [
+   "Mi de seko yowe.pro"
+  ],
+  "base": "Mi de seko yowe.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mi de seko yowe",
+     "Yowe",
+     "Oghene me\nYowe, yowe, yowe",
+     "Sulu bru we\nYowe, yowe, yowe"
+    ],
+    "notes": [
+     "",
+     "Meaning: Who is He?",
+     "Meaning: Jesus",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)",
+   "English meanings from the old part names moved to the slide notes (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Call Mighty Mighty God",
+  "from": [
+   "Call Mighty Mighty God.pro",
+   "Mighty Mighty God, we serve a.pro",
+   "Mighty mighty God.pro"
+  ],
+  "base": "Call Mighty Mighty God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mighty Mighty God\nWe serve a mighty mighty God"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "You are Mighty\nMighty!",
+     "Mighty God\nMighty"
+    ],
+    "notes": [
+     "Sung 3 times",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are mighty\nMighty"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Mighty, Mighty, Mighty\nMighty",
+     "Olorun agbaye o!\nYou are mighty o!",
+     "You are mighty!"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Verse 2",
+   "Verse 2",
+   "Verse 3"
+  ],
+  "changes": [
+   "3 copies made into one (best copy: Call Mighty Mighty God.pro).",
+   "9 slides became 7: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (2)",
+   "repeat marks like (x2) moved to the slide notes (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Mighty, Mighty God",
+  "from": [
+   "Mighty, mighty God.pro"
+  ],
+  "base": "Mighty, mighty God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mighty, mighty God\nWe serve a mighty, mighty God",
+     "You're mighty\nOlorun Agbaye o",
+     "God of the Universe\nYou are mighty o",
+     "Olorun Agbaye o\nGod of the Universe",
+     "You are mighty o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Miracle No Dey Tire Jesus Oh",
+  "from": [
+   "Miracle no dey tire Jesus oh 1.pro"
+  ],
+  "base": "Miracle no dey tire Jesus oh 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Miracle no dey tire Jesus oh\nTo bless person no dey tire Jesus oh",
+     "He don do am before, He still dey do am again, chai\nMiracle no dey tire Jesus",
+     "Miracle no dey tire Jesus o\nTo bless person no dey tire Jesus",
+     "He don do am before, He still dey do am again, chai\nMiracle no dey tire Jesus"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Miracle Worker",
+  "from": [
+   "Miracle worker 1.pro"
+  ],
+  "base": "Miracle worker 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Miracle worker\nMiracle worker",
+     "Come and do a miracle\nA miracle today",
+     "Come and do a miracle\nA miracle today"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Your name is Yahweh\nYour name is Yahweh",
+     "You're the miracle working God\nYour name is Yahweh",
+     "Your name is Yahweh\nYour name is Yahweh",
+     "You're the miracle working God\nYour name is Yahweh",
+     "Powerful healer\nYou are the powerful healer",
+     "Come and heal so powerful\nSo powerful today",
+     "You will heal so powerful\nSo powerful today"
+    ]
+   },
+   {
+    "name": "Instrumental",
+    "slides": [
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Your name is Yahweh\nYour name is Yahweh",
+     "You're the miracle working God\nYour name is Yahweh",
+     "Destiny Changer\nYou are a Destiny Changer",
+     "Come and change a destiny\nA destiny today",
+     "Come and change a destiny\nA destiny today",
+     "Your name is Yahweh\nYour name is Yahweh",
+     "You're the miracle working God\nYour name is Yahweh"
+    ]
+   },
+   {
+    "name": "Chorus 3",
+    "slides": [
+     "Miracle worker\nMiracle worker",
+     "Come and do a miracle\nA miracle today",
+     "Come and do a miracle\nA miracle today",
+     "Your name is Yahweh\nYour name is Yahweh",
+     "You're the miracle working God\nYour name is Yahweh"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus 1",
+   "Instrumental",
+   "Chorus 2",
+   "Instrumental",
+   "Chorus 3"
+  ],
+  "changes": [
+   "24 slides became 23: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Mmadu Niile Na-asi Ebube",
+  "from": [
+   "Mmadu niile na-asi ebube.pro"
+  ],
+  "base": "Mmadu niile na-asi ebube.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mmadu niile na-asi ebube\nEbube Jehovah mara Nma"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 slides became 1: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Mmiri N'ebu Ogwe (Great Waters Carrying Fearful Storms)",
+  "from": [
+   "mmiri n’ebu ogwe (Great waters.pro"
+  ],
+  "base": "mmiri n’ebu ogwe (Great waters.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mmiri n'ebu ogwe (Great waters carrying fearful storms)\nI worship you, I worship you",
+     "I join the Hosts of heaven\nTo adore and worship your Holy Name",
+     "The precious Lamb of God\nThe living word of God we worship you",
+     "We join the Hosts of heaven\nTo adore and worship your Holy Name",
+     "Oke mmiri n'ebu ogwe (Great waters carrying fearful storms)\nI worship you, I worship you"
+    ],
+    "notes": [
+     "Repeat",
+     "Repeat",
+     "",
+     "Repeat",
+     "Repeat"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "repeat marks like (x2) moved to the slide notes (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Mo Wo Biti Mo Ti Bere",
+  "from": [
+   "Mo wo biti mo ti bere,.pro"
+  ],
+  "base": "Mo wo biti mo ti bere,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mo wo biti mo ti bere\nI looked at where I started from",
+     "Mo wo biti mo de\nI looked at where I am now",
+     "Gbogbo ogo lo ye o ooo Baba\nAll glory belongs to you oooo Father",
+     "Lo ye o o, Baba\nBelongs to you Father"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "More Than My Mouth Can Testify",
+  "from": [
+   "More than my mouth can testify-LAPTOP-A36PNDUE.pro",
+   "More than my mouth can testify.pro",
+   "More than my mouth can testify 1.pro"
+  ],
+  "base": "More than my mouth can testify-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "More than my mouth can testify\nMore than my mind can comprehend",
+     "See I've seen the wonders of your grace\nI'm so sure that this is not the end"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Eze ebube, see how far you've brought me",
+     "Eze ebube, I'm so glad you found me worthy",
+     "And I know it's your grace\nAll my days",
+     "I will sing your praise"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "My heart is full of gratitude\nTo you and no one else but you",
+     "I'm here only by your grace\nThank you Jesus for not giving up on me"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Eze ebube, see how far you've brought me\nEze ebube, I'm so glad you found me worthy",
+     "I can see\nI can tell",
+     "And I know it's your grace\nAll my days",
+     "I will sing your praise",
+     "My heart is full of gratitude\nTo you and no one else but you",
+     "Lord I'm here only by your grace",
+     "Thank you Jesus for not giving up on me"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: More than my mouth can testify-LAPTOP-A36PNDUE.pro).",
+   "empty slides removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Mountain of Society - Copy",
+  "from": [
+   "7 Mountain of society - Copy.pro",
+   "7 Mountain of society.pro"
+  ],
+  "base": "7 Mountain of society - Copy.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "7 Mountains of society\nEducation",
+     "Media\nFamily",
+     "Religion\nEntertainment",
+     "Government\nBusiness"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: 7 Mountain of society - Copy.pro).",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Munna Godiya Ga Allah Ah",
+  "from": [
+   "Munna godiya ga allah ah.pro",
+   "Munna godiya ka Allah ah (We a.pro"
+  ],
+  "base": "Munna godiya ka Allah ah (We a.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Munna godiya ka Allah ah\n(We are grateful to You oh Lord)",
+     "Muna godiya ga Yesu mu\n(We are grateful to You our Lord)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Munna godiya ka Allah ah (We a.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "My Beloved is the Most Beautiful",
+  "from": [
+   "My beloved is the most beautif.pro"
+  ],
+  "base": "My beloved is the most beautif.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My beloved is the most beautiful\nAmong thousands and thousands"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Yeshua\nAh-ah-ah",
+     "Ah-ah-ah\nYeshua",
+     "Ah-ah-ah\nAh-ah-ah",
+     "Yours is the kingdom\nYours is the power",
+     "Yours is the glory forever, Amen",
+     "Oh Yours is the kingdom\nYours is the power",
+     "Yours is the glory forever, Amen",
+     "Pour your love on Jesus\nPour your all upon his feet",
+     "Pour your all, pour your all, pour your all\nPour your love on God",
+     "We behold You tonight Jesus"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "14 slides became 11: each part written once, the sung order saved as the song order.",
+   "empty slides removed (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Beloved is the Most Beautiful",
+  "from": [
+   "[Verse] 2.pro"
+  ],
+  "base": "[Verse] 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse",
+    "slides": [
+     "My beloved is the most beautiful\nAmong thousands and thousands"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Yeshu hu oo oo ah, ha aa aa aa, ah aa aa aa"
+    ]
+   },
+   {
+    "name": "Bridge 1",
+    "slides": [
+     "For yours is the kingdom\nYours is the power",
+     "Yours in the glory forever Amen"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Yeshu hu oo oo ah, ha aa aa aa, ah aa aa aa",
+     "YeshuA"
+    ]
+   },
+   {
+    "name": "Bridge 2",
+    "slides": [
+     "For yours is the kingdom\nYours is the power",
+     "Is the glory forever and ever"
+    ]
+   }
+  ],
+  "order": [
+   "Verse",
+   "Verse",
+   "Verse",
+   "Chorus 1",
+   "Chorus 1",
+   "Bridge 1",
+   "Chorus 2",
+   "Bridge 2"
+  ],
+  "changes": [
+   "11 slides became 8: each part written once, the sung order saved as the song order.",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (1)",
+   "empty slides removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Cry Always",
+  "from": [
+   "My cry always.pro"
+  ],
+  "base": "My cry always.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My cry always\nYou are my cry always",
+     "Everything I'll ever be, I'll ever have\nComes from you",
+     "Everything I'll ever be, I'll ever have\nComes from you",
+     "That's why I pour my love on you\nThat's why I pour my love on you",
+     "Jesus I pour my love on you\nI pour my love on you",
+     "Jesus I pour my love on you\nResp: I pour my love on you",
+     "Jesus I pour my love on you\nResp: I pour my love on you"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Meaning: CALL AND RESPONSE",
+     "Call: Jesus I pour my love on you",
+     "Call: Jesus I pour my love on you"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Your love is my consuming passion",
+     "You are my cry always",
+     "I wanna know you, just like you know me",
+     "I wanna pour my love on you",
+     "'Cause everything I'll ever be, I'll ever have",
+     "Comes from you",
+     "That's why I pour my love on you",
+     "I pour my love on you",
+     "Till every flesh, is crucify in you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "23 slides became 16: each part written once.",
+   "empty slides removed (4)",
+   "English meanings from the old part names moved to the slide notes (1)",
+   "singer labels (Leader:, Response:...) moved to the slide notes (2)",
+   "one-line slides joined into 2-line slides (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Faith Has Found a Rest­ing Place",
+  "from": [
+   "My faith has found a rest­ing.pro"
+  ],
+  "base": "My faith has found a rest­ing.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My faith has found a rest­ing place\nNot in de­vice or creed",
+     "I trust the ev­er liv­ing One\nHis wounds for me shall plead",
+     "I need no oth­er ar­gu­ment\nI need no oth­er plea",
+     "It is enough that Je­sus died\nAnd that He died for me",
+     "Enough for me that Je­sus saves\nThis ends my fear and doubt",
+     "A sin­ful soul I come to Him\nHe'll nev­er cast me out",
+     "My heart is lean­ing on the Word\nThe liv­ing Word of God",
+     "Salvation by my Sav­ior's name\nSalvation through His blood",
+     "My great phy­si­cian heals the sick\nThe lost He came to save",
+     "For me His pre­cious blood He shed\nFor me His life He gave"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "14 slides became 10: each part written once.",
+   "full stops and commas at line ends removed (20)",
+   "part names typed into slides removed (4)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Faith Has Found a Resting Place",
+  "from": [
+   "My faith has found a resting p.pro",
+   "My faith has found a resting place.pro"
+  ],
+  "base": "My faith has found a resting p.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My faith has found a resting place\nNot in device nor creed",
+     "I trust the Ever-living One\nHis wounds for me shall plead",
+     "I need no other argument\nI need no other plea",
+     "It is enough that Jesus died\nAnd that He died for me",
+     "Enough for me that Jesus saves",
+     "This ends my fear and doubt\nA sinful soul I come to Him",
+     "He'll never cast me out",
+     "My heart is leaning on the Word\nThe written Word of God",
+     "Salvation by my Savior's name\nSalvation through His blood",
+     "My great Physician heals the sick",
+     "The lost He came to save\nFor me His precious blood He shed",
+     "For me His life He gave"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: My faith has found a resting p.pro).",
+   "full stops and commas at line ends removed (20)",
+   "empty slides removed (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My God is Awesome, He Can Move Mountains",
+  "from": [
+   "My God is awesome, He can move.pro"
+  ],
+  "base": "My God is awesome, He can move.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My God is awesome, He can move mountains\nKeep me in the valley, hide me from the rain",
+     "My God is awesome, heals me when I'm broken\nStrength where I've been weakened, forever He will reign"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My God is awesome, awesome, awesome, awesome\nMy God is awesome, awesome, awesome, awesome",
+     "He's Holy... Awesome",
+     "He's Great... Awesome",
+     "He's mighty... Awesome",
+     "Deliverer... Awesome",
+     "He's holy... Awesome",
+     "Provider... Awesome",
+     "Protector... Awesome"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "12 slides became 10: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (7)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My God is Not Their Mate",
+  "from": [
+   "My God is not their mate.pro"
+  ],
+  "base": "My God is not their mate.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My God is not their mate\nYou can call Him the 'talk and do'",
+     "Whatever He says He will do\nIt is already done",
+     "Ihem ji Akpokwa gi Odogwu (Why I call You mighty)\nIna emekwa mma Odogwu (Because You do good, Mighty One)",
+     "Odogwu n'elu (Mighty in heaven)\nOdogwu n'ala (Mighty on earth)",
+     "Odogwu (Mighty) everywhere I go\nOgada gidi gidi (Great and mighty God)",
+     "Ana ama aka? (Can anyone challenge God?)\nOlo (Never)",
+     "Who can challenge Jehovah?\nOlo (Never)",
+     "Jehovah, Nara ekele (Jehovah, take the praise)\nDe-eje (Thanks, Sir)",
+     "Oya, Nara ekele (Take the praise)\nDe-eje (Thanks, Sir)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "My Hallelujah",
+  "from": [
+   "My hallelujah belongs to You 1.pro"
+  ],
+  "base": "My hallelujah belongs to You 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My hallelujah\nBelongs to You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You deserve it\nYou deserve it"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "My hallelujah"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "You deserve it",
+     "All of the glory\nBelongs to You"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Hallelujah, hallelujah\nHallelujah, hallelujah"
+    ]
+   },
+   {
+    "name": "Verse 5",
+    "slides": [
+     "All the glory\nAll the honor",
+     "And all the praise\nAll the praise",
+     "You deserve it"
+    ]
+   },
+   {
+    "name": "Verse 6",
+    "slides": [
+     "God we give You the glory, hallelujah\nGod we give You the praise, hallelujah",
+     "All the glory, all the glory\nAnd all the honor, all the honor",
+     "And all, all the praise\nYou deserve it",
+     "You deserve it"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 4",
+   "Verse 4",
+   "Verse 5",
+   "Chorus",
+   "Verse 4",
+   "Verse 6",
+   "Verse 1"
+  ],
+  "changes": [
+   "25 slides became 13: each part written once, the sung order saved as the song order.",
+   "empty slides removed (4)",
+   "full stops and commas at line ends removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Hands",
+  "from": [
+   "My hands.pro"
+  ],
+  "base": "My hands.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My hands\nMy feet",
+     "My whole body\nAll that I am",
+     "Will sing hallelujah to you",
+     "… I will I will give him the dance\nJoin me join me give him the dance helele",
+     "Let us give him the dance\nFor everything that he's done for me"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "My Heart, My Mind",
+  "from": [
+   "My heart, My mind.pro"
+  ],
+  "base": "My heart, My mind.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "My heart, My mind\nMy soul belongs to You",
+     "My love, My life\nIt all belongs to You",
+     "Belongs to You"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "The songs we sing\nThey all",
+     "Belongs to You\nThe air we breathe",
+     "It all\nBelongs to You",
+     "Belongs to You",
+     "Yes, I surrender it all\nYes, I turn it all over",
+     "Yes, It all belongs to You",
+     "Yes, I surrender it all",
+     "Yes, I turn it all over",
+     "Yes, It all belongs to You"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "15 slides became 12: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "My Hope is Built on Nothing Less",
+  "from": [
+   "My hope is built on nothing less.pro",
+   "My hope is built on nothing less-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "My hope is built on nothing less.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "My hope is built on nothing else\nThan Jesus blood and righteousness",
+     "I dare not trust the sweetest frame\nBut wholly lean on Jesus"
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "On Christ, the solid Rock, I stand\nAll other ground is sinking sand\nAll other ground is sinking sand"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "When darkness hides His lovely face\nI rest on His unchanging grace",
+     "In every high and stormy gale\nMy anchor holds within the veil"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "On Christ, the solid Rock, I stand",
+     "All other ground is sinking sand\nAll other ground is sinking sand"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "His oath, His covenant, His blood\nSupport me in the whelming flood",
+     "When all around my soul gives way\nHe then is all my hope and stay"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "When He shall come with trumpet sound\nOh, may I then in Him be found",
+     "In Him, my righteousness, alone\nFaultless to stand before the throne"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus 1",
+   "Verse 2",
+   "Chorus 2",
+   "Verse 3",
+   "Chorus 2",
+   "Verse 4",
+   "Chorus 2"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: My hope is built on nothing less.pro).",
+   "15 slides became 11: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (21)"
+  ],
+  "check": []
+ }
+]

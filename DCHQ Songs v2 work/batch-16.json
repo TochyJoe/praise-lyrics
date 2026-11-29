@@ -1,0 +1,427 @@
+[
+ {
+  "title": "Isi Ala Mu O (The Bowing of My Head)",
+  "from": [
+   "Isi ala mu o( the bowing of my.pro"
+  ],
+  "base": "Isi ala mu o( the bowing of my.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Isi ala mu o\n(The bowing of my head)",
+     "Soso gi nwe ya\n(Belongs to You)",
+     "Ikpere ala mu o\n(The bowing of my knee)",
+     "Nani gi nwe ya\n(Belongs to You alone)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Each Igbo line and its English meaning on one slide (they were joined on one line); \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Worthy (It Was My Cross You Bore)",
+  "from": [
+   "[Verse 1] 1.pro"
+  ],
+  "base": "[Verse 1] 1.pro",
+  "details": {
+   "author": "Chris Brown, Mack Brock, Steven Furtick",
+   "artist": "Elevation Worship"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "It was my cross You bore\nSo I could live in the freedom You died for",
+     "And now my life is Yours\nAnd I will sing of Your goodness forevermore"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Worthy is Your name, Jesus\nYou deserve the praise",
+     "Worthy is Your name"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "And now my shame is gone\nI stand amazed in Your love undeniable",
+     "Your grace goes on and on\nAnd I will sing of Your goodness forevermore"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Be exalted now in the heavens\nAs Your glory fills this place",
+     "You alone deserve our praise\nYou're the name above all names"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Bridge"
+  ],
+  "changes": [
+   "Title: the song is \"Worthy\" by Elevation Worship (writers from PraiseCharts and MultiTracks); the church's first line in brackets.",
+   "Your copy's parts kept; the order of your copy saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "It's Amazing How You Love Me",
+  "from": [
+   "It's amazing how you love me.pro",
+   "It's amazing how you love me 1.pro",
+   "It's amazing how you love me 2.pro"
+  ],
+  "base": "It's amazing how you love me.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "It's amazing how You love me\nIt's amazing how You do the things You do for me",
+     "Testimony o ti por por\nMany blessings oti surplus",
+     "It's amazing how You love me Lord\nIt's amazing how You do the things You do for me",
+     "Testimonies o ti por por\nMany blessings oti yapa gan"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Give me chance o\nI want to praise my God"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Clear the road o\nI want to praise my God o"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "My testimonies mi o le dupe tan\nGive me chance o, I want to praise my God"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Bridge",
+   "Vamp",
+   "Vamp"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Made from the longest copy; the sung order (\"Give me chance o\" twice, \"Clear the road o\" twice, \"My testimonies\", \"Clear the road o\" twice) saved as the song order.",
+   "A shout \"Ha-le\" at the end of the two shorter copies left out; \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "The part names (Verse 1, Chorus, Vamp, Bridge) are my reading of your copies, which had one part.",
+   "\"Ha-le\" (end of two copies) is not on the screens: tell me if it should be."
+  ]
+ },
+ {
+  "title": "Look and Live (I've a Message from the Lord)",
+  "from": [
+   "I've a message from the Lord,.pro",
+   "I’ve a message from the Lord,.pro"
+  ],
+  "base": "I've a message from the Lord,.pro",
+  "details": {
+   "author": "William A. Ogden",
+   "year": "1887"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I've a message from the Lord, hallelujah!\nThe message unto you I'll give",
+     "'Tis recorded in His Word, hallelujah!\nIt is only that you \"look and live\""
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "\"Look and live,\" my brother, live\nLook to Jesus now and live",
+     "'Tis recorded in His Word, hallelujah!\nIt is only that you \"look and live\""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Title: the hymn is \"Look and Live\" by William A. Ogden (hymnary.org); the first line in brackets.",
+   "Verse 1 and the refrain (Chorus) from the copy that has them in full; every word checked against hymnary.org. \"Refrain:\" taken off the slide."
+  ],
+  "check": [
+   "Your other copy mixes two lines of the hymn's second verse (\"It's a message, oh my friend, for you\", \"Jesus said it and I know it's true\") into verse 1. Your copies do not have the rest of verse 2, so I left those lines out: tell me if your team sings verse 2."
+  ]
+ },
+ {
+  "title": "I've Come in the Volume of the Book",
+  "from": [
+   "I've come in the volume of the.pro"
+  ],
+  "base": "I've come in the volume of the.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I've come in the volume of the book\nIt was written about me to do Your will oh God",
+     "I will do Your will\nDo Your will, do Your will oh God"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "No matter whatever may come my way\nI'll follow",
+     "I'll follow, I'll follow\nI'll follow"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp"
+  ],
+  "changes": [
+   "Your copy typed the chorus 3 times and the \"I'll follow\" part twice: each written once, with the sung order saved as the song order.",
+   "\"to do you will\" typed for \"to do Your will\": put right; \"Your\" with a capital for the Lord."
+  ],
+  "check": [
+   "The second time, your copy has \"I'll follow\" 5 times after \"No matter whatever may come my way\". Tell me if the screens need more \"I'll follow\" lines."
+  ]
+ },
+ {
+  "title": "I've Got a Feeling Everything's Gonna Be Alright",
+  "from": [
+   "I've got a feeling everything's gonna be alright-LAPTOP-A36PNDUE.pro",
+   "I've got a feeling everything's gonna be alright.pro"
+  ],
+  "base": "I've got a feeling everything's gonna be alright-LAPTOP-A36PNDUE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I've got a feeling everything's gonna be alright\n(Everything, everything's gonna be alright)",
+     "Be alright\nIt's alright"
+    ],
+    "notes": [
+     "The line in brackets: Response",
+     "Only in one of your copies"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The response (in brackets) put on its own line; the first slide, typed again, written once; \"its\" given its apostrophe."
+  ],
+  "check": [
+   "Your copies have only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I've Got Too Many Reasons to Thank the Lord",
+  "from": [
+   "I've got too many reasons to t.pro"
+  ],
+  "base": "I've got too many reasons to t.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I've got too many reasons\nTo thank the Lord in this year",
+     "I've got so many reasons\nTo thank the Lord in this year"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The second slide, typed twice, written once with \"Sung 2 times\" in the notes."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "I've Never Seen Any God Like You",
+  "from": [
+   "Ive never seen any God like yo.pro"
+  ],
+  "base": "Ive never seen any God like yo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I've never seen any God like You\nI've never seen any Chineke like You"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ohubedi mo onye hurugi cha cha\nAhubedim Chineke dikwaka gi",
+     "Onye n'eme ihe asusemeleme\nOkwagi n'gewa asisagalaga",
+     "Ebube dike, ebube dike\nEbube dike oje na mmo",
+     "Agwu na ta mmadu gbara oso",
+     "You are the iroko tree that grows on a stony ground\nWho can challenge Your power",
+     "Ebube, who can challenge Your glory"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy's one line per slide made two lines per slide; \"Ive\" given its apostrophe; \"stonny\" put right as \"stony\" (in added_words).",
+   "A line typed \"Ihe *****\" left out: its words are missing."
+  ],
+  "check": [
+   "A line of your copy is typed \"Ihe *****\" (before \"Agwu na ta mmadu gbara oso\"): please supply the missing words.",
+   "The part names (Chorus, Verse 1) are my reading of your copy, which had one part. Your copy shows no order."
+  ],
+  "added_words": [
+   "stony"
+  ]
+ },
+ {
+  "title": "Je Gwa Ha (Go and Tell Them)",
+  "from": [
+   "Je gwa ha.pro"
+  ],
+  "base": "Je gwa ha.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Je gwa ha\n(Go and tell them)",
+     "Ndi na esi agu go\n(Those who doubt)",
+     "Gwa ha si\n(Tell them that)",
+     "Ehe iru bama emela\n(Something significant has happened)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy's part names were the English meanings, which are already on the slides: one part, Chorus."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jehova You Are the Most High",
+  "from": [
+   "Jehova you are the most high.pro"
+  ],
+  "base": "Jehova you are the most high.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehova You are the most high\nJehova You are the most high God"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"GOd\" put right; \"You\" with a capital for the Lord. The church's spelling \"Jehova\" kept."
+  ],
+  "check": [
+   "Your copy has only these two lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jehovah Anam Mkpo Kiet Ano Mi (The Lord Has Done Great Things for Me)",
+  "from": [
+   "Jehovah anam mkpo kiet ano mi.pro"
+  ],
+  "base": "Jehovah anam mkpo kiet ano mi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah anam mkpo kiet ano mi oo\n(The Lord has done great things for me)",
+     "Udia ndia de ato ke eye\n(My daily bread comes from Him)",
+     "Afong nsinede ato ke eye\n(The clothes I wear He provides them)",
+     "Eye ama wana ekong ibot mi akong akan me asua\n(And He has lifted me above my enemies)",
+     "Nkong kong kong kong\nNkong kong Abasi Ibom (Great great God, great great God)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning of the first line was a part name in your copy: put under it like the others; one part, Chorus.",
+   "\"Him\"/\"He\" with capitals for the Lord; hidden direction marks taken out."
+  ],
+  "check": []
+ },
+ {
+  "title": "Jehovah Eh Eh",
+  "from": [
+   "Jehovah eh eh-LAPTOP-A36PNDUE.pro",
+   "Jehovah eh eh.pro",
+   "Jehovah eh eh 1.pro"
+  ],
+  "base": "Jehovah eh eh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah eh eh\nJehovah ah ah",
+     "Jehovah eh eh eh eh\nJehovah ah ah"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jehovah reigns\nHe reigns",
+     "You are lifted up above other gods\nYou're lifted up above other gods",
+     "Jehovah"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "\"Jehovah reigns, He reigns\", typed twice, written once with \"Sung 2 times\" in the notes; the trailing dots taken out; \"other gods\" in small letters.",
+   "The last slide \"Jehovah\" is only in one copy."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1) are my reading of your copies, which had one part. One copy has only the first two slides."
+  ]
+ }
+]

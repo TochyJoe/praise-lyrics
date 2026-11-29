@@ -1,0 +1,202 @@
+
+##### 1 file(s)
+=== O Holy Night 1.pro | name: O Holy Night 1
+  [Verse 1]
+    O holy night / The stars are brightly shining
+    It is the night of our dear Savior's birth / Long lay the world in sin and error pining
+    Till he appeared and the soul felt it's worth / Verse 1
+    The thrill of hope, the weary world rejoices / For yonder brinks a new and glorious morn
+    Fall on Your knees / Verse 1
+    O hear the angel voices / O night divine
+    O night when Christ was born / O night divine
+    O night, O night divine / Verse 1
+    O Holy Night / The stars are brightly shining
+    It is the night of our dear Savior's birth / Long lay the world in sin and error-pining
+    Till he appeared and the soul felt it's worth / Verse 1
+    The thrill of hope, the weary world rejoices / For yonder brinks a new and glorious morn
+    Fall on Your knees / Verse 1
+    O hear the angel voices / O night divine
+    O night when Christ was born / O night divine
+    O night, O night divine
+
+##### 1 file(s)
+=== O holy night, the stars are br.pro | name: O holy night, the stars are br
+  [Group]
+     O holy night, the stars are brightly shining; / it is the night of the dear Savior’s birth.
+    Long lay the world in sin and error pining, / till He appeared and the soul felt its worth.
+    A thrill of hope, the weary world rejoices,
+    for yonder breaks a new and glorious morn!
+    Fall on your knees! O hear the angel voices!
+    O night divine! O night when Christ was born!
+    O night divine! O night, O night divine!
+    Led by the light of faith serenely beaming,
+    with glowing hearts by His cradle we stand.
+    So led by light of a star sweetly gleaming,
+    there came the wise men from Orient land.
+    The King of kings lay thus in lowly manger;
+    in all our trials born to be our friend.
+    He knows our need, to our weakness is no stranger.
+    Behold your King; before Him lowly bend!
+    Behold your King; before Him lowly bend!
+    3 Truly He taught us to love one another; / His law is love and His gospel is peace.
+    Chains shall He break, for the slave is our brother, / and in His name all oppression shall cease.
+    Sweet hymns of joy in grateful chorus raise we, / let all within us praise His holy name.
+    Christ is the Lord! O praise His name forever! / His pow'r and glory evermore proclaim!
+    His pow'r and glory evermore proclaim!
+
+##### 2 file(s)
+=== O Lord my God 1.pro | name: O Lord my God 1
+  [Group]
+    O Lord my God / When I in awesome wonder
+    Consider all the works / Thy hands have made,
+    I see the stars, / I hear the rolling thunder,
+    Thy pow'r throughout / The universe displayed!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 2]
+    When thru the woods / And forest glades I wander
+    And hear the birds / Sing sweetly in the trees,
+    When I look down / From lofty mountain grandeur
+    And hear the brook / And feel the gentle breeze,
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 3]
+    And when I think / That God, His Son not sparing,
+    Sent Him to die, / I scarce can take it in -
+    That on the cross, / My burden gladly bearing,
+    He bled and died / To take away my sin!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 4]
+    When Christ shall come / With shout of acclamation
+    And take me home, / What joy shall fill my heart!
+    Then I shall bow / In humble adoration
+    And there proclaim, / My God, how great Thou art!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+=== O Lord my God.pro | name: O Lord my God
+  [Group]
+    O Lord my God / When I in awesome wonder
+    Consider all the works / Thy hands have made,
+    I see the stars, / I hear the rolling thunder,
+    Thy pow'r throughout / The universe displayed!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 2]
+    When thru the woods / And forest glades I wander
+    And hear the birds / Sing sweetly in the trees,
+    When I look down / From lofty mountain grandeur
+    And hear the brook / And feel the gentle breeze,
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 3]
+    And when I think / That God, His Son not sparing,
+    Sent Him to die, / I scarce can take it in -
+    That on the cross, / My burden gladly bearing,
+    He bled and died / To take away my sin!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+  [Verse 4]
+    When Christ shall come / With shout of acclamation
+    And take me home, / What joy shall fill my heart!
+    Then I shall bow / In humble adoration
+    And there proclaim, / My God, how great Thou art!
+  [Chorus]
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+    Then sings my soul, / My Savior God, to Thee;
+    How great Thou art, / How great Thou art!
+
+##### 1 file(s)
+=== OBA NI O (3X).pro | name: OBA NI O (3X)
+  [Group]
+    OBA NI O (3X) / OBA NI
+    EGBEGA O (3X) / EGBEGA
+
+##### 1 file(s)
+=== Oba ni o, Oba ni o, Oba ni o.pro | name: Oba ni o, Oba ni o, Oba ni o
+  [Group]
+    Oba ni o, Oba ni o, Oba ni o / Oba ni
+    Egbega o, Egbega o, Egbega o / Egbega
+
+##### 1 file(s)
+=== Oba t’o J’oba lo.pro | name: Oba t’o J’oba lo
+  [Group]
+    Oba t’o J’oba lo / Oba t’o J’oba lo
+    Olori Aiye J’oba lo / Your excellency Kabiyesi o
+    Oba t’o J’oba lo / Your supremacy Kabiyesi o
+    Oba t’o Joba lo
+
+##### 1 file(s)
+=== Obata obie okwu.pro | name: Obata obie okwu
+  [Group]
+    Obata obie okwu / (When God arrives, prayers are answered)
+  [When God arrives, prayers are answered]
+    Obata obuo agha / (When God arrives, He fights my battles)
+    Obatara be nwanyi aga, anu akwa nwa / (When He visits a barren woman, a baby's cry is heard)
+  [When He visits a barren woman, a baby's cry is heard]
+    Obata ihe adi mma / (When He arrives, things become good)
+    Okechi na-eme mma / (The Great God who does wonders)
+  [The Great God who does wonders]
+    Akpolie Chukwu ebube, ihe ebube eme / (When you call the God of miracles, miracles happen)
+    Eze abata / (The King has come)
+  [The King has come]
+    Obatara na ndum, ihe ebube eme / (He entered my life and wonders happened)
+    Okechi abata ogbo / (The Great God has arrived)
+  [The Great God has arrived]
+    Akpolie Chukwu ebube, ihe ebube eme / (Call on Him and miracles happen)
+
+##### 1 file(s)
+=== obata obie okwu m.pro | name: obata obie okwu m
+  [Group]
+    obata obie okwu m / (When he arrives, my worries stop)
+    obata obu agha m / (When he comes, my battles end)
+    obatara be nwanyi aga anụ akwa nwa / (When he enters a woman’s home, she will give birth safely)
+    obata ihe adị nma / (When he arrives, good things begin to happen)
+    oke chi na eme nma eeeh / (The great God who does good things)
+    akpolie chukwu ebube ihe ebube emee / ( When we call on the glorious God, miracles happen)
+
+##### 1 file(s)
+=== Obata obie okwu m 1.pro | name: Obata obie okwu m 1
+  [Group]
+    Obata obie okwu m / Obata obuo agha
+    Obatara be nwanyi aga anu akwa nwa / Obata ihe adi nma
+    Oke Chi na-eme nma eh / Akpolie Chukwu ebube, ihe ebube eme
+    Eh eh Eze abata eh / Eh eh Eze abata eh
+    Obatara na ndum o, ihe ebube eme / Okechi abata ogbo
+    Akpolie Chukwu ebube, ihe ebube eme
+
+##### 1 file(s)
+=== Obi na tom uto.pro | name: Obi na tom uto
+  [Group]
+    Obi na tom uto / (My heart is glad)
+  [My heart is glad]
+    Jesus biara na mbala ezi bem taa / (Jesus visited my home today)
+
+##### 1 file(s)
+=== Obim jawa Jehovah mma.pro | name: Obim jawa Jehovah mma
+  [Group]
+    Obim jawa Jehovah mma / (My soul praises the Lord)
+  [My soul praises the Lord]
+    Obu nkwa m kwere Ya / (It is the promise I made to Him)

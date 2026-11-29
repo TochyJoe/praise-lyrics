@@ -1,0 +1,598 @@
+[
+ {
+  "title": "He Anyi N'eme Bu Ihe Mmuo (What We Are Doing Is Spiritual)",
+  "from": [
+   "6. he anyi n'eme bu ihe mmuo.pro"
+  ],
+  "base": "6. he anyi n'eme bu ihe mmuo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He anyi n'eme bu ihe mmuo\n(What we are doing is spiritual)",
+     "Onye anyi na achuru aja bu oke mmuo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The number \"6.\" taken out of the title; the English meaning (a part name) is under line 1; the empty slide removed."
+  ],
+  "check": [
+   "The first word may be cut off in your copy (\"he anyi...\": \"Ihe anyi\"?). Left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "He Has Given Me Victory",
+  "from": [
+   "He Has given me victory-LAPTOP-A36PNDUE.pro",
+   "He Has given me victory.pro"
+  ],
+  "base": "He Has given me victory.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He has given me victory\nI will lift Him higher",
+     "Jehovah, I will lift Him higher"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He has given favour\nI will lift Him higher",
+     "Jehovah, I will lift Him higher"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Higher, higher\nHigher higher",
+     "Jehovah, I will lift Him higher"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Bridge",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made from the fuller one, in normal capitals; the song order sings it as that copy does."
+  ],
+  "check": []
+ },
+ {
+  "title": "He is Exalted",
+  "from": [
+   "He is exalted,.pro"
+  ],
+  "base": "He is exalted,.pro",
+  "details": {
+   "author": "Twila Paris",
+   "artist": "Twila Paris",
+   "publisher": "StraightWay Music, Mountain Spring Music",
+   "year": 1985,
+   "number": 17827
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He is exalted, the King is exalted on high\nI will praise Him",
+     "He is exalted, for ever exalted\nAnd I will praise His name!"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He is the Lord, for ever His truth shall reign\nHeaven and earth rejoice in His holy name"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "He is exalted, the King is exalted on high"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Tag"
+  ],
+  "changes": [
+   "Writer, publisher, year and CCLI number from hymnary.org. Lines joined so each line is one sung phrase."
+  ],
+  "check": []
+ },
+ {
+  "title": "He is Lord, He is Lord",
+  "from": [
+   "He is Lord, He is Lord-LAPTOP-A36PNDUE.pro",
+   "He is Lord, He is Lord.pro"
+  ],
+  "base": "He is Lord, He is Lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He is Lord, He is Lord\nHe has risen from the dead and He is Lord",
+     "Every knee shall bow, every tongue confess\nThat Jesus Christ is Lord"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "You're my Lord, You're my Lord\nYou have risen from the dead and You're my Lord",
+     "And my knee shall bow and my tongue confess\nThat Jesus Christ is my Lord"
+    ]
+   },
+   {
+    "name": "Chorus 3",
+    "slides": [
+     "Siya ay Diyos, Siya ay Diyos\nSiya'y nabuhay na muli at Siya ay Diyos",
+     "Lahat ay luluhod, lahat ay magsasabi\nNa si Hesus ay Diyos"
+    ],
+    "notes": [
+     "In Tagalog"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same: made from the one with 2-line slides."
+  ],
+  "check": []
+ },
+ {
+  "title": "He Is the King of Kings",
+  "from": [
+   "He is the king of King.pro"
+  ],
+  "base": "He is the king of King.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He is the King of King\nHe is the Lord of lords",
+     "His name is Jesus Jesus Jesus Jesus\nJesus",
+     "He is the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals (\"JESUS\")."
+  ],
+  "check": [
+   "Your copy says \"He is the King of King\" (\"kings\"?). Left as typed on the slide: please confirm."
+  ]
+ },
+ {
+  "title": "He Walked Where I Walked",
+  "from": [
+   "He walked where I walked.pro"
+  ],
+  "base": "He walked where I walked.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He walked where I walked\nHe walked where I walked",
+     "He stood where I stand\nHe stood where I stand",
+     "He felt what I feel\nHe felt what I feel",
+     "He understands\nHe understands",
+     "He knows my frailty\nHe knows my frailty",
+     "Shared my humanity\nShared my humanity",
+     "Tempted in every way\nTempted in every way",
+     "Yet without sin\nYet without sin",
+     "God with us\nSo close to us",
+     "God with us Emmanuel"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Love You So Much (Hear These Praises)",
+  "from": [
+   "Hear this praises from a grate.pro"
+  ],
+  "base": "Hear this praises from a grate.pro",
+  "details": {
+   "author": "Russell Fragar",
+   "artist": "Hillsong Worship",
+   "publisher": "Hillsong Music Publishing",
+   "year": 1996,
+   "number": 2195276
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hear this praises from a grateful heart\nEach time I think of You the praises start"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Love You so much, Jesus\nLove You so much"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Lord, I love You, my soul sings\nIn Your presence carried on Your wings"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "How my soul longs for you\nLongs to worship You forever",
+     "In Your power and majesty\nLift my hands, lift my heart",
+     "Lift my voice towards the heavens\nFor You are my sun and shield"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag",
+   "Chorus 2",
+   "Tag",
+   "Verse 1",
+   "Chorus",
+   "Tag",
+   "Chorus 2",
+   "Tag"
+  ],
+  "changes": [
+   "Real title Love You So Much (Russell Fragar, Hillsong; from WorshipTogether and PraiseCharts), with the first words in brackets.",
+   "Each part is written once and the song order sings it as your copy does."
+  ],
+  "check": [
+   "Your copy says \"Hear this praises\" (the published song: \"Hear these praises\"). Left as typed on the slide: please confirm."
+  ]
+ },
+ {
+  "title": "Heaven and Earth Is Singing",
+  "from": [
+   "Heaven and earth is singing, o.pro",
+   "Jesu, iwo l’oni ogo o (Jesus,.pro"
+  ],
+  "base": "Heaven and earth is singing, o.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Heaven and earth is singing, oh\nThe mighty chorus, Hallelujah",
+     "Nigeria is singing, singing oh\nThe mighty chorus, Hallelujah",
+     "Africa is singing oh\nThe mighty chorus, Hallelujah",
+     "Creation is singing, oh\nThe mighty chorus, Hallelujah"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jesu, iwo l'oni ogo o\n(Jesus, the Glory belongs to You)\nHallelujah, Hallelujah",
+     "Awon angeli ti n k'orin\n(The Angels are singing)\nHallelujah!",
+     "Awon angeli ti n k'orin, Hosanna\n(The Angels are singing, Hosanna)\nHosanna!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "\"Heaven and earth is singing\" and \"Jesu, iwo l'oni ogo o\" are the same song (the second is its verse): made into one. Each Yoruba line has its English meaning under it."
+  ],
+  "check": []
+ },
+ {
+  "title": "Heaven Is Your Throne (Yahweh, We Praise You)",
+  "from": [
+   "1.Heaven is your throne.pro",
+   "Heaven is your throne, the ear.pro",
+   "[Slide 1] 1.pro",
+   "[Slide 1].pro"
+  ],
+  "base": "Heaven is your throne, the ear.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Heaven is your throne\nThe earth is your footstool",
+     "Your power displayed\nNo one compares to you",
+     "We hallow your name\nFearful are you in praise",
+     "Yet in all your glory\nYou poured your love on me",
+     "I don't need to worry\nYou carry my burdens",
+     "I'm called by your name\nThis is why I praise You"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Yahweh Yahweh Yahweh\nWe praise You"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "There's no measure to your goodness\nThere's no measure to your love"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Bridge"
+  ],
+  "changes": [
+   "4 copies made into one.",
+   "Your four copies are the same song: made from the one with 2-line slides; the chorus typed 4 times is written once and sung 4 times by the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "Heaven Speaks of Your Glory",
+  "from": [
+   "Heaven speaks of your gloryAnd.pro"
+  ],
+  "base": "Heaven speaks of your gloryAnd.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Heaven speaks of your glory\nHallelujah",
+     "And the earth of your beauty\nHallelujah",
+     "Your love is new every morning\nHallelujah",
+     "And your faithfulness is ever sure\nHallelujah"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I say, heavens speak of your glory\nAnd the earth of your beauty",
+     "Your love is new every morning\nAnd your faithfulness is ever sure"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "You are great and mighty God\nSo greatly to be praised",
+     "Beautify in all situation\nYou are the joy of the whole world"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Parts named; one-line slides joined."
+  ],
+  "check": [
+   "\"Beautify in all situation\" is left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "Here Before Your Throne",
+  "from": [
+   "Here before Your throne.pro"
+  ],
+  "base": "Here before Your throne.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Here before Your throne\nMost holy, Almighty God",
+     "Loving Father, loving us all\nTo You we pour our loving song"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallowed be Your name\nGreat and mighty God",
+     "Hallowed be Your name\nAll-sufficient God",
+     "Hallowed be Your name\nShepherd of my soul",
+     "Hallowed be Your name"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Hallowed be Your name, God\nHallowed be Your name",
+     "Great and mighty God\nHallowed be Your name",
+     "All-sufficient God\nHallowed be Your name",
+     "Shepherd of my soul\nHallowed be Your name",
+     "Hallowed be Your name\nHallowed be Your name",
+     "All-sufficient God, oh\nAll-providing God",
+     "The miracle worker\nMy healer, my helper, oh",
+     "Hallowed be Your name\nGreat and mighty God",
+     "Hallowed be Your name (Your throne is forever, You reign)\nAll-sufficient God (and forever You are King)",
+     "Hallowed be Your name\nShepherd of my soul",
+     "My Jesus, my Jesus\nMy helper",
+     "Wonderful\nMy counselor",
+     "My keeper (hallowed be Your name)\nLifter of my head",
+     "Your name, Your name\nHallowed be Your name",
+     "Hallowed be Your name\nOh, my Father, my Jesus",
+     "Hallowed be Your name"
+    ],
+    "notes": [
+     "Leader's ad lib; the choir answers \"Hallowed be Your name\""
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Vamp"
+  ],
+  "changes": [
+   "The verse typed twice is written once and sung twice by the song order; the 22 empty slides removed; the long ad lib is the Vamp, with repeated \"Hallowed be Your name\" slides typed once."
+  ],
+  "check": []
+ },
+ {
+  "title": "He's Alive, Amen",
+  "from": [
+   "He’s Alive Amen …..pro"
+  ],
+  "base": "He’s Alive Amen …..pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He's Alive Amen\nHe's alive",
+     "Jesus is alive forever\nHe's alive Amen"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The dots taken out of the title."
+  ],
+  "check": []
+ },
+ {
+  "title": "O Dara (He's Been Good to Us Tonight)",
+  "from": [
+   "He's been good to us tonight,.pro"
+  ],
+  "base": "He's been good to us tonight,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He's been good to us tonight, has He been good?\nHave you been blessed tonight?",
+     "So does He deserve a \"Thank You\"?"
+    ],
+    "notes": [
+     "Leader"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "O dara, o dara\nO dara, o dara",
+     "For the Lord is good, and His mercy endureth forever\nO dara"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The leader's opening words are Verse 1 (notes: Leader); the chorus line split across two lines is one line; normal capitals (\"O darA\")."
+  ],
+  "check": []
+ },
+ {
+  "title": "He's Turned My Mourning Into Dancing Again",
+  "from": [
+   "He's turned my mourning into d.pro"
+  ],
+  "base": "He's turned my mourning into d.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "He's turned my mourning into dancing again\nHe's lifted my sorrows",
+     "And I can't stay silent\nI must sing for His joy has come"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "4 slides became 2: each part written once, the sung order saved as the song order."
+  ],
+  "check": []
+ },
+ {
+  "title": "He's Worthy, God's Worthy",
+  "from": [
+   "He's worthy, God's worthy.pro",
+   "He’s worthy.pro"
+  ],
+  "base": "He’s worthy.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He's worthy, God's worthy\nAlmighty Creator",
+     "Alpha, Omega, Beginning and the End\nHoly, holy, Lord God Almighty",
+     "Which was and is\nAnd is to come"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah\nHallelujah"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Blessing and glory\nWisdom and power",
+     "God of my rock\nIn Him will I trust",
+     "My strong tower and my refuge\nSavior, Deliverer and Soon Coming King"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same song: made from the fuller one; each part is written once and the song order sings it as that copy does."
+  ],
+  "check": [
+   "Your other copy sings \"Who was and is\" and \"Blessings and glory\". I used \"Which was and is\" / \"Blessing and glory\". Please confirm."
+  ]
+ },
+ {
+  "title": "Higher (I Lift My Jesus Higher)",
+  "from": [
+   "Higher 1.pro"
+  ],
+  "base": "Higher 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Higher\nHigher Everyday",
+     "I lift my Jesus higher\nEveryday"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ }
+]

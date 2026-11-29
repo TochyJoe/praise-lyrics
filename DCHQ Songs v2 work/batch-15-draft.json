@@ -1,0 +1,761 @@
+[
+ {
+  "title": "I'll Be Here",
+  "from": [
+   "I’ll be Here.pro"
+  ],
+  "base": "I’ll be Here.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I'll be Here\nWorshiping",
+     "All of the days of my life",
+     "I'll be Here\nLifting Hands",
+     "Even when It isn't easy\nI'll be Here",
+     "Lifting Hands\nEven when It isn't easy",
+     "I'll be Here\nLifting Hands",
+     "Even when It isn't easy",
+     "I'll be Here\nLifting Hands",
+     "Even when It isn't easy\nI'll be Here",
+     "Lifting Hands\nEven when It isn't easy",
+     "I'll be Here\nBowing Down",
+     "All of the days of my life"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I'll Just Say Yes",
+  "from": [
+   "(Verse Solo).pro"
+  ],
+  "base": "(Verse Solo).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I'll just say yes\nYou lead the way",
+     "I'm not afraid of what it means for me to say\nThat this life You gave is not my own",
+     "I'm trusting You to hear my yes and lead me on"
+    ],
+    "notes": [
+     "Meaning: Verse: Solo",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 1",
+    "slides": [
+     "Yes Lord, yes Lord, my life is Yours"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I'll just say yes (yes Lord)\nYou lead the way (yes Lord)",
+     "I'm not afraid of what it means for me to say\n(That this life You gave) this life You gave",
+     "(Is not my own) is not my own\nI'm trusting You to hear my yes and lead me on"
+    ],
+    "notes": [
+     "Meaning: Verse: Choir",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Yes Lord, yes Lord, my life is Yours\nYes Lord, yes Lord, my life is Yours"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "And there is peace when I say yes",
+     "I might not see it now but You save the best",
+     "For all who trust You and obey",
+     "There is an answer no more delay",
+     "I'll just say yes, yes Lord\nYes Lord, yes Lord, my life is Yours",
+     "Yes Lord, yes Lord, my life is Yours"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (2)",
+   "empty slides removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I'll Praise in the Valley",
+  "from": [
+   "4. I'll praise in the valley.pro",
+   "I'll praise in the valley 3.pro",
+   "I'll praise in the valley 1.pro",
+   "I'll praise in the valley 2.pro"
+  ],
+  "base": "4. I'll praise in the valley.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I'll praise in the valley\nPraise on the mountain",
+     "I'll praise when I'm sure\nPraise when I'm doubting",
+     "I'll praise when outnumbered\nPraise when surrounded",
+     "'Cause praise is the water\nMy enemies drown in",
+     "As long as I'm breathing\nI've got a reason to"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Praise the Lord\nOh, my soul"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "I'll praise when I feel it\nAnd I'll praise when I don't",
+     "I'll praise 'cause I know\nYou're still in control",
+     "'Cause my praise is a weapon\nIt's more than a sound",
+     "Oh, my praise is the shout\nThat brings Jericho down",
+     "I won't be quiet\nMy God is alive",
+     "So how could I keep it inside?\nPraise the Lord",
+     "Oh, my soul\nPraise the Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2"
+  ],
+  "changes": [
+   "4 copies made into one (best copy: 4. I'll praise in the valley.pro).",
+   "14 slides became 13: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I'll Sing Your Praise",
+  "from": [
+   "I'll sing your praise.pro"
+  ],
+  "base": "I'll sing your praise.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I'll sing your praise\nYour praise",
+     "I'll dance and lift you high\nHigh, high"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kosobabire\nKosi, kosi",
+     "Komasobabire\nKosi, kosi",
+     "Laye yi ati lorun, Jesu mi\nKosobabire",
+     "Kosoba, Kosobabire\nKosi, kosi",
+     "Komasobabire\nKosi, kosi"
+    ]
+   },
+   {
+    "name": "Verse 1 (2)",
+    "slides": [
+     "Your love is so great\nYou are merciful and gracious",
+     "You redeem my soul\nFrom every destruction",
+     "I'll sing Your praise\n(Response) Your praise",
+     "I will dance and lift You high\n(Response) High, high",
+     "You mean so much to me, Jesus\nNo one like You",
+     "No one like You\nNo one like You"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "I'm Amazed by What You Do",
+  "from": [
+   "I’m Amazed by what you do.pro",
+   "Two-four, seven every day you.pro"
+  ],
+  "base": "I’m Amazed by what you do.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I'm Amazed by what you do\nI'm Amazed",
+     "You came Through for Me\nEven in my Darkest Moment",
+     "Baba, you Lit up my World",
+     "I'm Amazed by how you Care\nI'm Amazed",
+     "You're so Full of Love\nYou've been Good",
+     "From Distant Past\nAnd yet, You're Still doing Good",
+     "Obinigwe, Obinigwe\nObinigwe",
+     "Two, Four, Seven\nEveryday you come",
+     "You come through for Me\nI had no Essence",
+     "Had no Meaning\nLord, You Showed up for Me",
+     "What did I do\nTo Deserve this kind of Love",
+     "What did I Do\nTo Sit at your Right Hand",
+     "What did I Do\nTo Deserve this Kind of Love O"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: I’m Amazed by what you do.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "I'm the One That You Love",
+  "from": [
+   "I’m the one that you love.pro"
+  ],
+  "base": "I’m the one that you love.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I'm the one that you love\nI'm the one that you've saved",
+     "Jesus I am here to say\nThank you",
+     "For everything you have done\nFor the battles you have won",
+     "Oh lord I am here to say\nThank you",
+     "Thank you Jesus\nThank you Jesus",
+     "For how you love me Lord\nI am here to say",
+     "Thank you\nI am here to say",
+     "Thank you",
+     "I'm the one that you love\nI'm the one that you've saved",
+     "Jesus I am here to say\nThank you",
+     "For not letting me to fall\nFor leading me by the hand",
+     "I and here to say\nThank you",
+     "Thank you Jesus\nThank you Jesus",
+     "For all you've done Lord\nI am here to say",
+     "Thank you\nI am here to say",
+     "Thank you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "I'm Too Oiled to Fail",
+  "from": [
+   "I’m too oiled to fail.pro"
+  ],
+  "base": "I’m too oiled to fail.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I'm too oiled to fail\nI'm too oiled to fall",
+     "I'm too oiled to be small\nI'm too oiled to be bound",
+     "I'm too oiled to fear\nI'm too oiled to faint",
+     "I'm too oiled to be caged\nI'm too oiled to be stopped",
+     "He anoints me with oil\nMy cup runs over",
+     "He anoints you with oil\nYour cup runs over"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "The Spirit of the Lord is upon me\nHe has anointed me, to preach the good news",
+     "The Spirit of the Lord is upon me\nHe has anointed me, to set the captives free",
+     "The Spirit of the Lord is upon me\nHe has anointed me, to mend the broken hearts",
+     "The Spirit of the Lord is upon me\nHe has anointed me, to give beauty for asheS",
+     "He anoints me with oil\nMy cup runs over",
+     "All over you\nThe oil is flowing",
+     "The oil is flowing (The oil is flowing)?",
+     "You anoint me with oil\nMy cup runs over"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Trading My Sorrows",
+  "from": [
+   "Trading My Sorrows.pro"
+  ],
+  "base": "Trading My Sorrows.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "I'm trading my sorrows",
+     "I'm trading my shame\nI'm laying them down for the joy of the Lord",
+     "I'm trading my sickness\nI'm trading my pain",
+     "I'm laying them down for the joy of the Lord\nYes Lord, yes Lord, yes yes Lord",
+     "Yes Lord, yes Lord, yes yes Lord\nYes Lord, yes Lord, yes yes Lord, Amen",
+     "I am pressed but not crushed persecuted\nNot abandoned",
+     "Struck down but not destroyed\nI am blessed beyond the curse for His",
+     "Promise will endure\nThat his joy's gonna be my strength",
+     "Though the sorrow may last for the night\nHis joy comes with the morning",
+     "Trading My Sorrows\nI'm trading my sorrows",
+     "I'm trading my shame\nI'm laying them down for the joy of the Lord",
+     "I'm trading my sickness\nI'm trading my pain",
+     "I'm laying them down for the joy of the Lord",
+     "Yes Lord, yes Lord, yes yes Lord\nYes Lord, yes Lord, yes yes Lord",
+     "Yes Lord, yes Lord, yes yes Lord, Amen",
+     "I am pressed but not crushed persecuted\nNot abandoned",
+     "Struck down but not destroyed\nI am blessed beyond the curse for His",
+     "Promise will endure\nThat his joy's gonna be my strength",
+     "Though the sorrow may last for the night\nHis joy comes with the morning"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (1)",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Imela Chineke Mu O",
+  "from": [
+   "Imela Chineke mu o.pro"
+  ],
+  "base": "Imela Chineke mu o.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Imela Chineke mu o",
+     "Imela Onye nwem o\n(Thank you my Owner)",
+     "Imela Chineke, Onye na eme nma\n(Thank you Lord, Our good God)",
+     "Nna imela ooo\n(Father Thank you"
+    ],
+    "notes": [
+     "",
+     "Meaning: Thank you my God",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": [
+   "Chorus: a line is cut off in your copy after \"(Father Thank you\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "Imela OOO",
+  "from": [
+   "mela Imela Imela Okaka Imela C.pro"
+  ],
+  "base": "mela Imela Imela Okaka Imela C.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Imela OOO\nChineke Imela"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Imela Ooo( Thank You Lord )",
+  "from": [
+   "Imela ooo( thank you Lord ) 1.pro",
+   "Imela ooo( thank you Lord ).pro"
+  ],
+  "base": "Imela ooo( thank you Lord ) 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Imela ooo( thank you Lord )\nImela ooo",
+     "Imela ooo\nImela oo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Imela ooo( thank you Lord ) 1.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Immortal, Invisible, God Only Wise",
+  "from": [
+   "Immortal, invisible, God only wise.pro",
+   "Immortal, invisible, God only wise-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "Immortal, invisible, God only wise.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Immortal, invisible, God only wise\nIn light inaccessible hid from our eyes",
+     "Most blessed, most glorious, the Ancient of Days\nAlmighty, victorious, Thy great name we praise",
+     "Unresting, unhasting, and silent as light\nNor wanting, nor wasting, Thou rulest in might",
+     "Thy justice like mountains high soaring above\nThy clouds which are fountains of goodness and love",
+     "To all life Thou givest, to both great and small\nIn all life Thou livest, the true life of all",
+     "We blossom and flourish as leaves on the tree\nAnd wither and perish, but nought changeth Thee",
+     "Great Father of Glory, pure Father of Light\nThine angels adore Thee, all veiling their sight",
+     "'",
+     "Immortal, invisible, God only wise\nIn light inaccessible hid from our eyes",
+     "Most blessed, most glorious, the Ancient of Days\nAlmighty, victorious, Thy great name we praise"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: All laud we would render, O help us to see",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Immortal, invisible, God only wise.pro).",
+   "full stops and commas at line ends removed (16)",
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "ODIGI ONYE – Lyrics",
+  "from": [
+   "ODIGI ONYE – Lyrics.pro"
+  ],
+  "base": "ODIGI ONYE – Lyrics.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "In all the earth",
+     "No one like you\nYou are good",
+     "You are great\nIn all the earth",
+     "No one like you\nYou are good",
+     "You're the great and mighty God",
+     "Ancient of days",
+     "We give you praise\nYou are good",
+     "You are great\nAncient of days",
+     "We give you praise\nYou are good",
+     "You're the great and mighty God"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Meaning: Sing 2x",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Odigi onye gi na ya na chi eze (there is no one with whom you are ruling with oh king)\nOnwe gi onye gi na ya na chi n'eligwe (there is no one with whom you are ruling with in heaven)",
+     "Odigi onye gi na ya na chi eze (there is no one with whom you are ruling with oh king)",
+     "Onwe gi onye gi na ya na chi n'eligwe (there is no one with whom you are ruling with in heaven)",
+     "You're the king of kings and\nThe lord of lords",
+     "Eze agu n'echemba (Oh king, The tiger that protects a nation)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)",
+   "English meanings from the old part names moved to the slide notes (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "In Christ Alone My Hope is Fou",
+  "from": [
+   "In Christ alone my hope is fou-LAPTOP-A36PNDUE.pro",
+   "In Christ alone my hope is fou.pro"
+  ],
+  "base": "In Christ alone my hope is fou.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "In Christ alone my hope is found\nHe is my light, my strength, my song",
+     "This Cornerstone, this solid Ground\nFirm through the fiercest drought and storm",
+     "What heights of love, what depths of peace\nWhen fears are stilled, when strivings cease!",
+     "My Comforter, my All in All\nHere in the love of Christ I stand",
+     "In Christ alone! – who took on flesh\nFullness of God in helpless babe",
+     "This gift of love and righteousness\nScorned by the ones He came to save",
+     "Till on that cross as Jesus died\nThe wrath of God was satisfied –",
+     "For every sin on Him was laid\nHere in the death of Christ I live",
+     "There in the ground His body lay\nLight of the world by darkness slain",
+     "Then bursting forth in glorious day\nUp from the grave He rose again!",
+     "And as He stands in victory\nSin's curse has lost its grip on me",
+     "For I am His and He is mine –\nBought with the precious blood of Christ",
+     "No guilt in life, no fear in death\nThis is the power of Christ in me",
+     "From life's first cry to final breath\nJesus commands my destiny",
+     "No power of hell, no scheme of man\nCan ever pluck me from His hand",
+     "Till He returns or calls me home\nHere in the power of Christ I'll stand"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: In Christ alone my hope is fou.pro).",
+   "full stops and commas at line ends removed (26)"
+  ],
+  "check": []
+ },
+ {
+  "title": "In Humble Adoration We Bow Before Your Throne",
+  "from": [
+   "In humble adoration we bow bef.pro"
+  ],
+  "base": "In humble adoration we bow bef.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "In humble adoration we bow before your throne\nAs we come before your presence we honour you alone",
+     "So we lift up our voices as trumpets heralding you\nYou are the king of glory so this is what we do",
+     "We Worship You Today\nFather how we love you today and we worship you just because of who you are\nO-o-o-o-o-o-o-o-o-h",
+     "In humble adoration we bow before your throne\nAs we come before your presence we honour you alone",
+     "So we lift up our voices as trumpets heralding you\nYou are the king of glory so this is what we do",
+     "We Worship You Today\nWe honour you today",
+     "We love you today\nWe seek your face today",
+     "We need you today\nHosanna today"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)",
+   "slides of 4 lines or more cut into 2-line slides (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "In Moments Like These, I Sing Out a Song",
+  "from": [
+   "In moments like these, I sing.pro"
+  ],
+  "base": "In moments like these, I sing.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "In moments like these, I sing out a song\nI sing out a love song to Jesus",
+     "In moments like these, I lift up my hands\nI lift up my hands to the Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Singing, \"I love You, Lord\"\nSinging, \"I love You, Lord\"",
+     "Singing, \"I love You, Lord\"\nI love You"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "In Your Presence",
+  "from": [
+   "In Your presence 1.pro"
+  ],
+  "base": "In Your presence 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "In Your presence\nThat's where I belong",
+     "In Your presence\nO Lord my God",
+     "Seeking Your face\nTouching Your grace",
+     "In the cleft of the Rock\nIn Your presence O God",
+     "In Your presence\nThat's where I am strong",
+     "In Your presence\nThat's where I belong",
+     "I want to go\nWhere the rivers",
+     "Cannot overflow me\nWhere my feet are",
+     "On the rock\nI want to hide",
+     "Where the blazing\nFire cannot burn me",
+     "In Your presence O God",
+     "I want to hide\nWhere the flood of",
+     "Evil cannot reach me\nWhere I'm covered by the blood",
+     "I want to be where\nThe schemes of darkness",
+     "Cannot touch me\nIn Your presence O God",
+     "You might also like\nStory of My Life",
+     "One Direction\nPort Antonio",
+     "J. Cole\nSuburban Legends (Taylor's Version) [From the Vault]",
+     "Taylor Swift\nYou are my firm foundation",
+     "I trust in You all day long\nI am Your child",
+     "And Your servant\nAnd You are my",
+     "Strength and my song\nYou're my song",
+     "Seeking Your face\nTouching Your grace",
+     "In the cleft of the Rock\nIn Your presence O God",
+     "In Your presence"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "In Your Presence I Am Content",
+  "from": [
+   "In Your presence I am content.pro"
+  ],
+  "base": "In Your presence I am content.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "In Your presence I am content\nIn Your presence I am content",
+     "In Your presence there is light\nExpressions of Your life",
+     "Revelations of Your power and might\nIn Your presence I can bring",
+     "My love song offering\nI'm in the presence of my King"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "In Your presence I can bring\nMy love song offering",
+     "I'm in the presence of my King\nIn Your presence there is light",
+     "Expressions of Your life\nRevelations of Your power and might",
+     "In Your presence I can bring\nMy love song offering",
+     "I'm in the presence of my King"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "13 slides became 9: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Incredible Can't Describe Just",
+  "from": [
+   "Incredible can’t describe just 1.pro",
+   "Incredible can’t describe just.pro",
+   "Incredible Can't Describe.pro"
+  ],
+  "base": "Incredible can’t describe just 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Incredible can't describe\nJust how awesome you are",
+     "And Awesome's not enough\nTo show how incredible you are",
+     "Incredible can't describe just how awesome you are\nAnd Awesome's not enough to show how incredible you are"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ah ah, ah, ah, ah, ah, ah\nThat's how great you are",
+     "You lift me high\nYou stretch me wide",
+     "I am greater because of you\nYou lift me high",
+     "You stretch me wide\nI am bigger because you"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "3 copies made into one (best copy: Incredible can’t describe just 1.pro).",
+   "11 slides became 7: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Is There Anything You Cannot Do",
+  "from": [
+   "You have done what no man can.pro"
+  ],
+  "base": "You have done what no man can.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Is there anything You cannot do\nIs there anything too hard for you",
+     "There′s no mountain You cannot move\nAlewileshe",
+     "Lord is there any sick You cannot heal\nIs there any burden You cannot lift",
+     "There's no battle You cannot win\nOh God",
+     "You are Alewileshe",
+     "My Father, my Maker\nYou never fail me",
+     "My Cover, Strong tower\nYou never fail me",
+     "You have done what no man can do\nAlewileshe, Aleshelewi"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ }
+]

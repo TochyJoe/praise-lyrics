@@ -1,0 +1,489 @@
+
+##### 1 file(s)
+=== Me I don’t know where to start.pro | name: Me I don’t know where to start
+  [Group]
+    Me I don’t know where to start / Me I no fit solve the maths
+    E dey blow my mind dey go o / Because since then
+    When my life no make-y sense / Anyhow You still remain my friend
+    Until now na why you love me so
+    … Your love dey sing for my head like choir / Da da da da
+    The thing he dey catch-ey my heart like fire / Da da da da
+    Your love dey make my mind e dey wonder / Da da da da
+    Na why You love me so / … Indeed indeed
+    E dey hard me to believe believe / Say my life fit be like this like this
+    And it’s all because of You o wooo o / Cos when I need I need
+    If I ask You You dey give dey give / If I vex You You forgive ehn ehn ehn
+    Na why You love me so
+    … Your love dey sing for my head like choir / Da da da da
+    The thing he dey catch-ey my heart like fire / Da da da da
+    Your love dey make my mind e dey wonder / Da da da da
+    Na why You love me so / Your love dey sing for my head like choir
+    Da da da da / The thing he dey catch-ey my heart like fire
+    Da da da da / Your love dey make my mind e dey wonder
+    Da da da da / Na why You love me so
+    … Na why You love me / Na why You love me so
+    Na why You love me so o
+    … Your love dey sing for my head like choir / Da da da da
+    The thing he dey catch-ey my heart like fire / Da da da da
+    Your love is taking me higher / Da da da da
+    Na why You love me so o / … Da da da da da da da da da da
+    Ni ni ni ni ni ni ni ni ni ni da da da da / Na why You love me so
+
+##### 1 file(s)
+=== Messiah.pro | name: Messiah
+  [Group]
+    Messiah
+    Oloruko Nla / The one who bears a Great Name
+    Ologo Didan / Shinning Glory
+    Kiniun Nla / The Great Lion
+    Aje Bi Ina / He answers by fire
+    Alagbara Nla / The Mightiest/ The Great Mighty One
+    Olugbala / The Saviour
+    Oluwosan / The Healer
+    Olugbeja / The Defender
+    Olugbanila / The True And Only Saviour
+    Olupese / The Provider
+    Pari Pari Ola /  / Perfect wealth
+    Oba Awon Oba / King of kings
+    Asaju Ogun / Leader of war/ Commander
+    Akehin Ogun / The Rear Guard
+    Oba Mimo / Holy King
+    To Je Mimo / He feast on Holiness
+    To Mu Mimo / Drinks Holiness
+    To wo Mimo / Clothed in Holiness
+    To Jokosibi Mimo / Who sits enthroned in Holiness
+    Mimo Mimo / Holy Holy
+
+##### 1 file(s)
+=== Mi de seko yowe.pro | name: Mi de seko yowe
+  [Group]
+    Mi de seko yowe
+  [Who is He?]
+    (empty)
+    Yowe
+  [Jesus]
+    (empty)
+    Oghene me / Yowe, yowe, yowe
+    Sulu bru we / Yowe, yowe, yowe
+
+##### 3 file(s)
+=== Call Mighty Mighty God.pro | name: Call Mighty Mighty God
+  [Group]
+    Mighty Mighty God / We serve a mighty mighty God.
+    Mighty Mighty God, we serve a mighty mighty God.
+    You are Mighty (x3) / Mighty!
+    Mighty God / Mighty
+    You are mighty / Mighty
+    You are mighty /  Mighty
+    Mighty, Mighty, Mighty / Mighty
+    Olorun agbaye o! / You are mighty o!
+               You are mighty!
+=== Mighty Mighty God, we serve a.pro | name: Mighty Mighty God, we serve a
+  [Group]
+    Mighty Mighty God, we serve a Mighty Mighty God.
+    You are Mighty / Mighty
+    You are Mighty / Mighty
+    You are Mighty / Mighty
+    Mighty Mighty Mighty
+    Mighty God / Mighty
+    You are Mighty / Mighty
+    You are Mighty / Mighty
+    You are Mighty / Mighty
+    Mighty God
+=== Mighty mighty God.pro | name: Mighty mighty God
+  [Group]
+    Mighty mighty God / We serve a mighty mighty God
+    Response: Mighty mighty God we serve a mighty mighty God
+    You are mighty
+
+##### 1 file(s)
+=== Mighty, mighty God.pro | name: Mighty, mighty God
+  [Group]
+    Mighty, mighty God / We serve a mighty, mighty God
+    You're mighty / Olorun Agbaye o
+    God of the Universe / You are mighty o
+    Olorun Agbaye o / God of the Universe
+    You are mighty o
+
+##### 1 file(s)
+=== Miracle no dey tire Jesus oh 1.pro | name: Miracle no dey tire Jesus oh 1
+  [Group]
+    Miracle no dey tire Jesus oh / To bless person no dey tire Jesus oh
+    He don do am before, He still dey do am again, chai / Miracle no dey tire Jesus
+    Miracle no dey tire Jesus o / To bless person no dey tire Jesus
+    He don do am before, He still dey do am again, chai / Miracle no dey tire Jesus
+
+##### 1 file(s)
+=== Miracle worker 1.pro | name: Miracle worker 1
+  [Group]
+    Miracle worker / Miracle worker
+    Come and do a miracle / A miracle today
+    Come and do a miracle / A miracle today
+  [Chorus]
+    Your name is Yahweh / Your name is Yahweh
+    You’re the miracle working God / Your name is Yahweh
+    Your name is Yahweh / Your name is Yahweh
+    You’re the miracle working God / Your name is Yahweh
+    Powerful healer / You are the powerful healer
+    Come and heal so powerful / So powerful today
+    You will heal so powerful / So powerful today
+    Instrument
+    Your name is Yahweh / Your name is Yahweh
+    You’re the miracle working God / Your name is Yahweh
+    Destiny Changer / You are a Destiny Changer
+    Come and change a destiny / A destiny today
+    Come and change a destiny / A destiny today
+    Your name is Yahweh / Your name is Yahweh
+    You’re the miracle working God / Your name is Yahweh
+    Instrument
+    Miracle worker / Miracle worker
+    Come and do a miracle / A miracle today
+    Come and do a miracle / A miracle today
+    Your name is Yahweh / Your name is Yahweh
+    You’re the miracle working God / Your name is Yahweh
+
+##### 1 file(s)
+=== Mmadu niile na-asi ebube.pro | name: Mmadu niile na-asi ebube
+  [Group]
+    Mmadu niile na-asi ebube / Ebube Jehovah mara Nma
+    Mmadu niile na-asi ebube / Ebube Jehovah mara Nma
+
+##### 1 file(s)
+=== mmiri n’ebu ogwe (Great waters.pro | name: mmiri n’ebu ogwe (Great waters
+  [Group]
+    mmiri n’ebu ogwe (Great waters carrying fearful storms) / I worship you, I worship you (Repeat)
+    I join the Hosts of heaven / To adore and worship your Holy Name (Repeat)
+    The precious Lamb of God / The living word of God we worship you
+    We join the Hosts of heaven / To adore and worship your Holy Name (Repeat)
+    Oke mmiri n’ebu ogwe (Great waters carrying fearful storms) / I worship you, I worship you (Repeat)
+
+##### 1 file(s)
+=== Mo wo biti mo ti bere,.pro | name: Mo wo biti mo ti bere,
+  [Group]
+    Mo wo biti mo ti bere, / I looked at where I started from
+    Mo wo biti mo de / I looked at where I am now
+    Gbogbo ogo lo ye o ooo Baba / All glory belongs to you oooo Father
+    Lo ye o o, Baba / Belongs to you Father
+
+##### 3 file(s)
+=== More than my mouth can testify-LAPTOP-A36PNDUE.pro | name: More than my mouth can testify
+  [Group]
+    More than my mouth can testify / More than my mind can comprehend
+    See I’ve seen the wonders of your grace / I’m so sure that this is not the end
+  [Chorus]
+    Eze ebube, see how far you’ve brought me
+    Eze ebube, I’m so glad you found me worthy
+    (empty)
+    And I know it’s your grace / All my days
+    I will sing your praise
+  [Verse 2]
+    My heart is full of gratitude / To you and no one else but you
+    I’m here only by your grace / Thank you Jesus for not giving up on me
+  [Chorus]
+    Eze ebube, see how far you’ve brought me / Eze ebube, I’m so glad you found me worthy
+    I can see / I can tell
+    And I know it’s your grace / All my days
+    I will sing your praise
+    My heart is full of gratitude / To you and no one else but you
+    Lord I'm here only by your grace
+    Thank you Jesus for not giving up on me
+=== More than my mouth can testify.pro | name: More than my mouth can testify
+  [Group]
+    More than my mouth can testify / More than my mind can comprehend
+    See I’ve seen the wonders of your grace / I’m so sure that this is not the end
+  [Chorus]
+    Eze ebube, see how far you’ve brought me / Eze ebube, I’m so glad you found me worthy
+    (empty)
+    And I know it’s your grace / All my days
+    I will sing your praise
+  [Verse 2]
+    My heart is full of gratitude / To you and no one else but you
+    I’m here only by your grace / Thank you Jesus for not giving up on me
+  [Chorus]
+    Eze ebube, see how far you’ve brought me / Eze ebube, I’m so glad you found me worthy
+    I can see / I can tell
+    And I know it’s your grace / All my days
+    I will sing your praise
+=== More than my mouth can testify 1.pro | name: More than my mouth can testify 1
+  [Group]
+    More than my mouth can testify / More than my mind can comprehend
+    See I’ve seen the wonders of your grace / I’m so sure that this is not the end
+    Eze ebube / See how far you’ve brought me
+    Eze ebube / I’m so glad you found me worthy
+    I can see, I can tell
+    And I know it’s your grace
+    All my days I will sing your praise
+    My heart is full of gratitude
+    To You, and no one else but You / Lord I’m here, only by your grace
+    Thank you Jesus! / For not giving up on me
+
+##### 2 file(s)
+=== 7 Mountain of society - Copy.pro | name: 7 Mountain of society - Copy
+  [Group]
+    7 Mountains of society / Education / media / Family / religion / entertainment / Government / Business
+=== 7 Mountain of society.pro | name: 7 Mountain of society
+  [Group]
+    7 Mountains of society / Education / media / Family / religion / entertainment / Government / Business
+
+##### 2 file(s)
+=== Munna godiya ga allah ah.pro | name: Munna godiya ga allah ah
+  [Group]
+    Munna godiya ga allah ah /  (We are grateful to You oh Lord)
+  [We are grateful to You oh Lord]
+    Muna godiya ga Yesu mu / (We are grateful to you our Lord)
+=== Munna godiya ka Allah ah (We a.pro | name: Munna godiya ka Allah ah (We a
+  [Group]
+    Munna godiya ka Allah ah / (We are grateful to You oh Lord)
+    Muna godiya ga Yesu mu / (We are grateful to You our Lord)
+
+##### 1 file(s)
+=== My beloved is the most beautif.pro | name: My beloved is the most beautif
+  [Group]
+    My beloved is the most beautiful / Among thousands and thousands
+    My beloved is the most beautiful / Among thousands and thousands
+    My beloved is the most beautiful / Among thousands and thousands
+    My beloved is the most beautiful / Among thousands and thousands
+    Yeshua / Ah-ah-ah
+    Ah-ah-ah / Yeshua
+    Ah-ah-ah / Ah-ah-ah
+    Yours is the kingdom / Yours is the power
+    Yours is the glory forever, Amen
+    Oh Yours is the kingdom / Yours is the power
+    Yours is the glory forever, Amen
+    (empty)
+    Pour your love on Jesus / Pour your all upon his feet
+    Pour your all, pour your all, pour your all / Pour your love on God
+    We behold You tonight Jesus
+
+##### 1 file(s)
+=== [Verse] 2.pro | name: [Verse] 2
+  [Verse]
+    My beloved is the most beautiful / Among thousands and thousands
+    My beloved is the most beautiful / Among thousands and thousands
+    My beloved is the most beautiful / Among thousands and thousands
+  [Chorus]
+    Yeshu hu oo oo ah, ha aa aa aa, ah aa aa aa
+    Yeshu hu oo oo ah, ha aa aa aa, ah aa aa aa
+  [Bridge]
+    For yours is the kingdom / Yours is the power
+    Yours in the glory forever Amen
+  [Chorus]
+    Yeshu hu oo oo ah, ha aa aa aa, ah aa aa aa
+    YeshuA
+  [Bridge]
+    For yours is the kingdom / Yours is the power
+    IS THE GLORY FOREVER AND EVER
+    (empty)
+
+##### 1 file(s)
+=== My cry always.pro | name: My cry always
+  [Group]
+    My cry always
+    You are my cry always
+    Everything I’ll ever be, I’ll ever have
+    Comes from you
+    Everything I’ll ever be, I’ll ever have
+    Comes from you
+    That’s why I pour my love on you
+    That’s why I pour my love on you
+  [CALL AND RESPONSE]
+    (empty)
+     Jesus I pour my love on you
+     I pour my love on you
+    Call: Jesus I pour my love on you
+    Resp: I pour my love on you
+    Call: Jesus I pour my love on you
+    Resp: I pour my love on you
+    (empty)
+    (empty)
+  [Bridge]
+    (empty)
+    Your love is my consuming passion
+    You are my cry always
+    I wanna know you, just like you know me
+    I wanna pour my love on you
+    ‘Cause everything I’ll ever be, I’ll ever have
+    Comes from you
+    That’s why I pour my love on you
+    I pour my love on you
+    Till every flesh, is crucify in you
+
+##### 1 file(s)
+=== My faith has found a rest­ing.pro | name: My faith has found a rest­ing
+  [Group]
+    My faith has found a rest­ing place, / Not in de­vice or creed;
+    I trust the ev­er liv­ing One, / His wounds for me shall plead.
+    Refrain
+    I need no oth­er ar­gu­ment, / I need no oth­er plea,
+    It is enough that Je­sus died, / And that He died for me.
+    Enough for me that Je­sus saves, / This ends my fear and doubt;
+    A sin­ful soul I come to Him, / He’ll nev­er cast me out.
+    Refrain
+    My heart is lean­ing on the Word, / The liv­ing Word of God,
+    Salvation by my Sav­ior’s name, / Salvation through His blood.
+    Refrain
+    My great phy­si­cian heals the sick, / The lost He came to save;
+    For me His pre­cious blood He shed, / For me His life He gave.
+    Refrain
+
+##### 2 file(s)
+=== My faith has found a resting p.pro | name: My faith has found a resting p
+  [Group]
+    My faith has found a resting place, /   Not in device nor creed;
+    I trust the Ever-living One, /   His wounds for me shall plead.
+    I need no other argument, /   I need no other plea;
+    It is enough that Jesus died, /     And that He died for me.
+    (empty)
+    Enough for me that Jesus saves,
+      This ends my fear and doubt; / A sinful soul I come to Him,
+      He’ll never cast me out.
+    (empty)
+    My heart is leaning on the Word, /   The written Word of God,
+    Salvation by my Savior’s name, /   Salvation through His blood.
+    (empty)
+    My great Physician heals the sick,
+      The lost He came to save; / For me His precious blood He shed,
+      For me His life He gave.
+=== My faith has found a resting place.pro | name: My faith has found a resting place
+  [Group]
+    My faith has found a resting place,
+      Not in device nor creed; / I trust the Ever-living One,
+      His wounds for me shall plead.
+    I need no other argument, /   I need no other plea;
+    It is enough that Jesus died, /     And that He died for me.
+    Enough for me that Jesus saves,
+      This ends my fear and doubt; / A sinful soul I come to Him,
+      He’ll never cast me out.
+    My heart is leaning on the Word, /   The written Word of God,
+    Salvation by my Savior’s name, /   Salvation through His blood.
+    My great Physician heals the sick,
+      The lost He came to save; / For me His precious blood He shed,
+      For me His life He gave.
+
+##### 1 file(s)
+=== My God is awesome, He can move.pro | name: My God is awesome, He can move
+  [Group]
+    My God is awesome, He can move mountains / Keep me in the valley, hide me from the rain
+    My God is awesome, heals me when I'm broken / Strength where I've been weakened, forever He will reign
+    My God is awesome, He can move mountains / Keep me in the valley, hide me from the rain
+    My God is awesome, heals me when I'm broken / Strength where I've been weakened, forever He will reign
+    My God is awesome, awesome, awesome, awesome / My God is awesome, awesome, awesome, awesome
+    He's Holy... Awesome...
+    He's Great... Awesome...
+    He's mighty... Awesome...
+    Deliverer... Awesome...
+    He's holy... Awesome...
+    Provider... Awesome...
+    Protector... Awesome.
+
+##### 1 file(s)
+=== My God is not their mate.pro | name: My God is not their mate
+  [Group]
+    My God is not their mate / You can call Him the 'talk and do'
+    Whatever He says He will do / It is already done
+    Ihem ji Akpokwa gi Odogwu (Why I call You mighty) / Ina emekwa mma Odogwu (Because You do good, Mighty One)
+    Odogwu n'elu (Mighty in heaven) / Odogwu n'ala (Mighty on earth)
+    Odogwu (Mighty) everywhere I go / Ogada gidi gidi (Great and mighty God)
+    Ana ama aka? (Can anyone challenge God?) / Olo (Never)
+    Who can challenge Jehovah? / Olo (Never)
+    Jehovah, Nara ekele (Jehovah, take the praise) / De-eje (Thanks, Sir)
+    Oya, Nara ekele (Take the praise) / De-eje (Thanks, Sir)
+
+##### 1 file(s)
+=== My hallelujah belongs to You 1.pro | name: My hallelujah belongs to You 1
+  [Group]
+    My hallelujah /  belongs to You
+    (empty)
+    You deserve it / You deserve it
+    You deserve it / You deserve it
+    My hallelujah
+    My hallelujah /  belongs to You
+    (empty)
+    You deserve it / You deserve it
+    You deserve it / You deserve it
+    You deserve it
+    (empty)
+    All of the glory / belongs to You
+    You deserve it / You deserve it
+    You deserve it / You deserve it
+    You deserve it / You deserve it
+    You deserve it / You deserve it
+    Hallelujah, hallelujah / Hallelujah, hallelujah
+    Hallelujah, hallelujah / Hallelujah, hallelujah
+    All the glory, / all the honor
+    And all the praise, /  all the praise
+    You deserve it
+    You deserve it / You deserve it
+    Hallelujah, hallelujah / Hallelujah, hallelujah
+    God we give You the glory, hallelujah / God we give You the praise, hallelujah
+    All the glory, all the glory / And all the honor, all the honor
+    And all, all the praise / You deserve it
+    You deserve it
+    My hallelujah / belongs to You
+    (empty)
+
+##### 1 file(s)
+=== My hands.pro | name: My hands
+  [Group]
+    My hands / My feet
+    My whole body / All that I am
+    Will sing hallelujah to you
+    … I will I will give him the dance / Join me join me give him the dance helele
+    Let us give him the dance / For everything that he's done for me
+
+##### 1 file(s)
+=== My heart, My mind.pro | name: My heart, My mind
+  [Group]
+    My heart, My mind / My soul belongs to You
+    My love, My life / It all belongs to You
+    Belongs to You
+    My heart, My mind / My soul belongs to You
+    My love, My life / It all belongs to You
+    Belongs to You
+    The songs we sing / They all
+    Belongs to You / The air we breathe
+    It all / Belongs to You
+    Belongs to You
+    Yes, I surrender it all / Yes, I turn it all over
+    Yes, It all belongs to You
+    Yes, I surrender it all
+    Yes, I turn it all over
+    Yes, It all belongs to You
+
+##### 2 file(s)
+=== My hope is built on nothing less.pro | name: My hope is built on nothing less
+  [Verse 1]
+    My hope is built on nothing else / Than Jesus blood and righteousness;
+    I dare not trust the sweetest frame, / But wholly lean on Jesus
+  [Chorus]
+    On Christ, the solid Rock, I stand / All other ground is sinking sand, / All other ground is sinking sand.
+  [Verse 2]
+    When darkness hides His lovely face, / I rest on His unchanging grace;
+    In every high and stormy gale, / My anchor holds within the veil.
+  [Chorus]
+    On Christ, the solid Rock, I stand
+    All other ground is sinking sand, / All other ground is sinking sand.
+  [Verse 3]
+    His oath, His covenant, His blood, / Support me in the whelming flood;
+    When all around my soul gives way, / He then is all my hope and stay.
+  [Chorus]
+    On Christ, the solid Rock, I stand
+    All other ground is sinking sand, / All other ground is sinking sand.
+  [Verse 4]
+    When He shall come with trumpet sound, / Oh, may I then in Him be found;
+    In Him, my righteousness, alone, / Faultless to stand before the throne
+  [Chorus]
+    On Christ, the solid Rock, I stand
+    All other ground is sinking sand, / All other ground is sinking sand.
+=== My hope is built on nothing less-LAPTOP-A36PNDUE.pro | name: My Hope Is Built on Nothing Less
+  [Group]
+     My hope is built on nothing less / than Jesus' blood and righteousness;
+    I dare not trust the sweetest frame, / but wholly lean on Jesus' name.
+    (empty)
+    all other ground is sinking sand; / all other ground is sinking sand.
+     When darkness veils his lovely face, / I rest on his unchanging grace;
+    (empty)
+     His oath, his covenant, his blood, / support me in the whelming flood;
+    when all around my soul gives way, / he then is all my hope and stay.
+     When he shall come with trumpet sound, / O may I then in him be found:
+    dressed in his righteousness alone, / faultless to stand before the throne.

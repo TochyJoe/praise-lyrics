@@ -1,0 +1,458 @@
+[
+ {
+  "title": "I've Climbed the Mountains (Oluwatosin)",
+  "from": [
+   "I’ve climbed the mountains.pro"
+  ],
+  "base": "I’ve climbed the mountains.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I've climbed the mountains\nCrossed the seas",
+     "I've found no other love like this\nYou are the treasure that I have",
+     "In You, I'm truly satisfied",
+     "Jesus, You're my everything\nYou're the light that shines through me",
+     "You are the treasure that I have\nIn You, I'm truly satisfied"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwatosin, Oluwatosin (God is worthy of praise)\nThe Jesus that I know, is enough for me"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "This Jesus that I've seen, ah\nThis Jesus that I've heard, oh",
+     "This Jesus that I know, eh, oh, eh"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "You are more than life to me\nYou are everything and more",
+     "You are the treasure inside of me\nIn You, I'm truly satisfied"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Izurukeme, izurukeme (You are more than enough)\nThe Jesus that I have is enough for me",
+     "Izurukeme, Chizurumkeme\n(You are more than enough, my God is more than enough)\nThe Jesus that I have is enough for me"
+    ],
+    "notes": [
+     "Igbo",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 3",
+    "slides": [
+     "O tó fún mi, o tó fún mi\n(He's enough for me, He's enough for me)",
+     "Jésù tí mo mọ́, o tó fún mi\n(The Jesus that I know is enough for me)",
+     "O tó mí o, o tó mí o\n(I'm satisfied, I'm satisfied)"
+    ],
+    "notes": [
+     "Yoruba",
+     "Sung 2 times",
+     "Then the \"Jésù tí mo mọ́\" slide again"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "You are enough for me\nJesus is enough, Jesus is enough for me"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Verse 2",
+   "Chorus 2",
+   "Chorus",
+   "Chorus 3",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "Your copy's \"Refrain:\" and \"(Refrain)\" marks became the song order (the Oluwatosin chorus after each part); \"(Repeat)\" became a note.",
+   "The Igbo and Yoruba choruses are Chorus 2 and Chorus 3, each line with its English meaning; empty half-slides and hidden direction marks taken out.",
+   "\"worthy of praised\" put right as \"praise\" (in added_words); trailing dots taken out; the tone marks kept."
+  ],
+  "check": [
+   "The part names are my reading of your copy, which had one part. Tell me if the Oluwatosin chorus is sung twice each time (your copy types it twice the first time).",
+   "No writer could be confirmed online."
+  ],
+  "added_words": [
+   "praise"
+  ]
+ },
+ {
+  "title": "Good Good Father (I've Heard a Thousand Stories)",
+  "from": [
+   "I've heard a thousand stories.pro"
+  ],
+  "base": "I've heard a thousand stories.pro",
+  "details": {
+   "author": "Pat Barrett, Anthony Brown",
+   "year": "2014",
+   "number": "7036612"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I've heard a thousand stories of what they think You're like\nBut I've heard the tender whisper of love in the dead of night",
+     "You tell me that You're pleased\nAnd that I'm never alone"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You're a good, good Father\nIt's who You are, it's who You are, it's who You are",
+     "And I'm loved by You\nIt's who I am, it's who I am, it's who I am"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Oh, and I've seen many searching for answers far and wide\nBut I know we're all searching for answers only You provide",
+     "(Hallelujah)\n'Cause You know just what we need before we say a word"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "You are perfect in all of Your ways\nYou are perfect in all of Your ways",
+     "You are perfect in all of Your ways to us\nOh, You're perfect, You're perfect"
+    ],
+    "notes": [
+     "",
+     "\"Oh, You're perfect\" only between the two times"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Oh, it's love so undeniable I can hardly speak\nAnd it's peace so unexplainable I can hardly think",
+     "As You call me, oh, deeper still\nAs You call me, oh, deeper still",
+     "As You call me, oh, deeper still\nInto love, love, love"
+    ],
+    "notes": [
+     "",
+     "",
+     "Your copy sings the \"As You call me deeper still\" lines once more, ending \"Into love, love\""
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "So good\nYou've been so good",
+     "You've been so good\nSo good"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Chorus",
+   "Outro"
+  ],
+  "changes": [
+   "Title: the song is \"Good Good Father\" (writers, year and CCLI number from hymnary.org and PraiseCharts); the church's first line in brackets.",
+   "Your copy typed every chorus out (about 10 times): each part written once, and the sung order saved as the song order.",
+   "The leader's \"Come on\" and a spare \"It's who I am\" line left out; \"You\" with a capital for the Lord."
+  ],
+  "check": []
+ },
+ {
+  "title": "Jesu Afayo (Iye Iye)",
+  "from": [
+   "Jesu Afayo (Iye Iye).pro",
+   "Call Iye iye iye iye,.pro"
+  ],
+  "base": "Jesu Afayo (Iye Iye).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Iye iye iye iye\nIye iye iye iye",
+     "Yesu afayo o (Jesus we praise You)\nYesu afayo o",
+     "Yesu afayo o\nYesu afayo"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Wetin I go give to You, my Lord?\nNa praise I go give to You o",
+     "Jesu afayo oooo"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "The chorus from the copy \"Call Iye iye iye iye\" (it has the English meaning); the pidgin verse from the copy \"Jesu Afayo (Iye Iye)\".",
+   "Commas at line ends taken out; \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Your two copies type the chorus two ways: \"Iye, iye, iye! Jesu afayo oooo\" and \"Iye iye iye iye... Yesu afayo o\". I used the second. Tell me if they are really two different songs.",
+   "The part names (Chorus, Verse 1) are my reading of your copies."
+  ]
+ },
+ {
+  "title": "Jehovah Emeworom (God Has Done What Makes Him God)",
+  "from": [
+   "Jehovah Emeworom.pro"
+  ],
+  "base": "Jehovah Emeworom.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah emeworom\nIhe ojiri buru Chi\n(God has done what makes Him God)",
+     "Jehovah me\nOmere ya n'oge ya"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Count your blessings\nName them one by one",
+     "You will see\nThere's so much He has done",
+     "You too much o\nYou too much o",
+     "See what He has done"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "He makes a way\nWhere there is no way",
+     "Omewo ya\nOmere ya n'oge ya\n(He did it and He did it in His time)",
+     "He opens doors\nThat no man can shut"
+    ],
+    "notes": [
+     "",
+     "",
+     "Then \"Omewo ya, omere ya n'oge ya\" again"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The English meaning of the first line was a part name in your copy: put under it; the first slide, typed twice, has \"Sung 2 times\" in the notes.",
+   "Normal capitals (most words had capitals); the parts named by the lyrics; hidden direction marks and an empty half-slide taken out."
+  ],
+  "check": [
+   "The part names (Chorus, Verse 1, Verse 2) are my reading of your copy. Your copy shows no order."
+  ]
+ },
+ {
+  "title": "Jehovah, I Di Egwu Oh (Jehovah, You Are Amazing)",
+  "from": [
+   "Jehovah, I di egwu oh (Jehovah.pro"
+  ],
+  "base": "Jehovah, I di egwu oh (Jehovah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah, I di egwu oh\n(Jehovah, You are amazing)",
+     "Jehovah, I di egwu oh\nJehovah!"
+    ],
+    "notes": [
+     "Meaning: amazing, awesome, fearful",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Your copy's part name (the meanings \"amazing, awesome, fearful\") moved to the notes; an empty slide left out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jehovah Ni Di Ebube (Jehovah, You Are Glorious)",
+  "from": [
+   "Jehovah ni di ebube.pro"
+  ],
+  "base": "Jehovah ni di ebube.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah ni di ebube\n(Jehovah, You are glorious)",
+     "Ebube ka Chinekem di\n(My God is glorious)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"Chinekem\" was typed with a Cyrillic \"е\" (it looks the same but searching misses it): typed normally (in added_words)."
+  ],
+  "check": [
+   "Your copy has only these two slides. Is the rest of the song missing?"
+  ],
+  "added_words": [
+   "Chinekem"
+  ]
+ },
+ {
+  "title": "Jehovah Shamma Is the Ever Present God",
+  "from": [
+   "VERSE.pro"
+  ],
+  "base": "VERSE.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah Shamma\nIs the ever present God",
+     "Jehovah Shamma\nYou're the ever present God",
+     "Jehovah Rapha\nIs the Lord that healeth thee"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Title from the first lines (your file was named \"VERSE\"); normal capitals (it was typed in capitals); trailing dots taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jehovah Shammah, Jehovah Nissi",
+  "from": [
+   "Jehovah Shammah 1.pro"
+  ],
+  "base": "Jehovah Shammah 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah Shammah\nJehovah Nissi",
+     "Jehovah Elohim\nJehovah Ebenezer",
+     "We give You glory, honour, power and majesty\nYou are the Lord, forever more"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "\"You\" with a capital for the Lord; the full stop taken out."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesu Arugbo Ojo O (Iwo Loye)",
+  "from": [
+   "Jesu Arugbo ojo o (iwo loye la.pro"
+  ],
+  "base": "Jesu Arugbo ojo o (iwo loye la.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesu Arugbo ojo o, iwo loye\nLati gba ogo, iwo loye"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The two slides made one, one phrase a line."
+  ],
+  "check": [
+   "Your copy has only these lines. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Jesu Christi, Nwa David (Jesus Christ, Son of David)",
+  "from": [
+   "Jesu Christi (Jesus Christ), N.pro"
+  ],
+  "base": "Jesu Christi (Jesus Christ), N.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jesu Christi (Jesus Christ), Nwa David (Son of David)\nThe Son of God",
+     "Hallowed be Thy name",
+     "I call You Eribe (Inexhaustible God)\nThe river that never runs dry, hallowed be Thy name"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "In the presence of Christ there is fullness of joy\nAt His right hand there are pleasures evermore",
+     "In the presence of God there is fullness of joy\nAt His right hand there are pleasures evermore"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Akọro, akọro, akọro, akọro\nAkọro ọmara ọmara\n(Tell it to the wise and he will become wiser)",
+     "Akọro ofeke ofebe\n(Tell it to the foolish and he will ignore)"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Jesus bụ Odogwu\n(Jesus is mighty)",
+     "Jesus n'eme ihe siri ike\n(Jesus does hard and impossible things)",
+     "Onye n'eme ihe siri ike?\n(Who does hard and impossible things?)",
+     "Eribe agwuagwu\n(The inexhaustible God)"
+    ],
+    "notes": [
+     "",
+     "",
+     "Then the \"Jesus n'eme ihe siri ike\" slide again",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Each Igbo line and its English meaning on one slide, so no line is too long for the screens; \"You\" and \"Thy\" with capitals for the Lord.",
+   "The parts named by the lyrics; your copy shows no order."
+  ],
+  "check": [
+   "The part names (Verse 1, Chorus, Bridge, Vamp) are my reading of your copy, which had one part."
+  ]
+ }
+]

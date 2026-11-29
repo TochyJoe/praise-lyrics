@@ -1,0 +1,743 @@
+[
+ {
+  "title": "Hallelujah",
+  "from": [
+   "Hallelujah 1.pro"
+  ],
+  "base": "Hallelujah 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah\nHallelujah"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": [
+   "Your copy has only this one slide. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Hallelujah Amen",
+  "from": [
+   "Hallelujah Amen.pro"
+  ],
+  "base": "Hallelujah Amen.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah Amen\nHallelujah Amen",
+     "Hallelujah Amen\nSing Hallelujah, Amen"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Hallelujah Eh! Hallelujah O Oh",
+  "from": [
+   "Hallelujah Eh! Hallelujah O Oh-LAPTOP-A36PNDUE.pro",
+   "Hallelujah Eh! Hallelujah O Oh 1.pro",
+   "Hallelujah Eh! Hallelujah O Oh.pro"
+  ],
+  "base": "Hallelujah Eh! Hallelujah O Oh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah eh! Hallelujah o oh!\nHallelujah eh! It's the sound of victory",
+     "Hallelujah eh! Hallelujah o oh!\nLet the sound of rejoicing fill this house"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Oh oh oh"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "He has made a way\nWhere there was no way",
+     "Hallelujah eh! It's the sound of breakthrough\nHallelujah eh! Hallelujah o oh!",
+     "Let the sound of rejoicing fill this house"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "He has done for me\nWhat no man has done",
+     "Hallelujah eh! It's the sound of freedom\nHallelujah eh! Hallelujah o oh!",
+     "Let the sound of rejoicing fill this house"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Hallelujah eh! Hallelujah o oh!\nHallelujah eh! It's the sound of victory",
+     "Hallelujah eh! Hallelujah o oh!\nLet the sound of rejoicing fill this place",
+     "Shout to the Lord, all the earth"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Vamp",
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Outro"
+  ],
+  "changes": [
+   "3 copies made into one.",
+   "Your three copies are the same song: made from the two that match. Each part is written once and the song order sings it as they do. Normal capitals."
+  ],
+  "check": [
+   "Your third copy starts differently (\"Hallelujah Eh! Hallelujah O Oh!\" and \"He has made a way\" before the first chorus). Start with Verse 1 if that is how it is sung."
+  ]
+ },
+ {
+  "title": "Hallelujah, Eternal One (Elohim, We Worship You)",
+  "from": [
+   "_ Hallelujah eternal one Elohi.pro",
+   "HALLELUJAH Eternal One,-LAPTOP-A36PNDUE.pro",
+   "HALLELUJAH Eternal One,.pro",
+   "_ Hallelujah eternal one Elohi-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "HALLELUJAH Eternal One,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, Eternal One\nElohim, we worship You",
+     "We worship, we worship You\nElohim, we worship You"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "4 copies made into one.",
+   "Your four copies are the same song: made into one with 2-line slides, in normal capitals; the repeats are in the notes."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah for the Lord God Omnipotent Reigneth",
+  "from": [
+   "Hallelujah for the Lord God.pro"
+  ],
+  "base": "Hallelujah for the Lord God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah for the Lord God\nOmnipotent reigneth",
+     "Hallelujah hallelujah praise the Lord"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Hallelujah for the Lord Our God (The Almighty Reigns)",
+  "from": [
+   "Hallelujah for the Lord Our God.pro"
+  ],
+  "base": "Hallelujah for the Lord Our God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah for the Lord our God\nThe Almighty reigns"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Let us rejoice and be glad\nAnd give Him the glory"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "The line typed three times is written once; the song order sings it as your copy does."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah, For the Lord Almighty Reigns",
+  "from": [
+   "[Chorus].pro"
+  ],
+  "base": "[Chorus].pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, Hallelujah\nFor the Lord Almighty reigns"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I hear the sound of many waters\nThundering now",
+     "The song of hope\nFrom sons and daughters crying out",
+     "I hear the sound of many nations\nThundering now",
+     "The song of hope, the celebration\nCrying out"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Can you hear the sound\nThe sound of the Lion gathering His people",
+     "Can you hear the sound\nThe sound of the nations worshiping together"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "Your file was named \"[Chorus]\": titled by its first lines.",
+   "Five slides of website text pasted into it (\"See upcoming pop shows\", \"You might also like\"...) are taken out. Each part is written once and the song order sings it as your copy does."
+  ],
+  "check": []
+ },
+ {
+  "title": "Agnus Dei (Alleluia, Alleluia)",
+  "from": [
+   "Alleluia, Alleluia-LAPTOP-A36PNDUE.pro",
+   "Alleluia, Alleluia.pro"
+  ],
+  "base": "Alleluia, Alleluia.pro",
+  "details": {
+   "author": "Michael W. Smith",
+   "artist": "Michael W. Smith",
+   "year": 1990,
+   "number": 626713
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Hallelujah, hallelujah\nFor the Lord God Almighty reigns",
+     "Hallelujah"
+    ],
+    "notes": [
+     "Sung 2 times"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Holy, holy\nAre You Lord God, Almighty",
+     "Worthy is the Lamb, worthy is the Lamb\nYou are holy, holy",
+     "Are You Lord God, Almighty\nWorthy is the Lamb, worthy is the Lamb"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Amen"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hallelujah, hallelujah\nFor the Lord God Almighty reigns",
+     "Alleluia, alleluia\nFor the Lord God Almighty reigns",
+     "Hallelujah"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Tag",
+   "Verse 2",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one.",
+   "Real title Agnus Dei (Michael W. Smith, 1990, CCLI number from hymnary.org and PraiseCharts), with your first words in brackets.",
+   "Your two copies are the same: made into one in normal capitals; each part is written once and the song order sings it as your copy does."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah, You Are Worthy",
+  "from": [
+   "Hallelujah.pro"
+  ],
+  "base": "Hallelujah.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, hallelujah\nHalle hallelujah",
+     "You are worthy, You are worthy\nYou are worthy to be praised"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals (it was all in capitals)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah Is Our Heavenly Language",
+  "from": [
+   "HALLELUJAH IS OUR HEAVENLY LAN.pro"
+  ],
+  "base": "HALLELUJAH IS OUR HEAVENLY LAN.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah is our heavenly language"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "Normal capitals."
+  ],
+  "check": [
+   "Your copy has only this one slide. Is the rest of the song missing?"
+  ]
+ },
+ {
+  "title": "Hallelujah, Only You Are God",
+  "from": [
+   "Hallelujah only you are God x3.pro",
+   "Hallelujah, only you are God 3.pro"
+  ],
+  "base": "Hallelujah only you are God x3.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, only you are God\nOnly you are God",
+     "We love You Lord\nWe praise You Lord",
+     "We adore You Lord"
+    ],
+    "notes": [
+     "Sung 3 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same: made from the fuller one. \"x3\" (in the file name) is in the notes; normal capitals."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah, Our God Reigns",
+  "from": [
+   "Hallelujah our God reigns, hal.pro"
+  ],
+  "base": "Hallelujah our God reigns, hal.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah our God reigns, hallelujah\nHallelujah our Jesus reigns, hallelujah o",
+     "He reigns, He reigns\nHallelujah"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The last slide typed twice is written once with \"Sung 2 times\" in the notes."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah, Salvation and Glory",
+  "from": [
+   "Hallelujah Salvation and glory 1.pro"
+  ],
+  "base": "Hallelujah Salvation and glory 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, salvation, and glory\nHonor, and power unto the Lord our God",
+     "For the Lord our God is mighty\nThe Lord our God is omnipotent",
+     "The Lord our God, he is wonderful"
+    ],
+    "notes": [
+     "All"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "All praises be to the King of Kings\nAnd the Lord of Lords",
+     "He is wonderful!"
+    ],
+    "notes": [
+     "Altos"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Hal-le-lu-jah, Hallelujah, Hallelujah\nHallelujah, Hallelujah, Halle-lu-jah",
+     "He is wonderful"
+    ],
+    "notes": [
+     "Add sopranos"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Hallelujah, salvation, and glory\nHonor, and power, He is wonderful"
+    ],
+    "notes": [
+     "Add tenors"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "The choir labels that were part names (All, Altos, Add Sopranos, Add Tenors) are in the notes; the two title slides and the empty slide are left out."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hallelujah, We Praise You (The Resurrection and the Life)",
+  "from": [
+   "Hallelujah we praise you, the.pro",
+   "Hallelujah we praise you, the-LAPTOP-A36PNDUE.pro",
+   "Halleluyah, we praise You.pro"
+  ],
+  "base": "Hallelujah we praise you, the.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Hallelujah we praise you\nThe resurrection and the lamb"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, we praise you\nHallelujah, we praise you",
+     "The resurrection and the life\nHallelujah, we praise you"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one.",
+   "\"Hallelujah we praise you\" (2 files) and \"Halleluyah, we praise You\" are the same song: made into one."
+  ],
+  "check": [
+   "Your first slide says \"The resurrection and the lamb\" where the rest of the song says \"the life\". Left as typed: please confirm."
+  ]
+ },
+ {
+  "title": "Halleluyah! That's What My Song Will Be",
+  "from": [
+   "Halleluyah!.pro"
+  ],
+  "base": "Halleluyah!.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Halleluyah!\nThat's what my song will be",
+     "That's what my song will be\nThat's what my song will be"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Halleluyah!\nThat's all I have to say",
+     "That's all I have to say\nThat's all I have to say"
+    ]
+   },
+   {
+    "name": "Outro",
+    "slides": [
+     "Halleluyah!\nHalleluyah!",
+     "Halleluyah!"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Chorus 2",
+   "Outro"
+  ],
+  "changes": [
+   "Typed out 6 and 10 times: each part is written once and the song order sings it as your copy does."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hands Up, Hearts Open, Wide as the Sky",
+  "from": [
+   "Hands up, hearts open, wide as.pro"
+  ],
+  "base": "Hands up, hearts open, wide as.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hands up, hearts open, wide as the sky\nWe lift You high, we lift You high",
+     "Hands up, hearts open, wide as we cry\nGod, we lift Your name high"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Let every other name fade away\nLet every other name fade away",
+     "Until there's only You\nLet every other name fade away",
+     "Jesus, take Your place\nJesus, take Your place"
+    ],
+    "notes": [
+     "The second time: \"Let every other name fade away (Yeah) / Let all the other name fade away\""
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Our God, we lift You high, we lift You high\nHands up, God, we lift Your name high"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Bridge",
+   "Bridge",
+   "Bridge"
+  ],
+  "changes": [
+   "Each part is written once and the song order sings it as your copy does; the small difference the second time is in the notes."
+  ],
+  "check": []
+ },
+ {
+  "title": "Hark! The Herald Angels Sing",
+  "from": [
+   "Hark! the herald angels sing 1.pro"
+  ],
+  "base": "Hark! the herald angels sing 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Hark! the herald angels sing\n\"Glory to the newborn King!",
+     "Peace on earth and mercy mild\nGod and sinners reconciled\"",
+     "Joyful, all ye nations rise\nJoin the triumph of the skies",
+     "With angelic hosts proclaim\n\"Christ is born in Bethlehem\""
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hark! the herald angels sing\n\"Glory to the newborn King!\""
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Christ by highest Heav'n adored\nChrist the everlasting Lord!",
+     "Late in time behold Him come\nOffspring of a Virgin's womb",
+     "Veiled in flesh the Godhead see\nHail the incarnate Deity",
+     "Pleased as man with man to dwell\nJesus, our Emmanuel"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Hail the Heav'n-born Prince of Peace!\nHail the Son of Righteousness!",
+     "Light and life to all He brings\nRis'n with healing in His wings",
+     "Mild He lays His glory by\nBorn that man no more may die",
+     "Born to raise the sons of earth\nBorn to give them second birth"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus"
+  ],
+  "changes": [
+   "The refrain typed after each verse is written once (Chorus) and the song order brings it back."
+  ],
+  "check": [
+   "Verse 1: your copy says \"With angelic hosts proclaim\"; the hymn is usually sung \"With th'angelic host proclaim\". Left as typed."
+  ]
+ },
+ {
+  "title": "Oke Nla Nla (Have Traveled Around)",
+  "from": [
+   "Have traveled around.pro",
+   "A o Riri, A o Gbori  (Never se.pro",
+   "OKE NLA NLA .pro",
+   "6. All mountains great or smal.pro"
+  ],
+  "base": "Have traveled around.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Have traveled around\nFar and near",
+     "High and low, looked around\nOn the mountain, in the valley",
+     "Across the ocean, across the seas"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "A o Riri, A o Gbori\n(Never seen, nor heard before)",
+     "Iru yin ko si, akawe yin s'owon\n(No one like you, no comparison to you)",
+     "E ga fio fio fio fio fio\n(You are tall so tall)",
+     "Giga yin oo, ko la fiwe\n(Your greatness is incomparable)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oke nla nla, oke wewe\n(Great mountains, smaller mountains)",
+     "Iji lile, ko le duro niwaju re\n(Powerful storms cannot stand before you)",
+     "Olorun, be ti Tobi to o\n(God, you are so great)",
+     "E Tobi, Oluwa\n(You are great Lord)"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "All mountains great or small\nStrong and fearful storms can never stand before you oh my God",
+     "How great you are\nHow great you are"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "4 copies made into one.",
+   "Your four copies (\"Have traveled around\", \"A o Riri, A o Gbori\", \"OKE NLA NLA\", \"All mountains great or small\") are the same song: made into one, titled by the chorus with your first words in brackets.",
+   "Each Yoruba line has its English meaning under it (they were on the same line)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Have You Seen the Lord Fail",
+  "from": [
+   "Have you seen the Lord fail_.pro",
+   "Have you seen the lord fail.pro"
+  ],
+  "base": "Have you seen the Lord fail_.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Have you seen the Lord fail?\nNo",
+     "You won't fail me\nNo, no",
+     "You don't know how to fail",
+     "Have you seen the Lord fail\nNo no no no no no no no no"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one.",
+   "Your two copies are the same short song: made into one; the last slide is from the second copy."
+  ],
+  "check": []
+ }
+]

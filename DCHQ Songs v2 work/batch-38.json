@@ -1,0 +1,62 @@
+[
+ {
+  "title": "Blessed Assurance",
+  "from": [
+   "Blessed Assurance.pro"
+  ],
+  "details": {
+   "author": "Fanny Crosby (words), Phoebe P. Knapp (music)",
+   "publisher": "Public domain",
+   "year": "1873"
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Blessed assurance, Jesus is mine!\nOh, what a foretaste of glory divine!",
+     "Heir of salvation, purchase of God\nBorn of His Spirit, washed in His blood"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "This is my story, this is my song\nPraising my Savior all the day long"
+    ],
+    "notes": [
+     "Hymnals print these two lines twice (hymnary.org): sung 2 times"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Perfect communion, perfect delight\nVisions of rapture now burst on my sight",
+     "Angels descending bring from above\nEchoes of mercy, whispers of love"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Perfect submission, all is at rest\nI in my Savior am happy and bless'd",
+     "Watching and waiting, looking above\nFilled with His goodness, lost in His love"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus"
+  ],
+  "changes": [
+   "The old file is damaged (ProPresenter cannot open it): its 12 slides of text were rescued from the file's bytes.",
+   "The refrain, typed three times as two one-line slides, written once on one slide and the order saved.",
+   "Checked word by word on hymnary.org (Fanny Crosby, 1873): all the same except one word (see check). \"His\" with a capital for the Lord, as hymnary prints it; commas and full stops at line ends taken out."
+  ],
+  "check": [
+   "Verse 2 starts \"Perfect communion, perfect delight\" in your copy; hymnary.org's text has \"Perfect submission, perfect delight\" (verse 3 then starts \"Perfect submission, all is at rest\"). Kept as your copy has it. Which does the church sing?",
+   "Hymnals print the refrain's two lines twice; your copy has them once (the note on the Chorus says so)."
+  ]
+ }
+]

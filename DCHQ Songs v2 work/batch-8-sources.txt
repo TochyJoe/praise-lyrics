@@ -1,0 +1,429 @@
+
+##### 1 file(s)
+=== Hallelujah 1.pro | name: Hallelujah 1
+  [Group]
+    Hallelujah / Hallelujah
+
+##### 1 file(s)
+=== Hallelujah Amen.pro | name: Hallelujah Amen
+  [Group]
+    Hallelujah Amen / Hallelujah Amen
+    Hallelujah Amen / Sing Hallelujah, Amen
+
+##### 3 file(s)
+=== Hallelujah Eh! Hallelujah O Oh-LAPTOP-A36PNDUE.pro | name: Hallelujah Eh! Hallelujah O Oh
+  [Group]
+    Hallelujah Eh! Hallelujah O Oh!
+    Hallelujah Eh! It's the sound of Victory
+    He has made a way / Where there was no way
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Oh Oh oh...
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has made a way / Where there was no way
+    Hallelujah Eh! It's the sound of Breakthrough / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has done for me / What no man has done
+    Hallelujah Eh! It's the sound of Freedom / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this place
+    Shout to the lord, All the earth
+=== Hallelujah Eh! Hallelujah O Oh 1.pro | name: Hallelujah Eh! Hallelujah O Oh 1
+  [Group]
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Oh Oh oh...
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has made a way / Where there was no way
+    Hallelujah Eh! It's the sound of Breakthrough / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has done for me / What no man has done
+    Hallelujah Eh! It's the sound of Freedom / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this place
+    Shout to the lord, All the earth
+=== Hallelujah Eh! Hallelujah O Oh.pro | name: Hallelujah Eh! Hallelujah O Oh
+  [Group]
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Oh Oh oh...
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has made a way / Where there was no way
+    Hallelujah Eh! It's the sound of Breakthrough / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this House
+    He has done for me / What no man has done
+    Hallelujah Eh! It's the sound of Freedom / Hallelujah Eh! Hallelujah O Oh!
+    Let the sound of rejoicing fill this House
+    Hallelujah Eh! Hallelujah O Oh! / Hallelujah Eh! It's the sound of Victory
+    Hallelujah Eh! Hallelujah O Oh! / Let the sound of rejoicing fill this place
+    Shout to the lord, All the earth
+
+##### 4 file(s)
+=== _ Hallelujah eternal one Elohi.pro | name: _ Hallelujah eternal one Elohi
+  [Group]
+    Hallelujah eternal one /  Elohim we worship you
+    HALLELUJAH,  ETERNAL ONE
+    Hallelujah, Eternal one / Elohim, we worship you.
+    We worship / We worship you
+    Elohim, we worship you.
+=== HALLELUJAH Eternal One,-LAPTOP-A36PNDUE.pro | name: HALLELUJAH Eternal One,
+  [Group]
+    HALLELUJAH Eternal One,
+    Elohim, We worship You...
+    HALLELUJAH Eternal One,
+    Elohim, We worship You
+    We worship, we worship You,
+    Elohim, we worship You.
+    We worship, we worship You,
+    Elohim, we worship You.
+=== HALLELUJAH Eternal One,.pro | name: HALLELUJAH Eternal One,
+  [Group]
+    HALLELUJAH Eternal One,
+    Elohim, We worship You...
+    HALLELUJAH Eternal One,
+    Elohim, We worship You
+    We worship, we worship You,
+    Elohim, we worship You.
+    We worship, we worship You,
+    Elohim, we worship You.
+=== _ Hallelujah eternal one Elohi-LAPTOP-A36PNDUE.pro | name: _ Hallelujah eternal one Elohi-LAPTOP-A36PNDUE
+  [Group]
+    Hallelujah, Eternal one / Elohim, we worship you.
+    We worship / We worship you
+    Elohim, we worship you.
+
+##### 1 file(s)
+=== Hallelujah for the Lord God.pro | name: Hallelujah for the Lord God
+  [Group]
+    Hallelujah for the Lord God / Omnipotent reigneth
+    Hallelujah hallelujah praise the lord
+
+##### 1 file(s)
+=== Hallelujah for the Lord Our God.pro | name: Hallelujah for the Lord Our God
+  [Chorus]
+    Hallelujah for the Lord our God / The Almighty reigns
+    Hallelujah for the Lord our God / The Almighty reigns
+    Let us rejoice and be glad / And give Him the glory
+    Hallelujah for the Lord our God / The Almighty reigns
+
+##### 1 file(s)
+=== [Chorus].pro | name: [Chorus]
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Verse]
+    I hear the sound of many waters / Thundering now
+    The song of hope / From sons and daughters crying out
+    I hear the sound of many nations / Thundering now
+    The song of hope, the celebration / Crying out
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    See upcoming pop shows / Get tickets for your favorite artists
+    You might also like / 711
+    TONEEJAY / Everlasting Glory
+    Victory Worship / Agnus Dei
+    Michael W. Smith / [Verse]
+    I hear the sound of many waters / Thundering now
+    The song of hope / From sons and daughters crying out
+    I hear the sound of many nations / Thundering now
+    The song of hope, the celebration / Crying out
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Bridge]
+    Can you hear the sound / The sound of the Lion gathering His people
+    Can you hear the sound / The sound of the nations worshiping together
+    [Bridge] / Can you hear the sound
+    The sound of the Lion gathering His people / Can you hear the sound
+    The sound of the nations worshiping together
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+  [Chorus]
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+    Hallelujah, Hallelujah / For the Lord Almighty reigns
+
+##### 2 file(s)
+=== Alleluia, Alleluia-LAPTOP-A36PNDUE.pro | name: Alleluia, Alleluia
+  [Group]
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    HALLELUJAH
+  [Chorus 1]
+    Holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb
+    You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+    Amen
+  [Verse]
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    Alleluia, Alleluia / For the Lord God Almighty reigns
+    HALLELUJAH
+  [Chorus 2]
+    Holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb / You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+    You are holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb / You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+=== Alleluia, Alleluia.pro | name: Alleluia, Alleluia
+  [Group]
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    HALLELUJAH
+  [Chorus 1]
+    Holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb / You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+    Amen
+  [Verse]
+    HALLELUJAH, HALLELUJAH / For the Lord God Almighty reigns
+    Alleluia, Alleluia / For the Lord God Almighty reigns
+    HALLELUJAH
+  [Chorus 2]
+    Holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb / You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+    You are holy, holy / Are You Lord God, Almighty
+    Worthy is the Lamb, worthy is the Lamb / You are holy, holy
+    Are You Lord God, Almighty / Worthy is the Lamb, worthy is the Lamb
+
+##### 1 file(s)
+=== Hallelujah.pro | name: HALLELUJAH
+  [Group]
+    HALLELUJAH, HALLELUJAH / HALLE HALLELUJAH
+    YOU ARE WORTHY, YOU ARE WORTHY / YOU ARE WORTHY TO BE PRAISED
+
+##### 1 file(s)
+=== HALLELUJAH IS OUR HEAVENLY LAN.pro | name: HALLELUJAH IS OUR HEAVENLY LAN
+  [Group]
+    HALLELUJAH IS OUR HEAVENLY LANGUAGE
+
+##### 2 file(s)
+=== Hallelujah only you are God x3.pro | name: Hallelujah only you are God x3
+  [Group]
+    Hallelujah only you are God / Only you are God
+    we LOVE YOU LORD
+    WE PRAISE YOU LORD
+    wE ADORE YOU LORD
+=== Hallelujah, only you are God 3.pro | name: Hallelujah, only you are God 3
+  [Group]
+    Hallelujah, only you are God...
+    Only you are God ..
+
+##### 1 file(s)
+=== Hallelujah our God reigns, hal.pro | name: Hallelujah our God reigns, hal
+  [Group]
+    Hallelujah our God reigns, /  hallelujah
+    Hallelujah our Jesus reigns, / hallelujah o
+    He reigns, He reigns / Hallelujah
+    He Reigns, He Reigns / Hallelujah
+
+##### 1 file(s)
+=== Hallelujah Salvation and glory 1.pro | name: Hallelujah Salvation and glory 1
+  [Group]
+    Hallelujah Salvation and glory
+    Hallelujah, Salvation and Glory
+  [All]
+    Hallelujah, salvation, and glory
+    Honor, and power unto the Lord our God.
+     For the Lord our God is mighty.
+    The Lord our God is omnipotent.
+     The Lord our God, he is wonderful.
+    (empty)
+  [Altos]
+    All praises be to the King of Kings / And the Lord of Lords.
+     He is wonderful!
+  [Add Sopranos]
+    Hal-le-lu-jah, Hallelujah, Hallelujah, /  Hallelujah, Hallelujah, Halle-lu-jah,
+     He is wonderful.
+  [Add Tenors]
+    Hallelujah, salvation, and glory / Honor, and power, He is wonderful.
+
+##### 2 file(s)
+=== Hallelujah we praise you, the.pro | name: Hallelujah we praise you, the
+  [Group]
+    Hallelujah we praise you, / the resurrection and the lamb.
+    Hallelujah, we praise you / Hallelujah, we praise you
+    The resurrection and the life / Hallelujah, we praise you.
+    The resurrection and the life / Hallelujah, we praise you
+=== Hallelujah we praise you, the-LAPTOP-A36PNDUE.pro | name: Hallelujah we praise you, the-LAPTOP-A36PNDUE
+  [Group]
+    Hallelujah we praise you,
+    Hallelujah, we praise you / Hallelujah, we praise you
+    The resurrection and the life / Hallelujah, we praise you.
+    The resurrection and the life / Hallelujah, we praise you
+
+##### 1 file(s)
+=== Halleluyah!.pro | name: Halleluyah!
+  [Group]
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s what my song will be
+    That’s what my song will be / That’s what my song will be
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / That’s all i have to say
+    That’s all i have to say / That’s all i have to say
+    Halleluyah! / Halleluyah!
+    Halleluyah!
+
+##### 1 file(s)
+=== Halleluyah, we praise You.pro | name: Halleluyah, we praise You
+  [Group]
+    Halleluyah, we praise You / Halleluyah, we praise You.
+  [Slide 2]
+    The Resurrection and the Life / Halleluyah, we praise You.
+
+##### 1 file(s)
+=== Hands up, hearts open, wide as.pro | name: Hands up, hearts open, wide as
+  [Group]
+    Hands up, hearts open, wide as the sky / We lift You high, we lift You high
+    Hands up, hearts open, wide as we cry / God, we lift Your name high
+    Hands up, hearts open, wide as the sky / We lift You high, we lift You high
+    Hands up, hearts open, wide as we cry / God, we lift Your name high
+  [Verse]
+    Let every other name fade away / Let every other name fade away
+    Until there's only You / Let every other name fade away
+    Jesus, take Your place / Jesus, take Your place
+    Let every other name fade away (Yeah) / Let all the other name fade away
+    Until there's only You / Let every other name fade away
+    Jesus, take Your place / Jesus, take Your place
+  [Chorus]
+    Hands up, hearts open, wide as the sky / We lift You high, we lift You high
+    Hands up, hearts open, wide as we cry / God, we lift Your name high
+    Hands up, hearts open, wide as the sky / We lift You high, we lift You high
+    Hands up, hearts open, wide as we cry / God, we lift Your name high
+  [Bridge]
+    Our God, we lift You high, we lift You high / Hands up, God, we lift Your name high
+    Our God, we lift You high, we lift You high / Hands up, God, we lift Your name high
+    Our God, we lift You high, we lift You high / Hands up, God, we lift Your name high
+    Our God, we lift You high, we lift You high / Hands up, God, we lift Your name high!
+
+##### 1 file(s)
+=== Hark! the herald angels sing 1.pro | name: Hark! the herald angels sing 1
+  [Group]
+    Hark! the herald angels sing: / "Glory to the newborn King!
+    Peace on earth and mercy mild / God and sinners reconciled"
+    Joyful, all ye nations rise / Join the triumph of the skies
+    With angelic hosts proclaim: / "Christ is born in Bethlehem"
+    Hark! the herald angels sing: / "Glory to the newborn King!"
+  [Verse 2]
+    Christ by highest Heav'n adored / Christ the everlasting Lord!
+    Late in time behold Him come / Offspring of a Virgin's womb
+    Veiled in flesh the Godhead see; / Hail the incarnate Deity
+    Pleased as man with man to dwell / Jesus, our Emmanuel
+    Hark! the herald angels sing: / "Glory to the newborn King!"
+  [Verse 3]
+    Hail the Heav'n-born Prince of Peace! / Hail the Son of Righteousness!
+    Light and life to all He brings / Ris'n with healing in His wings
+    Mild He lays His glory by / Born that man no more may die
+    Born to raise the sons of earth / Born to give them second birth
+    Hark! the herald angels sing: / "Glory to the newborn King!"
+
+##### 4 file(s)
+=== Have traveled around.pro | name: Have traveled around
+  [Group]
+    Have traveled around / Far and near,
+    High and low, looked around / On the mountain, in the valley
+    Across the ocean, across the seas
+    A o Riri, A o Gbori  (Never seen, nor heard before) / Iru yin ko si, akawe yin s’owon (No one like you, no comparison to you)
+    E ga fio fio fio fio fio (You are tall so tall) / Giga yin oo, ko la fiwe (Your greatness is incomparable)
+  [Chorus]
+    OKe Nla Nla, oke wewe / (Great mountains, smaller mountains)
+    Iji lile, ko le duro niwaju re / (Powerful storms cannot stand before you)
+    Olorun, be ti Tobi to o / (God, you are so great)
+    E Tobi,  Oluwa / (You are great Lord)
+    All mountains great or small / Strong and fearful storms can never stand before you oh my God
+    How great you are / How great you are
+=== A o Riri, A o Gbori  (Never se.pro | name: A o Riri, A o Gbori  (Never se
+  [Group]
+    A o Riri, A o Gbori  (Never seen, nor heard before) / Iru yin ko si, akawe yin s’owon (No one like you, no comparison to you)
+    E ga fio fio fio fio fio (You are tall so tall) / Giga yin oo, ko la fiwe (Your greatness is incomparable)
+  [Chorus]
+    OKe Nla Nla, oke wewe / (Great mountains, smaller mountains)
+    Iji lile, ko le duro niwaju re / (Powerful storms cannot stand before you)
+    Olorun, be ti Tobi to o / (God, you are so great)
+    E Tobi,  Oluwa / (You are great Lord)
+=== OKE NLA NLA .pro | name: OKE NLA NLA 
+  [Group]
+    A o Riri, A o Gbori  (Never seen, nor heard before) / Iru yin ko si, akawe yin s’owon (No one like you, no comparison to you)
+    E ga fio fio fio fio fio (You are tall so tall) / Giga yin oo, ko la fiwe (Your greatness is incomparable)
+  [Chorus]
+    OKe Nla Nla, oke wewe / (Great mountains, smaller mountains)
+    Iji lile, ko le duro niwaju re / (Powerful storms cannot stand before you)
+    Olorun, be ti Tobi to o / (God, you are so great)
+    E Tobi,  Oluwa / (You are great Lord)
+=== 6. All mountains great or smal.pro | name: 6. All mountains great or smal
+  [Group]
+    All mountains great or small
+    Strong and fearful storms can /  never stand before you oh my God
+    How great you are / How great you are
+    Oke nla nla, oke wewe
+  [Great mountains, smaller mountains]
+    Iji lile, ko le duro niwaju re / (Powerful storms cannot stand before you)
+    Olorun, be ti Tobi to o / (God, you are so great)
+    E Tobi,  Oluwa / (You are great Lord)
+
+##### 1 file(s)
+=== Have you seen the Lord fail_.pro | name: Have you seen the Lord fail_
+  [Group]
+    Have you seen the Lord fail? / No
+    You won't fail me / No, no
+    You don't know how to fail
+
+##### 1 file(s)
+=== Have you seen the lord fail.pro | name: Have you seen the lord fail
+  [Group]
+    Have you seen the lord fail / No
+    Have you seen the lord fail / No no no no no no no no no

@@ -1,0 +1,33 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "praise-preview",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-I",
+        "preview/serve.py"
+      ],
+      "port": 8840
+    },
+    {
+      "name": "transitions-310",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-I",
+        "preview/serve_dev.py",
+        "8799"
+      ],
+      "port": 8799
+    },
+    {
+      "name": "control-311",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "preview/control_3_11.py",
+        "8798"
+      ],
+      "port": 8798
+    }
+  ]
+}

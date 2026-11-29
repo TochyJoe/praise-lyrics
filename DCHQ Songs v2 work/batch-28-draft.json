@@ -1,0 +1,730 @@
+[
+ {
+  "title": "Okaka Okaka",
+  "from": [
+   "okaka okaka.pro"
+  ],
+  "base": "okaka okaka.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Okaka okaka\nEze idi ebube",
+     "Aha gi juru elu igwe\nJuru uwa",
+     "Odighi onye gi na ya\nNa azo eze",
+     "Odighi onye gi na ya\nNa achi elu igwe",
+     "Okaka okaka\nEze idi ebube",
+     "Aha gi juru elu igwe\nJuru uwa"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Okwa Gi Lori Ihe Biara Ilo M",
+  "from": [
+   "Okwa gi lori ihe biara ilo m 1.pro",
+   "Okwa gi lori ihe biara ilo m.%EF%BF%BD.pro",
+   "Okwa gi lori ihe biara ilo m.\ud83c.pro"
+  ],
+  "base": "Okwa gi lori ihe biara ilo m 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Okwa gi lori ihe biara ilo m",
+     "You make diviner's mad!\nFrustrate the plans of the enemy!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "3 copies made into one (best copy: Okwa gi lori ihe biara ilo m 1.pro).",
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Ole La Ooo",
+  "from": [
+   "Ole la ooo.pro"
+  ],
+  "base": "Ole la ooo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ole la ooo\nPraise the Lord",
+     "Ole la ooo\nOle la Bari",
+     "Praise him oo\nPraise the Lord",
+     "Oh\nOle la Bari"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Oloore 2X",
+  "from": [
+   "Oloore 2X.pro"
+  ],
+  "base": "Oloore 2X.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oloore\nKabiyesi",
+     "We raise our voice to say\nOloore",
+     "We know what say\nBut it still wouldn't be enough",
+     "Oloore",
+     "We know what to do\nBut it still wouldn't be enough",
+     "Oloore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oloru Abaye O",
+  "from": [
+   "Oloru abaye o,.pro"
+  ],
+  "base": "Oloru abaye o,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oloru abaye o\nYou are mighty, mighty mighty o, You are mighty",
+     "Imaranma, idi ebube, idi omimi\nIdi ukwu, idi ngozi You are mighty o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Olorun Agbaye O [God of the Universe]",
+  "from": [
+   "Olorun Agbaye o [God of the Un.pro"
+  ],
+  "base": "Olorun Agbaye o [God of the Un.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Olorun Agbaye o [God of the Universe]\nYou are Mighty o"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Se bi iwo l'ofi oju orun (se aso bora)",
+     "Se bi eyin le f'oju orun (se aso bora)\n[You are The One who is wrapped with clouds]"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "5 slides became 3: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Olorun Agbaye O. You Are Mighty",
+  "from": [
+   "Olorun Agbaye o. You are might.pro"
+  ],
+  "base": "Olorun Agbaye o. You are might.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Olorun Agbaye o. You are mighty"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Olorun Agbaye Oo",
+  "from": [
+   "Olorun Agbaye oo-LAPTOP-A36PNDUE.pro",
+   "Olorun Agbaye oo.pro"
+  ],
+  "base": "Olorun Agbaye oo.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Olorun Agbaye oo\nYou are mighty oo",
+     "Olorun Agbaye\nYou are mighty",
+     "You are mighty\n(Mighty)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Olorun Agbaye oo.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Olorun T",
+  "from": [
+   "Olorun t’o da awon Oke Igbani.pro"
+  ],
+  "base": "Olorun t’o da awon Oke Igbani.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Olorun t\n(The God who created the ancient hills)",
+     "Eyin ni mo fi ope mi fun\n(You are the one that I give my praise)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "T\n(Who else shall I exalt)",
+     "Bi ko se baba l\n(If not my heavenly father)",
+     "Tani n\n(Who else shall I give all my praise)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (9)",
+   "slides of 4 lines or more cut into 2-line slides (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Olorun T'o Da Awon Oke Igbani",
+  "from": [
+   "Olorun t’o da awon Oke Igbani 1.pro",
+   "Olorun t’o da awon Oke Igbani-LAPTOP-A36PNDUE.pro"
+  ],
+  "base": "Olorun t’o da awon Oke Igbani 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Olorun t'o da awon Oke Igbani\nEyin ni mo fo Ope me fun"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "T'ani N'wo tun gbe ga 0\nBi Ko se Baba l'oke",
+     "Tani N'wo tun fi gbogbo Ope mi fun\nOlorun t'o da awon Oke Igbani",
+     "Eyin ni mo fo Ope me fun"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "My God who created the ancient Hills\nI give all my praises to you"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Who else will i exalt if not you O God\nWho else will i give my praises to"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Verse 2",
+   "Chorus",
+   "Chorus",
+   "Verse 3",
+   "Chorus"
+  ],
+  "changes": [
+   "2 copies made into one (best copy: Olorun t’o da awon Oke Igbani 1.pro).",
+   "11 slides became 6: each part written once, the sung order saved as the song order.",
+   "full stops and commas at line ends removed (1)",
+   "one-line slides joined into 2-line slides (1)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Olorun to Lagbara",
+  "from": [
+   "Olorun to lagbara 1.pro",
+   "Olorun to lagbara.pro"
+  ],
+  "base": "Olorun to lagbara 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Olorun to lagbara (God who is powerful)\nOsuba re mare oo (This worship is Yours)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Olorun to lagbara 1.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Oluwa",
+  "from": [
+   "OLUWA.pro"
+  ],
+  "base": "OLUWA.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwa",
+     "Oluwa\n(My Lord)",
+     "Emi na n'dupe lowo re\n(I'm praising You too)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (3)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oluwa Ma Seun O( Lord, I Will Give You Thanks)",
+  "from": [
+   "Oluwa ma Seun o( Lord , I will.pro"
+  ],
+  "base": "Oluwa ma Seun o( Lord , I will.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwa ma Seun o( Lord, I will give you thanks)\nOluwa ma Seun o",
+     "A o ye o\nOluwa ma Seun o"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "empty slides removed (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oluwa Orun Oun Aye",
+  "from": [
+   "Oluwa orun oun aye.pro"
+  ],
+  "base": "Oluwa orun oun aye.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Oluwa orun oun aye\nWo Niyin atope ye fun",
+     "Bawo la ba ti fe o to\nOnibu ore"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore",
+     "Orun ti nran atefefe\nGbogbo eweko nso fe re",
+     "Wo lo nmu irugbin dara\nOnibu ore",
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore",
+     "Fun ara lile wa gbogbo\nFun gbogbo ibukun aye",
+     "Awa yin o, a si dupe\nOnibu ore",
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore",
+     "O ko du wa li omo re\nO fi fun aye ese wa",
+     "O si f'ebun gbogbo pelu\nOnibu ore",
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore",
+     "O fun wa l'emi Mimo re\nEmi iye atagbara",
+     "O rojo ekun ibukun re\nLe wa lori",
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore",
+     "Fun idariji ese wa\nAti fun ireti orun",
+     "Ki lohun ta fin fun o\nOnibu ore",
+     "Onibu ore\nOnibu ore",
+     "Bawo laba ti fe o to\nOnibu ore"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (2)",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Oma Dede Timone Teren",
+  "from": [
+   "Oma dede timone Teren.pro"
+  ],
+  "base": "Oma dede timone Teren.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oma dede timone Teren\nAll the children that I have are Yours",
+     "Uwa dede timone Teren\nAll the wealth that I have is Yours",
+     "Iloli dede timone oo Teren\nAll the landed properties that I have are Yours",
+     "Eh eh, Teren okpe kuyeri Teren\nThey are all Yours, including my heartfelt Thanksgiving"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Omame Omame Omame Omame (People of God)",
+  "from": [
+   "Omame Omame Omame Omame (Peopl.pro",
+   "Omame.pro"
+  ],
+  "base": "Omame Omame Omame Omame (Peopl.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omame Omame Omame Omame (People of God)\nUri ya ke ye, oyo yiri kokroko\n(Give praise to God for He is a Mighty King)"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Omame Omame Omame Omame (Peopl.pro)."
+  ],
+  "check": []
+ },
+ {
+  "title": "Omemma (Always)",
+  "from": [
+   "Omemma (Always).pro"
+  ],
+  "base": "Omemma (Always).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omemma\nAlways on time",
+     "You can do no wrong\nOmemma",
+     "Leave the 99\nAlways for the one"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Omerem Nma",
+  "from": [
+   "Omerem nma.pro"
+  ],
+  "base": "Omerem nma.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omerem nma\n(He has done me well)",
+     "Jesus omeworom nma\n(Jesus has done me well)"
+    ],
+    "notes": [
+     "",
+     "Meaning: He has done me well"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "English meanings from the old part names moved to the slide notes (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Omnipotent God",
+  "from": [
+   "Omnipotent God.pro"
+  ],
+  "base": "Omnipotent God.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omnipotent God\nOmniscience God",
+     "Among other gods\nThere is none like you",
+     "All other gods\nThey are the works of men",
+     "You are the only God\nThere is none like you"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Omo Baba (Child of the Father)",
+  "from": [
+   "Omo baba (Child of the Father).pro"
+  ],
+  "base": "Omo baba (Child of the Father).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Omo baba (Child of the Father)\nL'emi se (is who I am)",
+     "Nipa Igbagbo (by Faith)\nNinu Jesu (In Jesus)",
+     "Sebi Baba mi (since it is my Father)\nL'oni le o (that owns the world)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kima rin fanda (I will walk boldly)\nKima yan fanda (I will boast boldly)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "11 slides became 4: each part written once, the sung order saved as the song order.",
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ },
+ {
+  "title": "On a Hill Far Away Stood an Old Rugged Cross",
+  "from": [
+   "On a hill far away stood an ol.pro"
+  ],
+  "base": "On a hill far away stood an ol.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "On a hill far away stood an old rugged cross\nThe emblem of suffering and shame",
+     "And I love that old cross where the dearest and best\nFor a world of lost sinners was slain",
+     "So I'll cherish the old rugged cross",
+     "Till my trophies at last I lay down\nI will cling to the old rugged cross",
+     "And exchange it some day for a crown",
+     "O that old rugged cross, so despised by the world",
+     "Has a wondrous attraction for me\nFor the dear Lamb of God left his glory above",
+     "To bear it to dark Calvary",
+     "3 In that old rugged cross, stained with blood so divine",
+     "A wondrous beauty I see\nFor 'twas on that old cross Jesus suffered and died",
+     "To pardon and sanctify me\n4 To that old rugged cross I will ever be true",
+     "Its shame and reproach gladly bear\nThen he'll call me some day to my home far away",
+     "Where his glory forever I'll share"
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Repeat",
+     "",
+     "",
+     "Repeat",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (17)",
+   "repeat marks like (x2) moved to the slide notes (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Call on My Marks Get Set",
+  "from": [
+   "Call On my marks get set.pro"
+  ],
+  "base": "Call On my marks get set.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "On my marks get set\nLet us go!"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [],
+  "check": []
+ },
+ {
+  "title": "Onaputawom, N′ala Apiti",
+  "from": [
+   "ONAPUTAWOM, N′ALA APITI.pro"
+  ],
+  "base": "ONAPUTAWOM, N′ALA APITI.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onaputawom\nN′ala apiti",
+     "Onaputa wom n'ime uwa ojo n′ile",
+     "Omewo ka okwu ya\nMia mkpuru n'imem",
+     "Otinyewokwa abu uto na\nOnum ta, abu otito Hallelujah",
+     "Onaputawom na ala apiti\nOmewo kam guzo n'elu oke nkume",
+     "Otiye wo abu uto na onum ta, abu otito Hallelujah\nOna edum wayo gafe ndagwuruwgwu, ona enyem onu",
+     "Ona akasim obi\nNga abukwuru ya abu otito n′abali, okwesiri otito Halleluja",
+     "Onaputawom na ala apiti\nOmewo kam guzo n′elu oke nkume",
+     "Otiye wo abu uto na onum ta, abu otito Hallelujah\nOmatawokwa ndi huru ya anya",
+     "Omatawo ndi ji okwukwe n'efe ya",
+     "Omatawo ndi nwere Ezi ncheghari\nOkwere ha nkwa udo Hallelujah",
+     "Onaputawom na ala apiti\nOmewo kam guzo n′elu oke nkume",
+     "Otiye wo abu uto na onum ta, abu otito Hallelujah\nIma mma Ckukwu onu apu iko ya, ohunanya okariri anyi na nghota",
+     "Udo nke onyere anyi uwa apughu inye ya, okwesiri otito Allelujah\nOnaputawom na ala apiti",
+     "Omewo kam guzo n'elu oke nkume\nOtiye wo abu uto na onum ta, abu otito Hallelujah",
+     "Onaputawom na ala apiti\nOmewo kam guzo n′elu oke nkume",
+     "Otiye wo abu uto na onum ta, abu otito Hallelujah\nOnaputawom na ala apiti",
+     "Omewo kam guzo n'elu oke nkume"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "full stops and commas at line ends removed (21)",
+   "ALL CAPITALS changed to normal capitals (the screens still show capitals) (2)"
+  ],
+  "check": []
+ },
+ {
+  "title": "Onaputawom Na Ala Apiti",
+  "from": [
+   "Onaputawom na ala apiti,.pro",
+   "‎Onaputawom na ala apiti,.pro"
+  ],
+  "base": "Onaputawom na ala apiti,.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onaputawom na ala apiti",
+     "Omewo kam guzo n'elu oke nkume\n(He made me stand on great rock)",
+     "Otiye wo abu uto na onum ta, abu otito Hallelujah\n(He has deposited sweet hymns in my mouth\nHymns of praise hallelujah)",
+     "Ona edum wayo gafe ndagwuruwgwu\nOna enyem onu",
+     "Ona akasim obi\n(He consoles me)",
+     "Nga abukwuru ya abu otito n′abali\nOkwesiri otito Halleluja"
+    ],
+    "notes": [
+     "",
+     "Meaning: He has saved me from the mud",
+     "",
+     "",
+     "Meaning: He gently leads me across bad situations, he gives me joy",
+     ""
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "2 copies made into one (best copy: Onaputawom na ala apiti,.pro).",
+   "full stops and commas at line ends removed (7)",
+   "English meanings from the old part names moved to the slide notes (2)"
+  ],
+  "check": [
+   "Chorus: a line is cut off in your copy after \"d sweet hymns in my mouth\" (the text after an apostrophe was lost). Please supply the rest."
+  ]
+ },
+ {
+  "title": "One Thing We Ask of You",
+  "from": [
+   "One Thing we ask of You.pro"
+  ],
+  "base": "One Thing we ask of You.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "One Thing we ask of You\nOne thing that we desire",
+     "That as we worship You\nLord, come and change our lives",
+     "Arise, Arise, Arise, Arise"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Arise, take Your place\nBe enthroned on our praise",
+     "Arise, King of kings\nHoly God, as we sing",
+     "Arise, Arise, Arise, Arise"
+    ]
+   }
+  ],
+  "order": null,
+  "changes": [
+   "parts named (Chorus = the part sung most; please check) (1)"
+  ],
+  "check": []
+ }
+]
