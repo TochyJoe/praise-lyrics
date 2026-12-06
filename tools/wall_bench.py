@@ -55,7 +55,7 @@ t0 = time.time()
 while not SENT and time.time() - t0 < 40:
     time.sleep(0.2)
 print(f"[{LABEL}] first frame after {time.time() - t0:.1f} s", flush=True)
-TESTS = [("worship", "You are worthy\nYou are worthy"), ("worship", "Jesus\nJesus"), ("worship", "Great is Your faithfulness"),
+TESTS = [("worship", "Yeshua"), ("worship", "You are worthy\nYou are worthy"), ("worship", "Jesus\nJesus"), ("worship", "Great is Your faithfulness"),
          ("praise", "Every praise\nIs to our God"), ("praise", "Jesus\nYou are worthy")]
 try:
     P.STATE.set({"mode": "worship", "big": True, "top": False})

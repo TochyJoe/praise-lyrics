@@ -33,7 +33,7 @@ SETTINGS = os.environ.get("PRAISE_SETTINGS") or os.path.join(HERE, "settings.jso
 PORT = int(os.environ.get("PRAISE_PORT", "8777"))
 NDI_NAME = os.environ.get("PRAISE_NDI_NAME", "Praise Lyrics")
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
-VERSION = "3.13.0"  # the control page checks this, and a second start compares it
+VERSION = "3.13.1"  # the control page checks this, and a second start compares it
 VIDEOS = os.path.join(os.path.expanduser("~"), "Videos")
 # where rehearsal recordings are looked for
 RECORDINGS = [os.path.join(HERE, "recordings"), os.path.join(VIDEOS, "Praise Recordings", "Tests"), os.path.join(VIDEOS, "Praise Recordings")]
@@ -1717,14 +1717,19 @@ class Handler(BaseHTTPRequestHandler):
         if not ok:
             self.close_connection = True
             return self.reply(409)
+        # 3.13.1: around the box the strip is all one colour (clear, or the backdrop's), painted here
+        try:
+            bg = (int(qs.get("bg", ["0"])[0]) & 0xFFFFFFFF).to_bytes(4, "little")
+        except ValueError:
+            bg = bytes(4)
         buf = NDI_OUT.take(w * h * 4, n)
         if x == 0 and cw == w:
-            # Whole rows: read them straight into the picture, and clear only the rows of the strip left empty.
+            # Whole rows: read them straight into the picture, and paint only the rows of the strip left out.
             base, line = ctypes.addressof(buf), w * 4
             if y:
-                ctypes.memset(base + top * line, 0, y * line)
+                paint_bytes(base + top * line, y * line, bg)
             if rows - y - ch:
-                ctypes.memset(base + (top + y + ch) * line, 0, (rows - y - ch) * line)
+                paint_bytes(base + (top + y + ch) * line, (rows - y - ch) * line, bg)
             out, got = memoryview(buf).cast("B"), 0
             dest = out[(top + y) * line:(top + y) * line + size]
             while got < size:
@@ -1745,7 +1750,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.close_connection = True
                 return
             got += k
-        ctypes.memset(ctypes.addressof(buf) + top * w * 4, 0, rows * w * 4)
+        paint_bytes(ctypes.addressof(buf) + top * w * 4, rows * w * 4, bg)
         out, line = memoryview(buf).cast("B"), cw * 4
         at = ((top + y) * w + x) * 4
         for src in range(0, size, line or 1):
@@ -1754,6 +1759,21 @@ class Handler(BaseHTTPRequestHandler):
         out.release()
         NDI_OUT.finish(buf, w, h, n, parts, busy, when)
         self.reply(204)
+
+
+def paint_bytes(addr, n, px):
+    """Fills n bytes at addr with one 4-byte pixel: doubling copies, so a whole strip takes a dozen steps."""
+    if n <= 0:
+        return
+    if px == bytes(4):
+        ctypes.memset(addr, 0, n)
+        return
+    ctypes.memmove(addr, px, min(4, n))
+    k = 4
+    while k < n:
+        c = min(k, n - k)
+        ctypes.memmove(addr + k, addr, c)
+        k += c
 
 
 class Server(ThreadingHTTPServer):
