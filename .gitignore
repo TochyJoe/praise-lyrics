@@ -7,15 +7,11 @@ __pycache__/
 *.mov
 *.wav
 
-# Still frames and mockups made while designing the looks
-Background previews/
-Concept mockups (26 Nov)/
-New Name wall/
-Praise Lyrics 3.4 looks/
-Praise Lyrics 3.5 looks/
-Praise Lyrics 3.7 looks/
-Praise Lyrics 3.10 looks/
-Worship without glow/
+# Kept on this laptop only: old designs, old versions and old tools (Archive), the quick rollback copies made at
+# each install (Backups; every version is in the git history anyway) and what the app writes while it runs (logs)
+Archive/
+Backups/
+logs/
 
 # Personal Claude Code settings
 .claude/settings.local.json

@@ -1,13 +1,13 @@
 {
- "bpm": 129.89,
+ "bpm": 107.5,
  "feel": "straight",
  "energy": "auto",
  "pattern": "auto",
  "layout": "auto",
  "style": "auto",
- "big": false,
- "top": true,
- "palette": "gold",
+ "big": true,
+ "top": false,
+ "palette": "white",
  "topSize": 50,
  "bigScale": 1.05,
  "width": 2560,
@@ -62,7 +62,8 @@
  "mode": "worship",
  "wlook": "auto",
  "music": "live",
- "musicDevice": 0,
+ "musicDevice": -1,
+ "musicDeviceName": "",
  "musicFile": "Worship - sound.wav",
  "musicSound": true,
  "resolume": "auto",
@@ -78,6 +79,7 @@
  "letterLight": 0.0,
  "linesEnd": "last",
  "wTrans": "auto",
- "intros": true,
- "introSound": false
+ "intros": false,
+ "introSound": false,
+ "wVerseTop": true
 }

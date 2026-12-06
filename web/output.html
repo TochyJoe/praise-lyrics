@@ -27,7 +27,8 @@ canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
       engine.setSlide(s.slide, now);
     };
     const loop = () => { engine.render(g, Date.now()); requestAnimationFrame(loop); };
-    requestAnimationFrame(loop);
+    // 3.12: drawn once the fonts are in, so the preview never shows the stand-in fonts
+    PraiseEngine.loadFonts().then(() => { engine.sprites.clear(); engine.mcache.clear(); engine.layouts.clear(); engine.restart = true; requestAnimationFrame(loop); });
     return;
   }
 

@@ -41,19 +41,40 @@ const PALETTES = {
   white: { main: '#FFFFFF', accent: '#FFFFFF', ink: '#0B0A14', deep: '#C8102E', band: ['#1C1F2A', '#2A1C24', '#1C2A26'] },
 };
 const BIG = 'Bahnschrift,"Segoe UI Black","Segoe UI",sans-serif';
+/* 3.12: two real display families, Noto Sans Display and Noto Serif Display (free, OFL; every Igbo, Yoruba and Hausa
+   letter and mark), loaded from the app's own folder, never installed into Windows. Each has every width (62.5-100%)
+   and weight (100-900) in one file. Until they arrive the old Windows fonts stand in. */
+const NSANS = '"Noto Sans Display"', NSERIF = '"Noto Serif Display"';
+const FONT_FILES = [['Noto Sans Display', 'NotoSansDisplay.ttf'], ['Noto Serif Display', 'NotoSerifDisplay.ttf']];
+let fontsP = null;
+function loadFonts() {
+  if (fontsP) return fontsP;
+  const set = typeof self !== 'undefined' ? self.fonts : null;
+  if (!set || typeof FontFace !== 'function' || typeof location === 'undefined') return (fontsP = Promise.resolve());
+  const all = Promise.all(FONT_FILES.map(([fam, file]) => {
+    const f = new FontFace(fam, `url(/${file})`, { weight: '100 900', stretch: '62.5% 100%' });
+    set.add(f);
+    return f.load().catch(() => null);
+  }));
+  // never wait for ever: after 6 s the wall goes on with what it has
+  return (fontsP = Promise.race([all, new Promise(r => setTimeout(r, 6000))]).then(() => {}));
+}
 const TOP = '"Segoe UI","Noto Sans",Arial,sans-serif';
 const DISPLAY = '"Segoe UI Variable Display","Segoe UI",sans-serif';
 const CAP = 0.71;
 /* Every font here shows Igbo, Yoruba and Hausa marks. */
 const FONTS = {
-  big: fs => `700 condensed ${fs}px ${BIG}`,
-  black: fs => `900 ${fs}px "Segoe UI Black","Segoe UI",sans-serif`,
-  serif: fs => `700 ${fs}px Cambria,"Times New Roman",serif`,
+  big: fs => `800 condensed ${fs}px ${NSANS},${BIG}`,
+  black: fs => `900 semi-condensed ${fs}px ${NSANS},"Segoe UI Black","Segoe UI",sans-serif`,
+  serif: fs => `600 ${fs}px ${NSERIF},Cambria,"Times New Roman",serif`,
+  /* 3.12: the poster voice (heavy, condensed) and the holy voice (a calm display serif, widely spaced) */
+  poster: fs => `900 condensed ${fs}px ${NSANS},${BIG}`,
+  holy: fs => `500 ${fs}px ${NSERIF},Cambria,serif`,
   top: fs => `700 ${fs}px ${TOP}`,
   text: fs => `600 ${fs}px ${DISPLAY}`,
   halo: fs => `600 ${fs}px ${DISPLAY}`,
   bahn: fs => `600 ${fs}px ${BIG}`,
-  display: fs => `700 ${fs}px ${DISPLAY}`,
+  display: fs => `700 ${fs}px ${NSANS},${DISPLAY}`,
   light: fs => `400 ${fs}px ${DISPLAY}`,
   ebrima: fs => `700 ${fs}px Ebrima,${TOP}`,
   corbel: fs => `700 ${fs}px Corbel,${TOP}`,
@@ -63,7 +84,7 @@ const FONTS = {
   hand: fs => `400 ${fs}px "Ink Free",${TOP}`,
 };
 /* Letter spacing for each font, as a share of the letter size. */
-const TRACK = { big: 0.012, black: 0.004, serif: 0.07, top: 0, text: 0.01, halo: 0.045, bahn: 0.01, display: 0.01, light: 0.02,
+const TRACK = { poster: 0.004, holy: 0.09, big: 0.01, black: 0.004, serif: 0.06, top: 0, text: 0.01, halo: 0.045, bahn: 0.01, display: 0.01, light: 0.02,
   ebrima: 0.01, corbel: 0.02, candara: 0.02, calibri: 0.02, sitka: 0.06, hand: 0.02 };
 /* The fonts the control page offers. Each was checked on this PC for every Igbo, Yoruba and Hausa mark;
    Sitka lacks only the Hausa hooked letters, which come from Cambria. css: how the page shows the button. */
@@ -221,6 +242,10 @@ function paint(e, g, c, st, role, t, fs, x, y, sy, fam, m) {
       }
       if (role === 'gold') { shade('rgba(24,12,0,0.34)', 0.2, 0.05); shade('rgba(24,12,0,0.5)', 0.05, 0.018); stroke('rgba(96,62,8,0.75)', 0.018); fill(grad(SATIN)); return; }
       if (role === 'blur') { g.filter = `blur(${(fs * 0.05).toFixed(1)}px)`; fill('#FFFFFF'); g.filter = 'none'; return; }
+      if (role === 'holy') {   // 3.12: white, a crisp light edge and a very tight cool light around it (no fog)
+        shade('rgba(196,218,255,0.6)', 0.06, 0); shade('rgba(0,0,14,0.55)', 0.03, 0.012);
+        stroke('rgba(255,255,255,0.9)', 0.01); fill('#FFFFFF'); return;
+      }
       if (role.startsWith('bar')) {
         // a slanted bar in the song's colour with the words cut out of it: the video behind shows through the letters
         const th = THEMES[role.split(':')[1]] || THEMES.adire, light = role.startsWith('barhi');
@@ -996,8 +1021,8 @@ LAYOUTS.build = {
    size, and its face); every frame only places them, so the soft light costs almost nothing on the processor. */
 const WGOLD = '#F3D27A', WIVORY = '#F7F2E8', WWARM = '#FFE0A0';
 const WFONT = {
-  majesty: fs => `700 ${fs}px "Sitka Banner",Cambria,serif`,
-  cond: w => fs => `${w} condensed ${fs}px Bahnschrift,"Segoe UI",sans-serif`,
+  majesty: fs => `600 ${fs}px ${NSERIF},"Sitka Banner",Cambria,serif`,
+  cond: w => fs => `${w} condensed ${fs}px ${NSANS},Bahnschrift,"Segoe UI",sans-serif`,
 };
 const W_SEG = new Intl.Segmenter('en', { granularity: 'grapheme' });
 const wGraphemes = s => Array.from(W_SEG.segment(s), x => x.segment);
@@ -1206,7 +1231,7 @@ const WORSHIP = {
 /* How long a slide takes to leave: worship fades out slowly. */
 const exitOf = sc => sc && sc.worship ? W_EXIT : sc && sc.st === 'mix' ? 110 : EXIT;
 /* How long the leaving slide is drawn: its worship transition, or the plain exit. */
-const prevDur = p => p.tk && WT[p.tk] ? WT[p.tk].dur : exitOf(p.scene);
+const prevDur = p => p.morph || p.end || (p.tk && WT[p.tk] ? WT[p.tk].dur : exitOf(p.scene));
 /* ---------- worship transitions (3.10) ---------- */
 /* How one worship slide gives way to the next. Crisp moves only (no blur, no glow in Worship). Each one:
    dur = how long the change takes (ms); gap = how long the new slide waits before it starts arriving;
@@ -1214,28 +1239,16 @@ const prevDur = p => p.tk && WT[p.tk] ? WT[p.tk].dur : exitOf(p.scene);
    before the slide is drawn (in wall pixels); line = a thin gold line some of them draw on top.
    The quiet ones play between slides of the same part of the song, the big ones when the song moves to another part
    (Verse to Chorus...). The choice comes from the slide itself, so every strip of the wall picks the same one. */
-const WT_QUIET = ['dissolve', 'rise', 'drift', 'zoom'];
-const WT_BIG = ['curtain', 'wipe', 'split', 'iris', 'flip', 'slats', 'cascade'];
-function wtLine(e, g, x0, y0, x1, y1, a) {
-  if (!(a > 0.01)) return;
-  g.save(); g.globalAlpha *= Math.min(1, a); g.strokeStyle = WGOLD; g.lineWidth = Math.max(3, 5 * e.k); g.lineCap = 'butt';
-  g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke(); g.restore();
-}
+const WT_QUIET = ['continuity', 'dissolve', 'rise', 'drift', 'zoom'];
+const WT_BIG = [];   // 3.12: the gold curtain, wipe, split, iris, page turn, slats and cascade are gone (too loud for worship)
 /* move and scale about the centre of the zone */
 function wtAbout(g, z, sx, sy, dx = 0, dy = 0) { g.translate(z.cx + dx, z.cy + dy); g.scale(sx, sy); g.translate(-z.cx, -z.cy); }
-/* strips (slats) or columns (cascade) that open one after another; outside = everything else (the old slide) */
-function wtBands(e, g, q, n, cols, outside) {
-  g.beginPath();
-  if (outside) g.rect(-e.W, -e.H, e.W * 3, e.H * 3);
-  for (let i = 0; i < n; i++) {
-    const u = smooth(q * 1.65 - i * 0.65 / (n - 1));
-    if (u <= 0.002) continue;
-    if (cols) { const x0 = Math.round(e.W * i / n), x1 = Math.round(e.W * (i + 1) / n); g.rect(x0, 0, x1 - x0, e.H * u); }
-    else { const y0 = e.H * i / n, hS = e.H / n, h = hS * u; g.rect(-e.W, y0 + (hS - h) / 2, e.W * 3, h); }
-  }
-  if (outside) g.clip('evenodd'); else g.clip();
-}
 const WT = {
+  /* CONTINUITY (3.12, Auto): the old words melt away where they stand while the new ones arrive in the same place,
+     with no gap and no movement of their own, so the church hardly notices the change. A new part of the song is
+     marked by the background (Resolume moves to the part's own loop), never by a wipe across the words. */
+  continuity: { dur: 480, gap: 0,
+    out(e, g, q) { g.globalAlpha *= 1 - smooth(q); } },
   /* DISSOLVE: the old words fade and settle back a touch; the new ones arrive in their own look (as before 3.10) */
   dissolve: { dur: W_EXIT, gap: W_GAP,
     out(e, g, q, z) { g.globalAlpha *= 1 - smooth(q); const s = 1 - 0.07 * q; wtAbout(g, z, s, s, 0, -e.H * 0.025 * outCubic(q)); } },
@@ -1251,50 +1264,6 @@ const WT = {
   zoom: { dur: 480, gap: 80,
     out(e, g, q, z) { g.globalAlpha *= 1 - smooth(q * 1.25); const s = 1 + 0.22 * outCubic(q); wtAbout(g, z, s, s); },
     in(e, g, q, z) { const s = 0.9 + 0.1 * outCubic(q); wtAbout(g, z, s, s); } },
-  /* GOLD CURTAIN: a gold line sweeps across, left to right: the new slide behind it, the old one still ahead of it */
-  curtain: { dur: 680, gap: 0, x: (e, q) => lerp(-e.W * 0.02, e.W * 1.02, smooth(q)),
-    out(e, g, q) { const x = WT.curtain.x(e, q); g.beginPath(); g.rect(x, -e.H, e.W * 2, e.H * 3); g.clip(); },
-    in(e, g, q) { const x = WT.curtain.x(e, q); g.beginPath(); g.rect(-e.W, -e.H, x + e.W, e.H * 3); g.clip(); },
-    line(e, g, q) { const x = WT.curtain.x(e, q); wtLine(e, g, x, 0, x, e.H, Math.sin(Math.PI * clamp(q)) * 1.4); } },
-  /* GOLD WIPE: a gold line comes down the wall: the new slide above it, the old one below */
-  wipe: { dur: 620, gap: 0, y: (e, q) => lerp(-e.H * 0.03, e.H * 1.03, smooth(q)),
-    out(e, g, q) { const y = WT.wipe.y(e, q); g.beginPath(); g.rect(-e.W, y, e.W * 3, e.H * 2); g.clip(); },
-    in(e, g, q) { const y = WT.wipe.y(e, q); g.beginPath(); g.rect(-e.W, -e.H, e.W * 3, y + e.H); g.clip(); },
-    line(e, g, q) { const y = WT.wipe.y(e, q); wtLine(e, g, 0, y, e.W, y, Math.sin(Math.PI * clamp(q)) * 1.4); } },
-  /* SPLIT OPEN: the old slide parts in the middle, its halves moving up and down; the new one opens between them */
-  split: { dur: 640, gap: 0, two: true, gone: q => smooth(q * 1.1) > 0.985, d: (e, q) => e.H * 0.52 * smooth(q),
-    out(e, g, q, z, half) {
-      const d = WT.split.d(e, q);
-      g.globalAlpha *= 1 - smooth(q * 1.1);
-      g.beginPath();
-      // each half carries its own piece of the slide: the clip moves with the words
-      if (half === 0) { g.translate(0, -d); g.rect(-e.W, -e.H, e.W * 3, z.cy + e.H); g.clip(); }
-      else { g.translate(0, d); g.rect(-e.W, z.cy, e.W * 3, e.H * 2); g.clip(); }
-    },
-    in(e, g, q, z) { const d = WT.split.d(e, q); g.beginPath(); g.rect(-e.W, z.cy - d, e.W * 3, 2 * d); g.clip(); },
-    line(e, g, q, z) { const d = WT.split.d(e, q), a = Math.sin(Math.PI * clamp(q)); wtLine(e, g, 0, z.cy - d, e.W, z.cy - d, a); wtLine(e, g, 0, z.cy + d, e.W, z.cy + d, a); } },
-  /* IRIS: the new slide opens from a circle in the middle, ringed in gold */
-  iris: { dur: 700, gap: 0, r: (e, q) => Math.hypot(e.W / 2, e.H / 2) * 1.04 * smooth(q),
-    out(e, g, q, z) { const r = WT.iris.r(e, q); g.beginPath(); g.rect(-e.W, -e.H, e.W * 3, e.H * 3); g.moveTo(z.cx + r, z.cy); g.arc(z.cx, z.cy, r, 0, Math.PI * 2, true); g.clip('evenodd'); },
-    in(e, g, q, z) { const r = Math.max(0.5, WT.iris.r(e, q)); g.beginPath(); g.arc(z.cx, z.cy, r, 0, Math.PI * 2); g.clip(); },
-    line(e, g, q, z) {
-      const r = WT.iris.r(e, q), a = Math.sin(Math.PI * clamp(q)) * 1.4;
-      if (r < 2 || !(a > 0.01)) return;
-      g.save(); g.globalAlpha *= Math.min(1, a); g.strokeStyle = WGOLD; g.lineWidth = Math.max(3, 5 * e.k);
-      g.beginPath(); g.arc(z.cx, z.cy, r, 0, Math.PI * 2); g.stroke(); g.restore();
-    } },
-  /* PAGE TURN: the old rows fold flat like a flip board, then the new ones unfold */
-  flip: { dur: 600, gap: 0,   // the new slide starts arriving at once, folded flat, and unfolds in the second half
-    out(e, g, q, z) { const u = clamp(q * 2); g.globalAlpha *= 1 - smooth(u * 0.8); wtAbout(g, z, 1, Math.max(0.002, Math.cos(u * Math.PI / 2))); },
-    in(e, g, q, z) { const u = clamp(q * 2 - 1); wtAbout(g, z, 1, Math.max(0.002, Math.sin(u * Math.PI / 2))); } },
-  /* SLATS: the new slide shows through nine strips that open one after another, top to bottom */
-  slats: { dur: 680, gap: 0,
-    out(e, g, q) { wtBands(e, g, q, 9, false, true); },
-    in(e, g, q) { wtBands(e, g, q, 9, false, false); } },
-  /* CASCADE: the new slide pours in, column after column from the left, each column filling downward */
-  cascade: { dur: 720, gap: 0,
-    out(e, g, q) { wtBands(e, g, q, 16, true, true); },
-    in(e, g, q) { wtBands(e, g, q, 16, true, false); } },
 };
 /* Which change: the one picked on the page, or Auto (quiet within a part, big at a new part, never the same twice in a row). */
 function wtPick(c, prevSc, slide, seed) {
@@ -1302,11 +1271,7 @@ function wtPick(c, prevSc, slide, seed) {
   if (want === 'simple') return 'dissolve';
   if (WT[want]) return want;
   if (from && clean(from.text || '') === clean(slide.text || '')) return 'dissolve';   // the same words shown again
-  const part = x => [x.song || '', x.section || '', x.part ?? ''].join('|');
-  const pool = from && part(from) !== part(slide) ? WT_BIG : WT_QUIET;
-  let k = pool[seed % pool.length];
-  if (prevSc && prevSc.tk === k) k = pool[(seed + 1) % pool.length];
-  return k;
+  return 'continuity';
 }
 /* Letters as windows (cfg.holes): the looks with a picture inside the letters show Resolume's own background through
    them instead, and lay a dark veil over the rest of the wall so the letters carry the light. How dark, per look: */
@@ -1315,7 +1280,8 @@ const VEIL = { window: 0.85, giantname: 0.6, callresp: 0.65, dropmix: 0.7, namew
 // background; a trace of it (7%) still shows, so the wall never looks switched off, and the level never jumps.
 const LETTERS_ONLY = 0.93;
 const worshipy = sc => !!(sc && (sc.worship || (sc.slide && sc.slide.mode === 'worship')));
-const veilOf = (sc, c) => (!sc ? 0 : c.wDark !== false && worshipy(sc) ? LETTERS_ONLY : c.holes ? VEIL[sc.lineMode ? sc.lineMode.look : sc.name] || 0 : 0);
+const HOLY_VEIL = 0.9;
+const veilOf = (sc, c) => (!sc || sc.shownBig === false ? 0 : sc.name === 'holyname' ? HOLY_VEIL : c.wDark !== false && worshipy(sc) ? LETTERS_ONLY : c.holes ? VEIL[sc.lineMode ? sc.lineMode.look : sc.name] || 0 : 0);
 
 /* When the chosen pattern cannot take a slide, the closest one that can. */
 const NEAR = { shout: ['stomp', 'drum'], echo: ['answer', 'drum'], wave: ['flip', 'drum'], clap: ['drum'], answer: ['drum'], stomp: ['drum'],
@@ -1371,6 +1337,8 @@ const SMALLW = new Set(('OF THE A AN MY YOUR HIS HER OUR THY TO IN ON AT BY FOR 
   'DEY WEY DON GO NO ' +
   'DA TA NE CE GA KE SU MU').split(' ').filter(Boolean));
 const isSmallW = t => SMALLW.has(bare(t));
+/* 3.12.1: these short words carry the meaning ("wanna BE like You", "I AM"), so a lockup never sets them small. */
+const KEEPW = new Set(['BE', 'IS', 'ARE', 'AM']);
 
 /* POSTER STACK. Rows of words, every row the same width like a poster; a row's height follows from its width.
    Small words stack in pairs (or sit small at the top) beside the big ones, and a pair is spaced out to the same width.
@@ -1386,7 +1354,7 @@ function lockup(e, toks, o) {
   if (got) return got;
   const capR = e.measure('H', fam).asc, sp = e.space(fam) / capR;
   const ms = toks.map(t => e.measure(t.t, fam));
-  const small = toks.map(t => o.stack !== false && n >= 3 && isSmallW(t.t));
+  const small = toks.map(t => o.stack !== false && n >= 3 && isSmallW(t.t) && !KEEPW.has(bare(t.t)));
   const GS = 0.13;
   const unitsOf = (a, b) => {
     let items = [];
@@ -1559,6 +1527,92 @@ function focusPoint(e, w) {
   return { x: w.x - w.w / 2 + (bx - pad) * k, y: w.y + CAP * w.fs / 2 + (by - pad - m.asc * fs) * k };
 }
 const mixWho = w => (w.hero ? 'tex' : 'main');
+/* 3.12: a colour made darker (k < 1). */
+const dimHex = (hex, k) => '#' + [1, 3, 5].map(i => Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
+/* The letters of a Mix layout, each placed where it stands in its word (for the looks whose letters move on their own). */
+function mixLetters(e, l) {
+  if (l.letters) return l.letters;
+  const g = e.probe, seg = new Intl.Segmenter('en', { granularity: 'grapheme' });
+  l.letters = [];
+  let k = 0;
+  for (const w of l.words) {
+    e.setFont(g, w.fam, w.fs);
+    let pre = '';
+    for (const { segment } of seg.segment(w.t)) {
+      const x0 = g.measureText(pre).width;
+      pre += segment;
+      const x1 = g.measureText(pre).width;
+      l.letters.push({ t: segment, x: w.x - w.w / 2 + (x0 + x1) / 2, y: w.y, fs: w.fs, sy: 1, fam: w.fam, hero: w.hero, i: w.i, k: k++, w: x1 - x0 });
+    }
+  }
+  return l.letters;
+}
+/* NAME LOCKUP layout (3.12), used by the Praise and the Worship lockup. fam: the name's voice; small: the other words'. */
+function nameLockup(e, sc, fam, small) {
+  const p = sc.p, z = sc.zone, keys = keyPhrase(e, p);
+  if (!keys || keys.length > 3 || p.n > 12) return null;
+  const W = p.words, kn = keys.length;
+  let at = -1;
+  for (let i = W.length - kn; i >= 0 && at < 0; i--) if (keys.every((x, j) => W[i + j] === x)) at = i;
+  if (at < 0) return null;
+  const toks = mixToks(e, sc), before = toks.slice(0, at), after = toks.slice(at + kn);
+  if (!before.length && !after.length) return null;        // only the name: that is a name moment
+  const nt = keys.join(' '), nm = e.measure(nt, fam), F = 100, capH = CAP * F;
+  const side = list => {
+    if (!list.length) return null;
+    // two rows (three for a long run) in a narrow block about as tall as the name's capitals: the lockup stays
+    // compact, so the name itself can be big
+    const two = list.length >= 2;
+    const l = lockup(e, list, { fam: small, zw: capH * (two ? 2.6 : 6), zh: capH * 1.02, maxRows: list.length >= 5 ? 3 : 2, minRows: two ? 2 : 1, lead: 0.12, stack: list.length >= 3 });
+    if (!l) return null;
+    // the small words stay small beside the name: a row at most about half its height
+    const big = Math.max(...l.rows.map(r => r.cap)), k = Math.min(1, capH * 0.5 / big);
+    const r0 = l.rows[0], rN = l.rows[l.rows.length - 1];
+    return { l, k, top: (r0.y - r0.cap / 2) * k, base: (rN.y + rN.cap / 2) * k, w: l.w * k };
+  };
+  const B = side(before), A = side(after);
+  if ((before.length && !B) || (after.length && !A)) return null;
+  const gap = capH * 0.2, nw = nm.w * F, total = (B ? B.w + gap : 0) + nw + (A ? gap + A.w : 0);
+  const k = Math.min(z.zw * 0.94 / total, z.zh * 0.84 / ((nm.asc + nm.desc) * F));
+  if (!(k > 0)) return null;
+  let x = -total / 2;
+  const words = [];
+  const place = (S, top) => {
+    const dy = top ? -capH / 2 - S.top : capH / 2 - S.base, cx = x + S.w / 2;
+    for (const w of S.l.words) words.push({ ...w, x: cx + w.x * S.k, y: w.y * S.k + dy, fs: w.fs * S.k, w: w.w * S.k, side: true });
+    x += S.w + gap;
+  };
+  if (B) place(B, true);
+  words.push({ t: nt, i: at, k: at, x: x + nw / 2, y: 0, fs: F, w: nw, fam, sy: 1, hero: true, name: true, want: 'accent', row: 0 });
+  x += nw + gap;
+  if (A) place(A, false);
+  const out = words.map(w => ({ ...w, x: w.x * k, y: w.y * k, fs: w.fs * k, w: w.w * k }));
+  if (Math.min(...out.filter(w => w.side).map(w => w.fs)) < e.H * 0.05) return null;
+  return { words: out, count: p.n, fs: F * k, w: total * k, h: (nm.asc + nm.desc) * F * k, rowsN: 1 };
+}
+/* The smart change (3.12): the looks it works with (each word its own piece, nothing drawn around them), how words are
+   compared (no marks, numbers kept), and the words that count as numbers, which roll like a counter. */
+const MORPH_LOOKS = new Set(['window', 'party', 'karaoke', 'breath', 'risefocus', 'depth', 'bow', 'lift', 'engraved', 'glowwin']);
+const mkey = w => w.normalize('NFD').replace(/[\u0300-\u036F]/g, '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+const NUMBER_WORDS = new Set('ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE TEN ELEVEN TWELVE FIRST SECOND THIRD'.split(' '));
+const isNumberWord = k => /^[0-9]+$/.test(k) || NUMBER_WORDS.has(k);
+/* A NAME MOMENT (3.12.2): a line that is only the name of Jesus, sung once or again and again ("Jesus", "Jesus, Jesus",
+   "Jesu", "Jesus Christ"). Returns the name as first written and how many times it is sung, or null. Any other word on
+   the line (even "Oh") and every other name keep the song's own look. The app finds it the same way (name_moment). */
+const JESUS = new Set(['JESUS', 'JESU', 'YESU', 'JISOS', 'JIZOS', 'YESHUA', 'CHRIST']);
+function nameMoment(e, p) {
+  if (!p || !p.n || p.n > 12) return null;
+  const idx = p.words.map((w, i) => i);
+  const core = p.words.map(w => bare(w));
+  if (!core.every(w => JESUS.has(w)) || core.every(w => w === 'CHRIST')) return null;
+  for (let L = 1; L <= Math.min(3, core.length); L++) {
+    if (core.length % L) continue;
+    let ok = true;
+    for (let i = L; i < core.length && ok; i++) ok = core[i] === core[i % L];
+    if (ok) return { words: idx.slice(0, L).map(i => p.words[i]), reps: core.length / L };
+  }
+  return null;
+}
 const pairs = (list, ...roles) => list.flatMap(w => roles.flat().map(r => [w, typeof r === 'function' ? r(w) : r]).filter(([, r]) => r)).flatMap(([w, r]) => r === 'tex' ? [[w, 'under'], [w, 'mask']] : [[w, r]]);
 
 const MIX_MOVES = {
@@ -1693,57 +1747,61 @@ const MIX_MOVES = {
     },
   },
 
-  /* GIANT NAME: the name of God (or the key words) huge across the whole wall behind, softly full of the picture and
-     drifting; the line stands in front in clean white. */
+  /* NAME LOCKUP (3.12): the line as one typographic block, in reading order. The name of God (or the key words) is the
+     biggest piece, full of the picture; the words before it stand stacked on its left with the tops of their capitals
+     level with the name's, the words after it on its right sitting on the name's baseline. Nothing stands behind
+     anything. The words cut on as they are sung (one a beat), the name lands with a short flash, then all holds still. */
   giantname: {
-    lo: 0, hi: 4, fam: 'black', fits: (e, p) => p.n >= 2,
-    layout(e, sc) {
-      const z = sc.zone, keys = keyPhrase(e, sc.p) || [sc.p.words[0]], t = keys.join(' ');
-      const gm = e.measure(t, 'big'), gfs = Math.floor(Math.min(z.h * 1.1 / (gm.asc + gm.desc), e.W * 0.97 / gm.w));
-      const l = mixLayout(e, sc, 'black', 0.74, 0.6);
-      if (!l) return null;
-      const base = (gm.asc - gm.desc) / 2 * gfs;
-      return { ...l, words: l.words.map(w => ({ ...w, hero: false })), giant: { t, fs: gfs, fam: 'big', w: gm.w * gfs, x: 0, y: base - CAP * gfs / 2, sy: 1 } };
-    },
-    mixJobs: (e, sc, l) => pairs([l.giant], 'tex').concat(pairs(l.words, 'main')),
+    lo: 0, hi: 4, fam: 'poster', fits: (e, p) => p.n >= 2 && p.n <= 12,
+    layout: (e, sc) => nameLockup(e, sc, 'poster', 'big'),
+    mixJobs: (e, sc, l) => pairs(l.words, w => (w.name ? 'tex' : 'main'), w => (w.name ? 'sheen' : null)),
     draw(e, g, sc, l, now) {
-      const f = e.fx(sc, now), ms = now - sc.at, G = l.giant, drift = Math.sin(now / 1000 * 0.15) * e.W * 0.012;
-      const s = 1 + 0.02 * f.amp * f.hb + 0.01 * Math.sin(now / 1000 * 0.4);
-      e.word(g, sc, G, 'tex', { x: G.x + drift, y: G.y, s, a: smooth(ms / 400) * (0.36 + 0.08 * f.hd * f.amp) }, null, f);
-      e.flush(g);
+      const f = e.fx(sc, now), T = mixTimes(e, sc, l.count), N = l.words.find(w => w.name);
       for (const w of l.words) {
-        const m = ms - 120 - w.row * 90;
-        if (m < 0) continue;
-        e.word(g, sc, w, 'main', { x: w.x, y: w.y + l.fs * 0.25 * (1 - spring(m / 480, 0.1)), s: 1, a: smooth(m / 200) }, null, f);
+        const ms = now - T[Math.min(w.i, T.length - 1)];
+        if (ms < 0) continue;
+        if (w.name) {
+          const s = (1.05 - 0.05 * outExpo(clamp(ms / 170))) * (1 + 0.012 * f.amp * f.hd * clamp((ms - 450) / 300));
+          e.word(g, sc, w, 'tex', { x: w.x, y: w.y, s, a: clamp(ms / 35) }, null, f);
+        } else e.word(g, sc, w, 'main', { x: w.x, y: w.y, s: 1, a: clamp(ms / 35) }, null, f);
       }
+      e.flush(g);
+      const nm = N ? now - T[Math.min(N.i, T.length - 1)] : -1;
+      if (nm >= 0 && nm < 500) e.put(g, e.spr(sc.st, N.fam, 'sheen', N.t, N.fs, 1), { x: N.x, y: N.y, s: 1.05 - 0.05 * outExpo(clamp(nm / 170)) }, 0.5 * Math.exp(-nm / 110));
     },
   },
 
-  /* CUT-OUT: each row is a slanted bar in the song's colour with the words cut out of it, so the background video shows
-     through the letters. Rows slide in on the beat from alternate sides; the row with the name is a light bar. */
+  /* STENCIL (3.12): one clean slab, straight edges, with the words cut out of it, so Resolume's background shows through
+     the letters. It opens like a shutter from its middle line; then every two bars (every bar at the peak) it turns
+     inside out on the "1": the slab goes and the letters stand solid, then back. Never brighter than about 80%, so the
+     wall does not dazzle the church. */
   cutbar: {
-    lo: 2, hi: 4, fam: 'black', fits: (e, p) => p.n <= 8,
+    lo: 2, hi: 4, fam: 'poster', fits: (e, p) => p.n <= 8,
     layout(e, sc) {
-      const l = mixLayout(e, sc, 'black', 0.8, 0.74, { stack: false, lead: 0.5 });
+      const l = mixLayout(e, sc, 'poster', 0.84, 0.7, { stack: false, lead: 0.12 });
       if (!l) return null;
-      const rows = l.rows.map((r, ri) => {
-        const ws = l.words.filter(w => w.row === ri).sort((a, b) => a.x - b.x);
-        return { t: ws.map(w => w.t).join(' '), fs: r.fs, x: 0, y: r.y - r.cap / 2 + CAP * r.fs / 2, w: r.w, sy: 1, fam: 'black', row: ri, hero: ws.some(w => w.hero), i: ws[0].i };
-      });
-      return { ...l, bars: rows };
+      const pad = Math.min(...l.rows.map(r => r.cap)) * 0.4;
+      return { ...l, slab: { w: l.w + pad * 2.6, h: l.h + pad * 1.7 } };
     },
-    mixJobs: (e, sc, l) => l.bars.map(b => [b, (b.hero ? 'barhi:' : 'bar:') + sc.theme]),
+    mixJobs: (e, sc, l) => pairs(l.words, 'mask', 'main'),
     draw(e, g, sc, l, now) {
-      const f = e.fx(sc, now), b1 = Math.ceil(e.beatAt(sc.at) + 0.35);
-      g.save(); g.rotate(-0.035);
-      for (const b of l.bars) {
-        const t0 = b.row === 0 ? sc.at : e.timeOfBeat(b1 + b.row - 1), ms = now - t0;
-        if (ms < 0) continue;
-        const dir = b.row % 2 ? 1 : -1, k = clamp(ms / 300), bob = (mod(f.ib + b.row, 2) ? 1 : -1) * b.fs * 0.025 * f.amp * f.hb * clamp((ms - 400) / 300);
-        const T = { x: b.x + dir * e.W * 0.7 * (1 - outExpo(k)), y: b.y + bob, s: 1, a: clamp(ms / 50) };
-        e.word(g, sc, b, (b.hero ? 'barhi:' : 'bar:') + sc.theme, T, null, f);
+      const f = e.fx(sc, now), S = l.slab, col = dimHex((THEMES[sc.theme] || THEMES.adire).hi, 0.8);
+      const open = outExpo(clamp((now - sc.at) / 220));
+      const every = sc.level >= 3 ? 1 : 2, b0 = Math.floor(e.beatAt(sc.at) / 4) * 4;
+      const u = Math.max(0, (f.beat - b0) / (4 * every)), seg = Math.floor(u), into = (u - seg) * 4 * every * e.beatMs;
+      const neg = k => k > 0 && k % 2 === 1;                    // inside out on every other stretch
+      const x = clamp(into / 70), was = neg(seg - 1), is = neg(seg);
+      const solidA = seg > 0 && was !== is ? (is ? x : 1 - x) : is ? 1 : 0;
+      if (solidA < 1) {
+        g.save();
+        g.globalAlpha *= 1 - solidA;
+        g.fillStyle = col;
+        g.fillRect(-S.w / 2, -S.h / 2 * open, S.w, S.h * open);
+        g.globalCompositeOperation = 'destination-out';
+        for (const w of l.words) e.put(g, e.spr(sc.st, w.fam, 'mask', w.t, w.fs, 1), { x: w.x, y: w.y, s: 1 }, open);
+        g.restore();
       }
-      g.restore();
+      if (solidA > 0) for (const w of l.words) e.word(g, sc, w, 'main', { x: w.x, y: w.y, s: 1, a: solidA }, null, f);
     },
   },
 
@@ -1818,12 +1876,67 @@ const MIX_MOVES = {
       if (on && q < 0.4) for (const w of l.words) e.put(g, e.spr(sc.st, w.fam, 'sheen', w.t, w.fs, 1), { x: w.x, y: w.y, s: 1 }, 0.4 * (1 - q / 0.4));
     },
   },
+
+  /* SHOUT (3.12, from the old Classic favourite): a short cry fills the wall in the poster voice and its letters dance:
+     they pop up one after another, hop on the beat, and an outline ripples out every other beat. The name carries the picture. */
+  shout: {
+    lo: 2, hi: 4, fam: 'poster', fits: (e, p) => p.n <= 3 && p.chars <= 18,
+    layout: (e, sc) => mixLayout(e, sc, 'poster', 0.93, 0.8, { stack: false, maxRows: sc.p.chars > 12 ? 3 : 2, lead: 0.1 }),
+    mixJobs: (e, sc, l) => pairs(mixLetters(e, l), mixWho, 'line'),
+    draw(e, g, sc, l, now) {
+      const L = mixLetters(e, l), f = e.fx(sc, now), stagger = Math.min(0.11, 0.9 / L.length);
+      const settledAt = t => clamp(((t - sc.at) / e.beatMs - L.length * stagger - 0.3) / 0.4);
+      const settled = settledAt(now);
+      if (sc.level >= 2 && settled > 0 && mod(f.ib, 2) === 0 && f.ph < 0.75) {
+        const room = Math.max(0.03, (e.W * 0.97) / Math.max(1, l.w) - 1);
+        const q = f.ph / 0.75, grow = 1 + Math.min(0.16 * f.amp, room) * outExpo(q), a = 0.6 * (1 - q) * settled * smooth(q / 0.08);
+        for (const c of L) e.word(g, sc, c, 'line', { x: c.x * grow, y: c.y * grow, s: grow, a }, null, f);
+      }
+      const tf = (c, t) => {
+        const f = e.fx(sc, t), ms = (f.tb - c.k * stagger) * e.beatMs;
+        if (ms < 0) return null;
+        const st = settledAt(t), four = mod(f.ib, 4) === 3, b = outBack(clamp(ms / 260), 2.0);
+        const hop = (four ? arc(clamp((f.ph - c.k / L.length * 0.55) / 0.45)) : mod(c.k + f.ib, 2) === 0 ? arc(clamp(f.ph * 1.5)) : 0) * st;
+        const punch = 1 + 0.045 * f.amp * (mod(f.ib, 2) === 0 ? 1 : 0.5) * f.hb * st;
+        return { x: c.x * punch, y: (c.y + c.fs * 0.55 * (1 - b) - hop * c.fs * 0.075 * f.amp) * punch, s: (0.35 + 0.65 * b) * punch,
+          rot: four ? 0 : (c.k % 2 ? 1 : -1) * 0.045 * f.amp * hop, sx: 1 - hop * 0.04 * f.amp, sy: 1 + hop * 0.08 * f.amp, a: clamp(ms / 50) };
+      };
+      for (const c of L) e.word(g, sc, c, mixWho(c), tf(c, now), tf(c, now - BLUR), f);
+    },
+  },
+
+  /* NAME CHANT (3.12, Praise): a line that is only a name ("Jesus, Jesus, Jesus") shows the name once, edge to edge, like
+     a stadium chant. It lands on the beat with a flash, and each time it is sung again it stamps again on the beat, its
+     fill turning from the picture to white and back. Never more than one flash a beat. Chosen by the words, never by turns. */
+  chant: {
+    lo: 0, hi: 4, fam: 'poster', fits: () => false,
+    layout(e, sc) {
+      const t = sc.p.words.join(' '), z = sc.zone, m = e.measure(t, 'poster');
+      const fs = Math.min(z.zh * 0.92 / (m.asc + m.desc), z.zw * 0.96 / m.w);
+      return { words: [{ t, i: 0, k: 0, x: 0, y: 0, fs, w: m.w * fs, fam: 'poster', sy: 1, hero: true, row: 0 }], count: 1, fs, w: m.w * fs, h: (m.asc + m.desc) * fs, rowsN: 1 };
+    },
+    mixJobs: (e, sc, l) => pairs(l.words, 'tex', 'main', 'sheen'),
+    draw(e, g, sc, l, now) {
+      const f = e.fx(sc, now), w = l.words[0], reps = Math.max(1, (sc.moment && sc.moment.reps) || 1);
+      const secs = w.t.split(' ').reduce((a, x) => a + sylOf(x), 0) / 2.2 + 0.15;
+      const per = Math.max(1, Math.round(secs * 1000 / e.beatMs)), b1 = Math.ceil(e.beatAt(sc.at) - 0.15);
+      let r = -1;
+      for (let i = 0; i < reps; i++) if (now >= e.timeOfBeat(b1 + i * per)) r = i;
+      if (r < 0) return;                                        // waiting for the beat (less than one)
+      const d = now - e.timeOfBeat(b1 + r * per), last = r === reps - 1;
+      const s = lerp(1.1, 1, outExpo(clamp(d / 150))) * (1 + (last ? 0.02 * f.amp * f.hb * clamp((d - 350) / 300) : 0));
+      e.word(g, sc, w, r % 2 ? 'main' : 'tex', { x: 0, y: 0, s, a: 1 }, null, f);
+      e.flush(g);
+      const fl = 0.55 * Math.exp(-d / 90);
+      if (fl > 0.02) e.put(g, e.spr(sc.st, w.fam, 'sheen', w.t, w.fs, 1), { x: 0, y: 0, s }, fl);
+    },
+  },
 };
 for (const [k, v] of Object.entries(MIX_MOVES)) MOVES[k] = { ...v, mix: true };
 /* The order the engine tries them in when the app sends no look (the test box, the demo without a song). */
-const MIX_ORDER = ['window', 'party', 'karaoke', 'speed', 'giantname', 'cutbar', 'callresp'];
+const MIX_ORDER = ['giantname', 'window', 'party', 'cutbar', 'karaoke', 'callresp'];
 Object.assign(NEAR, { window: ['party'], party: ['window'], speed: ['party'], karaoke: ['window'], callresp: ['party'],
-  giantname: ['window'], cutbar: ['party'], dropmix: ['party'], slice: ['party'] });
+  giantname: ['window'], cutbar: ['party'], dropmix: ['party'], slice: ['party'], shout: ['party'], chant: ['window'] });
 
 /* Longer slides (more than 12 words) in the Mix. */
 /* Where the rows of a poster start: each line of the slide, and a line longer than max letters split in two where the
@@ -1997,20 +2110,21 @@ const WMIX = {
       }
     },
   },
-  /* HOLY NAME (mix): the name of God fills the wall behind, faint and full of a warm picture, breathing; the line in front in white. */
+  /* NAME LOCKUP (Worship, 3.12): the same block as the Praise lockup, the name in the display serif and full of the
+     picture, the other words in white beside it. The words come softly in reading order, the name last, then the wall
+     comes very slowly closer. */
   holymix: {
-    layout: (e, sc) => MIX_MOVES.giantname.layout(e, sc),
-    mixJobs: (e, sc, l) => MIX_MOVES.giantname.mixJobs(e, sc, l),
+    layout: (e, sc) => nameLockup(e, sc, 'serif@0.03', 'big'),
+    mixJobs: (e, sc, l) => pairs(l.words, w => (w.name || wOnly(e) ? 'tex' : 'main')),
     draw(e, g, sc, now) {
       const l = sc.layout || (sc.layout = this.layout(e, sc));
       if (!l) return;
-      const S = wMoment(e, sc, now), G = l.giant;
-      e.word(g, sc, G, 'tex', { x: G.x + Math.sin(S.t * 0.12) * e.W * 0.012, y: G.y, s: 1 + 0.02 * S.br + 0.03 * smooth(S.sT / 15), a: smooth(S.sT / 2) * (0.3 + 0.12 * S.e) }, null, null);
-      e.flush(g);
-      for (const w of l.words) {
-        const st = S.eT - 0.4 - w.row * 0.5;
-        if (st > 0) e.word(g, sc, w, 'main', { x: w.x, y: w.y + (1 - outCubic(st / 1.6)) * w.fs * 0.2, s: 1, a: smooth(st / 1.1) }, null, null);
-      }
+      const S = wMoment(e, sc, now), z = 1 + 0.02 * smooth(S.sT / 15), order = l.words.slice().sort((a, b) => a.i - b.i);
+      order.forEach((w, n) => {
+        const st = S.eT - n * 0.35 - (w.name ? 0.3 : 0);
+        if (st <= 0) return;
+        e.word(g, sc, w, w.name || wOnly(e) ? 'tex' : 'main', { x: w.x * z, y: (w.y + (1 - outCubic(st / 1.6)) * w.fs * 0.06) * z, s: z, a: smooth(st / 0.9) }, null, null);
+      });
     },
   },
 };
@@ -2236,6 +2350,52 @@ Object.assign(WMIX, {
     },
   },
 });
+Object.assign(WMIX, {
+  /* HOLY NAME (3.12, Worship): a line that is only a name ("Jesus, Jesus") is a holy moment. The wall goes almost
+     black in deep night blue; the name stands once, large, in the display serif, white, with a crisp light edge (no
+     fog). When the app says so (at most once a part of the song, once a minute), one thin bolt of lightning strikes far
+     behind it and the letters catch its light, then a second, smaller flicker. Each time the name is sung again, the
+     light passes through it once more. */
+  holyname: {
+    layout(e, sc) {
+      const t = sc.p.words.join(' '), z = sc.zone, m = e.measure(t, 'holy');
+      const fs = Math.min(z.zh * 0.74 / (m.asc + m.desc), z.zw * 0.86 / m.w);
+      return { words: [{ t, i: 0, k: 0, x: 0, y: 0, fs, w: m.w * fs, fam: 'holy', sy: 1, hero: true, row: 0 }], count: 1, fs, w: m.w * fs, h: (m.asc + m.desc) * fs };
+    },
+    mixJobs: (e, sc, l) => pairs(l.words, 'holy', 'sheen'),
+    draw(e, g, sc, now) {
+      const l = sc.layout || (sc.layout = this.layout(e, sc));
+      if (!l) return;
+      const S = wMoment(e, sc, now), w = l.words[0], M = sc.moment || { reps: 1 };
+      const per = Math.max(0.9, w.t.split(' ').reduce((a, x) => a + sylOf(x), 0) / 1.7 + 0.3);
+      let flash = 0, pulse = 0, far = 0;
+      for (let r = 1; r < M.reps; r++) {                      // sung again: the light passes through once more
+        const t = S.sT - r * per;
+        if (t >= 0 && t < 1.2) { flash = Math.max(flash, 0.3 * Math.exp(-t * 4)); pulse = Math.max(pulse, 0.012 * Math.exp(-t * 3)); }
+      }
+      if (M.storm) {                                          // the strike, then a smaller flicker (two flashes in 0.4 s)
+        for (const [at, k] of [[0.6, 0.85], [1.0, 0.45]]) {
+          const t = S.sT - at;
+          if (t >= 0 && t < 0.9) flash = Math.max(flash, k * Math.exp(-t * 7));
+          if (t >= 0 && t < 0.2) { g.save(); g.translate(-sc.zone.cx, -sc.zone.cy); e.bolt(g, sc.seed + at * 1000, k * (1 - t / 0.2), false); g.restore(); }
+        }
+      } else {                                                // 3.12.3: the name again later in the song: thunder far away,
+        for (const [at, k] of [[2.0, 0.6], [2.25, 0.3]]) {    // no bolt, only the clouds lit twice once the wall is dark, and the name catching it
+          const t = S.sT - at;
+          if (t >= 0 && t < 0.6) { const v = k * Math.exp(-t * 8); far = Math.max(far, v); flash = Math.max(flash, 0.35 * v); }
+        }
+        if (far > 0.01) { g.save(); g.translate(-sc.zone.cx, -sc.zone.cy); e.skyGlow(g, sc.seed, far); g.restore(); }
+      }
+      const s = (1.03 - 0.03 * outCubic(S.sT / 1.8)) * (1 + 0.02 * smooth(S.sT / 14)) * (1 + pulse);
+      // with the thunder: the wall goes dark, the name glimmers in it, and on the strike (0.6 s) it stands full white;
+      // without, it fades up
+      const a = M.storm ? (S.sT < 0.6 ? 0.22 * smooth((S.sT - 0.25) / 0.35) : 1) : smooth(S.sT / 0.9);
+      e.word(g, sc, w, 'holy', { x: 0, y: 0, s, a }, null, null);
+      e.flush(g);
+      if (flash > 0.01) e.put(g, e.spr(sc.st, w.fam, 'sheen', w.t, w.fs, 1), { x: 0, y: 0, s }, flash * (M.storm ? 1 : a));
+    },
+  },
+});
 for (const [k, v] of Object.entries(WMIX)) WORSHIP[k] = { ...v, mix: true };
 const MIX_NAMES = new Set([...Object.keys(MIX_MOVES), 'namewall', 'posterlong', ...Object.keys(WMIX)]);
 
@@ -2245,7 +2405,7 @@ const MIX_NAMES = new Set([...Object.keys(MIX_MOVES), 'namewall', 'posterlong', 
 class Engine {
   constructor(width, height) {
     this.cfg = { bpm: 120, anchor: 0, feel: 'straight', energy: 'auto', pattern: 'auto', layout: 'auto', style: 'auto', font: 'auto',
-      big: true, top: true, palette: 'gold', topSize: 68, bigScale: 1, width, height, names: [], family: 'classic', theme: 'auto' };
+      big: true, top: true, palette: 'gold', topSize: 68, bigScale: 1, width, height, names: [], family: 'mix', theme: 'auto' };
     this.pal = PALETTES.gold;
     this.names = new Set();
     this.probe = new OffscreenCanvas(8, 8).getContext('2d');
@@ -2262,6 +2422,7 @@ class Engine {
     this.topPrev = null;
     this.jobs = null;
     this.setSize(width, height);
+    loadFonts();
   }
 
   setSize(w, h) {
@@ -2284,14 +2445,24 @@ class Engine {
     this.pal = PALETTES[c.palette] || PALETTES.gold;
   }
 
+  /* 3.12: what shows for the slide up now. The slide may say (Worship: verses on the top line, choruses big), otherwise
+     the Big lyrics and Top line switches do. */
+  get bigOn() { const s = this.slide && this.slide.shows; return s ? !!s.big : !!this.cfg.big; }
+  get topOn() { const s = this.slide && this.slide.shows; return s ? !!s.top : !!this.cfg.top; }
+
   setSlide(slide, now) {
     if (!slide || slide.id === this.slideId) return;
+    const wasTop = this.topOn, wasBig = this.bigOn;
     this.slideId = slide.id;
     this.slide = slide;
     const text = clean(slide.text);
     if (text !== this.text) {
-      this.topPrev = this.top && this.top.sp ? { sp: this.top.sp, at: now } : null;
-      this.top = text ? { text, at: now, sp: null } : null;
+      // the old top line fades: slowly at the end of a section (like the end of a film), a little slower when the big
+      // lyrics take over from it, otherwise at once
+      const dur = slide.end ? 1800 : wasTop && !this.topOn ? 380 : 150;
+      this.topPrev = this.top && this.top.sp ? { sp: this.top.sp, at: now, dur, show: wasTop } : null;
+      // when the top line takes over from the big lyrics, it waits a moment for them to go
+      this.top = text ? { text, at: now, sp: null, wait: wasBig && !this.bigOn ? 220 : 0 } : null;
       this.text = text;
     }
     this.begin(now);
@@ -2299,23 +2470,83 @@ class Engine {
 
   begin(now) {
     const v0 = this.veilAt(now), old = this.scene;
+    // 3.12 smart change: the next slide says nearly the same thing ("NUMBER 1" -> "NUMBER 2"): the words both share stay
+    // where they are, and only the difference leaves and arrives
+    const mo = this.morphFor(old, this.slide, now);
+    if (mo) {
+      old.only = mo.oldKs; old.outAt = now; old.outDur = mo.dur; old.roll = mo.roll;
+      this.prev = { scene: old, at: now, tk: null, morph: mo.dur + 60 };
+      this.scene = mo.sc;
+      this.jobs = null;
+      this.vfrom = { v: v0, at: now, span: 400 };
+      return;
+    }
     // worship to worship: one of the worship transitions (WT); a worship slide that is cleared simply dissolves
     const s = this.slide, ws = !!(old && worshipy(old)), tk = ws && s && s.mode === 'worship' && clean(s.text || '')
       ? wtPick(this.cfg, old, s, hash((s.id | 0) + '|' + clean(s.text || ''))) : null;
-    if (old) this.prev = { scene: old, at: now, tk: tk || (ws ? 'dissolve' : null) };
+    // only a slide that was showing big leaves as big lyrics; the end of a section fades it out slowly, like a film ending
+    if (old && old.shownBig !== false) this.prev = s && s.end ? { scene: old, at: now, tk: null, end: 2200 } : { scene: old, at: now, tk: tk || (ws ? 'dissolve' : null) };
+    else if (old) this.prev = null;
     const leaving = this.prev && now - this.prev.at < prevDur(this.prev);
     // worship slides take their time: the old one fades longer, and the new one waits for it
     const gap = tk ? WT[tk].gap : this.prev && (this.prev.scene.worship || (this.slide && this.slide.mode === 'worship')) ? W_GAP
       : this.prev && this.prev.scene.st === 'mix' ? 50 : ENTER_GAP;
     this.scene = this.slide ? this.plan(this.slide, leaving ? now + gap : now) : null;
     if (this.scene) {
-      this.scene.src = s; this.scene.tk = tk;
+      this.scene.src = s; this.scene.tk = tk; this.scene.shownBig = this.bigOn;
       this.scene.tin = tk && WT[tk].in ? { at: now, dur: WT[tk].dur } : null;
     }
     this.jobs = null;
     // the veil glides from where it is now to what the new slide wants: quickly in Praise, slowly in Worship, and
     // slower still when worship lyrics are cleared and the wall lights up again
-    this.vfrom = { v: v0, at: now, span: worshipy(this.scene) ? 1200 : worshipy(old) ? 2200 : 260 };
+    const hn = this.scene && this.scene.name === 'holyname';
+    this.vfrom = { v: v0, at: now, span: hn ? (this.scene.moment && this.scene.moment.storm ? 600 : 1200) : worshipy(this.scene) ? 1200 : worshipy(old) ? 2200 : 260 };
+  }
+
+  /* 3.12 SMART CHANGE. When the new slide shares its start or its end with the one up now, and only a few words differ
+     ("Number 1" -> "Number 2", "Na you be my Jehovah" -> "Na you be my Provider", "Holy" -> "Holy, holy"), it keeps the
+     same look and the same clock, the shared words glide to their new places (they hardly move), the old words that
+     differ leave and the new ones arrive: numbers roll like a counter, other words stamp in (Praise) or melt in
+     (Worship). Returns the new scene with its plan, or null for an ordinary change. */
+  morphFor(old, s, now) {
+    if (!old || !s || s.end || !s.text || old.lineMode || !old.layout || !old.p || old.shownBig === false) return null;
+    if (!MORPH_LOOKS.has(old.name) || worshipy(old) !== (s.mode === 'worship') || (old.src && old.src.song) !== s.song) return null;
+    if ((s.look || '') !== (old.look || '')) return null;     // the app asked for another look (a new part): an ordinary change
+    const pn = slideOf(clean(s.text));
+    if (!pn || s.lines || pn.n > 12 || old.p.n > 12 || pn.tier !== 'big' && !worshipy(old)) return null;
+    // the words both slides share, in order (the longest common run of words, gaps allowed): "You are holy, you are
+    // holy" to "You are worthy, you are worthy" keeps four words and changes two
+    const A = old.p.words.map(mkey), B = pn.words.map(mkey), nA = A.length, nB = B.length;
+    const L = Array.from({ length: nA + 1 }, () => new Array(nB + 1).fill(0));
+    for (let i = nA - 1; i >= 0; i--) for (let j = nB - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+    const oldOf = new Map(), keptOld = new Set();
+    for (let i = 0, j = 0; i < nA && j < nB;) {
+      if (A[i] === B[j]) { oldOf.set(j, i); keptOld.add(i); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+    }
+    const shared = oldOf.size, cutA = nA - shared, cutB = nB - shared;
+    if (!shared || (!cutA && !cutB) || cutA > 3 || cutB > 3) return null;
+    const changed = A.filter((_, i) => !keptOld.has(i)).concat(B.filter((_, j) => !oldOf.has(j))), roll = changed.length > 0 && changed.every(isNumberWord);
+    if (!roll && shared < 0.4 * Math.max(A.length, B.length)) return null;
+    if (nameMoment(this, pn)) return null;                    // a name moment has its own look
+    const sc = this.plan({ ...s, look: old.name, lines: null }, now);
+    if (!sc || sc.name !== old.name || sc.lineMode) return null;
+    sc.layout = sc.worship ? WORSHIP[sc.name].layout(this, sc) : this.look(sc).layout(this, sc);
+    if (!sc.layout || !sc.layout.words.every(w => w.k !== undefined)) return null;
+    const oldAt = new Map(old.layout.words.map(w => [w.k, w])), map = new Map(), fresh = new Set();
+    for (const w of sc.layout.words) {
+      const o = oldOf.has(w.k) ? oldAt.get(oldOf.get(w.k)) : null;
+      if (!o) { fresh.add(w.k); continue; }
+      const r = o.fs / w.fs;
+      if (r < 0.6 || r > 1.6) return null;                    // the shared words would change too much: an ordinary change
+      map.set(w.k, { ox: o.x, oy: o.y, r });
+    }
+    const oldKs = new Set(old.layout.words.filter(w => !keptOld.has(w.k)).map(w => w.k));
+    const ws = !!sc.worship, dur = ws ? 700 : 260;
+    sc.at = old.at; sc.src = s; sc.tk = null; sc.tin = null; sc.shownBig = this.bigOn;
+    sc.morph = { at: now, dur, map, fresh, roll, ws, delay: ws ? 150 : 50 };
+    // the new words' pictures are made now, so no shared word ever blinks while its new picture is drawn
+    for (const j of this.jobsFor(sc)) this.spr(...j, Infinity);
+    return { sc, oldKs, dur, roll };
   }
 
   /* What a slide will look like: its look, energy and style. Nothing here depends on earlier slides. */
@@ -2338,6 +2569,16 @@ class Engine {
       sc.slide = slide;
       sc.name = 'lines';
       sc.fam = 'big'; sc.text = p.words;
+      return sc;
+    }
+    // 3.12: a line that is only a name of God gets its own moment (the name once): Holy in Worship, the Chant in Praise
+    const nm = (slide.mode === 'worship' ? c.wlook : c.pattern) === 'auto' ? nameMoment(this, p) : null;
+    if (nm) {
+      sc.p = slideOf(nm.words.join(' '));
+      sc.moment = { reps: nm.reps, storm: !!(slide.moment && slide.moment.storm) };
+      sc.text = sc.p.words; sc.st = 'mix';
+      if (slide.mode === 'worship') { sc.worship = true; sc.name = 'holyname'; sc.fam = 'holy'; sc.lines = [sc.p.words.join(' ')]; }
+      else { sc.name = 'chant'; sc.fam = 'poster'; }
       return sc;
     }
     if (slide.mode === 'worship') {
@@ -2454,6 +2695,16 @@ class Engine {
       }
     }
   }
+  /* 3.12.3: lightning far away (Holy name sung again later in the song): no bolt, only the clouds near one top corner of
+     the wall lit for a moment. a: 0..1. */
+  skyGlow(g, seed, a) {
+    const W = this.W, H = this.H, left = Math.abs(Math.floor(seed)) % 2 === 0, x = W * (left ? 0.12 : 0.88), y = H * 0.12;
+    const gr = g.createRadialGradient(x, y, 0, x, y, W * 0.5);
+    gr.addColorStop(0, `rgba(190,210,255,${(0.45 * a).toFixed(3)})`);
+    gr.addColorStop(0.45, `rgba(120,150,230,${(0.16 * a).toFixed(3)})`);
+    gr.addColorStop(1, 'rgba(60,80,160,0)');
+    g.save(); g.fillStyle = gr; g.fillRect(0, 0, W, H); g.restore();
+  }
   bolt(g, seed, a, far) {
     let r = Math.abs(Math.floor(seed)) % 233280;
     const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
@@ -2519,7 +2770,7 @@ class Engine {
   get zone() {
     const k = this.k;
     let top = 56 * k;
-    if (this.cfg.top && this.top) {
+    if (this.topOn && this.top) {
       if (!this.top.sp) this.top.sp = this.topSprite(this.top.text);
       top = (40 + 26) * k + this.top.sp.h;
     }
@@ -2756,6 +3007,28 @@ class Engine {
   /* One word or letter, with its style's extras: Hollow letters fill on the beat, Gold ones catch a passing light. */
   word(g, sc, it, want, a, b, f, mul = 1) {
     if (!a || !(a.a > 0)) return;
+    if (sc.only || sc.morph) {   // 3.12 smart change (see morphFor)
+      const key = it.k ?? it.i, now = this.texAt;
+      if (sc.only) {             // the slide that is leaving: only its words that differ, rolling or fading away
+        if (!sc.only.has(key)) return;
+        const q = clamp((now - sc.outAt) / sc.outDur);
+        if (q >= 1) return;
+        a = { ...a, y: a.y - it.fs * (sc.roll ? 0.6 : 0.12) * outCubic(q), a: a.a * (1 - smooth(q * 1.25)) }; b = null;
+      } else {
+        const M = sc.morph, u = (now - M.at) / M.dur;
+        if (u < 1) {
+          const m = M.map.get(key);
+          if (m) {
+            const v = M.ws ? smooth(u) : outExpo(u);
+            a = { ...a, x: a.x + (m.ox - it.x) * (1 - v), y: a.y + (m.oy - it.y) * (1 - v), s: (a.s ?? 1) * lerp(m.r, 1, v) }; b = null;
+          } else if (M.fresh.has(key)) {
+            const v = clamp((now - M.at - M.delay) / (M.dur - M.delay)), e2 = M.ws ? smooth(v) : outExpo(v);
+            if (v <= 0) return;
+            a = { ...a, y: a.y + it.fs * (M.roll ? 0.6 : M.ws ? 0.1 : 0) * (1 - e2), s: (a.s ?? 1) * (M.roll || M.ws ? 1 : lerp(1.14, 1, e2)), a: a.a * (M.ws ? e2 : clamp(v * 4)) }; b = null;
+          }
+        }
+      }
+    }
     const fam = it.fam || sc.fam, sy = it.sy || 1;
     if (want === 'tex') {   // filled with the song's picture: the shade and rim now, the picture at the end of the frame
       const u = this.spr(sc.st, fam, this.cfg.holes ? 'underw' : 'under', it.t, it.fs, sy), m = this.spr(sc.st, fam, 'mask', it.t, it.fs, sy);
@@ -3063,18 +3336,19 @@ class Engine {
   }
 
   drawTop(g, now) {
-    if (!this.cfg.top) return;
+    const on = this.topOn;
+    if (!on && !(this.topPrev && this.topPrev.show)) return;
     const y = 40 * this.k;
     if (this.topDirty) { if (this.top) this.top.sp = null; this.topPrev = null; this.topDirty = false; }
     // the old line goes first and the new one follows, so the two never sit on top of each other
     if (this.topPrev && this.topPrev.sp) {
-      const a = 1 - smooth((now - this.topPrev.at) / 150);
+      const a = this.topPrev.show === false ? 0 : 1 - smooth((now - this.topPrev.at) / (this.topPrev.dur || 150));
       if (a > 0) { g.globalAlpha = a; g.drawImage(this.topPrev.sp.c, (this.W - this.topPrev.sp.c.width) / 2, y - this.topPrev.sp.pad); }
       else this.topPrev = null;
     }
-    if (this.top) {
+    if (this.top && on) {
       if (!this.top.sp) this.top.sp = this.topSprite(this.top.text);
-      g.globalAlpha = smooth((now - this.top.at - (this.topPrev ? 130 : 0)) / 240);
+      g.globalAlpha = smooth((now - this.top.at - (this.topPrev ? 130 : 0) - (this.top.wait || 0)) / 240);
       g.drawImage(this.top.sp.c, (this.W - this.top.sp.c.width) / 2, y - this.top.sp.pad);
     }
     g.globalAlpha = 1;
@@ -3140,7 +3414,10 @@ class Engine {
     }
     if (sc.worship) {
       const Wl = WORSHIP[sc.name];
-      if (Wl.mix && !sc.layout && !(sc.layout = Wl.layout(this, sc))) { sc.name = 'majesty'; sc.layout = null; }
+      if (Wl.mix && !sc.layout && !(sc.layout = Wl.layout(this, sc))) {
+        sc.name = sc.name !== 'risefocus' && (sc.layout = WORSHIP.risefocus.layout(this, sc)) ? 'risefocus' : 'majesty';
+        if (sc.name === 'majesty') sc.layout = null;
+      }
       g.save(); g.translate(sc.zone.cx, sc.zone.cy);
       WORSHIP[sc.name].draw(this, g, sc, now);
       g.restore();
@@ -3167,9 +3444,14 @@ class Engine {
     this.tbox = null; this.texAt = now;   // the layer is left empty by every flush, so it needs no clearing here
     if (this.restart) { this.restart = false; if (this.slide) this.begin(now); }
     const veil = this.veilAt(now);
-    if (veil > 0.003) { g.fillStyle = `rgba(0,0,0,${veil.toFixed(3)})`; g.fillRect(0, 0, this.W, this.H); }
-    if (this.cfg.big) {
-      if (this.prev && this.prev.tk && WT[this.prev.tk]) {
+    if (veil > 0.003) { g.fillStyle = this.scene && this.scene.name === 'holyname' ? `rgba(3,8,26,${veil.toFixed(3)})` : `rgba(0,0,0,${veil.toFixed(3)})`; g.fillRect(0, 0, this.W, this.H); }
+    const bigNow = this.bigOn;
+    if (bigNow || this.prev) {
+      if (this.prev && this.prev.morph) {
+        if (now - this.prev.at < this.prev.morph) {
+          g.save(); this.drawScene(g, this.prev.scene, now); this.flush(g); g.restore();
+        } else { this.prev.scene.only = null; this.prev = null; }
+      } else if (this.prev && this.prev.tk && WT[this.prev.tk]) {
         const P = this.prev, T = WT[P.tk], q = (now - P.at) / T.dur;
         if (q < 1) {
           for (const half of T.two ? [0, 1] : [null]) {
@@ -3181,18 +3463,19 @@ class Engine {
           }
         } else this.prev = null;
       } else if (this.prev) {
-        const q = (now - this.prev.at) / exitOf(this.prev.scene), z = this.prev.scene.zone;
+        const end = this.prev.end, q = (now - this.prev.at) / (end || exitOf(this.prev.scene)), z = this.prev.scene.zone;
         if (q < 1) {
           g.save();
           g.globalAlpha = 1 - smooth(q);
-          const cutAway = this.prev.scene.st === 'mix' && !this.prev.scene.worship, s = cutAway ? 1 : 1 - 0.07 * q;
-          g.translate(z.cx, z.cy - (cutAway ? 0 : this.H * 0.025 * outCubic(q))); g.scale(s, s); g.translate(-z.cx, -z.cy);
+          // the end of a section: the words come very slowly closer as they fade, like the last shot of a film
+          const cutAway = !end && this.prev.scene.st === 'mix' && !this.prev.scene.worship, s = end ? 1 + 0.035 * smooth(q) : cutAway ? 1 : 1 - 0.07 * q;
+          g.translate(z.cx, z.cy - (cutAway || end ? 0 : this.H * 0.025 * outCubic(q))); g.scale(s, s); g.translate(-z.cx, -z.cy);
           this.drawScene(g, this.prev.scene, this.prev.at);
           g.restore();
         } else this.prev = null;
       }
-      this.drawBolts(g, now);                                   // behind the words
-      if (this.scene) {
+      if (bigNow) this.drawBolts(g, now);                       // behind the words
+      if (this.scene && bigNow) {
         const tin = this.scene.tin, T = tin && now < tin.at + tin.dur ? WT[this.scene.tk] : null, tq = T ? (now - tin.at) / tin.dur : 1;
         if (T) { g.save(); T.in(this, g, tq, this.scene.zone); }
         const mv = this.bandMove(now, this.scene);
@@ -3247,7 +3530,7 @@ class Engine {
   warm() {
     if (!this.cfg.big) return;
     if (!this.jobs) {
-      this.jobs = this.scene ? this.jobsFor(this.scene) : [];
+      this.jobs = this.scene && this.bigOn ? this.jobsFor(this.scene) : [];
       if (this.slide && this.slide.next) {
         const sc = this.plan({ ...this.slide, id: (this.slide.id | 0) + 1, text: this.slide.next }, 0);
         if (sc) this.jobs.push(...this.jobsFor(sc));
@@ -3262,7 +3545,7 @@ class Engine {
   }
 
   /* True while something is on screen and every frame matters. */
-  get busy() { return !!(this.prev || this.topPrev || this.top || (this.scene && this.cfg.big) || (this.vfrom && this.vfrom.v > 0.003 && Date.now() < this.vfrom.at + 2400)); }
+  get busy() { return !!(this.prev || this.topPrev || this.top || (this.scene && this.bigOn) || (this.vfrom && this.vfrom.v > 0.003 && Date.now() < this.vfrom.at + 2400)); }
 }
 
 /* What the control page shows about a slide: its length group, look, style and energy. */
@@ -3274,6 +3557,6 @@ function describe(slide, cfg) {
     fits: sc.p.tier === 'big' && !sc.worship ? Object.keys(MOVES).filter(n => MOVES[n].fits(e, sc.p)) : [] } : null;
 }
 
-globalThis.PraiseEngine = { Engine, PALETTES, STYLES, FONT_CHOICES, ORDER, LAYOUTS: Object.keys(LAYOUTS), WORSHIP: Object.keys(WORSHIP), clean, slideOf, describe,
+globalThis.PraiseEngine = { Engine, loadFonts, PALETTES, STYLES, FONT_CHOICES, ORDER, LAYOUTS: Object.keys(LAYOUTS), WORSHIP: Object.keys(WORSHIP), clean, slideOf, describe,
   THEMES, MIX: [...MIX_NAMES], MIX_MOVES: Object.keys(MIX_MOVES), sylOf, lineStarts, WT: Object.keys(WT), WT_QUIET, WT_BIG };
 })();

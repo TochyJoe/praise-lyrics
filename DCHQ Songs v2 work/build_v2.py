@@ -231,7 +231,8 @@ def make_cue(text, notes=""):
 COLOURS = {"Verse 1": (0, 0.467, 0.8), "Verse 2": (0, 0.349, 0.6), "Verse 3": (0, 0.255, 0.45), "Verse 4": (0, 0.18, 0.33),
            "Verse 5": (0, 0.12, 0.25), "Chorus": (0.8, 0, 0.306), "Chorus 2": (0.6, 0, 0.231), "Pre-Chorus": (0.85, 0.42, 0),
            "Bridge": (0.463, 0, 0.8), "Vamp": (0.85, 0.65, 0), "Tag": (0.55, 0.6, 0), "Intro": (0, 0.6, 0.45),
-           "Instrumental": (0.4, 0.4, 0.4), "Outro": (0.3, 0.3, 0.3)}
+           "Instrumental": (0.4, 0.4, 0.4), "Outro": (0.3, 0.3, 0.3),
+           "Call/Response": (0.75, 0.2, 0.55)}   # 6 Dec 2026: Praise Lyrics reads "response" as a chorus-like part
 
 
 def colour(name):

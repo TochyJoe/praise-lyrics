@@ -33,7 +33,7 @@ SETTINGS = os.environ.get("PRAISE_SETTINGS") or os.path.join(HERE, "settings.jso
 PORT = int(os.environ.get("PRAISE_PORT", "8777"))
 NDI_NAME = os.environ.get("PRAISE_NDI_NAME", "Praise Lyrics")
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
-VERSION = "3.11.0"  # the control page checks this, and a second start compares it
+VERSION = "3.13.0"  # the control page checks this, and a second start compares it
 VIDEOS = os.path.join(os.path.expanduser("~"), "Videos")
 # where rehearsal recordings are looked for
 RECORDINGS = [os.path.join(HERE, "recordings"), os.path.join(VIDEOS, "Praise Recordings", "Tests"), os.path.join(VIDEOS, "Praise Recordings")]
@@ -47,10 +47,10 @@ DEFAULTS = {
     "bpm": 120.0, "anchor": 0, "feel": "straight", "energy": "auto", "pattern": "auto", "layout": "auto", "style": "auto",
     "big": True, "top": True, "palette": "gold", "topSize": 68, "bigScale": 1.0,
     "width": 2560, "height": 768, "names": NAMES, "ppHost": "127.0.0.1", "ppPort": 0, "tempo": "tap", "gpu": False, "font": "auto",
-    "mode": "auto", "wlook": "auto", "music": "off", "musicDevice": -1, "musicFile": "", "musicSound": True,
+    "mode": "auto", "wlook": "auto", "music": "off", "musicDevice": -1, "musicDeviceName": "", "musicFile": "", "musicSound": True,
     "resolume": "off", "rsFx": True, "rsStrobe": False, "lines": "off", "record": True,
     "family": "mix", "theme": "auto", "dimWall": True, "inside": "auto", "wDark": True, "letterLight": 0.45, "linesEnd": "hold",
-    "wTrans": "auto", "intros": True, "introSound": False,
+    "wTrans": "auto", "intros": True, "introSound": False, "wVerseTop": False,
 }
 BACKGROUNDS = os.path.join(VIDEOS, "Praise Backgrounds")
 SERVICES = os.path.join(VIDEOS, "Praise Recordings", "Services")   # live services recorded for learning songs
@@ -58,22 +58,25 @@ LEARNED = os.environ.get("PRAISE_LEARNED") or os.path.join(HERE, "learned.json")
 PRAISE_MOVES = ("drum", "answer", "flip", "wave", "clap", "echo", "stomp", "shout", "slam", "jump", "giant", "stadium", "drop")
 WORSHIP_LOOKS = ("majesty", "horizon", "word", "rising", "stack", "holy", "cry")
 # version 3.4, the Mix: a font voice, what fills the letters, how the words stack and how they move, mixed by rules
-MIX_MOVES = ("window", "party", "speed", "karaoke", "callresp", "giantname", "cutbar", "dropmix", "slice")
+# 3.12: giantname is the Name lockup and cutbar the Stencil (keys kept so saved settings still work); Shout came over
+# from the old Classic set; speed and slice are only used when picked by hand
+MIX_MOVES = ("giantname", "window", "party", "cutbar", "shout", "callresp", "karaoke", "dropmix", "speed", "slice")
 MIX_LAYOUTS = ("namewall", "posterlong")
 MIX_WORSHIP = ("glowwin", "majgold", "risefocus", "holymix", "breath", "dawn", "bow", "lift", "depth", "cloud", "engraved", "echo")
 # Worship in the Mix: what the words say chooses the look first (matched without marks, lower case) ...
 W_MEANING = (
     ("bow", r"\b(bow|bowing|kneel|kneeling|surrender|lay (it )?(all )?down|humble|at your feet|here i am|i give|fall (down|on)|broken|empty|yield)\b"),
     ("lift", r"\b(lift|lifted|raise|higher|exalt|exalted|arise|rise|rising|above|ascend|soar|magnify|glorify|on high)\b"),
-    ("cloud", r"\b(glory|glorious|presence|fill|filled|cloud|spirit|pour|rain|breathe|breath|fire|ebube|ogo|oxygen|atmosphere|anointing)\b"),
-    ("dawn", r"\b(light|shine|shining|morning|sun|sunrise|bright|dawn|new day|awake|imole|ihe|star|lamp)\b"),
+    ("risefocus", r"\b(glory|glorious|presence|fill|filled|cloud|spirit|pour|rain|breathe|breath|fire|ebube|ogo|oxygen|atmosphere|anointing)\b"),
+    ("breath", r"\b(light|shine|shining|morning|sun|sunrise|bright|dawn|new day|awake|imole|ihe|star|lamp)\b"),
     ("engraved", r"\b(holy|great|faithful|faithfulness|mighty|majesty|throne|ancient|rock|eternal|everlasting|mimo|nso|kabiyesi|king of kings|lord of lords|worthy)\b"),
 )
 # ... otherwise the part of the song: verses intimate, choruses fuller, bridges and vamps building
-W_PLAN = {"verse": ("breath", "dawn", "bow"), "pre": ("lift", "breath"), "chorus": ("glowwin", "depth", "engraved", "cloud"),
-          "bridge": ("lift", "cloud", "dawn"), "vamp": ("echo", "cloud", "glowwin"), "intro": ("dawn", "breath"),
-          "other": ("breath", "glowwin", "depth", "dawn", "lift", "engraved")}
-W_UP = ("cloud", "echo", "glowwin", "depth")   # a slide sung a third time and more builds up
+# (3.12: Dawn, Glory and Majesty gold, with their gold lines and passing light, are only used when picked by hand)
+W_PLAN = {"verse": ("breath", "bow", "risefocus"), "pre": ("lift", "breath"), "chorus": ("glowwin", "depth", "engraved", "holymix"),
+          "bridge": ("lift", "risefocus", "depth"), "vamp": ("echo", "glowwin", "depth"), "intro": ("breath", "risefocus"),
+          "other": ("breath", "glowwin", "depth", "risefocus", "lift", "engraved")}
+W_UP = ("glowwin", "echo", "depth", "engraved")   # a slide sung a third time and more builds up
 THEMES = ("adire", "akwete", "gele", "gangan", "nebula", "glory", "fire", "ocean")
 # each song gets two pictures for inside the letters: one for the verses, one for the choruses and vamps
 PRAISE_THEMES = (("adire", "akwete"), ("gele", "gangan"), ("nebula", "fire"), ("akwete", "gangan"), ("ocean", "nebula"),
@@ -81,13 +84,18 @@ PRAISE_THEMES = (("adire", "akwete"), ("gele", "gangan"), ("nebula", "fire"), ("
 WORSHIP_THEMES = (("glory", "nebula"), ("gangan", "glory"), ("ocean", "glory"), ("adire", "glory"), ("nebula", "ocean"))
 # the energy each Mix look suits (0 worship .. 4 celebration)
 MIX_LEVELS = {"window": (0, 4), "karaoke": (0, 3), "giantname": (0, 4), "callresp": (1, 4), "party": (2, 4), "speed": (2, 4),
-              "cutbar": (2, 4), "dropmix": (3, 4), "slice": (4, 4)}
+              "cutbar": (2, 4), "shout": (2, 4), "dropmix": (3, 4), "slice": (4, 4)}
 # the story of a praise song: the look each part keeps (one of these, chosen per song) ...
-MIX_PLAN = {"verse": ("giantname", "window", "karaoke"), "pre": ("karaoke", "window"), "chorus": ("party", "window", "cutbar", "speed"),
-            "bridge": ("window", "giantname"), "vamp": ("callresp", "speed", "party"), "intro": ("window", "giantname"),
-            "other": ("party", "window", "speed", "karaoke", "giantname", "cutbar")}
+MIX_PLAN = {"verse": ("giantname", "window"), "pre": ("karaoke", "window"), "chorus": ("party", "cutbar", "window"),
+            "bridge": ("giantname", "window"), "vamp": ("callresp", "party", "cutbar"), "intro": ("window", "giantname"),
+            "other": ("party", "window", "giantname", "cutbar")}
 # ... and what a slide steps up to each time it is sung again
-MIX_UP = ("party", "speed", "callresp", "cutbar", "party")
+MIX_UP = ("party", "cutbar", "callresp", "party")
+# 3.12.2 name moments: only the name of Jesus, alone on the slide (once or again and again). "Oh Jesus", Hallelujah,
+# Lord, Oluwa, Eze ... keep the song's own look: the user (6 Dec) found one design across many songs defeats its purpose.
+JESUS = {"jesus", "jesu", "yesu", "jisos", "jizos", "yeshua", "christ"}
+# 3.12 Worship, verses on the top line: the parts that show big (Pre-chorus, Verse, Intro, Outro and unnamed groups do not)
+BIG_PARTS = ("chorus", "refrain", "hook", "response", "bridge", "vamp", "tag")
 
 
 # Yoruba and Igbo praise words often written without their marks that end in a sounded e (not the silent e of English)
@@ -136,6 +144,19 @@ def plain_words(text):
     return [w for w in (re.sub(r"[^a-z]", "", x) for x in plain.split()) if w]
 
 
+def name_moment(text, names=None):
+    """A line that is only the name of Jesus, sung once or again and again ("Jesus", "Jesus, Jesus", "Jesu", "Jesus
+    Christ"): (the name's words, how many times), or None. Any other word on the line, even "oh", and every other name
+    keep the song's own look (names is no longer used). The same rule as the engine's nameMoment."""
+    core = plain_words(text)
+    if not core or len(core) > 12 or not all(w in JESUS for w in core) or all(w == "christ" for w in core):
+        return None
+    for L in (1, 2, 3):
+        if L <= len(core) and len(core) % L == 0 and all(core[i] == core[i % L] for i in range(L, len(core))):
+            return core[:L], len(core) // L
+    return None
+
+
 def line_syllables(line):
     return sum(syllables(w) for w in line.split())
 
@@ -152,17 +173,17 @@ def section_kind(section):
     return "other"
 # How one worship slide gives way to the next (web/engine.js WT): the first four within a part of the song, the
 # rest when the song moves to another part. "simple" = the plain dissolve only.
-W_TRANS = ("dissolve", "rise", "drift", "zoom", "curtain", "wipe", "split", "iris", "flip", "slats", "cascade")
+W_TRANS = ("continuity", "dissolve", "rise", "drift", "zoom")   # 3.12: the seven big ones are gone
 CHOICES = {
     "feel": {"straight", "triplet"}, "energy": {"auto", "0", "1", "2", "3", "4"},
-    "pattern": {"auto", "rise", *PRAISE_MOVES, *MIX_MOVES},
-    "layout": {"auto", "columns", "ribbons", "hero", "build", *MIX_LAYOUTS},
+    "pattern": {"auto", *MIX_MOVES},
+    "layout": {"auto", *MIX_LAYOUTS},
     "style": {"auto", "bold", "ankara", "gold", "glow", "signboard", "royal", "sticker", "hollow"},
     "palette": {"gold", "fire", "naija", "white"}, "tempo": {"tap", "resolume", "music"},
     # fonts on this PC that show every Igbo, Yoruba and Hausa mark (see FONT_CHOICES in web/engine.js)
     "font": {"auto", "big", "bahn", "black", "blackit", "display", "light", "ebrima", "corbel", "candara", "calibri", "serif", "sitka", "hand"},
-    "mode": {"auto", "call", "praise", "worship"}, "wTrans": {"auto", "simple", *W_TRANS}, "wlook": {"auto", *WORSHIP_LOOKS, *MIX_WORSHIP}, "music": {"off", "live", "rehearsal"},
-    "family": {"mix", "classic"}, "theme": {"auto", *THEMES}, "inside": {"auto", "resolume", "app"},
+    "mode": {"auto", "call", "praise", "worship"}, "wTrans": {"auto", "simple", *W_TRANS}, "wlook": {"auto", *MIX_WORSHIP}, "music": {"off", "live", "rehearsal"},
+    "family": {"mix"}, "theme": {"auto", *THEMES}, "inside": {"auto", "resolume", "app"},
     "resolume": {"off", "auto"}, "lines": {"off", "auto"}, "linesEnd": {"hold", "last", "loop"},
 }
 # Choosing a section on the control page also sets what shows (unless the same click sets it): Call to Worship has
@@ -185,8 +206,34 @@ DEMO = [
 ]
 
 
+# 3.13: everything said is also kept in logs\praise-lyrics.log (started from the icon there is no window to read it in)
+LOG_DIR = os.environ.get("PRAISE_LOGS") or os.path.join(HERE, "logs")
+LOG_FILE = os.path.join(LOG_DIR, "praise-lyrics.log")
+LOG_LOCK = threading.Lock()
+
+
 def log(*a):
-    print(time.strftime("%H:%M:%S"), *a, flush=True)
+    line = time.strftime("%H:%M:%S") + " " + " ".join(str(x) for x in a)
+    print(line, flush=True)   # does nothing without a window
+    with LOG_LOCK:
+        try:
+            os.makedirs(LOG_DIR, exist_ok=True)
+            if os.path.exists(LOG_FILE) and os.path.getsize(LOG_FILE) > 2_000_000:
+                os.replace(LOG_FILE, os.path.join(LOG_DIR, "praise-lyrics (older).log"))
+            with open(LOG_FILE, "a", encoding="utf-8") as f:
+                f.write(time.strftime("%d %b ") + line + "\n")
+        except OSError:
+            pass
+
+
+def tell(msg):
+    """A message that must be seen: logged, and shown in a box when there is no window (started from the icon)."""
+    log(msg)
+    if sys.stdout is None:
+        try:
+            ctypes.windll.user32.MessageBoxW(None, msg, "Praise Lyrics", 0x40 | 0x10000)
+        except (AttributeError, OSError):
+            pass
 
 
 # ---------------------------------------------------------------- shared state
@@ -211,6 +258,7 @@ class State:
         self.looks, self.last_drop, self.song_set, self.song_set_w = [], 0.0, (), ()
         self.song_set_mix, self.song_set_mw, self.part_looks = (), (), {}
         self.hot = False   # a song without named parts has reached its repeats (see part_of)
+        self.storms, self.last_storm = set(), 0.0   # 3.12: the parts of this song that had their thunder, and when the last one was
         if self.cfg["mode"] != "auto":   # Praise or Worship chosen by hand holds from the start
             self.mode = self.hand_mode()
         # which beat starts the bar: from the drums, set by a person (D), or learned from when slides change
@@ -247,7 +295,7 @@ class State:
                 lo, hi = RANGES[k]
                 v = min(hi, max(lo, float(v)))
                 self.cfg[k] = v if isinstance(DEFAULTS[k], float) else int(v)
-            elif k in ("big", "top", "musicSound", "rsFx", "rsStrobe", "record", "dimWall", "wDark", "intros", "introSound"):
+            elif k in ("big", "top", "musicSound", "rsFx", "rsStrobe", "record", "dimWall", "wDark", "intros", "introSound", "wVerseTop"):
                 self.cfg[k] = bool(v)
             elif k == "names" and isinstance(v, list):
                 self.cfg[k] = [str(x)[:40] for x in v][:200]
@@ -255,8 +303,17 @@ class State:
                 self.cfg[k] = str(v)
             elif k == "musicFile" and (v == "" or re.fullmatch(r"[^\\/:*?\"<>|]{1,200}\.wav", str(v), re.I)):
                 self.cfg[k] = str(v)
+            elif k == "musicDeviceName" and isinstance(v, str) and len(v) <= 64 and v.isprintable():
+                self.cfg[k] = v
 
     def set(self, data):
+        if "musicDevice" in data and "musicDeviceName" not in data:
+            # the input is kept by its name too: Windows renumbers its inputs when one is plugged in or out (3.11.1)
+            try:
+                n = int(float(data["musicDevice"]))
+                data = {**data, "musicDeviceName": dict(music.devices()).get(n, "") if n >= 0 else ""}
+            except (TypeError, ValueError):
+                pass
         with self.lock:
             if "bpm" in data:
                 now = int(time.time() * 1000)
@@ -279,6 +336,12 @@ class State:
                     self.cfg["big"] = big
                 if "top" not in data:
                     self.cfg["top"] = top
+                if self.slide.get("text"):
+                    # 3.12: a new section: the words on the wall fade out slowly, like the end of a film, and the slide
+                    # still selected in ProPresenter does not come back (the next slide, or a click on it, brings lyrics)
+                    self.slide = {**self.slide, "id": self.slide["id"] + 1, "text": "", "next": "", "end": True, "lines": None,
+                                  "look": "", "moment": None, "shows": None}
+                    self.slide_at = time.time()
             if "family" in data and self.cfg["family"] != before[5]:
                 # a look picked by hand from the other set gives way to Auto, so the new set really shows
                 mix = self.cfg["family"] == "mix"
@@ -311,9 +374,11 @@ class State:
             if self.looks and look:
                 self.looks[-1] = look
             theme, themes = self.theme_for(s.get("section", ""), s.get("count", 1))
-            self.slide = {**s, "id": s["id"] + 1, "mode": self.mode, "look": look, "level": self.level_for(s.get("count", 1), s.get("section", "")),
+            moment = s.get("moment") if s.get("moment") and self.mode == "worship" else self.moment_for(s["text"], s.get("section", ""), time.time())
+            shows = self.shows_for(s.get("section", ""), bool(moment))
+            self.slide = {**s, "id": s["id"] + 1, "mode": self.mode, "look": "" if shows and not shows["big"] else look, "level": self.level_for(s.get("count", 1), s.get("section", "")),
                           "lines": self.lines_for(s["text"], look), "theme": theme, "themes": themes,
-                          "part": self.part_of(s.get("section", ""), s.get("count", 1))}
+                          "part": self.part_of(s.get("section", ""), s.get("count", 1)), "shows": shows, "moment": moment}
             self.slide_at = time.time()
 
     # ------------------------------------------------ listening, Praise or Worship, and the look of each slide
@@ -399,39 +464,8 @@ class State:
                     return o
             return order[0]
 
-        if self.cfg["family"] == "mix":
-            return self.mix_look(n, lines, chars, section, count, e, lift, pick, turn, " ".join(words))
-        if self.mode == "worship":
-            if self.cfg["wlook"] != "auto":
-                return self.cfg["wlook"]
-            fits = {"majesty": True, "horizon": n >= 2, "word": n <= 8, "rising": True, "stack": chars <= 40, "holy": n >= 2, "cry": True}
-            if (e is not None and e > 0.8) or (e is None and lift and count >= 4):
-                return "cry"     # the church and band rise up
-            if e is not None and e < 0.15 and fits["word"]:
-                return "word"    # very quiet: one word at a time
-            return pick([o for o in self.song_set_w if fits[o]] or ["majesty"])
-        if n > 12 or chars > 72:   # longer slides get a designed layout; ribbons are left out of the praise mix
-            return "" if self.cfg["layout"] != "auto" else pick(["build", "hero", "columns"])
-        if self.cfg["pattern"] != "auto":
-            return ""
-        fits = {"drum": True, "answer": n >= 2 and (lines >= 2 or n >= 4), "flip": True, "wave": chars <= 48, "clap": n >= 2,
-                "echo": chars <= 30 and lines <= 2, "stomp": n <= 9 and lines <= 3, "shout": n <= 3 and chars <= 18,
-                "slam": True, "jump": chars <= 40, "giant": n >= 2, "stadium": chars <= 40, "drop": n <= 9}
-        now = time.time()
-        if count >= 4 and fits["drop"] and (e is None or e >= 0.7) and now - self.last_drop > 60:
-            self.last_drop = now
-            return "drop"        # the peak of a vamp: saved for real peaks, about once a minute at most
-        if count >= 3:           # a slide sung again and again builds up, bigger each time
-            ladder = ["drum", "stomp", "stadium", "giant", "shout", "slam"]
-            step = min(count - 3, len(ladder) - 1)
-            return pick([o for o in ladder[step:] + ladder[:step] if fits[o]])
-        strong = lift or (e is not None and e >= 0.7)
-        group = ["slam", "stomp", "shout", "clap", "giant", "stadium"] if strong else ["wave", "drum", "jump", "echo", "clap", "flip"]
-        mine = [o for o in self.song_set if o in group and fits[o]]
-        rest = [o for o in group if fits[o] and o not in mine]
-        if fits["shout"] and strong:
-            mine = ["shout"] + [o for o in mine if o != "shout"]   # the favourite comes first when it fits
-        return pick(mine + rest)
+        # 3.12: one set of looks (the Classic set is gone)
+        return self.mix_look(n, lines, chars, section, count, e, lift, pick, turn, " ".join(words))
 
     def meaning(self, text, n):
         """The Worship look the words ask for: bowing, lifting, glory, light or holiness; a line that repeats a word
@@ -455,16 +489,18 @@ class State:
         """The Mix: one look per part of the song (the verse keeps its look, the chorus its own), a step livelier each time
         a slide is sung again, the drop and the slice only at real peaks, and only looks that suit the energy."""
         kind = section_kind(section)
+        if name_moment(text, self.cfg["names"]) and (self.cfg["wlook"] if self.mode == "worship" else self.cfg["pattern"]) == "auto":
+            return "holyname" if self.mode == "worship" else "chant"   # 3.12: a line that is only a name of God
         if self.mode == "worship":
             if self.cfg["wlook"] != "auto":
                 return self.cfg["wlook"]
-            fits = {"glowwin": n <= 14, "majgold": chars <= 64, "risefocus": True, "holymix": n >= 2, "word": n <= 8,
+            fits = {"glowwin": n <= 14, "majgold": chars <= 64, "risefocus": True, "holymix": 2 <= n <= 12, "word": n <= 8,
                     "breath": n <= 14, "dawn": n <= 14, "bow": n <= 12, "lift": n <= 12, "depth": 2 <= n <= 14, "cloud": n <= 10,
                     "engraved": chars <= 64, "echo": n <= 12 and bool(repeat_run(plain_words(text)))}
             if e is not None and e < 0.15 and fits["word"]:
                 return "word"        # very quiet: one word at a time
             if (e is not None and e > 0.8) or (e is None and lift and count >= 4):
-                return "cloud" if fits["cloud"] and turn % 2 else "glowwin"   # the swell: light fills the letters
+                return "depth" if fits["depth"] and turn % 2 else "glowwin"   # the swell: the picture fills the letters
             if count >= 3:           # sung a third time and more: it builds, a step further each time
                 up = [o for o in W_UP if fits[o]]
                 if up:
@@ -493,14 +529,16 @@ class State:
         if n > 12 or chars > 72:
             if self.cfg["layout"] != "auto":
                 return ""
-            # like the Worthy verses: only the key words big, the full line in the normal lyrics
-            return "namewall" if kind in ("verse", "bridge", "intro") or (kind == "other" and turn % 2 == 0) else "posterlong"
+            return "posterlong"     # 3.12: the Name wall (with its sideways words) only when picked by hand
         if self.cfg["pattern"] != "auto":
             return ""
         fits = {"window": n <= 12, "party": True, "speed": chars <= 64, "karaoke": n <= 10, "callresp": n >= 3 and (lines >= 2 or n >= 4),
-                "giantname": n >= 2, "cutbar": n <= 8, "dropmix": n <= 9, "slice": n <= 6}
+                "giantname": 2 <= n <= 12, "cutbar": n <= 8, "shout": n <= 3 and chars <= 18, "dropmix": n <= 9, "slice": n <= 6}
         ok = lambda o: fits[o] and MIX_LEVELS[o][0] <= level <= MIX_LEVELS[o][1]
         now = time.time()
+        # the old favourite comes first for a short cry when the song is up (never twice in a row)
+        if ok("shout") and ((lift and count >= 2) or (e is not None and e >= 0.7) or count >= 3) and self.looks[-1:] != ["shout"]:
+            return "shout"
         if count >= 4 and ok("dropmix") and (e is None or e >= 0.7) and now - self.last_drop > 60:
             self.last_drop = now
             return "dropmix"     # the peak of a vamp: about once a minute at most
@@ -526,6 +564,30 @@ class State:
             return base
         # this slide does not fit the part's look (too long, say): the nearest that does, for this slide only
         return next((o for o in MIX_PLAN[kind] + ("window", "party", "karaoke") if ok(o)), "party")
+
+    def moment_for(self, text, section, now):
+        """A name moment (3.12): how many times the name is sung, and whether the Worship thunder comes with it: at most
+        once in each part of a song, and at most once a minute. A Praise chant never has thunder."""
+        got = name_moment(text, self.cfg["names"])
+        if not got:
+            return None
+        storm = False
+        key = section_kind(section) + "|" + (section or "")
+        if self.mode == "worship" and key not in self.storms and now - self.last_storm > 60:
+            storm, self.last_storm = True, now
+            self.storms.add(key)
+        return {"reps": got[1], "storm": storm}
+
+    def shows_for(self, section, moment=False):
+        """Worship, verses on the top line (3.12, a switch): the Chorus, Bridge, Vamp and Tag show big, and so does a name
+        moment ("Jesus, Jesus") wherever it is; every other part, and a group without one of those names, shows on the
+        top line only. None: the Big lyrics and Top line switches decide."""
+        if not self.cfg.get("wVerseTop") or self.mode != "worship" or not (self.cfg["big"] or self.cfg["top"]):
+            return None
+        s = (section or "").lower()
+        if moment or (any(w in s for w in BIG_PARTS) and not ("pre" in s and "chorus" in s)):
+            return {"big": bool(self.cfg["big"]), "top": bool(self.cfg["top"]) or not self.cfg["big"]}
+        return {"big": False, "top": True}
 
     def theme_for(self, section, count):
         """The picture inside the letters, and the song's two pictures (so they are ready before they are needed)."""
@@ -720,7 +782,7 @@ class State:
         if worship:
             wl = look or ("glowwin" if mix else "majesty")
         elif mix:
-            order = [o for o in self.song_set_mix if o in ("party", "window", "speed", "karaoke")] + ["party", "window"]
+            order = [o for o in self.song_set_mix if o in ("party", "window", "karaoke")] + ["party", "window"]
             wl = order[len(self.looks) % len(order)]
         else:
             order = [o for o in self.song_set if o in ("slam", "drum", "jump", "stomp", "wave", "clap")] + ["slam", "drum", "jump", "wave"]
@@ -763,11 +825,11 @@ class State:
                 self.song_set = tuple(pool[(h + k * 3) % len(pool)] for k in range(5))
                 wpool = ["majesty", "horizon", "rising", "stack", "holy"]
                 self.song_set_w = tuple(wpool[(h // 7 + k) % len(wpool)] for k in range(4))
-                mpool = ["party", "window", "speed", "karaoke", "giantname", "cutbar"]
+                mpool = ["party", "window", "giantname", "cutbar", "karaoke"]
                 self.song_set_mix = tuple(mpool[(h + k * 2) % len(mpool)] for k in range(3))
                 wmpool = ["glowwin", "majgold", "risefocus", "holymix"]
                 self.song_set_mw = tuple(wmpool[(h // 5 + k) % len(wmpool)] for k in range(3))
-                self.part_looks, self.hot = {}, False
+                self.part_looks, self.hot, self.storms = {}, False, set()
             self.last_show = now
             key = " ".join(text.lower().split())
             count = self.seen.get(key, 0) + 1 if key else 0
@@ -778,10 +840,13 @@ class State:
             if look:
                 self.looks = (self.looks + [look])[-12:]
             theme, themes = self.theme_for(section, count)
+            moment = self.moment_for(text, section, now)
+            shows = self.shows_for(section, bool(moment)) if text else None
             self.slide = {"id": self.slide["id"] + 1, "text": text, "next": nxt or "", "song": ctx.get("name") or "",
                           "section": section, "count": count, "level": self.level_for(count, section), "style": self.style_for(),
-                          "mode": self.mode, "look": look, "lines": self.lines_for(text, look) if text else None,
-                          "theme": theme, "themes": themes, "part": self.part_of(section, count)}
+                          "mode": self.mode, "look": "" if shows and not shows["big"] else look, "lines": self.lines_for(text, look) if text else None,
+                          "theme": theme, "themes": themes, "part": self.part_of(section, count),
+                          "moment": moment, "shows": shows}
             self.slide_at = now
             rec = LISTENER.recording if LISTENER else None
             if rec and text:   # the slides, next to the service recording, so the songs can be learned from it later
@@ -1074,28 +1139,43 @@ def pp_get(host, port, path, timeout=2):
         c.close()
 
 
-def pp_check(host, port):
+def pp_check(host, port, timeout=3):
+    """Is ProPresenter's network answering on this port? 3.13: time enough for a computer busy starting up."""
     try:
-        status, body = pp_get(host, port, "/version", 1.5)
-        return status == 200 and "api_version" in json.loads(body)
+        status, body = pp_get(host, port, "/version", timeout)
+        d = json.loads(body) if status == 200 else None
+        return isinstance(d, dict) and any(k in d for k in ("api_version", "host_description", "name"))
     except (OSError, ValueError, http.client.HTTPException):
         return False
 
 
-def pp_find():
-    """Finds the ProPresenter network port on this computer. Returns (running, port)."""
-    run = lambda *a: subprocess.run(a, capture_output=True, text=True, creationflags=NO_WINDOW, errors="replace").stdout
-    # The network port belongs to a helper ("ProPresenter Helper - Network.exe"), not to ProPresenter itself.
-    found = re.findall(r'"(ProPresenter[^"]*)","([0-9]+)"', run("tasklist", "/FO", "CSV", "/NH", "/FI", "IMAGENAME eq ProPresenter*"))
-    if not any(name == "ProPresenter.exe" for name, _ in found):
+def pp_find(prefer=0):
+    """Finds the ProPresenter network port on this computer. Returns (running, port).
+    The network port belongs to a helper ("ProPresenter Helper - Network.exe"), not to ProPresenter itself. 3.13: every
+    ProPresenter process and every port it listens on (IPv4 and IPv6, in any Windows language) is tried, the port
+    last used first, so a ProPresenter that was open before Praise Lyrics started is always found."""
+    def run(*a):
+        try:
+            return subprocess.run(a, capture_output=True, text=True, creationflags=NO_WINDOW, errors="replace", timeout=20).stdout
+        except (OSError, subprocess.SubprocessError):
+            return ""
+    found = re.findall(r'"(ProPresenter[^"]*)","([0-9]+)"', run("tasklist", "/FO", "CSV", "/NH"))
+    if not found:
         return False, 0
-    pids = {pid for _, pid in found}
-    for line in run("netstat", "-ano", "-p", "TCP").splitlines():
+    pids, ports = {pid for _, pid in found}, []
+    for line in run("netstat", "-ano").splitlines():
         f = line.split()
-        if len(f) == 5 and f[3] == "LISTENING" and f[4] in pids:
-            port = int(f[1].rsplit(":", 1)[1])
-            if not 5960 <= port <= 5999 and pp_check("127.0.0.1", port):
-                return True, port
+        if len(f) == 5 and f[0].upper().startswith("TCP") and f[4] in pids and (f[3] == "LISTENING" or f[2] in ("0.0.0.0:0", "[::]:0")):
+            try:
+                port = int(f[1].rsplit(":", 1)[1])
+            except ValueError:
+                continue
+            if not 5960 <= port <= 5999 and port not in ports:   # 5960-5999: NDI
+                ports.append(port)
+    ports.sort(key=lambda p: (p != prefer, p != 1025, p))
+    for port in ports:
+        if pp_check("127.0.0.1", port):
+            return True, port
     return True, 0
 
 
@@ -1283,16 +1363,55 @@ def follow_pp_layers():
             conn.close()
 
 
+PP_LIVE = {"conn": None}   # the open slide report, so the watchdog can close it
+
+
+def pp_watchdog():
+    """3.13: ProPresenter sends nothing while nobody clicks, so a silent report says nothing. Its version is asked now
+    and then instead; three misses in a row close the report, so it is opened again."""
+    miss = 0
+    while True:
+        time.sleep(15)
+        conn, where = PP_LIVE["conn"], PROVIEW.where
+        if not conn or not where or pp_check(where[0], where[1], 5):
+            miss = 0
+            continue
+        miss += 1
+        if miss >= 3:
+            log("ProPresenter stopped answering: connecting again")
+            try:
+                conn.sock.shutdown(socket.SHUT_RDWR)
+            except (OSError, AttributeError):
+                pass
+            miss = 0
+
+
 def follow_propresenter():
     threading.Thread(target=follow_pp_layers, daemon=True).start()
+    threading.Thread(target=pp_watchdog, daemon=True).start()
+    started, said = time.time(), None
     while True:
         host, port = STATE.cfg["ppHost"], STATE.cfg["ppPort"]
-        if host in ("127.0.0.1", "localhost") and not (port and pp_check(host, port)):
-            running, found = pp_find()
+        local = host in ("127.0.0.1", "localhost", "")
+        if local:
+            host = "127.0.0.1"   # never "localhost": it tries IPv6 first, which ProPresenter may not answer
+        if local and not (port and pp_check(host, port)):
+            running, found = pp_find(port)
             if not found:
-                STATE.status("pp", ok=False, note="Turn on Network in ProPresenter preferences" if running else "ProPresenter is not open")
-                time.sleep(3)
+                # 3.13: the first seconds after a start say "looking", not "not connected": a computer busy starting
+                # Praise Lyrics, Resolume and ProPresenter together can be slow to answer
+                note = ("Looking for ProPresenter" if time.time() - started < 20 else
+                        "ProPresenter is open but its network is off: ProPresenter, Settings, Network, Enable Network" if running else
+                        "ProPresenter is not open")
+                STATE.status("pp", ok=False, note=note)
+                if note != said:
+                    log("ProPresenter:", note)
+                    said = note
+                time.sleep(2)
                 continue
+            if port and found != port:
+                log(f"ProPresenter is on port {found} now (was {port})")
+                STATE.set({"ppPort": found})   # so the next start finds it at once
             port = found
         if not port:
             STATE.status("pp", ok=False, note="Enter the ProPresenter port")
@@ -1305,17 +1424,22 @@ def follow_propresenter():
             if r.status != 200:
                 raise OSError(f"ProPresenter answered {r.status}")
             conn.sock.settimeout(None)
+            PP_LIVE["conn"] = conn
             STATE.status("pp", ok=True, note=f"Connected on port {port}")
             log("Connected to ProPresenter on port", port)
+            said = None
             first = True
             for obj in json_stream(r):
                 PROVIEW.slide(slide_text(obj), next_text(obj), host, port, json.dumps(obj, sort_keys=True), first)
                 first = False
         except (OSError, http.client.HTTPException) as e:
-            STATE.status("pp", ok=False, note="Connection lost, trying again")
-            log("ProPresenter:", e)
+            STATE.status("pp", ok=False, note="Looking for ProPresenter" if time.time() - started < 20 else "Connection lost, trying again")
+            if said != str(e):
+                log("ProPresenter:", e)
+                said = str(e)
             time.sleep(1)
         finally:
+            PP_LIVE["conn"] = None
             conn.close()
 
 
@@ -1387,7 +1511,8 @@ def follow_music():
     while True:
         c = STATE.cfg
         if c["music"] == "live":
-            listener.use("live", c["musicDevice"], True, SERVICES if c["record"] else None)
+            # by number and name: the name finds the device again when Windows has renumbered it (3.11.1)
+            listener.use("live", (c["musicDevice"], c.get("musicDeviceName", "")), True, SERVICES if c["record"] else None)
         elif c["music"] == "rehearsal":
             path = find_recording(c["musicFile"])
             if path:
@@ -1447,7 +1572,7 @@ def run_demo():
 
 # ---------------------------------------------------------------- web server
 TYPES = {".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
-         ".jpg": "image/jpeg"}
+         ".jpg": "image/jpeg", ".ttf": "font/ttf", ".png": "image/png", ".svg": "image/svg+xml", ".ico": "image/x-icon"}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -1551,6 +1676,14 @@ class Handler(BaseHTTPRequestHandler):
                 if data.get("do") not in ("manual", "skip"):
                     return self.reply(400)
                 STATE.rs_command(data["do"])
+            elif url.path == "/api/quit":
+                # 3.13: started from the icon there is no window to close, so the control page stops it
+                if SERVER is None:
+                    return self.reply(409)
+                log("Stopped from the control page")
+                self.reply(200, "{}")
+                threading.Thread(target=SERVER.shutdown, daemon=True).start()
+                return None
             elif url.path == "/api/resolume/setup":
                 try:
                     note = resolume.setup(rs_port(), BACKGROUNDS, STATE.cfg["width"], STATE.cfg["height"])
@@ -1690,17 +1823,30 @@ def open_port():
                 subprocess.run(["taskkill", "/PID", str(pid), "/T", "/F"], creationflags=NO_WINDOW,
                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         time.sleep(1.5)
-    log(f"Port {PORT} is still taken by another program, so Praise Lyrics cannot start.")
+    tell(f"Port {PORT} is taken by another program, so Praise Lyrics cannot start. Restart the computer and try again.")
     return None
 
 
+SERVER = None
+
+
 def main():
-    global NDI_OUT
+    global NDI_OUT, SERVER
+    if sys.stderr is None:   # started from the icon: errors go to the log folder
+        try:
+            os.makedirs(LOG_DIR, exist_ok=True)
+            sys.stderr = open(os.path.join(LOG_DIR, "errors.log"), "a", encoding="utf-8", buffering=1)
+        except OSError:
+            pass
+    music.log = log   # the band listener's notes go to the same log
+    threading.excepthook = lambda a: log("Error in", a.thread.name if a.thread else "a thread", repr(a.exc_value))
     server = open_port()
     if server is False:
         return 0
     if server is None:
         return 1
+    SERVER = server
+    log(f"Praise Lyrics {VERSION} starting")
     not_background([os.getpid()])  # this program too, in case its window is minimised
     stop = threading.Event()
     if "--no-ndi" in sys.argv:
@@ -1734,4 +1880,10 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as err:   # noqa: BLE001 (the last word, so a start from the icon never fails silently)
+        import traceback
+        log("Praise Lyrics stopped:", "".join(traceback.format_exception(err)).strip())
+        tell(f"Praise Lyrics stopped because of an error: {err}. The details are in the logs folder.")
+        sys.exit(1)

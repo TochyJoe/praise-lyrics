@@ -2251,6 +2251,43 @@
     "Second Service Praise": "7 songs",
     "made": "28 Nov 2026 ~22:41 through the API (POST /v1/playlists, PUT /v1/playlist/<id>)"
    }
+  },
+  "40": {
+   "songs": [
+    "You Are Good (Your Mercy Is Forever)",
+    "Lion Essien Judah",
+    "Emi O Mo (I Don't Know)",
+    "Ole Igwe (Heaven Is the Better Place)",
+    "Omnipotent God (Seated upon the Throne)",
+    "Oh Lord, I Am Very Grateful",
+    "Ovie Mare Jirowhe (O King, We Are Praising You)",
+    "If I Dey Count (Uncountable)",
+    "Ibuchi Mo (You Are My God)"
+   ],
+   "installed": true,
+   "source": "service-list-2026-12-06.txt (the praise lists for the two services on 6 Dec 2026, given by the user; relayed by the main session 6 Dec 03:26); no old library files",
+   "updated": {
+    "Joy Overflows in My Heart": "\"Let there be praise\" added from the list, as the start of a Call/Response part. \"Wetin I go give to You? (My praise)\" moved out of the Chorus into the Call/Response part, and \"My praise\" no longer in brackets: it is the sung answer, and Praise Lyrics leaves words in brackets off the big screen. Arrangement: Call/Response, Chorus, Call/Response (the list starts with the call; the old copy sang it after the chorus).",
+    "Oluwa Ma Seun O (Lord, I Will Give You Thanks)": "The words stay as they were; the list matches them. The leader's calls from the list's heading and \"Igbo chants\" went into the first slide's notes, as the list gives no words for the chants.",
+    "Onwere Ihe Omere Mu (There Is Something He Did for Me)": "The words stay as they were. Arrangement added: Chorus (the list), then the Hausa Verse 1 from the church's older copy, which the list leaves out.",
+    "Onye Na Eme Mma (The One Who Does Good)": "The Chorus is the first three slides as before (Onye na eme mma, Lekwa ikperem na ala, Chineke idi mma). The praise names after it are now a Tag: the list's \"Igwe! Igwe!\", \"Ebube dike!\" and \"Otimbodombo\" (new), then the older copy's \"Onye oma\" and \"Onye oma Igwe\". The old single \"Igwe\" slide became \"Igwe! Igwe!\".",
+    "Ekwueme, Ekwueme": "The list's English meaning added on the first slide. \"Ekwueme! Ekwueme!\" is sung twice (in the notes, as before); \"(Repeat)\" in the list became the arrangement Chorus, Chorus. \"Eze (King)\" keeps its meaning in brackets, which Praise Lyrics leaves off the big screen.",
+    "Praise the Lord, Praise His Holy Name": "The call and response is now its own part, sung twice by the arrangement (the list's heading has it twice). The Chorus as the list writes it: \"Praise the Lord, ooo / Praise Him / Praise His holy name / Praise the Lord\" (it was \"Praise the Lord, praise Him / Praise His holy name / Praise the Lord\").",
+    "Jehovah Reigns (Jehovah Eh Eh)": "The list's \"Jehovah reign\" is this song: the church's copy of Jehovah Eh Eh already had \"Jehovah reigns, He reigns\" and \"You are lifted up above other gods\". Renamed \"Jehovah Reigns (Jehovah Eh Eh)\" so the operator finds it by either name; same presentation id. \"Jehovah reigns / He reigns, He reigns\" is a Call/Response part, sung four times by the arrangement, as the list has it. \"You are lifted up / Above other gods\" is the Chorus, as the list calls it: the answers are no longer in brackets, si",
+    "Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide)": "\"Eze\" on its own, as the list starts, is a new one-word Intro. New Verse 3 from the list: \"A na-egbu achara, ma na Gi bụ oke achara na-eto o\" with the list's meaning (put in brackets: the list had it without). The other lines and meanings stay as they were (the list's are the same words, some with tone marks). The older verse \"I loro ihe loro enyi\", which the list leaves out, is now Verse 5, at the end of the arrangement. Arrangement: Intro, then each verse followed by the Chorus, as before.",
+    "You Are the Great I AM (So Mighty Are Your Works)": "The words stay as they were (the list has just this chorus). Arrangement added: the Chorus first, as the list starts, then each verse followed by the Chorus, the way the church's \"Ebube Dike\" copy of this song sings it."
+   },
+   "renamed": {
+    "Jehovah Eh Eh": "Jehovah Reigns (Jehovah Eh Eh) (same presentation id 79431067-21d1-4b93-88f5-836941826ffb; old file in out/batch-40/replaced)"
+   },
+   "unchanged_but_used": [
+    "Otega, Oghene Tega (God Is Worthy of Our Praise)"
+   ],
+   "playlists": {
+    "First Service Praise": "10 songs",
+    "Second Service Praise": "9 songs",
+    "made": "6 Dec 2026 03:42: both playlists existed but were empty (saved empty at 03:23); filled with PUT /v1/playlist/<id>. Old Playlists\\Library in out/batch-40/playlists-before"
+   }
   }
  },
  "not_copied": {

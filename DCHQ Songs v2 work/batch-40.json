@@ -1,0 +1,983 @@
+[
+ {
+  "title": "You Are Good (Your Mercy Is Forever)",
+  "from": [
+   "list:first-1"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "You are good, You are good"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are good\nYour mercy is forever\nHallelujah"
+    ]
+   }
+  ],
+  "order": [
+   "Intro",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The same words are the Bridge of \"All Other Gods\", but the list sings them as a song of its own, so it is a short song of its own (All Other Gods is unchanged).",
+   "Intro from the list's heading (\"You are good, you are good...\"). The chorus is written once; the arrangement sings it twice, as the list has it. \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Intro taken from the list's heading: does the leader sing \"You are good, you are good\" before the chorus?"
+  ]
+ },
+ {
+  "title": "Lion Essien Judah",
+  "from": [
+   "list:first-2"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Lion Essien Judah\nAfo 'modot ndibo itoro"
+    ],
+    "notes": [
+     "Ad-libs between the lines (not on the screens): ee, ah ah, ye eh"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Efik. The list has the two lines four times: written once, the arrangement sings them four times.",
+   "The ad-libs \"(ee)\", \"ah ah\", \"(eeee)\", \"(ye eh)\" moved into the slide's notes. Both apostrophes made straight."
+  ],
+  "check": [
+   "The list gives no English meaning for the Efik line. Add one?"
+  ]
+ },
+ {
+  "title": "Joy Overflows in My Heart",
+  "from": [
+   "v2:Joy Overflows in My Heart.pro",
+   "list:first-3"
+  ],
+  "base": "Joy overflows in my heart, Sin.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Let there be praise",
+     "Wetin I go give to You?\nMy praise"
+    ],
+    "notes": [
+     "",
+     "Call: Wetin I go give to You?; Response: My praise"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Joy overflows in my heart\nSing a new song to the Lord",
+     "I will praise Your name\nI will worship You",
+     "Glory, hallelujah\nSing a new song to the Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response",
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-3).",
+   "\"Let there be praise\" added from the list, as the start of a Call/Response part.",
+   "\"Wetin I go give to You? (My praise)\" moved out of the Chorus into the Call/Response part, and \"My praise\" no longer in brackets: it is the sung answer, and Praise Lyrics leaves words in brackets off the big screen.",
+   "Arrangement: Call/Response, Chorus, Call/Response (the list starts with the call; the old copy sang it after the chorus)."
+  ],
+  "check": [
+   "\"Let there be praise\" is all the list gives for the call. Is there more to it?"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Joy Overflows in My Heart.pro",
+  "source_batch": "batch-19.json",
+  "built": "out\\batch-19\\Joy Overflows in My Heart.pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Joy overflows in my heart\nSing a new song to the Lord",
+     "I will praise Your name\nI will worship You",
+     "Glory, hallelujah\nSing a new song to the Lord",
+     "Wetin I go give to You?\n(My praise)"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Emi O Mo (I Don't Know)",
+  "from": [
+   "list:first-4"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Emi o mo o, emi o mo\n(I don't know, I don't know)",
+     "Ogangan, ogangan\n(Truly, truly)",
+     "Ibi ti mba ti m'ope mi wa\n(Where would I have kept my praise)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Yoruba. Each line keeps its English meaning on the same slide. Spelling from the list's lyrics: \"Emi o mo\" (I don't know) and \"Ogangan\", not the heading's \"Emi Omo\" and \"Ogongo\"."
+  ],
+  "check": [
+   "Yoruba spelling as in the list's lyrics, no tone marks. Confirm or correct."
+  ]
+ },
+ {
+  "title": "Oluwa Ma Seun O (Lord, I Will Give You Thanks)",
+  "from": [
+   "v2:Oluwa Ma Seun O (Lord, I Will Give You Thanks).pro",
+   "list:first-5"
+  ],
+  "base": "Oluwa ma Seun o( Lord , I will.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwa ma seun o (Lord, I will give You thanks)\nOluwa ma seun o",
+     "A o ye o\nOluwa ma seun o"
+    ],
+    "notes": [
+     "Leader's calls in the 6 Dec list (not on the screens): Ah oye oh, Oluwa ma seun o; Aye omi ... ayo!; Then Igbo chants (words not given)",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-5).",
+   "The words stay as they were; the list matches them. The leader's calls from the list's heading and \"Igbo chants\" went into the first slide's notes, as the list gives no words for the chants."
+  ],
+  "check": [
+   "The list's meaning is \"thank you Lord\"; the library's \"Lord, I will give You thanks\" was kept. Fine?",
+   "\"Aye omi ... ayo!\" in the list's heading is not on the slides (only in the notes). Should it be?"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Oluwa Ma Seun O (Lord, I Will Give You Thanks).pro",
+  "source_batch": "batch-28.json",
+  "built": "out\\batch-28\\Oluwa Ma Seun O (Lord, I Will Give You Thanks).pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oluwa ma seun o (Lord, I will give You thanks)\nOluwa ma seun o",
+     "A o ye o\nOluwa ma seun o"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Onwere Ihe Omere Mu (There Is Something He Did for Me)",
+  "from": [
+   "v2:Onwere Ihe Omere Mu (There Is Something He Did for Me).pro",
+   "list:first-6"
+  ],
+  "base": "Onwere ihe omere mu 1.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onwere ihe omere mu\n(There is something He did for me)",
+     "Nji asi Ya nara ekele\n(That's why I'm saying thank You, Lord)"
+    ],
+    "notes": [
+     "Meaning (\"Owere ihe omerem\"): He did something great for me",
+     "Meaning (\"Owere ihe omerem\"): That is why I give Him thanks"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Domin ka kawo\nMu a wannan ranan yau",
+     "Mun gode Yesu\nMun gode Yesu",
+     "Mun gode\nYesu Sarki"
+    ],
+    "notes": [
+     "Hausa lines, from \"Onwere ihe omere mu 1\"",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-6).",
+   "The words stay as they were. Arrangement added: Chorus (the list), then the Hausa Verse 1 from the church's older copy, which the list leaves out."
+  ],
+  "check": [
+   "The list writes \"M ji asi Ya nara ekele\"; the library has \"Nji asi Ya nara ekele\" (same words, kept)."
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Onwere Ihe Omere Mu (There Is Something He Did for Me).pro",
+  "source_batch": "batch-29.json",
+  "built": "out\\batch-29\\Onwere Ihe Omere Mu (There Is Something He Did for Me).pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onwere ihe omere mu\n(There is something He did for me)",
+     "Nji asi Ya nara ekele\n(That's why I'm saying thank You, Lord)"
+    ],
+    "notes": [
+     "Meaning (\"Owere ihe omerem\"): He did something great for me",
+     "Meaning (\"Owere ihe omerem\"): That is why I give Him thanks"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Domin ka kawo\nMu a wannan ranan yau",
+     "Mun gode Yesu\nMun gode Yesu",
+     "Mun gode\nYesu Sarki"
+    ],
+    "notes": [
+     "Hausa lines, from \"Onwere ihe omere mu 1\"",
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Onye Na Eme Mma (The One Who Does Good)",
+  "from": [
+   "v2:Onye Na Eme Mma (The One Who Does Good).pro",
+   "list:first-7"
+  ],
+  "base": "Onye na eme mma 2.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onye na eme mma\n(The One who does good)",
+     "Lekwa ikperem na ala\n(See me bowing low before You)",
+     "Chineke idi mma\n(God, You are good)"
+    ],
+    "notes": [
+     "",
+     "Meaning (other copies): See my knees on the ground; I kneel before You",
+     ""
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Igwe! Igwe!",
+     "Ebube dike!\n(Glorious Mighty One)",
+     "Otimbodombo",
+     "Onye oma\n(Good One)",
+     "Onye oma Igwe\n(Good King)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-7).",
+   "The Chorus is the first three slides as before (Onye na eme mma, Lekwa ikperem na ala, Chineke idi mma).",
+   "The praise names after it are now a Tag: the list's \"Igwe! Igwe!\", \"Ebube dike!\" and \"Otimbodombo\" (new), then the older copy's \"Onye oma\" and \"Onye oma Igwe\". The old single \"Igwe\" slide became \"Igwe! Igwe!\"."
+  ],
+  "check": [
+   "\"Otimbodombo\" spelled as in the list; no meaning given.",
+   "\"Chineke idi mma\" kept as in the library (the list writes \"idinma\" and \"idi nma\")."
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Onye Na Eme Mma (The One Who Does Good).pro",
+  "source_batch": "batch-29.json",
+  "built": "out\\batch-29\\Onye Na Eme Mma (The One Who Does Good).pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onye na eme mma\n(The One who does good)",
+     "Lekwa ikperem na ala\n(See me bowing low before You)",
+     "Chineke idi mma\n(God, You are good)",
+     "Onye oma\n(Good One)",
+     "Ebube dike\n(Glorious Mighty One)",
+     "Onye oma Igwe\n(Good King)",
+     "Igwe"
+    ],
+    "notes": [
+     "",
+     "Meaning (other copies): See my knees on the ground; I kneel before You",
+     "",
+     "",
+     "",
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ole Igwe (Heaven Is the Better Place)",
+  "from": [
+   "list:first-8"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ole Igwe, Ole Igwe\n(Where is the better place? Heaven)",
+     "Chineke mu o, Igwe\n(My God, Heaven)",
+     "Merem amara\n(Show us grace)",
+     "Igwe\n(Heaven)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Okaka Igwe\n(Ancient One, Heaven)",
+     "Merem amara, Igwe\n(Show us grace, Heaven)",
+     "Ole ebe ka mma\n(Where is the better place)",
+     "Eligwe ka mma\n(Heaven is the better place)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Igbo. Each line keeps its English meaning on the same slide. Spelling from the list's lyrics (\"Chineke mu o\", \"Merem amara\", \"Ole ebe ka mma\"), not the heading's (\"Chineke mo\", \"mere m Amara\", \"ka nma\")."
+  ],
+  "check": [
+   "Igbo spelling as in the list's lyrics, no tone marks. Confirm or correct.",
+   "Part names: the first block as Chorus, the second (Okaka Igwe...) as Verse 1. Right?"
+  ]
+ },
+ {
+  "title": "Ekwueme, Ekwueme",
+  "from": [
+   "v2:Ekwueme, Ekwueme.pro",
+   "list:first-9"
+  ],
+  "base": "Ekwueme, Ekwueme (x2).pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ekwueme! Ekwueme!\n(The One who says and does)",
+     "You are the living God oh!\nEze (King), no one like You"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-9).",
+   "The list's English meaning added on the first slide. \"Ekwueme! Ekwueme!\" is sung twice (in the notes, as before); \"(Repeat)\" in the list became the arrangement Chorus, Chorus. \"Eze (King)\" keeps its meaning in brackets, which Praise Lyrics leaves off the big screen."
+  ],
+  "check": [
+   "The heading says \"Eze no God like you\"; the lyrics and the library say \"no one like You\" (kept)."
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Ekwueme, Ekwueme.pro",
+  "source_batch": "batch-6.json",
+  "built": "out\\fixed-notes\\Ekwueme, Ekwueme.pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ekwueme, Ekwueme\nYou are the living God oh",
+     "Eze no one like you"
+    ],
+    "notes": [
+     "Line 1 sung 2 times"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Praise the Lord, Praise His Holy Name",
+  "from": [
+   "v2:Praise the Lord, Praise His Holy Name.pro",
+   "list:first-10"
+  ],
+  "base": "Call  Praise the lord.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Praise the Lord\nPraise the Lord"
+    ],
+    "notes": [
+     "Call: Praise the Lord; Response: Praise the Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Praise the Lord, ooo\nPraise Him",
+     "Praise His holy name\nPraise the Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response",
+   "Call/Response",
+   "Chorus"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section first-10).",
+   "The call and response is now its own part, sung twice by the arrangement (the list's heading has it twice).",
+   "The Chorus as the list writes it: \"Praise the Lord, ooo / Praise Him / Praise His holy name / Praise the Lord\" (it was \"Praise the Lord, praise Him / Praise His holy name / Praise the Lord\")."
+  ],
+  "check": [],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Praise the Lord, Praise His Holy Name.pro",
+  "source_batch": "batch-4.json",
+  "built": "out\\fixed-notes\\Praise the Lord, Praise His Holy Name.pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Praise the Lord\nPraise the Lord",
+     "Praise the Lord, praise Him\nPraise His holy name",
+     "Praise the Lord"
+    ],
+    "notes": [
+     "Call: Praise the Lord; Response: Praise the Lord; Sung 2 times"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Omnipotent God (Seated upon the Throne)",
+  "from": [
+   "list:second-intro"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omnipotent God\nSeated upon the throne",
+     "You reign above all other gods\nTake all the glory and the praise"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's intro song. It is not the library's \"Omnipotent God\" (Omniscience God, There is none like You), which only shares the first line, so it is a song of its own (the other is unchanged).",
+   "\"Take all the glory and the praise\" was split over two lines in the list: joined."
+  ],
+  "check": [
+   "Made from the list only. Is this the same song as the library's \"Omnipotent God\", with other words?"
+  ]
+ },
+ {
+  "title": "Oh Lord, I Am Very Grateful",
+  "from": [
+   "list:second-1"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oh Lord, I am very very grateful\nFor all You have done for me",
+     "Oh Lord, I am very very grateful\nI am saying thank You, my Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Not the library's \"We Are Grateful, Oh Lord\" or \"I Am Grateful\" (other words). Full stops at line ends taken out; \"You\" with a capital for the Lord. The first line is on both slides on purpose: the second line changes."
+  ],
+  "check": [
+   "Made from the list only. Is there a verse as well?"
+  ]
+ },
+ {
+  "title": "Ovie Mare Jirowhe (O King, We Are Praising You)",
+  "from": [
+   "list:second-3"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Ovie mare jirowhe\nOvie mare jirowhe na\n(O King, we are praising You)"
+    ],
+    "notes": [
+     "Call: Ovie mare jirowhe; Response: Ovie mare jirowhe na"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Urhobo. Call and response on one slide, call first, with the English meaning under both. Spelling from the list's lyrics (\"Ovie mare jirowhe\"), not the heading's \"Ovie ma re jiro owhe\"."
+  ],
+  "check": [
+   "Urhobo spelling as in the list's lyrics. Confirm or correct."
+  ]
+ },
+ {
+  "title": "If I Dey Count (Uncountable)",
+  "from": [
+   "list:second-4a"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If I dey count all the things\nWey God dey do\nFor my life",
+     "Number 1\nNumber 2\nNumber 3",
+     "Number 4\nNumber 5",
+     "E plenty plenty\nUncountable"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Pidgin. Not the library's \"Too Many Reasons (If I Start to Count)\" (other words).",
+   "\"We God dey do\" in the list written \"Wey God dey do\" (the Pidgin word for \"that\")."
+  ],
+  "check": [
+   "\"Wey God dey do\" for the list's \"We God dey do\": right?"
+  ],
+  "added_words": [
+   "Wey"
+  ]
+ },
+ {
+  "title": "Jehovah Reigns (Jehovah Eh Eh)",
+  "from": [
+   "v2:Jehovah Eh Eh.pro",
+   "list:second-4b"
+  ],
+  "base": "Jehovah eh eh.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Jehovah reigns\nHe reigns, He reigns"
+    ],
+    "notes": [
+     "Call: Jehovah reigns; Response: He reigns, He reigns"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are lifted up\nAbove other gods",
+     "Jehovah, You are lifted up\nAbove other gods"
+    ],
+    "notes": [
+     "Sung 2 times; Call: You are lifted up; Response: Above other gods",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Jehovah eh eh\nJehovah ah ah",
+     "Jehovah eh eh eh eh\nJehovah ah ah"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response",
+   "Call/Response",
+   "Call/Response",
+   "Call/Response",
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section second-4b).",
+   "The list's \"Jehovah reign\" is this song: the church's copy of Jehovah Eh Eh already had \"Jehovah reigns, He reigns\" and \"You are lifted up above other gods\". Renamed \"Jehovah Reigns (Jehovah Eh Eh)\" so the operator finds it by either name; same presentation id.",
+   "\"Jehovah reigns / He reigns, He reigns\" is a Call/Response part, sung four times by the arrangement, as the list has it.",
+   "\"You are lifted up / Above other gods\" is the Chorus, as the list calls it: the answers are no longer in brackets, since they are sung and Praise Lyrics leaves bracketed words off the big screen. The old single \"Jehovah\" slide is now the start of \"Jehovah, You are lifted up\".",
+   "The old chorus \"Jehovah eh eh / Jehovah ah ah\" is kept as Chorus 2, at the end of the arrangement."
+  ],
+  "check": [
+   "\"Jehovah reigns\" as in the library (the list writes \"Jehovah reign\" and \"Jehovah reigh\")."
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Jehovah Eh Eh.pro",
+  "source_batch": "batch-16.json",
+  "built": "out\\batch-16\\Jehovah Eh Eh.pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jehovah eh eh\nJehovah ah ah",
+     "Jehovah eh eh eh eh\nJehovah ah ah"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Jehovah reigns\nHe reigns",
+     "You are lifted up above other gods\nYou're lifted up above other gods",
+     "Jehovah"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   }
+  ]
+ },
+ {
+  "title": "Ibuchi Mo (You Are My God)",
+  "from": [
+   "list:second-5"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ibu Chimo, ibu Chim\n(You are my God oh, You're my God)",
+     "I bu Chi anya mji ahuzo\n(You are God, the eyes that I see through)",
+     "Agbada gbachiri uzo, nwoke obi oma\n(A mighty shield blocking the path of harm, the good-hearted One)",
+     "Olile-anya nke ndi nso\n(The hope of the saints)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Ahihia nwuru oku ma ahihia ereghi oku\n(The bush that caught fire, yet the bush was not consumed)",
+     "Ogini ka mgeji tuoro gi ozuoro gi?\n(What shall I compare You to that would be enough for You?)",
+     "Aga m akpo isi ala nyegi Eze mo\n(I will bow down and worship You, my King)",
+     "I bu Chi m\n(You're my God)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 2"
+  ],
+  "changes": [
+   "New song from the praise list the user gave for 6 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Igbo. Each line keeps its English meaning on the same slide. Commas and full stops at line ends taken out.",
+   "Two meanings had a bracket or \"/\" inside them, which would break the slide (\"/\" and a second bracket would show on the big screen): \"(A mighty shield blocking the path (against evil/harm)/the good-hearted one)\" became \"(A mighty shield blocking the path of harm, the good-hearted One)\" and \"caught fire/burned\" became \"caught fire\".",
+   "The last line's meaning: the list says \"(You're my King)\"; \"I bu Chi m\" means \"You're my God\" (as the first line's meaning has it), so \"(You're my God)\".",
+   "Two parts of four lines each, as the list's words fall (the second ends back on \"I bu Chi m\")."
+  ],
+  "check": [
+   "Igbo spelling as in the list, no tone marks (\"Ibu Chimo, ibu Chim\" and \"I bu Chi m\" both kept as typed). Confirm or correct.",
+   "Last line's meaning changed from \"You're my King\" to \"You're my God\": right?"
+  ]
+ },
+ {
+  "title": "Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide)",
+  "from": [
+   "v2:Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide).pro",
+   "list:second-6"
+  ],
+  "base": "Eze ndi Eze n’ezo n’okpuru Ya.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Eze"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Eze ndi Eze n'ezo n'okpuru Ya\n(The King under whom all kings hide)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Odighi onye gi na Ya n'achi eze\n(There is none who rules with You)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "N'elu igwe, n'elu uwa\n(In heaven and on earth)",
+     "Chi ukwu nanị Gi bu Okaka\n(Great God, only You are sovereign)"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "A na-egbu achara, ma na Gi bụ oke achara na-eto o\n(You are the great iroko tree that cannot be burnt down)"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Ibu Oke Muo\n(You are the Great Spirit)",
+     "Muo ndi a na-atu egwu na-atu egwu Gi\n(All spirits fear and tremble before You)"
+    ]
+   },
+   {
+    "name": "Verse 5",
+    "slides": [
+     "I loro ihe loro enyi\n(You swallow what swallowed an elephant)",
+     "Nkpuru odum n'onu na turu ugo laa\n(The lion in its mouth wins victoriously)"
+    ]
+   }
+  ],
+  "order": [
+   "Intro",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Verse 4",
+   "Chorus",
+   "Verse 5",
+   "Chorus"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section second-6).",
+   "\"Eze\" on its own, as the list starts, is a new one-word Intro.",
+   "New Verse 3 from the list: \"A na-egbu achara, ma na Gi bụ oke achara na-eto o\" with the list's meaning (put in brackets: the list had it without).",
+   "The other lines and meanings stay as they were (the list's are the same words, some with tone marks). The older verse \"I loro ihe loro enyi\", which the list leaves out, is now Verse 5, at the end of the arrangement.",
+   "Arrangement: Intro, then each verse followed by the Chorus, as before."
+  ],
+  "check": [
+   "The meaning given for the new verse is \"You are the great iroko tree that cannot be burnt down\" (kept), but \"achara\" is elephant grass. Should the meaning say that?"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide).pro",
+  "source_batch": "batch-6.json",
+  "built": "out\\batch-6\\Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide).pro",
+  "library_parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Eze ndi Eze n'ezo n'okpuru Ya\n(The King under whom all kings hide)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Odighi onye gi na Ya n'achi eze\n(There is none who rules with You)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "N'elu igwe, n'elu uwa\n(In heaven and on earth)",
+     "Chi ukwu nanị Gi bu Okaka\n(Great God, only You are sovereign)"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "I loro ihe loro enyi\n(You swallow what swallowed an elephant)",
+     "Nkpuru odum n'onu na turu ugo laa\n(The lion in its mouth wins victoriously)"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "Ibu Oke Muo\n(You are the Great Spirit)",
+     "Muo ndi a na-atu egwu na-atu egwu Gi\n(All spirits fear and tremble before You)"
+    ]
+   }
+  ]
+ },
+ {
+  "title": "You Are the Great I AM (So Mighty Are Your Works)",
+  "from": [
+   "v2:You Are the Great I AM (So Mighty Are Your Works).pro",
+   "list:second-7"
+  ],
+  "base": "So mighty are works.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the great I AM\nSo mighty are Your works",
+     "You're always going around doing good\nYou are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ebube dike o (Glorious warrior)\nOke mmunwu n'eti onwe ya (The masquerade that flaunt itself)",
+     "You are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "E to dike na nke omere eme\n(When you thank God for what He has done)",
+     "Ya eme kwa kwa ya ozo\n(He does more)",
+     "Aha, the hand of God is doing wonders for me\nAlways, always going around doing good",
+     "You are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Oke osisi ana m' etu igi o\n(The tree of life, I give You praise)",
+     "Alanga na ato agbu (God, the bondage breaker)\nMmuo n'eri mmuo (The Spirit over all spirits)",
+     "Dike na dimkpa na'agha (Mighty Man in Battle)\nYou are the I AM that I AM"
+    ],
+    "notes": [
+     "",
+     "",
+     "Your copy says \"Repeat\" here"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "O ma ta mara echi ana m'etu gi o\n(The one that knows today and tomorrow, I give You praise)",
+     "O ma ta mara echi (The one who knows today and tomorrow)\nO wara uzo nikpa (Waymaker in the darkness)",
+     "Echeta obi esie m' ike\n(My confidence is renewed when I remember God)",
+     "You are I AM that I AM"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus",
+   "Verse 3",
+   "Chorus",
+   "Verse 4",
+   "Chorus"
+  ],
+  "changes": [
+   "6 Dec 2026: updated to the praise list for that day (service-list-2026-12-06.txt, section second-7).",
+   "The words stay as they were (the list has just this chorus). Arrangement added: the Chorus first, as the list starts, then each verse followed by the Chorus, the way the church's \"Ebube Dike\" copy of this song sings it."
+  ],
+  "check": [
+   "The list writes \"turing around doing good\" (as \"Ebube Dike (Glorious Warrior)\" does); this song's copy says \"going around doing good\" (kept).",
+   "The library has this song twice: \"You Are the Great I AM (So Mighty Are Your Works)\" and \"Ebube Dike (Glorious Warrior)\". The playlist uses the first. Merge them later?"
+  ],
+  "list_file": "service-list-2026-12-06.txt",
+  "replaces": "You Are the Great I AM (So Mighty Are Your Works).pro",
+  "source_batch": "batch-35.json",
+  "built": "out\\batch-35\\You Are the Great I AM (So Mighty Are Your Works).pro",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are the great I AM\nSo mighty are Your works",
+     "You're always going around doing good\nYou are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ebube dike o (Glorious warrior)\nOke mmunwu n'eti onwe ya (The masquerade that flaunt itself)",
+     "You are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "E to dike na nke omere eme\n(When you thank God for what He has done)",
+     "Ya eme kwa kwa ya ozo\n(He does more)",
+     "Aha, the hand of God is doing wonders for me\nAlways, always going around doing good",
+     "You are the I AM that I AM"
+    ]
+   },
+   {
+    "name": "Verse 3",
+    "slides": [
+     "Oke osisi ana m' etu igi o\n(The tree of life, I give You praise)",
+     "Alanga na ato agbu (God, the bondage breaker)\nMmuo n'eri mmuo (The Spirit over all spirits)",
+     "Dike na dimkpa na'agha (Mighty Man in Battle)\nYou are the I AM that I AM"
+    ],
+    "notes": [
+     "",
+     "",
+     "Your copy says \"Repeat\" here"
+    ]
+   },
+   {
+    "name": "Verse 4",
+    "slides": [
+     "O ma ta mara echi ana m'etu gi o\n(The one that knows today and tomorrow, I give You praise)",
+     "O ma ta mara echi (The one who knows today and tomorrow)\nO wara uzo nikpa (Waymaker in the darkness)",
+     "Echeta obi esie m' ike\n(My confidence is renewed when I remember God)",
+     "You are I AM that I AM"
+    ]
+   }
+  ]
+ }
+]

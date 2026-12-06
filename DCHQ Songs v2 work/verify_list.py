@@ -1,7 +1,8 @@
 """verify_words.py for songs made from a list the user pasted (service-list-*.txt) instead of old library copies.
 
-A song's "from" may name "list:<section>" (a "## <section> ..." heading in the list file named by "list_file")
-as well as old .pro copies. Everything else is verify_words.py unchanged.
+A song's "from" may name "list:<section>" (a "## <section> ..." heading in the list file named by "list_file"),
+"v2:<file>.pro" (a song already in DCHQ Songs v2 that the batch updates; read from disk) as well as old .pro copies.
+Everything else is verify_words.py unchanged.
 
     python verify_list.py batch-39.json
 """
@@ -29,10 +30,23 @@ def list_section(name):
     return "\n".join(out)
 
 
+def v2_text(name):
+    """A song already in DCHQ Songs v2 (an update of it): its current text, read from disk."""
+    from proread import read_pro
+    p = read_pro(os.path.join(verify_words.NEW, name))
+    out = [p["name"]]
+    for g in p["groups"]:
+        out.append(g["name"])
+        for s in g["slides"]:
+            out += [t for _, t in s["texts"]] + ([s["notes"]] if s["notes"] else [])
+    return "\n".join(out)
+
+
 def source_text(files):
     lists = [list_section(f[5:]) for f in files if f.startswith("list:")]
-    old = [f for f in files if not f.startswith("list:")]
-    return "\n".join(([_old_source_text(old)] if old else []) + lists)
+    v2 = [v2_text(f[3:]) for f in files if f.startswith("v2:")]
+    old = [f for f in files if not f.startswith(("list:", "v2:"))]
+    return "\n".join(([_old_source_text(old)] if old else []) + v2 + lists)
 
 
 if __name__ == "__main__":

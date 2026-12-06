@@ -27,6 +27,17 @@ SR = 11025              # the analysis works on this many samples a second
 N, HOP = 1024, 128      # each look at the sound covers 93 ms and moves on by 11.6 ms
 FPS = SR / HOP
 
+# 3.11.1: a live input that goes dead is opened again by itself. Windows can lose the stream while the device stays
+# plugged in (it happened on 29 Nov with the ATEM), and a device plugged in after the app started was never heard.
+NO_DATA = 2.0    # seconds with nothing at all from the device: the stream has died
+ZEROS = 10.0     # seconds of exact digital silence: a dead stream, or the wrong device under that number
+RETRY = 3.0      # how often a device that is not plugged in is looked for again
+GAP_MAX = 12.0   # a gap in the sound is filled with silence up to this long, so the beat finder's clock stays right
+
+
+def log(*a):
+    print(time.strftime("%H:%M:%S"), *a, flush=True)
+
 
 # ---------------------------------------------------------------- Windows recording (winmm)
 class WaveFormat(ctypes.Structure):
@@ -77,6 +88,7 @@ class LiveInput:
     """A recording device, read in small pieces. Opened at the first sound format the device accepts."""
 
     def __init__(self, device):
+        self.name = ""
         self.w = _winmm()
         self.h = ctypes.c_void_p()
         dev = WAVE_MAPPER if device is None or device < 0 else device
@@ -117,6 +129,30 @@ class LiveInput:
             self.w.waveInClose(self.h)
         except OSError:
             pass
+
+
+class Missing(OSError):
+    """The device chosen on the control page is not plugged in (at the moment)."""
+
+
+def find_device(dev, name=""):
+    """The device's number now. Windows renumbers its inputs when one is plugged in or out, so the name chosen on the
+    control page wins over its number. Raises Missing when no device has that name."""
+    if name:
+        for i, n in devices():
+            if n == name:
+                return i
+        raise Missing(f"Waiting for {name}: is it plugged in?")
+    return dev
+
+
+def open_live(what):
+    """Opens the live input. what: a device number, or (number, name) as chosen on the control page."""
+    dev, name = what if isinstance(what, (tuple, list)) else (what, "")
+    i = find_device(dev, name)
+    inp = LiveInput(i)
+    inp.name = name or (dict(devices()).get(i, "") if i is not None and i >= 0 else "Windows default")
+    return inp
 
 
 class FileInput:
@@ -344,14 +380,15 @@ class Analyser:
 
 
 class Listener:
-    """Runs in the background. source: 'live' (device number) or 'rehearsal' (WAV path). report(dict) is called
-    about four times a second with what was heard."""
+    """Runs in the background. source: 'live' (device number, or (number, name)) or 'rehearsal' (WAV path).
+    report(dict) is called about four times a second with what was heard."""
 
     def __init__(self, report):
         self.report = report
         self.want = ("off", None, True, None)
         self.lock = threading.Lock()
         self.rec, self.recording = None, None   # the service being recorded (live input only), so songs can be learned later
+        self.reconnects = 0                     # how often the live input was opened again (since the app started)
         threading.Thread(target=self.run, daemon=True).start()
 
     def use(self, source, what=None, sound=True, record=None):
@@ -390,10 +427,80 @@ class Listener:
                 "rates": {k: round(v / 4, 2) for k, v in sc.rates.items()}, "pattern": sc.pattern_now(),
                 "moments": moments}
 
+    @staticmethod
+    def fresh_live():
+        """The live input's health: when it last gave anything (data), since when only exact zeros (zeros), when it may
+        be opened again (next), when a missing device is looked for again (retry), and whether it was just opened again."""
+        return {"data": time.perf_counter(), "zeros": None, "next": 0.0, "retry": None, "back": False, "note": ""}
+
+    def fill(self, an, sc, have, secs, t_end, wall0):
+        """Silence for the time the input gave nothing, in half seconds as the sound normally comes, so the beat finder,
+        the band listener and the recording all keep their clocks. Returns the band listener (None if it failed)."""
+        k = max(1, int(round(secs / 0.5)))
+        for j in range(k):
+            te = t_end - (k - 1 - j) * secs / k
+            z = np.zeros(int(SR * secs / k), np.float32)
+            an.feed(z, te)
+            if sc is not None:
+                try:
+                    sc.feed(np.zeros(int(scenes.SR * secs / k), np.float32), te)
+                except Exception:   # the band listener must never stop the beat finder
+                    sc = None
+            if have[3]:
+                try:
+                    self.record(z, have[3], wall0 + te - len(z) / SR)
+                except (OSError, wave.Error):
+                    self.stop_recording()
+        return sc
+
+    def reopen(self, old, have, live, an, sc, clock0, wall0):
+        """Opens the live input again, keeping what was learned about the band. Returns (input or None, band listener);
+        None means it is tried again in a few seconds."""
+        tp = time.perf_counter()
+        if old is not None:
+            old.close()
+        gap = tp - live["data"]
+        try:
+            inp = open_live(have[1])
+        except OSError as e:
+            live["retry"] = tp + RETRY
+            note = str(e) if isinstance(e, Missing) else f"Could not open the sound: {e}"
+            if note != live["note"]:
+                live["note"] = note
+                log("listening:", note)
+                self.report({"ok": False, "on": False, "note": note})
+            return None, sc
+        self.reconnects += 1
+        live.update(data=time.perf_counter(), zeros=None, next=tp + ZEROS, retry=None, back=True, note="")
+        if gap > NO_DATA:
+            sc = self.fill(an, sc, have, min(gap, GAP_MAX), tp - clock0, wall0)
+        return inp, sc
+
+    def check_live(self, inp, raw, have, live, an, sc, clock0, wall0):
+        """Watches the live input: nothing at all for 2 s, or exact digital silence for 10 s, and it is opened again
+        (at most once every 10 s). Returns (input, band listener); the input is None when it could not be opened."""
+        tp = time.perf_counter()
+        if raw:
+            live["data"] = tp
+            if np.frombuffer(raw[:len(raw) // 2 * 2], dtype="<i2").any():
+                if live["back"]:
+                    log(f"listening: the sound is back after opening {inp.name or 'the input'} again ({self.reconnects} so far)")
+                live["zeros"], live["back"] = None, False
+            elif live["zeros"] is None:
+                live["zeros"] = tp
+        nothing = tp - live["data"] > NO_DATA
+        if not (nothing or live["zeros"] is not None and tp - live["zeros"] > ZEROS) or tp < live["next"]:
+            return inp, sc
+        if not live["back"]:   # (said once, not every 10 s through a long silence)
+            log(f"listening: {inp.name or 'the input'} gave {'nothing' if nothing else 'only silence'} "
+                f"for {NO_DATA if nothing else ZEROS:g} s: opening it again")
+        return self.reopen(inp, have, live, an, sc, clock0, wall0)
+
     def run(self):
         have, inp, an, clock0, wall0 = None, None, None, 0.0, 0.0
         last_report, silent_for = 0.0, 0.0
         sc, seen = None, 0      # the band listener (scenes.py) and how many of its events have been passed on
+        live = self.fresh_live()
         while True:
             with self.lock:
                 want = self.want
@@ -401,22 +508,31 @@ class Listener:
                 if inp:
                     inp.close()
                 self.stop_recording()
-                inp, an, have, silent_for = None, None, want, 0.0
+                inp, an, sc, have, silent_for = None, None, None, want, 0.0
+                live = self.fresh_live()
                 if want[0] == "off":
                     self.report({"ok": False, "on": False, "note": "Off"})
                 elif np is None:
                     self.report({"ok": False, "on": False, "note": "Listening needs numpy (pip install numpy)"})
                 else:
                     try:
-                        inp = LiveInput(want[1]) if want[0] == "live" else FileInput(want[1], want[2])
-                        an = Analyser()
-                        sc, seen = (scenes.Scenes(beat=an) if scenes else None), 0
-                        clock0, wall0 = time.perf_counter(), time.time()
-                        self.report({"ok": True, "on": True, "note": "Listening", "source": want[0]})
+                        inp = open_live(want[1]) if want[0] == "live" else FileInput(want[1], want[2])
                     except (OSError, EOFError, wave.Error) as e:
                         inp = None
-                        self.report({"ok": False, "on": False, "note": f"Could not open the sound: {e}"})
+                        note = str(e) if isinstance(e, Missing) else f"Could not open the sound: {e}"
+                        if want[0] == "live":   # a live device is looked for again until it opens
+                            live.update(retry=time.perf_counter() + RETRY, note=note)
+                            log("listening:", note)
+                        self.report({"ok": False, "on": False, "note": note})
+                    an = Analyser()
+                    sc, seen = (scenes.Scenes(beat=an) if scenes else None), 0
+                    clock0, wall0 = time.perf_counter(), time.time()
+                    live["data"] = clock0
+                    if inp:
+                        self.report({"ok": True, "on": True, "note": "Listening", "source": want[0]})
             if not inp:
+                if live["retry"] and an is not None and time.perf_counter() >= live["retry"]:
+                    inp, sc = self.reopen(None, have, live, an, sc, clock0, wall0)
                 time.sleep(0.2)
                 continue
             try:
@@ -459,6 +575,10 @@ class Listener:
                         self.record(x, have[3], wall0 + t_end - len(x) / SR)
                     except (OSError, wave.Error):
                         self.stop_recording()
+            if isinstance(inp, LiveInput):
+                inp, sc = self.check_live(inp, raw, have, live, an, sc, clock0, wall0)
+                if inp is None:   # the device has gone: looked for again every few seconds (see above)
+                    continue
             now = time.perf_counter()
             # a big moment (a drop, a crash, thunder) is passed on at once, not at the next quarter second
             fresh = sc is not None and any(k in MOMENTS for _, k, _ in sc.events[seen:])
@@ -480,6 +600,7 @@ class Listener:
                     "beat": int((wall0 + an.beat_t) * 1000) if an.beat_t is not None and an.steady >= 0.2 else 0, "beatN": an.beat_n,
                     "recording": os.path.basename(self.recording) if self.recording else "",
                     "pos": round(inp.position(), 1) if isinstance(inp, FileInput) else None,
+                    "device": inp.name if isinstance(inp, LiveInput) else "", "reconnects": self.reconnects,
                     "t": int(time.time() * 1000),
                     **(self.band(sc, seen, wall0) if sc is not None else {}),
                 })

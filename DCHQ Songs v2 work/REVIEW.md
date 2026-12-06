@@ -1281,3 +1281,67 @@ Changed: Jehovah Shammah, Jehovah Nissi now has the list's words as Chorus ("You
 
 **Jehovah Shammah, Jehovah Nissi**
 - Confirm: keep both versions, or should the list's words replace the older ones?
+
+## Batch 40 (praise lists for Sunday 6 Dec 2026, added 6 Dec ~03:41)
+
+Made from the two praise lists the user gave (saved in service-list-2026-12-06.txt), not from old copies. Playlists "First Service Praise" (10 songs) and "Second Service Praise" (9 songs) filled in ProPresenter (they existed, empty). Every song has a "Default" arrangement in the order the list sings it; parts the list leaves out stay at the end. English meanings stay in brackets on their own line, which Praise Lyrics keeps off the big screen; sung answers ("My praise", "He reigns, He reigns", "Above other gods") are not in brackets.
+
+New songs: You Are Good (Your Mercy Is Forever); Lion Essien Judah; Emi O Mo (I Don't Know); Ole Igwe (Heaven Is the Better Place); Omnipotent God (Seated upon the Throne); Oh Lord, I Am Very Grateful; Ovie Mare Jirowhe (O King, We Are Praising You); If I Dey Count (Uncountable); Ibuchi Mo (You Are My God).
+
+Changed (same presentation id): Joy Overflows in My Heart; Oluwa Ma Seun O (Lord, I Will Give You Thanks); Onwere Ihe Omere Mu (There Is Something He Did for Me); Onye Na Eme Mma (The One Who Does Good); Ekwueme, Ekwueme; Praise the Lord, Praise His Holy Name; Jehovah Reigns (Jehovah Eh Eh); Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide); You Are the Great I AM (So Mighty Are Your Works). "Jehovah Eh Eh" is renamed "Jehovah Reigns (Jehovah Eh Eh)". Otega, Oghene Tega was already as the list sings it and is used unchanged. Old files in out/batch-40/replaced.
+
+**You Are Good (Your Mercy Is Forever)**
+- Confirm: Intro taken from the list's heading: does the leader sing "You are good, you are good" before the chorus?
+
+**Lion Essien Judah**
+- Confirm: The list gives no English meaning for the Efik line. Add one?
+
+**Joy Overflows in My Heart**
+- Confirm: "Let there be praise" is all the list gives for the call. Is there more to it?
+
+**Emi O Mo (I Don't Know)**
+- Confirm: Yoruba spelling as in the list's lyrics, no tone marks. Confirm or correct.
+
+**Oluwa Ma Seun O (Lord, I Will Give You Thanks)**
+- Confirm: The list's meaning is "thank you Lord"; the library's "Lord, I will give You thanks" was kept. Fine?
+- Confirm: "Aye omi ... ayo!" in the list's heading is not on the slides (only in the notes). Should it be?
+
+**Onwere Ihe Omere Mu (There Is Something He Did for Me)**
+- Confirm: The list writes "M ji asi Ya nara ekele"; the library has "Nji asi Ya nara ekele" (same words, kept).
+
+**Onye Na Eme Mma (The One Who Does Good)**
+- Confirm: "Otimbodombo" spelled as in the list; no meaning given.
+- Confirm: "Chineke idi mma" kept as in the library (the list writes "idinma" and "idi nma").
+
+**Ole Igwe (Heaven Is the Better Place)**
+- Confirm: Igbo spelling as in the list's lyrics, no tone marks. Confirm or correct.
+- Confirm: Part names: the first block as Chorus, the second (Okaka Igwe...) as Verse 1. Right?
+
+**Ekwueme, Ekwueme**
+- Confirm: The heading says "Eze no God like you"; the lyrics and the library say "no one like You" (kept).
+
+**Omnipotent God (Seated upon the Throne)**
+- Confirm: Made from the list only. Is this the same song as the library's "Omnipotent God", with other words?
+
+**Oh Lord, I Am Very Grateful**
+- Confirm: Made from the list only. Is there a verse as well?
+
+**Ovie Mare Jirowhe (O King, We Are Praising You)**
+- Confirm: Urhobo spelling as in the list's lyrics. Confirm or correct.
+
+**If I Dey Count (Uncountable)**
+- Confirm: "Wey God dey do" for the list's "We God dey do": right?
+
+**Jehovah Reigns (Jehovah Eh Eh)**
+- Confirm: "Jehovah reigns" as in the library (the list writes "Jehovah reign" and "Jehovah reigh").
+
+**Ibuchi Mo (You Are My God)**
+- Confirm: Igbo spelling as in the list, no tone marks ("Ibu Chimo, ibu Chim" and "I bu Chi m" both kept as typed). Confirm or correct.
+- Confirm: Last line's meaning changed from "You're my King" to "You're my God": right?
+
+**Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide)**
+- Confirm: The meaning given for the new verse is "You are the great iroko tree that cannot be burnt down" (kept), but "achara" is elephant grass. Should the meaning say that?
+
+**You Are the Great I AM (So Mighty Are Your Works)**
+- Confirm: The list writes "turing around doing good" (as "Ebube Dike (Glorious Warrior)" does); this song's copy says "going around doing good" (kept).
+- Confirm: The library has this song twice: "You Are the Great I AM (So Mighty Are Your Works)" and "Ebube Dike (Glorious Warrior)". The playlist uses the first. Merge them later?

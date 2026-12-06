@@ -2,32 +2,34 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "praise-preview",
+      "name": "control-test",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "tools/control_test.py",
+        "8795"
+      ],
+      "port": 8795
+    },
+    {
+      "name": "lookbook",
       "runtimeExecutable": "python",
       "runtimeArgs": [
         "-I",
-        "preview/serve.py"
+        "tools/serve_dev.py",
+        "8796",
+        "C:\\Users\\tochy\\AppData\\Local\\Packages\\Claude_pzs8sxrjxfjjc\\LocalCache\\Local\\PraiseLyrics\\dev-3.12\\web",
+        "Praise Lyrics 3.12 looks"
+      ],
+      "port": 8796
+    },
+    {
+      "name": "recordings",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-I",
+        "tools/serve_recordings.py"
       ],
       "port": 8840
-    },
-    {
-      "name": "transitions-310",
-      "runtimeExecutable": "python",
-      "runtimeArgs": [
-        "-I",
-        "preview/serve_dev.py",
-        "8799"
-      ],
-      "port": 8799
-    },
-    {
-      "name": "control-311",
-      "runtimeExecutable": "python",
-      "runtimeArgs": [
-        "preview/control_3_11.py",
-        "8798"
-      ],
-      "port": 8798
     }
   ]
 }

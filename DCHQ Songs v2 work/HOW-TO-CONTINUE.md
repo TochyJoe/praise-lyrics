@@ -152,3 +152,17 @@ The user asked for ALL the songs, completely. So, in this order:
   the API: POST /v1/playlists {"name", "type": "playlist"}, then PUT /v1/playlist/<uuid> with
   [{"id": {"uuid": <song uuid from /v1/library>, "name", "index"}, "type": "presentation", "is_hidden": false, "is_pco": false}].
   ProPresenter saved the file at once, with each item linked to its .pro path. The API has no way to pick an arrangement per item.
+
+## 6 Dec 2026 ~03:30: praise lists for Sunday 6 Dec (batch 40)
+- The user's two lists are service-list-2026-12-06.txt. batch40.py holds every song (new ones from the list; updates start
+  from the song's own batch JSON, checked against the library file's words first), writes batch-40.json, and with
+  --build / --install builds out/batch-40 and installs (new: never over a file; updates: only if the library file still
+  equals its out/ copy, backed up to out/batch-40/replaced). keep_id keeps each updated song's presentation id.
+- verify_list.py now also reads "v2:<file>.pro" sources (a song already in DCHQ Songs v2, from disk) for updates.
+- build_v2.py has a colour for the new part name "Call/Response" (Praise Lyrics reads "response" as a chorus-like part).
+- A rename (Jehovah Eh Eh -> Jehovah Reigns (Jehovah Eh Eh)): the old file is removed first, then the new name written
+  3 s later, so ProPresenter never sees one id twice. ProPresenter picked it up by itself; /v1/library listed it at once.
+- The v2 library id was 51ada3c3-c48f-42e0-aadf-ab82caaf895d on 6 Dec (it changes; read /v1/libraries first).
+- Playlists: the same PUT /v1/playlist/<id> as batch 39. Both playlists already existed (saved empty at 03:23 on 6 Dec), so
+  only PUT was needed. ProPresenter saved Playlists\Library at once (03:42).
+- Two songs were last built in out/fixed-notes (27 Nov slide-loss fix), not out/batch-N: the "built" path for those points there.

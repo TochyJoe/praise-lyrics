@@ -28,15 +28,19 @@ function crop(px, w, h) {
 }
 
 let queue = Promise.resolve();
+// 3.12: nothing is measured or drawn before the fonts have arrived, so every strip lays the words out alike; the last
+// news from the app waits and is taken in with its own time
+let fontsIn = false, waiting = null;
+const take = m => { engine.setConfig(m.state.cfg); fit(); engine.setMusic(m.state.music); engine.setSlide(m.state.slide, m.now); };
+PraiseEngine.loadFonts().then(() => { fontsIn = true; if (waiting) { take(waiting); waiting = null; } });
 onmessage = e => {
   const m = e.data;
   if (m.state) {
-    engine.setConfig(m.state.cfg);
-    fit();
-    engine.setMusic(m.state.music);
-    engine.setSlide(m.state.slide, m.now);
+    if (!fontsIn) { waiting = m; return; }
+    take(m);
     return;
   }
+  if (!fontsIn) { postMessage({ busy: true }); return; }
   engine.render(g, m.now);
   const c = crop(new Uint32Array(g.getImageData(0, 0, engine.W, rows).data.buffer), engine.W, rows);
   const url = `/frame?w=${engine.W}&h=${engine.H}&n=${m.n}&parts=${parts}&top=${top}&rows=${rows}&x=${c.x}&y=${c.y}&cw=${c.w}&ch=${c.h}&b=${engine.busy ? 1 : 0}&t=${Math.round(m.now)}`;

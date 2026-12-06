@@ -4,248 +4,342 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Praise Lyrics</title>
+<link rel="icon" href="/icon.png">
 <style>
+/* Praise Lyrics control page, 3.13. One calm dark surface; gold marks what is chosen and what is on the wall. */
 :root {
-  --bg: #0c0e12; --card: #15181e; --well: #0f1116; --line: #242933; --line2: #313744;
-  --text: #eef0f4; --mute: #8c94a3; --gold: #f5c22b; --ink: #1b1603;
-  --ok: #34d399; --warn: #fbbf24; --bad: #f87171; --r: 14px;
+  --bg: #0a0c10; --s1: #111419; --s2: #171b22; --s3: #1e232c; --line: #232833; --line2: #2f3542;
+  --text: #eceef3; --mute: #8e96a6; --faint: #5d6575;
+  --gold: #f5c22b; --gold2: #ffd65a; --ink: #1b1603; --goldbg: rgba(245, 194, 43, .09);
+  --ok: #34d399; --warn: #fbbf24; --bad: #f87171; --live: #ff4d4d;
+  --r: 16px; --r2: 11px;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--text); }
-body { font: 15px/1.4 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+body { font: 14.5px/1.45 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
 [hidden] { display: none !important; }
+:focus-visible { outline: 2px solid #7db7ff; outline-offset: 2px; }
 
-/* top bar */
-header { position: sticky; top: 0; z-index: 10; background: rgba(12, 14, 18, .94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
-.bar { max-width: 1480px; margin: 0 auto; padding: 10px 18px; display: flex; align-items: center; gap: 12px 18px; flex-wrap: wrap; }
-.brand { font: 700 23px/1 Bahnschrift, "Segoe UI", sans-serif; font-stretch: condensed; letter-spacing: .01em; white-space: nowrap; }
-.tabs { display: flex; gap: 2px; background: var(--well); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
-.tabs button { border: 0; background: none; min-height: 34px; padding: 0 18px; border-radius: 999px; color: var(--mute); font-weight: 600; cursor: pointer; }
+/* ---------- top bar ---------- */
+header { position: sticky; top: 0; z-index: 20; background: rgba(10, 12, 16, .9); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.bar { max-width: 1560px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 14px 22px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 11px; white-space: nowrap; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.brand b { font: 700 19px/1 "Segoe UI Variable Display", "Segoe UI", sans-serif; letter-spacing: -.01em; }
+.brand small { color: var(--faint); font-size: 12px; font-weight: 600; margin-left: 2px; }
+.tabs { display: flex; gap: 2px; background: var(--s1); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.tabs button { border: 0; background: none; min-height: 34px; padding: 0 20px; border-radius: 999px; color: var(--mute); font-weight: 600; }
+.tabs button:hover { color: var(--text); }
 .tabs button[aria-selected=true] { background: var(--text); color: var(--bg); }
-.pills { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
-.pill { display: flex; align-items: center; gap: 7px; padding: 6px 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); font-size: 13px; color: var(--mute); white-space: nowrap; cursor: default; }
-.pill b { color: var(--text); font-weight: 600; }
-.dot { width: 9px; height: 9px; border-radius: 50%; background: #4a515e; flex: none; }
-.dot.ok { background: var(--ok); box-shadow: 0 0 8px rgba(52, 211, 153, .55); }
-.dot.warn { background: var(--warn); }
-.dot.bad { background: var(--bad); }
-.banner { max-width: 1480px; margin: 12px auto 0; padding: 12px 16px; border-radius: 12px; background: #3d1813; border: 1px solid var(--bad); color: #ffe2dd; font-weight: 600; }
+.status { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto; }
+.chip { display: flex; align-items: center; gap: 8px; padding: 6px 12px 6px 10px; border-radius: 999px; background: var(--s1); border: 1px solid var(--line); font-size: 13px; white-space: nowrap; }
+.chip:hover { border-color: var(--line2); background: var(--s2); }
+.chip b { font-weight: 600; }
+.chip span { color: var(--mute); }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #4a515e; flex: none; }
+.dot.ok { background: var(--ok); box-shadow: 0 0 0 3px rgba(52, 211, 153, .16); }
+.dot.warn { background: var(--warn); box-shadow: 0 0 0 3px rgba(251, 191, 36, .14); }
+.dot.bad { background: var(--bad); box-shadow: 0 0 0 3px rgba(248, 113, 113, .16); animation: pulse 1.6s infinite; }
+@keyframes pulse { 50% { opacity: .45; } }
+.power { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: var(--s1); display: grid; place-items: center; color: var(--mute); }
+.power:hover { color: var(--bad); border-color: rgba(248, 113, 113, .5); }
+.banner { max-width: 1520px; margin: 12px auto 0; padding: 12px 16px; border-radius: 12px; background: #3a1712; border: 1px solid var(--bad); color: #ffe2dd; font-weight: 600; }
 
-/* layout */
-main { max-width: 1480px; margin: 0 auto; padding: 16px 18px 40px; }
-.live { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(320px, 1fr); grid-template-areas: "prev ctrl" "test ctrl"; gap: 16px; align-items: start; }
-#cardPrev { grid-area: prev; } #ctrl { grid-area: ctrl; } #cardTest { grid-area: test; }
-.col { display: grid; gap: 16px; min-width: 0; }
-.setup { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 16px; align-items: start; }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; min-width: 0; }
-h2 { margin: 0 0 12px; font-size: 12px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: var(--mute); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-h2 em { font-style: normal; text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--gold); }
+/* ---------- layout ---------- */
+main { max-width: 1560px; margin: 0 auto; padding: 18px 20px 48px; }
+.live { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(360px, 1fr); gap: 18px; align-items: start; }
+.stack { display: grid; gap: 18px; min-width: 0; }
+.card { background: var(--s1); border: 1px solid var(--line); border-radius: var(--r); padding: 18px; min-width: 0; }
+.ch { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
+.ch h2 { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
+.ch .meta { margin-left: auto; font-size: 13px; color: var(--gold); font-weight: 600; text-align: right; }
+.sub { margin: 20px 0 10px; font-size: 13px; font-weight: 600; color: var(--mute); display: flex; align-items: center; gap: 10px; }
+.sub::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 
-/* preview */
-.stage { position: relative; aspect-ratio: 10 / 3; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: #07080b; }
-.stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; color-scheme: light; }
-.stage[data-bg=grid] { background: repeating-conic-gradient(#2f343e 0 25%, #23272f 0 50%) 0 0 / 32px 32px; }
-.stage[data-bg=bright] { background: linear-gradient(120deg, #ffe66d, #ff8fb1 40%, #8be9ff 75%, #fff); }
-.stage[data-bg=busy] { background: conic-gradient(from 0deg at 50% 60%, #ff2e63, #ffb400, #00d27f, #0aa2ff, #a02bff, #ff2e63); }
-.bgs { display: flex; gap: 6px; align-self: center; }
-.bgs button { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .55); padding: 0; cursor: pointer; }
-.bgs button[aria-pressed=true] { border-color: #fff; box-shadow: 0 0 0 2px rgba(0, 0, 0, .5); }
+/* ---------- the wall preview ---------- */
+.stagebar { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.onair { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border-radius: 6px; font: 700 11.5px/1 "Segoe UI", sans-serif; letter-spacing: .12em; background: var(--s3); color: var(--faint); }
+.onair i { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.onair.on { background: rgba(255, 77, 77, .14); color: var(--live); }
+.onair.on i { animation: pulse 1.4s infinite; }
+.stagebar .lbl { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
+.bgs { display: flex; gap: 6px; margin-left: auto; align-items: center; }
+.bgs > span { font-size: 12px; color: var(--faint); margin-right: 4px; }
+.bgs button { width: 18px; height: 18px; border-radius: 50%; border: 2px solid rgba(255, 255, 255, .35); padding: 0; }
+.bgs button[aria-pressed=true] { border-color: #fff; box-shadow: 0 0 0 2px rgba(0, 0, 0, .6); }
 .bgs [data-bg=dark] { background: #07080b; }
 .bgs [data-bg=grid] { background: repeating-conic-gradient(#666 0 25%, #333 0 50%) 0 0 / 8px 8px; }
 .bgs [data-bg=bright] { background: linear-gradient(120deg, #ffe66d, #8be9ff); }
 .bgs [data-bg=busy] { background: conic-gradient(#ff2e63, #ffb400, #00d27f, #0aa2ff, #ff2e63); }
-.now { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 12px; min-height: 24px; }
-.now b { font-size: 18px; font-weight: 700; }
-.now span { color: var(--mute); }
-.now .sep::before { content: "·"; margin-right: 10px; color: var(--line2); }
-.chip { margin-left: auto; padding: 3px 10px; border-radius: 999px; background: var(--well); border: 1px solid var(--line); font-size: 13px; color: var(--text) !important; font-weight: 600; }
+.stage { position: relative; aspect-ratio: 10 / 3; border-radius: 12px; overflow: hidden; background: #050608; box-shadow: 0 0 0 1px var(--line2), 0 18px 40px rgba(0, 0, 0, .35); }
+.stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; color-scheme: light; }
+.stage[data-bg=grid] { background: repeating-conic-gradient(#2f343e 0 25%, #23272f 0 50%) 0 0 / 32px 32px; }
+.stage[data-bg=bright] { background: linear-gradient(120deg, #ffe66d, #ff8fb1 40%, #8be9ff 75%, #fff); }
+.stage[data-bg=busy] { background: conic-gradient(from 0deg at 50% 60%, #ff2e63, #ffb400, #00d27f, #0aa2ff, #a02bff, #ff2e63); }
+.now { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 14px; min-height: 30px; }
+.now b { font-size: 19px; font-weight: 700; letter-spacing: -.01em; }
+.now .tagx { padding: 4px 10px; border-radius: 999px; background: var(--s3); color: var(--mute); font-size: 13px; font-weight: 600; }
+.now .mode { margin-left: auto; padding: 5px 12px; border-radius: 999px; background: var(--goldbg); color: var(--gold); border: 1px solid rgba(245, 194, 43, .35); font-size: 13px; font-weight: 700; }
+.testrow { display: flex; gap: 8px; flex-wrap: wrap; }
+.testrow input { flex: 1 1 220px; min-width: 0; }
 
-/* controls */
-.seg { display: flex; gap: 4px; padding: 4px; background: var(--well); border: 1px solid var(--line); border-radius: 12px; }
-.seg button { flex: 1 1 0; min-width: 0; border: 0; background: none; color: var(--mute); border-radius: 9px; min-height: 40px; padding: 0 8px; font-weight: 600; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.seg button:hover { color: var(--text); background: #1d212a; }
-.seg button[aria-pressed=true] { background: var(--gold); color: var(--ink); }
-.seg.lg button { min-height: 58px; font-size: 18px; }
-.seg.sections { display: grid; grid-template-columns: 1.3fr 1fr 1fr; }
-.seg.sections button { white-space: normal; line-height: 1.15; font-size: 17px; }
-.seg.sections button[value=auto] { grid-column: 1 / -1; min-height: 40px; font-size: 15px; }
-.hand { margin-top: 8px; }
-.hand .btn[aria-pressed=true] { background: var(--gold); border-color: var(--gold); color: var(--ink); }
-.introNow { margin-top: 8px; color: var(--gold); font-size: 13px; font-weight: 600; }
-.btn { min-height: 44px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line2); background: #1f232c; font-weight: 600; cursor: pointer; }
-.btn:hover { background: #272c37; }
+/* ---------- buttons, fields, switches ---------- */
+.btn { min-height: 42px; padding: 0 16px; border-radius: var(--r2); border: 1px solid var(--line2); background: var(--s3); font-weight: 600; white-space: nowrap; }
+.btn:hover { background: #262c37; }
 .btn:active { transform: translateY(1px); }
 .btn:disabled { opacity: .35; cursor: not-allowed; transform: none; }
 .btn.gold { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.btn.gold:hover { background: var(--gold2); }
+.btn.danger { background: #3a1712; border-color: rgba(248, 113, 113, .55); color: #ffd9d3; }
+.btn[aria-pressed=true] { background: var(--goldbg); border-color: var(--gold); color: var(--gold); }
 .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .row > .btn { flex: 1 1 0; }
-.field { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 10px; align-items: center; margin-top: 12px; }
-.field > span { color: var(--mute); font-size: 14px; }
-.field output { font-variant-numeric: tabular-nums; color: var(--text); min-width: 44px; text-align: right; }
-.slider { display: flex; gap: 10px; align-items: center; }
-select, input[type=text], input[type=number], textarea { width: 100%; background: var(--well); border: 1px solid var(--line2); border-radius: 10px; padding: 9px 11px; }
+input[type=text], input[type=number], select, textarea { width: 100%; background: var(--bg); border: 1px solid var(--line2); border-radius: var(--r2); padding: 10px 12px; }
 select { cursor: pointer; }
-textarea { resize: vertical; }
 input[type=range] { width: 100%; accent-color: var(--gold); }
-:focus-visible { outline: 2px solid #7db7ff; outline-offset: 2px; }
-.hint { margin-top: 10px; color: var(--mute); font-size: 13px; }
-.dim { opacity: .45; }
-
-/* switches */
-.sw { display: flex; align-items: center; gap: 12px; margin-top: 12px; cursor: pointer; user-select: none; }
+.field { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 12px; }
+.field > span:first-child { color: var(--mute); }
+.field output { font-variant-numeric: tabular-nums; min-width: 48px; text-align: right; }
+.pair { display: flex; gap: 10px; align-items: center; }
+.seg { display: flex; gap: 4px; padding: 4px; background: var(--bg); border: 1px solid var(--line); border-radius: 13px; }
+.seg button { flex: 1 1 0; min-width: 0; border: 0; background: none; color: var(--mute); border-radius: 9px; min-height: 38px; padding: 0 10px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.seg button:hover { color: var(--text); background: var(--s2); }
+.seg button[aria-pressed=true] { background: var(--gold); color: var(--ink); }
+.sw { display: flex; align-items: center; gap: 12px; margin-top: 14px; cursor: pointer; user-select: none; position: relative; }
 .sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
-.sw i { width: 42px; height: 24px; border-radius: 999px; background: #2a2f3a; position: relative; flex: none; transition: background .15s; }
-.sw i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%; background: #cfd4dc; transition: transform .15s; }
+.sw i { width: 40px; height: 23px; border-radius: 999px; background: #2a303b; position: relative; flex: none; transition: background .15s; }
+.sw i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 17px; height: 17px; border-radius: 50%; background: #cfd4dc; transition: transform .15s; }
 .sw input:checked + i { background: var(--gold); }
-.sw input:checked + i::after { transform: translateX(18px); background: var(--ink); }
+.sw input:checked + i::after { transform: translateX(17px); background: var(--ink); }
 .sw input:focus-visible + i { outline: 2px solid #7db7ff; outline-offset: 2px; }
+.note { margin-top: 10px; color: var(--mute); font-size: 13px; }
 
-/* wall on/off */
+/* ---------- picture tiles: every choice shows what it gives ---------- */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 12px; }
+.tiles.wide { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+.tiles.small { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.tile { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 8px 8px 10px; border-radius: 14px; border: 1px solid var(--line); background: var(--s2); text-align: left; transition: border-color .12s, background .12s, transform .12s; min-width: 0; }
+.tile:hover { border-color: var(--line2); background: var(--s3); transform: translateY(-1px); }
+.tile .th { position: relative; display: block; width: 100%; aspect-ratio: 10 / 3; border-radius: 9px; overflow: hidden; background: #05060a; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .05); }
+.tile .th canvas, .tile .th img, .tile .th svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: cover; }
+.tile .th.wait::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .06) 50%, transparent 70%) 0 0 / 220% 100%; animation: shimmer 1.3s infinite linear; }
+@keyframes shimmer { to { background-position: -220% 0; } }
+.tile .nm { display: flex; align-items: center; gap: 8px; padding: 0 4px; font-weight: 600; }
+.tile .tag { margin-left: auto; font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--faint); text-transform: uppercase; white-space: nowrap; }
+.tile .play { position: absolute; left: 8px; top: 8px; padding: 3px 7px; border-radius: 6px; background: rgba(0, 0, 0, .6); color: #fff; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; opacity: 0; transition: opacity .15s; pointer-events: none; }
+.tile:hover .play, .tile:focus-visible .play { opacity: 1; }
+.tile .move { position: absolute; right: 8px; bottom: 8px; width: 30px; height: 30px; border-radius: 8px; background: rgba(0, 0, 0, .62); display: grid; place-items: center; }
+.tile .th .move svg { position: static; width: 20px; height: 20px; }
+.tile[aria-pressed=true] { border-color: var(--gold); background: var(--goldbg); box-shadow: 0 0 0 1px var(--gold); }
+.tile[aria-pressed=true] .nm { color: var(--gold); }
+.tile[aria-pressed=true]::after, .part[aria-pressed=true]::after, .tog[aria-pressed=true]::after { content: ""; position: absolute; right: 14px; top: 14px; width: 22px; height: 22px; border-radius: 50%; background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%231b1603' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 15px no-repeat; box-shadow: 0 2px 8px rgba(0, 0, 0, .45); }
+.tile .auto { position: absolute; inset: 0; display: grid; place-items: center; background: linear-gradient(180deg, rgba(5, 6, 10, .2), rgba(5, 6, 10, .6)); font: 800 15px/1 "Segoe UI", sans-serif; letter-spacing: .22em; color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, .8); }
+.pic { display: block; width: 100%; height: 100%; }
+
+/* service parts and the two wall switches (Live) */
+.parts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.part, .tog { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 12px; border-radius: 14px; border: 1px solid var(--line); background: var(--s2); text-align: left; }
+.part:hover, .tog:hover { border-color: var(--line2); background: var(--s3); }
+.part .th, .tog .th { display: block; aspect-ratio: 10 / 3; border-radius: 8px; overflow: hidden; background: #05060a; }
+.part b, .tog b { font-size: 15.5px; padding: 0 2px; }
+.part[aria-pressed=true], .tog[aria-pressed=true] { border-color: var(--gold); background: var(--goldbg); box-shadow: 0 0 0 1px var(--gold); }
+.part[aria-pressed=true] b, .tog[aria-pressed=true] b { color: var(--gold); }
+.part[aria-pressed=true]::after, .tog[aria-pressed=true]::after { right: 16px; top: 16px; width: 20px; height: 20px; background-size: 14px; }
 .toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.tog { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; padding: 14px; min-height: 76px; border-radius: 12px; border: 1px solid var(--line2); background: var(--well); cursor: pointer; text-align: left; }
-.tog span { color: var(--mute); font-size: 13px; font-weight: 600; }
-.tog b { font-size: 20px; }
-.tog[aria-pressed=true] { border-color: var(--gold); background: rgba(245, 194, 43, .1); }
-.tog[aria-pressed=true] b { color: var(--gold); }
+.tog .st { position: absolute; right: 14px; bottom: 13px; font-size: 11.5px; font-weight: 800; letter-spacing: .08em; color: var(--faint); }
+.tog[aria-pressed=true] .st { color: var(--gold); }
+.tog[aria-pressed=false] .th { opacity: .4; filter: grayscale(1); }
+.hand { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.hand .btn { flex: 1 1 auto; }
+.introNow { margin-top: 10px; color: var(--gold); font-size: 13px; font-weight: 600; }
 
 /* tempo */
-.tempo { display: flex; align-items: center; gap: 12px; }
-.bpm { font: 700 54px/1 Bahnschrift, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; }
-.bpm small { font: 600 13px "Segoe UI"; color: var(--mute); margin-left: 4px; }
+.tempo { display: flex; align-items: center; gap: 14px; }
+.bpm { font: 700 52px/1 Bahnschrift, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
+.bpm small { font: 600 13px "Segoe UI", sans-serif; color: var(--mute); margin-left: 6px; letter-spacing: 0; }
 .beats { display: flex; gap: 8px; margin-left: auto; }
-.beats i { width: 16px; height: 16px; border-radius: 50%; background: #2a2f3a; }
+.beats i { width: 15px; height: 15px; border-radius: 50%; background: #262b35; }
 .beats i.on { background: var(--text); }
-.beats i.on:first-child { background: var(--gold); }
-#tap { width: 100%; min-height: 84px; font-size: 22px; margin-top: 12px; }
-.small { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 10px; }
-.small .btn { min-height: 40px; padding: 0; }
+.beats i.on:first-child { background: var(--gold); box-shadow: 0 0 12px rgba(245, 194, 43, .6); }
+#tap { width: 100%; min-height: 76px; font-size: 22px; margin-top: 14px; border-radius: 14px; touch-action: manipulation; }
+.fine { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-top: 8px; }
+.fine .btn { min-height: 38px; padding: 0; }
+
+/* energy scale */
+.energy { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.energy button { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 12px 6px 10px; border-radius: 12px; border: 1px solid var(--line); background: var(--s2); color: var(--mute); font-weight: 600; font-size: 13px; }
+.energy button:hover { background: var(--s3); color: var(--text); }
+.energy button[aria-pressed=true] { border-color: var(--gold); background: var(--goldbg); color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.lvl { display: flex; align-items: flex-end; gap: 3px; height: 26px; }
+.lvl i { width: 7px; border-radius: 2px; background: #2a303b; }
 
 /* meters */
-.meter { display: grid; grid-template-columns: 84px 1fr 64px; gap: 10px; align-items: center; margin-top: 10px; font-size: 13px; color: var(--mute); }
-.meter .track { height: 8px; border-radius: 4px; background: #232833; overflow: hidden; }
+.meter { display: grid; grid-template-columns: 90px 1fr 70px; gap: 12px; align-items: center; margin-top: 12px; font-size: 13px; color: var(--mute); }
+.meter .track { height: 8px; border-radius: 4px; background: #222733; overflow: hidden; }
 .meter .track i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--ok), var(--gold)); transition: width .2s; }
 .meter output { text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
-.keys { color: var(--mute); font-size: 13px; line-height: 2; }
-kbd { font: 600 12px/1 "Segoe UI", sans-serif; color: var(--text); border: 1px solid var(--line2); border-bottom-width: 2px; border-radius: 5px; padding: 2px 6px; margin-right: 4px; }
 
-@media (max-width: 980px) {
-  .live { grid-template-columns: minmax(0, 1fr); grid-template-areas: "prev" "ctrl" "test"; }
-  .pills { margin-left: 0; width: 100%; }
+/* setup */
+.setup { columns: 3 360px; column-gap: 18px; }
+.setup > .card { break-inside: avoid; margin-bottom: 18px; }
+.looks { display: grid; gap: 18px; }
+.looks .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; align-items: start; }
+.keys { color: var(--mute); font-size: 13.5px; line-height: 2.2; }
+kbd { font: 600 12px/1 "Segoe UI", sans-serif; color: var(--text); border: 1px solid var(--line2); border-bottom-width: 2px; border-radius: 5px; padding: 2px 6px; margin-right: 5px; background: var(--s2); }
+.names { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px; min-height: 52px; border: 1px solid var(--line2); border-radius: var(--r2); background: var(--bg); cursor: text; }
+.names span { display: inline-flex; align-items: center; gap: 4px; padding: 4px 4px 4px 10px; border-radius: 999px; background: var(--goldbg); border: 1px solid rgba(245, 194, 43, .35); color: var(--gold); font-weight: 600; font-size: 13px; }
+.names span button { border: 0; background: none; color: var(--gold); opacity: .7; padding: 0 6px; font-size: 15px; line-height: 1; }
+.names span button:hover { opacity: 1; }
+.names input { flex: 1; min-width: 140px; border: 0 !important; background: none !important; padding: 4px !important; }
+.names input:focus { outline: none; }
+
+/* stop dialog and the page when the app is gone */
+dialog { border: 1px solid var(--line2); border-radius: 18px; background: var(--s1); color: var(--text); padding: 24px; max-width: 420px; box-shadow: 0 30px 80px rgba(0, 0, 0, .6); }
+dialog::backdrop { background: rgba(0, 0, 0, .6); backdrop-filter: blur(3px); }
+dialog h3 { margin: 0 0 8px; font-size: 18px; }
+dialog p { margin: 0 0 20px; color: var(--mute); }
+.gone { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; background: rgba(10, 12, 16, .94); backdrop-filter: blur(6px); text-align: center; }
+.gone div { max-width: 460px; padding: 30px; }
+.gone img { width: 64px; height: 64px; border-radius: 14px; margin-bottom: 14px; }
+.gone h3 { margin: 0 0 8px; font-size: 22px; }
+.gone p { margin: 0; color: var(--mute); }
+
+@media (max-width: 1100px) {
+  .live { grid-template-columns: minmax(0, 1fr); }
+  .looks .two { grid-template-columns: minmax(0, 1fr); }
+  .status { margin-left: 0; width: 100%; }
 }
-@media (max-width: 520px) {
+@media (max-width: 560px) {
   .bar, main { padding-left: 12px; padding-right: 12px; }
-  .setup { grid-template-columns: minmax(0, 1fr); }
+  .setup { columns: 1; }
   .field { grid-template-columns: minmax(0, 1fr); gap: 6px; }
-  .seg button { font-size: 13px; padding: 0 4px; }
+  .energy { grid-template-columns: repeat(3, 1fr); }
 }
 </style>
 </head>
 <body>
 <header>
   <div class="bar">
-    <div class="brand">Praise Lyrics</div>
-    <div class="tabs" role="tablist">
-      <button role="tab" id="tabLive" aria-selected="true" data-view="live">Live</button>
-      <button role="tab" id="tabSetup" aria-selected="false" data-view="setup">Setup</button>
+    <div class="brand"><img src="/icon.png" alt=""><b>Praise Lyrics</b><small id="ver"></small></div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-view="live">Live</button>
+      <button role="tab" aria-selected="false" data-view="looks">Looks</button>
+      <button role="tab" aria-selected="false" data-view="setup">Setup</button>
+    </nav>
+    <div class="status">
+      <button class="chip" id="cPP" data-goto="cardPP"><span class="dot"></span><b>ProPresenter</b><span></span></button>
+      <button class="chip" id="cRS" data-goto="cardRS"><span class="dot"></span><b>Resolume</b><span></span></button>
+      <button class="chip" id="cWall" data-goto="cardScreen"><span class="dot"></span><b>Wall</b><span></span></button>
+      <button class="chip" id="cBand" data-goto="cardBand"><span class="dot"></span><b>Band</b><span></span></button>
     </div>
-    <div class="pills">
-      <div class="pill" id="pPP"><span class="dot"></span><b>ProPresenter</b></div>
-      <div class="pill" id="pRS"><span class="dot"></span><b>Resolume</b><span></span></div>
-      <div class="pill" id="pWall"><span class="dot"></span><b>Wall</b><span></span></div>
-      <div class="pill" id="pBand"><span class="dot"></span><b>Band</b><span></span></div>
-    </div>
+    <button class="power" id="stop" title="Stop Praise Lyrics" aria-label="Stop Praise Lyrics"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.4 6.6a8 8 0 1 0 11.2 0"/></svg></button>
   </div>
 </header>
-<div class="banner" id="old" hidden>Another Praise Lyrics is still running. Close every Praise Lyrics window, then start it again.</div>
+<div class="banner" id="old" hidden>This page belongs to another version of Praise Lyrics. Press F5 to reload it.</div>
 
 <main>
-  <!-- ======================= LIVE ======================= -->
-  <section class="view live" id="live">
-    <div class="card" id="cardPrev">
-      <div class="stage" id="stage" data-bg="dark"><iframe src="/output.html" title="What the wall shows"></iframe></div>
-      <div class="now">
-        <b id="nSong">Nothing on screen</b><span class="sep" id="nPart" hidden></span><span class="sep" id="nLook" hidden></span>
-        <span class="chip" id="nMode">–</span>
-        <span class="bgs" aria-label="Preview background">
-          <button data-bg="dark" aria-pressed="true" title="Preview over dark"></button><button data-bg="grid" aria-pressed="false" title="Preview over transparent"></button><button data-bg="bright" aria-pressed="false" title="Preview over bright"></button><button data-bg="busy" aria-pressed="false" title="Preview over busy"></button>
-        </span>
-      </div>
-    </div>
-    <div class="card" id="cardTest">
-      <h2>Test a line</h2>
-      <textarea id="text" rows="2" placeholder="Type a line to see it on the wall"></textarea>
-      <div class="row" style="margin-top:10px"><button class="btn" id="show">Show</button><button class="btn" id="clear">Clear</button><button class="btn" id="demo">Demo</button></div>
-    </div>
-    <div class="col" id="ctrl">
+  <!-- ============================== LIVE ============================== -->
+  <section class="live" id="live">
+    <div class="stack">
       <div class="card">
-        <h2>Section <em id="modeNow"></em></h2>
-        <div class="seg lg sections" data-key="mode"><button value="call" title="Top line on, big lyrics off (calm worship looks if you switch them on)">Call to Worship</button><button value="praise" title="Big lyrics on, top line off">Praise</button><button value="worship" title="Big lyrics on, top line off">Worship</button><button value="auto" title="Praise or Worship decided by the band; big lyrics on, top line off">Auto: Praise or Worship by the band</button></div>
-        <div class="row hand"><button class="btn" id="toManual" aria-pressed="false" title="The wall fades out over 4 seconds, then Resolume goes to the Manual deck. Pick a section to come back.">Manual (fade out)</button><button class="btn gold" id="skipIntro" hidden title="The section's own background takes over now">Skip intro</button></div>
-        <div class="introNow" id="introNow" hidden></div>
-        <label class="sw"><input type="checkbox" id="intros"><i></i><span>Intro clips when a section starts</span></label>
-        <div class="hint">Each section sets Big lyrics and Top line for you; you can still switch them below. Intros: the DC Angels logo, then (Praise) the hype clip, then the background.</div>
-      </div>
-      <div class="card">
-        <h2>On the wall</h2>
-        <div class="toggles">
-          <button class="tog" id="big"><span>Big lyrics</span><b>On</b></button>
-          <button class="tog" id="top"><span>Top line</span><b>On</b></button>
+        <div class="stagebar"><span class="onair" id="onair"><i></i><span>EMPTY</span></span><span class="lbl">The wall</span>
+          <span class="bgs"><span>Preview over</span><button data-bg="dark" aria-pressed="true" title="Dark"></button><button data-bg="grid" aria-pressed="false" title="Transparent"></button><button data-bg="bright" aria-pressed="false" title="Bright"></button><button data-bg="busy" aria-pressed="false" title="Busy video"></button></span>
         </div>
+        <div class="stage" id="stage" data-bg="dark"><iframe src="/output.html" title="What the wall shows"></iframe></div>
+        <div class="now"><b id="nSong">Nothing on the wall</b><span class="tagx" id="nPart" hidden></span><span class="tagx" id="nLook" hidden></span><span class="mode" id="nMode">–</span></div>
       </div>
       <div class="card">
-        <h2>Tempo <em id="tempoBy"></em></h2>
+        <div class="ch"><h2>Test a line</h2></div>
+        <div class="testrow"><input type="text" id="text" placeholder="Type words to see them on the wall" autocomplete="off"><button class="btn gold" id="show">Show</button><button class="btn" id="clear">Clear</button><button class="btn" id="demo">Demo</button></div>
+      </div>
+      <div class="card">
+        <div class="ch"><h2>Tempo</h2><span class="meta" id="tempoBy"></span></div>
         <div class="tempo"><div class="bpm" id="bpm">120<small>BPM</small></div><div class="beats" id="beats"><i></i><i></i><i></i><i></i></div></div>
         <button class="btn gold" id="tap">Tap</button>
-        <div class="small">
-          <button class="btn" id="slower" title="1 slower">−1</button><button class="btn" id="faster" title="1 faster">+1</button>
-          <button class="btn" id="half" title="Half">½</button><button class="btn" id="double" title="Double">×2</button>
-          <button class="btn" id="one" title="Beat one is now">1</button>
+        <div class="fine"><button class="btn" id="slower" title="One slower">−1</button><button class="btn" id="faster" title="One faster">+1</button><button class="btn" id="half" title="Half as fast">½</button><button class="btn" id="double" title="Twice as fast">×2</button><button class="btn" id="one" title="Beat one is now">1</button></div>
+      </div>
+    </div>
+
+    <div class="stack">
+      <div class="card">
+        <div class="ch"><h2>Part of the service</h2><span class="meta" id="modeNow"></span></div>
+        <div class="parts" data-key="mode">
+          <button class="part" value="call"><span class="th" data-pic="call"></span><b>Call to Worship</b></button>
+          <button class="part" value="praise"><span class="th" data-pic="praise"></span><b>Praise</b></button>
+          <button class="part" value="worship"><span class="th" data-pic="worship"></span><b>Worship</b></button>
+          <button class="part" value="auto"><span class="th" data-pic="auto"></span><b>Auto, by the band</b></button>
+        </div>
+        <div class="hand"><button class="btn" id="toManual" aria-pressed="false">Fade to Manual</button><button class="btn gold" id="skipIntro" hidden>Skip intro</button></div>
+        <div class="introNow" id="introNow" hidden></div>
+        <label class="sw"><input type="checkbox" id="intros"><i></i><span>Intro clip when a part starts</span></label>
+      </div>
+      <div class="card">
+        <div class="ch"><h2>On the wall</h2></div>
+        <div class="toggles">
+          <button class="tog" id="big" aria-pressed="true"><span class="th" data-pic="big"></span><b>Big lyrics</b><span class="st">ON</span></button>
+          <button class="tog" id="top" aria-pressed="false"><span class="th" data-pic="top"></span><b>Top line</b><span class="st">OFF</span></button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ======================= SETUP ======================= -->
-  <section class="view setup" id="setup" hidden>
+  <!-- ============================== LOOKS ============================== -->
+  <section class="looks" id="looks" hidden>
     <div class="card">
-      <h2>Looks</h2>
-      <div class="seg" data-key="family"><button value="mix">Mix</button><button value="classic">Classic</button></div>
-      <label class="field"><span>Energy</span><select data-key="energy"><option value="auto">Auto</option><option value="0">Calm</option><option value="1">Warm</option><option value="2">Hot</option><option value="3">Fire</option><option value="4">Celebration</option></select></label>
-      <label class="field"><span>Praise look</span><select data-key="pattern" id="selPattern"></select></label>
-      <label class="field"><span>Long slides</span><select data-key="layout" id="selLayout"></select></label>
-      <label class="field"><span>Worship look</span><select data-key="wlook" id="selWlook"></select></label>
-      <label class="field"><span>Worship changes</span><select data-key="wTrans" title="How one worship slide gives way to the next. Auto: quiet ones within a part of the song, big ones when it moves to another part"><option value="auto">Auto (11 changes)</option><option value="simple">Simple fade only</option><option value="dissolve">Dissolve</option><option value="rise">Rise</option><option value="drift">Drift</option><option value="zoom">Zoom through</option><option value="curtain">Gold curtain</option><option value="wipe">Gold wipe</option><option value="split">Split open</option><option value="iris">Iris</option><option value="flip">Page turn</option><option value="slats">Slats</option><option value="cascade">Cascade</option></select></label>
-      <div id="classicRows">
-        <label class="field"><span>Style</span><select data-key="style" id="selStyle"></select></label>
-        <label class="field"><span>Font</span><select data-key="font" id="selFont"></select></label>
-        <label class="field"><span>Colour</span><select data-key="palette"><option value="gold">Gold</option><option value="fire">Fire</option><option value="naija">Naija</option><option value="white">White</option></select></label>
-      </div>
-      <div class="hint">Auto chooses by the song, the words and the music.</div>
+      <div class="ch"><h2>Praise looks</h2><span class="meta">Point at a look to see it move</span></div>
+      <div class="tiles" data-key="pattern" id="gPattern"></div>
+      <div class="sub">Energy</div>
+      <div class="energy" data-key="energy" id="gEnergy"></div>
     </div>
-
     <div class="card">
-      <h2>Inside the letters <em id="insideNow"></em></h2>
-      <div class="seg" data-key="inside"><button value="auto">Auto</button><button value="resolume">Resolume loop</button><button value="app">App picture</button></div>
-      <label class="field" id="picRow"><span>Picture</span><select data-key="theme" id="selTheme"></select></label>
-      <label class="field" id="lightRow"><span>Extra light</span><span class="slider"><input type="range" id="letterLight" min="0" max="1" step="0.05"><output></output></span></label>
-      <label class="sw"><input type="checkbox" id="wDark"><i></i><span>Worship: letters only</span></label>
-      <label class="sw"><input type="checkbox" id="dimWall"><i></i><span>Darken around the letters</span></label>
-    </div>
-
-    <div class="card">
-      <h2>Long slides</h2>
-      <div class="seg" data-key="lines"><button value="off">Whole</button><button value="auto">Line by line</button></div>
-      <div id="endRow">
-        <div class="hint">At the end</div>
-        <div class="seg" data-key="linesEnd" style="margin-top:6px"><button value="hold">Hold slide</button><button value="last">Hold line</button><button value="loop">Repeat</button></div>
-        <div class="hint">Click the slide again in ProPresenter to restart.</div>
+      <div class="ch"><h2>Worship looks</h2></div>
+      <div class="tiles" data-key="wlook" id="gWlook"></div>
+      <div class="sub">How one worship slide changes to the next</div>
+      <div class="tiles" data-key="wTrans" id="gTrans"></div>
+      <div class="sub">Verses</div>
+      <div class="tiles wide">
+        <button class="tile" id="wVerseTop" aria-pressed="false"><span class="th" data-pic="versetop"></span><span class="nm">Verses on the top line, choruses big<span class="tag" id="vtState">Off</span></span></button>
       </div>
     </div>
+    <div class="two">
+      <div class="card">
+        <div class="ch"><h2>Long slides</h2></div>
+        <div class="tiles" data-key="layout" id="gLayout"></div>
+        <div class="sub">Show them</div>
+        <div class="tiles small" data-key="lines">
+          <button class="tile" value="off"><span class="th" data-pic="whole"></span><span class="nm">Whole slide</span></button>
+          <button class="tile" value="auto"><span class="th" data-pic="lines"></span><span class="nm">Line by line</span></button>
+        </div>
+        <div id="endRow">
+          <div class="sub">When the last line is sung</div>
+          <div class="tiles small" data-key="linesEnd">
+            <button class="tile" value="hold"><span class="th" data-pic="hold"></span><span class="nm">Hold slide</span></button>
+            <button class="tile" value="last"><span class="th" data-pic="last"></span><span class="nm">Hold last line</span></button>
+            <button class="tile" value="loop"><span class="th" data-pic="loop"></span><span class="nm">Repeat</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="ch"><h2>Inside the letters</h2><span class="meta" id="insideNow"></span></div>
+        <div class="tiles small" data-key="inside" id="gInside"></div>
+        <div id="picRow">
+          <div class="sub">Picture</div>
+          <div class="tiles small" data-key="theme" id="gTheme"></div>
+        </div>
+        <label class="field" id="lightRow"><span>Extra light</span><span class="pair"><input type="range" id="letterLight" min="0" max="1" step="0.05"><output></output></span></label>
+        <label class="sw"><input type="checkbox" id="wDark"><i></i><span>Worship: letters only, the wall goes dark around them</span></label>
+        <label class="sw"><input type="checkbox" id="dimWall"><i></i><span>Darken the wall around the letters</span></label>
+      </div>
+    </div>
+  </section>
 
-    <div class="card">
-      <h2>Band <em id="bandNow"></em></h2>
+  <!-- ============================== SETUP ============================== -->
+  <section class="setup" id="setup" hidden>
+    <div class="card" id="cardBand">
+      <div class="ch"><h2>Band</h2><span class="meta" id="bandNow"></span></div>
       <div class="seg" data-key="music"><button value="off">Off</button><button value="live">Live input</button><button value="rehearsal">Rehearsal</button></div>
       <label class="field" id="devRow"><span>Input</span><select id="musicDevice"></select></label>
       <label class="field" id="fileRow"><span>Recording</span><select id="musicFile"></select></label>
@@ -255,173 +349,426 @@ kbd { font: 600 12px/1 "Segoe UI", sans-serif; color: var(--text); border: 1px s
       <div class="meter"><span>Fullness</span><span class="track"><i id="mEnergy"></i></span><output id="mSteady">–</output></div>
     </div>
 
-    <div class="card">
-      <h2>Resolume</h2>
-      <div class="seg" data-key="resolume"><button value="off">By hand</button><button value="auto">App runs it</button></div>
+    <div class="card" id="cardRS">
+      <div class="ch"><h2>Resolume</h2></div>
+      <div class="seg" data-key="resolume"><button value="off">By hand</button><button value="auto">Praise Lyrics runs it</button></div>
       <div class="row" style="margin-top:12px"><button class="btn" id="rsSetup" style="flex:none">Set up Resolume</button></div>
-      <div class="hint" id="rsdNote"></div>
+      <div class="note" id="rsdNote"></div>
       <label class="sw"><input type="checkbox" id="rsFx"><i></i><span>Effects follow the band</span></label>
       <label class="sw"><input type="checkbox" id="rsStrobe"><i></i><span>Safe strobe at the peak</span></label>
-      <label class="sw"><input type="checkbox" id="introSound"><i></i><span>Intro clips with their sound</span></label>
+      <label class="sw"><input type="checkbox" id="introSound"><i></i><span>Intro clips play their sound</span></label>
     </div>
 
     <div class="card">
-      <h2>Tempo</h2>
-      <div class="seg" data-key="tempo"><button value="tap">Tap</button><button value="music">Band</button><button value="resolume">Resolume</button></div>
-      <div class="seg" data-key="feel" style="margin-top:10px"><button value="straight">Straight</button><button value="triplet">6/8</button></div>
-      <div class="hint" id="rsNote"></div>
+      <div class="ch"><h2>Tempo comes from</h2></div>
+      <div class="seg" data-key="tempo"><button value="tap">Tap</button><button value="music">The band</button><button value="resolume">Resolume</button></div>
+      <div class="seg" data-key="feel" style="margin-top:10px"><button value="straight">Straight (4/4)</button><button value="triplet">6/8</button></div>
+      <div class="note" id="rsNote"></div>
     </div>
 
-    <div class="card">
-      <h2>Screen</h2>
-      <div class="seg" id="screens"><button data-size="2560x768">LED wall</button><button data-size="1920x576">LED light</button><button data-size="1920x1080">16:9</button></div>
-      <label class="field"><span>Width × height</span><span class="slider"><input type="number" id="width" min="640" max="4096" step="2"><input type="number" id="height" min="360" max="2160" step="2"></span></label>
-      <label class="field"><span>Big size</span><span class="slider"><input type="range" id="bigScale" min="0.5" max="1.05" step="0.05"><output></output></span></label>
-      <label class="field"><span>Top line size</span><span class="slider"><input type="range" id="topSize" min="36" max="110" step="2"><output></output></span></label>
-    </div>
-
-    <div class="card">
-      <h2>Names in highlight</h2>
-      <textarea id="names" rows="4"></textarea>
-      <div class="row" style="margin-top:10px"><button class="btn" id="saveNames" style="flex:none">Save</button></div>
-    </div>
-
-    <div class="card">
-      <h2>Connection</h2>
-      <label class="field"><span>ProPresenter</span><span class="slider"><input type="text" id="ppHost" aria-label="Computer"><input type="number" id="ppPort" min="0" max="65535" aria-label="Port" style="max-width:110px"></span></label>
-      <div class="hint">Port 0 finds it by itself.</div>
-    </div>
-
-    <div class="card">
-      <h2>Keys</h2>
-      <div class="keys">
-        <kbd>Space</kbd>tap &nbsp; <kbd>D</kbd>beat one &nbsp; <kbd>B</kbd>big lyrics<br>
-        <kbd>A</kbd>auto look &nbsp; <kbd>1</kbd>–<kbd>9</kbd>pick a look<br>
-        <kbd>R</kbd>auto energy &nbsp; <kbd>[</kbd><kbd>]</kbd>energy down, up
+    <div class="card" id="cardScreen">
+      <div class="ch"><h2>Screen</h2><span class="meta" id="wallNote"></span></div>
+      <div class="tiles small" id="screens">
+        <button class="tile" data-size="2560x768"><span class="th" data-pic="s2560"></span><span class="nm">LED wall<span class="tag">2560×768</span></span></button>
+        <button class="tile" data-size="1920x576"><span class="th" data-pic="s1920"></span><span class="nm">LED, smaller<span class="tag">1920×576</span></span></button>
+        <button class="tile" data-size="1920x1080"><span class="th" data-pic="s169"></span><span class="nm">16:9<span class="tag">1920×1080</span></span></button>
       </div>
+      <label class="field"><span>Width × height</span><span class="pair"><input type="number" id="width" min="640" max="4096" step="2"><input type="number" id="height" min="360" max="2160" step="2"></span></label>
+      <label class="field"><span>Big lyrics size</span><span class="pair"><input type="range" id="bigScale" min="0.5" max="1.05" step="0.05"><output></output></span></label>
+      <label class="field"><span>Top line size</span><span class="pair"><input type="range" id="topSize" min="36" max="110" step="2"><output></output></span></label>
+    </div>
+
+    <div class="card">
+      <div class="ch"><h2>Names in highlight</h2><span class="meta" id="namesNote"></span></div>
+      <div class="names" id="names"><input id="nameIn" placeholder="Add a name, then Enter" autocomplete="off"></div>
+      <div class="row" style="margin-top:12px"><button class="btn gold" id="saveNames" style="flex:none" disabled>Save names</button></div>
+    </div>
+
+    <div class="card" id="cardPP">
+      <div class="ch"><h2>ProPresenter</h2><span class="meta" id="ppNote"></span></div>
+      <label class="field"><span>Computer</span><input type="text" id="ppHost"></label>
+      <label class="field"><span>Port</span><input type="number" id="ppPort" min="0" max="65535"></label>
+      <div class="note">On this computer the port is found by itself. 0 always searches.</div>
+    </div>
+
+    <div class="card">
+      <div class="ch"><h2>Keys</h2></div>
+      <div class="keys">
+        <kbd>Space</kbd>tap the tempo &nbsp; <kbd>D</kbd>beat one is now<br>
+        <kbd>B</kbd>big lyrics on or off &nbsp; <kbd>A</kbd>praise look: Auto<br>
+        <kbd>1</kbd>–<kbd>9</kbd>pick a praise look &nbsp; <kbd>R</kbd>energy: Auto &nbsp; <kbd>[</kbd><kbd>]</kbd>energy down, up
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="ch"><h2>Praise Lyrics</h2><span class="meta" id="aboutVer"></span></div>
+      <div class="note" style="margin-top:0">Start it from the Praise Lyrics icon on the desktop or in the Start menu. What it does is written to the logs folder inside the Praise Lyrics folder.</div>
+      <div class="row" style="margin-top:14px"><button class="btn danger" id="stop2" style="flex:none">Stop Praise Lyrics</button></div>
     </div>
   </section>
 </main>
 
+<dialog id="askStop">
+  <h3>Stop Praise Lyrics?</h3>
+  <p>The lyrics leave the wall until Praise Lyrics is started again from its icon.</p>
+  <div class="row"><button class="btn" id="noStop">Keep running</button><button class="btn danger" id="yesStop">Stop</button></div>
+</dialog>
+<div class="gone" id="gone" hidden><div><img src="/icon.png" alt=""><h3 id="goneH">Praise Lyrics is not running</h3><p id="goneP">Start it from the Praise Lyrics icon on the desktop. This page comes back by itself.</p></div></div>
+
 <script src="/engine.js"></script>
 <script>
-const PAGE_VERSION = '3.11.0';
+const PAGE_VERSION = '3.13.0';
 const $ = id => document.getElementById(id);
 const post = (path, body = {}) => fetch('/api/' + path, { method: 'POST', body: JSON.stringify(body) }).catch(() => {});
 const set = body => post('set', body);
 const E = globalThis.PraiseEngine || {};
 const THEMES = E.THEMES || {};
-
-/* ---------- names ---------- */
-const LOOKS = { drum: 'Drum', answer: 'Answer', flip: 'Flip', wave: 'Wave', clap: 'Clap', echo: 'Echo', stomp: 'Stomp', shout: 'Shout', rise: 'Rise',
-  slam: 'Slam', jump: 'Jump', giant: 'Giant word', stadium: 'Stadium run', drop: 'The drop',
-  columns: 'Columns', ribbons: 'Ribbons', hero: 'Hero word', plain: 'Neat slide', build: 'Build-up',
-  majesty: 'Majesty', horizon: 'Horizon', word: 'One word', rising: 'Rising', stack: 'Stack', holy: 'Holy name', cry: 'Cry-out',
-  lines: 'Line by line',
-  window: 'Window', party: 'Block party', speed: 'Speed', karaoke: 'Karaoke', callresp: 'Call & answer', giantname: 'Giant name', cutbar: 'Cut-out',
-  dropmix: 'The drop', slice: 'Slice', namewall: 'Name wall', posterlong: 'Poster',
-  glowwin: 'Glow window', majgold: 'Majesty gold', risefocus: 'Rising', holymix: 'Holy name',
-  breath: 'Breath', dawn: 'Dawn', bow: 'Bow', lift: 'Lift', depth: 'Depth', cloud: 'Glory', engraved: 'Engraved' };
-const WLOOKS = { ...LOOKS, echo: 'Answer row' };   // the same key is a Classic praise pattern too
-const SETS = {
-  pattern: { mix: ['window', 'party', 'speed', 'karaoke', 'callresp', 'giantname', 'cutbar', 'dropmix', 'slice'],
-    classic: ['drum', 'answer', 'flip', 'wave', 'clap', 'echo', 'stomp', 'shout', 'rise', 'slam', 'jump', 'giant', 'stadium', 'drop'] },
-  layout: { mix: ['posterlong', 'namewall'], classic: ['build', 'columns', 'ribbons', 'hero'] },
-  wlook: { mix: ['breath', 'dawn', 'bow', 'lift', 'depth', 'cloud', 'engraved', 'echo', 'glowwin', 'majgold', 'risefocus', 'holymix'],
-    classic: ['majesty', 'horizon', 'word', 'rising', 'stack', 'holy', 'cry'] },
-};
-const STYLES = [['auto', 'Auto'], ['bold', 'Clean'], ['gold', 'Gold'], ['royal', 'Royal'], ['glow', 'Halo'], ['signboard', 'Poster'], ['sticker', 'Caption'], ['hollow', 'Outline'], ['ankara', 'Ankara']];
 const LEVELS = ['Calm', 'Warm', 'Hot', 'Fire', 'Celebration'];
 
-const fill = (sel, pairs) => {
-  const sig = JSON.stringify(pairs);
-  if (sel.dataset.sig === sig) return;
-  sel.dataset.sig = sig;
-  sel.innerHTML = '';
-  for (const [v, t] of pairs) { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.appendChild(o); }
-};
-fill($('selStyle'), STYLES);
-fill($('selFont'), [['auto', 'Auto'], ...(E.FONT_CHOICES || []).map(f => [f.key, f.name])]);
-fill($('selTheme'), [['auto', 'Auto (two per song)'], ...Object.entries(THEMES).map(([k, t]) => [k, t.name])]);
+/* ---------- the names of the looks ---------- */
+const LOOKS = { giantname: 'Name lockup', window: 'Window', party: 'Block party', cutbar: 'Stencil', shout: 'Shout', callresp: 'Call & answer',
+  karaoke: 'Karaoke', dropmix: 'The drop', speed: 'Speed', slice: 'Slice', posterlong: 'Poster', namewall: 'Name wall', chant: 'Name chant',
+  breath: 'Breath', risefocus: 'Rising', depth: 'Depth', engraved: 'Engraved', echo: 'Answer row', holymix: 'Name lockup', glowwin: 'Letters window',
+  bow: 'Bow', lift: 'Lift', dawn: 'Dawn', cloud: 'Glory', majgold: 'Majesty gold', holyname: 'Holy name', lines: 'Line by line',
+  drum: 'Drum', answer: 'Answer', flip: 'Flip', wave: 'Wave', clap: 'Clap', stomp: 'Stomp', rise: 'Rise', slam: 'Slam', jump: 'Jump',
+  giant: 'Giant word', stadium: 'Stadium run', drop: 'The drop', columns: 'Columns', ribbons: 'Ribbons', hero: 'Hero word', plain: 'Neat slide',
+  build: 'Build-up', majesty: 'Majesty', horizon: 'Horizon', word: 'One word', rising: 'Rising', stack: 'Stack', holy: 'Holy name', cry: 'Cry-out' };
 
-/* ---------- tabs ---------- */
+/* ---------- the previews: each choice drawn by the real engine, small ---------- */
+const P_ = (text, look, x = {}) => ({ text, look, mode: 'praise', theme: 'fire', level: 2, section: 'Chorus', part: 1, count: 1, ...x });
+const W_ = (text, look, x = {}) => ({ text, look, mode: 'worship', theme: 'glory', level: 1, section: 'Chorus', part: 1, count: 1, ...x });
+// [value, name, slide, the moment shown (ms), picture behind, tag]
+const PRAISE = [
+  ['giantname', 'Name lockup', P_('Jesus\nYou are worthy', 'giantname'), 2600, 'fire'],
+  ['window', 'Window', P_('Glory to the Lamb', 'window', { theme: 'ocean' }), 3000, 'ocean'],
+  ['party', 'Block party', P_('You are the Lord\nOf all the earth', 'party', { theme: 'gele' }), 3200, 'gele'],
+  ['cutbar', 'Stencil', P_('We lift\nHim high', 'cutbar', { theme: 'akwete' }), 3600, 'akwete'],
+  ['shout', 'Shout', P_('Lift Him high', 'shout', { theme: 'nebula' }), 2600, 'nebula'],
+  ['callresp', 'Call & answer', P_('Praise the Lord\nPraise the Lord', 'callresp', { theme: 'gangan' }), 3200, 'gangan'],
+  ['karaoke', 'Karaoke', P_('Every praise\nIs to our God', 'karaoke', { theme: 'adire' }), 2400, 'adire'],
+  ['dropmix', 'The drop', P_('Number one\nNo one like You', 'dropmix', { level: 3 }), 3400, 'fire'],
+  ['speed', 'Speed', P_('Jesus is alive', 'speed', { theme: 'nebula' }), 2400, 'nebula', 'By hand'],
+  ['slice', 'Slice', P_('Mighty God', 'slice', { theme: 'gangan' }), 2400, 'gangan', 'By hand'],
+];
+const LAYOUT = [
+  ['posterlong', 'Poster', P_('Everybody wanna be like You\nThey want power and praise like You', 'posterlong'), 3400, 'fire'],
+  ['namewall', 'Name wall', P_('Jesus Jehovah\nEl Shaddai Adonai', 'namewall', { theme: 'glory' }), 3400, 'glory', 'By hand'],
+];
+const WORSHIP = [
+  ['breath', 'Breath', W_('Here I am to worship\nHere I am to bow down', 'breath', { theme: 'nebula' }), 4200, 'nebula'],
+  ['risefocus', 'Rising', W_('Your presence\nFills this place', 'risefocus'), 4200, 'glory'],
+  ['depth', 'Depth', W_('Great is Your\nFaithfulness', 'depth', { theme: 'ocean' }), 4200, 'ocean'],
+  ['engraved', 'Engraved', W_('You are worthy\nYou are worthy', 'engraved'), 4200, 'glory'],
+  ['echo', 'Answer row', W_('Holy, holy, holy\nIs the Lord', 'echo', { theme: 'nebula' }), 4200, 'nebula'],
+  ['holymix', 'Name lockup', W_('Holy is\nThe Lord', 'holymix'), 4000, 'glory'],
+  ['glowwin', 'Letters window', W_('You are worthy', 'glowwin', { theme: 'ocean' }), 4200, 'ocean'],
+  ['bow', 'Bow', W_('We bow down\nAnd worship You', 'bow', { theme: 'nebula' }), 4200, 'nebula'],
+  ['lift', 'Lift', W_('We lift our hands\nTo You', 'lift'), 4200, 'glory'],
+  ['dawn', 'Dawn', W_('You are the light\nOf the world', 'dawn', { theme: 'ocean' }), 4200, 'ocean', 'By hand'],
+  ['cloud', 'Glory', W_('Your glory\nFills the earth', 'cloud'), 4200, 'glory', 'By hand'],
+  ['majgold', 'Majesty gold', W_('King of kings\nLord of lords', 'majgold'), 4200, 'glory', 'By hand'],
+];
+const CHANGES = [['auto', 'Auto (melt in place)'], ['simple', 'Simple fade'], ['dissolve', 'Dissolve'], ['rise', 'Rise'], ['drift', 'Drift'], ['zoom', 'Zoom through']];
+const spec = (value, name, slide, at, bg, tag) => ({ value, name, slides: [[0, slide]], at, bg, tag, loop: at + 1800 });
+// a small sign of the movement on each change, since a still cannot move
+const MOVES = {
+  auto: '<path d="M4 12c3-5 6-5 8 0s5 5 8 0" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>',
+  simple: '<defs><linearGradient id="fd"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><rect x="3" y="6" width="18" height="12" rx="2" fill="url(#fd)"/>',
+  dissolve: '<g fill="#fff"><circle cx="5" cy="7" r="1.6"/><circle cx="11" cy="6" r="1.2" opacity=".7"/><circle cx="17" cy="8" r="1.6"/><circle cx="8" cy="12" r="1.3" opacity=".8"/><circle cx="14" cy="12" r="1.6"/><circle cx="20" cy="13" r="1" opacity=".6"/><circle cx="5" cy="17" r="1.2" opacity=".6"/><circle cx="11" cy="18" r="1.6"/><circle cx="18" cy="17" r="1.3" opacity=".8"/></g>',
+  rise: '<path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+  drift: '<path d="M3 12h16M13 6l6 6-6 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>',
+  zoom: '<path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.4" fill="#fff"/>',
+};
+const changeSpec = ([value, name]) => ({ value, name, move: MOVES[value], cfg: { wTrans: value }, bg: 'ocean', at: 2450, loop: 4600,
+  slides: [[0, W_('Great is Your\nFaithfulness', 'depth', { theme: 'ocean' })], [2200, W_('You are holy\nYou are worthy', 'breath', { theme: 'ocean', section: 'Chorus 2', part: 2 })]] });
+const INSIDE = [
+  { value: 'app', name: 'App picture', slides: [[0, P_('Glory to the Lamb', 'window', { theme: 'gangan' })]], at: 3000, loop: 4800, bg: 'gangan', cfg: { holes: false } },
+  { value: 'resolume', name: 'Resolume loop', slides: [[0, P_('Glory to the Lamb', 'window', { theme: 'gangan' })]], at: 3000, loop: 4800, bg: 'busy', cfg: { holes: true, letterLight: 0.45 } },
+];
+
+const TW = 640, TH = 192, T0 = 1e6;
+const TBASE = { bpm: 124, anchor: 0, feel: 'straight', energy: 'auto', pattern: 'auto', layout: 'auto', style: 'auto', font: 'auto', big: true, top: false,
+  palette: 'white', topSize: 52, bigScale: 1.0, width: TW, height: TH, names: [], family: 'mix', theme: 'auto', wlook: 'auto', wTrans: 'auto', wDark: false, dimWall: true };
+const nap = ms => new Promise(r => setTimeout(r, ms));
+const imgs = {};
+const texImg = k => imgs[k] || (imgs[k] = new Promise(res => { const i = new Image(); i.onload = () => res(i); i.onerror = () => res(null); i.src = `/tex-${k}.jpg`; }));
+let fontsIn = null;
+const fonts = () => fontsIn || (fontsIn = E.loadFonts ? Promise.resolve(E.loadFonts()).catch(() => {}) : Promise.resolve());
+const cfgFor = sp => ({ ...TBASE, names: S ? S.cfg.names : [], ...(sp.cfg || {}) });
+
+function backdrop(g, w, h, bg, pic) {
+  g.fillStyle = '#05060a'; g.fillRect(0, 0, w, h);
+  if (bg === 'busy') {   // stands for Resolume's own moving loop
+    const gr = g.createLinearGradient(0, 0, w, h);
+    gr.addColorStop(0, '#ff2e63'); gr.addColorStop(.35, '#ffb400'); gr.addColorStop(.65, '#00b4d8'); gr.addColorStop(1, '#7b2cff');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+  } else if (pic) { g.globalAlpha = .5; g.drawImage(pic, 0, 0, w, h); g.globalAlpha = 1; }
+}
+/* One still: the slide played from its start up to the moment shown, the way the wall would draw it. */
+async function still(cv, sp) {
+  await fonts();
+  const e = new E.Engine(TW, TH), off = new OffscreenCanvas(TW, TH), g = off.getContext('2d');
+  e.setConfig(cfgFor(sp)); e.restart = false;
+  let id = 1;
+  const mk = s => ({ id: id++, next: '', song: 'Preview', lines: null, ...s });
+  e.setSlide(mk(sp.slides[0][1]), T0 - 30000);           // a moment first, so the pictures inside the letters arrive
+  for (let j = 0; j < 6; j++) e.render(g, T0 - 29900 + j * 40);
+  await nap(160);
+  let si = 0;
+  for (let t = 0, n = 0; t <= sp.at; t += 40, n++) {
+    while (si < sp.slides.length && sp.slides[si][0] <= t) { e.render(g, T0 + sp.slides[si][0] - 1); e.setSlide(mk(sp.slides[si][1]), T0 + sp.slides[si][0]); si++; }
+    e.render(g, T0 + t);
+    if (n % 12 === 11) await nap(8);                       // gentle: the wall is drawn on this computer too
+  }
+  g.clearRect(0, 0, TW, TH); e.render(g, T0 + sp.at);
+  const pic = sp.bg === 'busy' ? null : await texImg(sp.bg), c = cv.getContext('2d');
+  backdrop(c, cv.width, cv.height, sp.bg, pic);
+  c.drawImage(off, 0, 0, cv.width, cv.height);
+}
+/* Pointing at a tile plays its look (or its change) over and over until the pointer leaves. */
+let player = null;
+function play(cv, sp) {
+  stopPlay();
+  const p = { cv, sp, stop: false };
+  player = p;
+  (async () => {
+    await fonts();
+    const pic = sp.bg === 'busy' ? null : await texImg(sp.bg);
+    if (p.stop) return;
+    const e = new E.Engine(TW, TH), off = new OffscreenCanvas(TW, TH), g = off.getContext('2d'), c = cv.getContext('2d');
+    e.setConfig(cfgFor(sp)); e.restart = false;
+    let id = 1, cycle = -1, si = 0, base = 0, last = 0, cleared = false;
+    const mk = s => ({ id: id++, next: '', song: 'Preview', lines: null, ...s });
+    const start = performance.now(), loop = sp.loop;
+    const tick = now => {
+      if (p.stop) return;
+      const el = now - start, k = Math.floor(el / loop), t = el - k * loop;
+      if (k !== cycle) { cycle = k; si = 0; cleared = false; base = T0 + k * loop; }
+      while (si < sp.slides.length && sp.slides[si][0] <= t) { e.setSlide(mk(sp.slides[si][1]), base + sp.slides[si][0]); si++; }
+      if (!cleared && t > loop - 500) { cleared = true; e.setSlide(mk({ ...sp.slides[0][1], text: '' }), base + t); }
+      if (now - last >= 32) {                                // about 30 frames a second is plenty for a preview
+        last = now; g.clearRect(0, 0, TW, TH); e.render(g, base + t);
+        backdrop(c, cv.width, cv.height, sp.bg, pic); c.drawImage(off, 0, 0, cv.width, cv.height);
+      }
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  })();
+}
+function stopPlay() {
+  if (!player) return;
+  const p = player; player = null; p.stop = true;
+  if (p.cv.dataset.done) still(p.cv, p.sp);
+}
+
+/* the tiles of one gallery */
+function tile(sp, auto) {
+  const b = document.createElement('button');
+  b.className = 'tile'; b.value = sp.value;
+  const th = document.createElement('span'); th.className = 'th wait';
+  const cv = document.createElement('canvas'); cv.width = TW; cv.height = TH;
+  th.appendChild(cv);
+  if (auto) { const a = document.createElement('span'); a.className = 'auto'; a.textContent = 'AUTO'; th.appendChild(a); }
+  else { const pl = document.createElement('span'); pl.className = 'play'; pl.textContent = '▶ PLAYING'; th.appendChild(pl); }
+  if (sp.move) { const mv = document.createElement('span'); mv.className = 'move'; mv.innerHTML = `<svg viewBox="0 0 24 24">${sp.move}</svg>`; th.appendChild(mv); }
+  const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = sp.name;
+  if (sp.tag) { const t = document.createElement('span'); t.className = 'tag'; t.textContent = sp.tag; nm.appendChild(t); }
+  b.append(th, nm);
+  b._sp = sp; b._cv = cv;
+  if (!auto) {
+    b.addEventListener('pointerenter', () => { if (cv.dataset.done) play(cv, sp); });
+    b.addEventListener('pointerleave', () => { if (player && player.cv === cv) stopPlay(); });
+  }
+  return b;
+}
+function gallery(id, specs, autoName) {
+  const el = $(id), out = [];
+  if (autoName) { const a = tile({ value: 'auto', name: autoName }, true); el.appendChild(a); out.push(a); }
+  for (const sp of specs) { const t = tile(sp); el.appendChild(t); out.push(t); }
+  return out;
+}
+const G = {
+  pattern: gallery('gPattern', PRAISE.map(a => spec(...a)), 'Auto'),
+  wlook: gallery('gWlook', WORSHIP.map(a => spec(...a)), 'Auto'),
+  wTrans: gallery('gTrans', CHANGES.map(changeSpec)),
+  layout: gallery('gLayout', LAYOUT.map(a => spec(...a)), 'Auto'),
+  inside: gallery('gInside', INSIDE, 'Auto'),
+};
+// the pictures inside the letters: the real pictures
+(function pictures() {
+  const el = $('gTheme');
+  const mkTile = (value, name, srcs) => {
+    const b = document.createElement('button'); b.className = 'tile'; b.value = value;
+    const th = document.createElement('span'); th.className = 'th';
+    if (srcs.length === 1) { const i = document.createElement('img'); i.src = srcs[0]; i.alt = ''; i.loading = 'lazy'; th.appendChild(i); }
+    else {
+      const grid = document.createElement('span'); grid.style.cssText = 'position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr)';
+      for (const s of srcs) { const i = document.createElement('img'); i.src = s; i.alt = ''; i.loading = 'lazy'; i.style.cssText = 'position:static;width:100%;height:100%;object-fit:cover'; grid.appendChild(i); }
+      const a = document.createElement('span'); a.className = 'auto'; a.textContent = 'AUTO';
+      th.append(grid, a);
+    }
+    const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = name;
+    b.append(th, nm); el.appendChild(b);
+  };
+  const keys = Object.keys(THEMES);
+  mkTile('auto', 'Two per song', keys.slice(0, 4).map(k => `/tex-${k}.jpg`));
+  for (const k of keys) mkTile(k, THEMES[k].name, [`/tex-${k}.jpg`]);
+})();
+// energy: a scale that fills up
+(function energy() {
+  const el = $('gEnergy'), heat = ['#5b8def', '#36c2b4', '#f5c22b', '#ff8a3d', '#ff4d6d'];
+  const mk = (value, name, n) => {
+    const b = document.createElement('button'); b.value = value;
+    const l = document.createElement('span'); l.className = 'lvl';
+    for (let i = 0; i < 5; i++) {
+      const x = document.createElement('i'); x.style.height = (6 + i * 5) + 'px';
+      if (n === 'auto') x.style.background = heat[i];
+      else if (i <= n) x.style.background = heat[n];
+      l.appendChild(x);
+    }
+    const s = document.createElement('span'); s.textContent = name;
+    b.append(l, s); el.appendChild(b);
+  };
+  mk('auto', 'Auto', 'auto');
+  LEVELS.forEach((n, i) => mk(String(i), n, i));
+})();
+
+/* The stills are made the first time the Looks page is opened, one after another, and kept. */
+let made = false;
+async function makeStills() {
+  if (made || !E.Engine) return;
+  made = true;
+  for (const key of ['pattern', 'wlook', 'wTrans', 'layout', 'inside']) {
+    const list = G[key], autoTile = list[0]._sp.slides ? null : list[0];
+    for (const t of list) {
+      if (!t._sp.slides) continue;
+      try { await still(t._cv, t._sp); t._cv.dataset.done = '1'; } catch (err) { console.warn('preview', t._sp.value, err); }
+      t._cv.parentElement.classList.remove('wait');
+      await nap(30);
+    }
+    if (autoTile) {   // Auto: the looks it chooses from, side by side
+      const parts = list.filter(t => t._cv.dataset.done).slice(0, 4), c = autoTile._cv.getContext('2d'), w = TW / 2, h = TH / 2;
+      c.fillStyle = '#05060a'; c.fillRect(0, 0, TW, TH);
+      parts.forEach((t, i) => c.drawImage(t._cv, (i % 2) * w, Math.floor(i / 2) * h, w, h));
+      autoTile._cv.parentElement.classList.remove('wait');
+    }
+  }
+}
+
+/* ---------- drawings for the choices that are about where things go ---------- */
+const PICS = (() => {
+  const F = (body, defs = '') => `<svg class="pic" viewBox="0 0 120 36" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">${defs}<rect width="120" height="36" fill="#07080c"/>${body}</svg>`;
+  const bar = (x, y, w, h, c = '#fff', o = 1, r = 1.6) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}" opacity="${o}"/>`;
+  const G = '#f5c22b';
+  const blur = id => `<defs><filter id="${id}" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2"/></filter></defs>`;
+  const spark = (x, y, s = 1.6) => `<path d="M${x} ${y - s * 2}L${x + s * .5} ${y - s * .5}L${x + s * 2} ${y}L${x + s * .5} ${y + s * .5}L${x} ${y + s * 2}L${x - s * .5} ${y + s * .5}L${x - s * 2} ${y}L${x - s * .5} ${y - s * .5}Z" fill="${G}"/>`;
+  const top = bar(14, 4, 92, 4.2, '#fff', .92, 1);
+  return {
+    call: F(top + bar(30, 12, 60, 1.2, '#fff', .14) + bar(40, 16, 40, 1.2, '#fff', .1)),
+    praise: F(bar(12, 8.5, 96, 9.5, G) + bar(22, 19.5, 76, 9.5) + spark(10, 7) + spark(111, 30, 1.3) + spark(104, 6, 1)),
+    worship: F(`<g filter="url(#gw)" opacity=".6">${bar(24, 11, 72, 5.5, '#bcd3ff', 1, 2.7)}${bar(34, 20, 52, 5.5, '#bcd3ff', 1, 2.7)}</g>` + bar(24, 11, 72, 5.5, '#fff', 1, 2.7) + bar(34, 20, 52, 5.5, '#fff', .9, 2.7), blur('gw')),
+    auto: F(bar(8, 10, 46, 7, G) + bar(12, 19, 38, 7) + bar(68, 12, 42, 4.5, '#fff', .95, 2.2) + bar(74, 19.5, 30, 4.5, '#fff', .85, 2.2)
+      + '<path d="M60 7v22" stroke="#5d6575" stroke-width=".8" stroke-dasharray="1.5 1.5"/>' + `<path d="M48 31.5h3l1.5-3 2 5 2-7 2 6 1.5-3h4" fill="none" stroke="${G}" stroke-width="1" stroke-linejoin="round"/>`),
+    big: F(bar(16, 9, 88, 8.5) + bar(26, 19.5, 68, 8.5)),
+    top: F(top),
+    whole: F(bar(22, 6, 76, 6) + bar(28, 15, 64, 6) + bar(18, 24, 84, 6)),
+    lines: F(bar(22, 6, 76, 6, '#fff', .14) + bar(28, 15, 64, 6, G) + bar(18, 24, 84, 6, '#fff', .14) + '<path d="M104 12l4 6-4 6" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>'),
+    hold: F(bar(22, 6, 76, 6) + bar(28, 15, 64, 6) + bar(18, 24, 84, 6) + `<g fill="${G}"><rect x="106" y="13" width="2.2" height="9" rx=".6"/><rect x="110.5" y="13" width="2.2" height="9" rx=".6"/></g>`),
+    last: F(bar(22, 6, 76, 6, '#fff', .1) + bar(28, 15, 64, 6, '#fff', .1) + bar(18, 24, 84, 6, G)),
+    loop: F(bar(22, 6, 76, 6, '#fff', .7) + bar(28, 15, 64, 6, '#fff', .7) + bar(18, 24, 84, 6, '#fff', .7) + `<path d="M108 13a5 5 0 1 1-4.6 3" fill="none" stroke="${G}" stroke-width="1.6" stroke-linecap="round"/><path d="M101.5 13.5l2 3 3-2" fill="none" stroke="${G}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>`),
+    versetop: F(bar(4, 3, 54, 30, '#11151d', 1, 2) + bar(62, 3, 54, 30, '#11151d', 1, 2) + bar(9, 6, 44, 3, '#fff', .9, 1) + bar(68, 9, 42, 6.5, G) + bar(73, 17.5, 32, 6.5)
+      + '<text x="31" y="28" font-size="4.6" font-family="Segoe UI, sans-serif" font-weight="700" fill="#8e96a6" text-anchor="middle" letter-spacing=".4">VERSE</text><text x="89" y="30.5" font-size="4.6" font-family="Segoe UI, sans-serif" font-weight="700" fill="#8e96a6" text-anchor="middle" letter-spacing=".4">CHORUS</text>'),
+    s2560: F('<rect x="4" y="7.5" width="112" height="21" rx="2" fill="none" stroke="#fff" stroke-width="1.4"/>' + bar(30, 15, 60, 6, G)),
+    s1920: F('<rect x="18" y="7" width="84" height="22" rx="2" fill="none" stroke="#fff" stroke-width="1.4"/>' + bar(36, 15, 48, 6, G)),
+    s169: F('<rect x="41" y="4" width="38" height="28" rx="2" fill="none" stroke="#fff" stroke-width="1.4"/>' + bar(48, 15, 24, 6, G)),
+  };
+})();
+for (const el of document.querySelectorAll('[data-pic]')) el.innerHTML = PICS[el.dataset.pic] || '';
+
+/* ---------- pages ---------- */
 const showView = v => {
   for (const b of document.querySelectorAll('.tabs button')) b.setAttribute('aria-selected', String(b.dataset.view === v));
-  $('live').hidden = v !== 'live'; $('setup').hidden = v !== 'setup';
-  try { localStorage.setItem('pl-view', v); } catch (e) { /* the tab is only remembered when the browser allows it */ }
+  for (const id of ['live', 'looks', 'setup']) $(id).hidden = id !== v;
+  if (v === 'looks') makeStills();
+  else stopPlay();
+  try { localStorage.setItem('pl-view', v); } catch (e) { /* remembered only where the browser allows it */ }
 };
 for (const b of document.querySelectorAll('.tabs button')) b.onclick = () => showView(b.dataset.view);
-try { if (localStorage.getItem('pl-view') === 'setup') showView('setup'); } catch (e) { /* first tab */ }
+for (const c of document.querySelectorAll('.chip')) c.onclick = () => { showView('setup'); $(c.dataset.goto).scrollIntoView({ behavior: 'smooth', block: 'center' }); };
 
-/* ---------- live state ---------- */
-let S = null, described = '';
-const es = new EventSource('/events?role=control');
-es.onmessage = e => { S = JSON.parse(e.data); paint(); };
-es.onerror = () => {
-  for (const id of ['pPP', 'pRS', 'pWall', 'pBand']) pill(id, 'bad', id === 'pPP' ? 'Praise Lyrics stopped' : '');
-};
-function pill(id, state, text, title) {
+/* ---------- the app's news ---------- */
+let S = null, described = '', stopped = false;
+function connect() {
+  const es = new EventSource('/events?role=control');
+  es.onmessage = e => { S = JSON.parse(e.data); if (!$('gone').hidden) stopped = false; $('gone').hidden = true; paint(); };
+  es.onerror = () => {
+    if (!stopped) { $('goneH').textContent = 'Praise Lyrics is not running'; $('goneP').textContent = 'Start it from the Praise Lyrics icon on the desktop. This page comes back by itself.'; }
+    $('gone').hidden = false;
+  };
+}
+connect();
+function chip(id, state, text, title) {
   const p = $(id);
   p.querySelector('.dot').className = 'dot' + (state ? ' ' + state : '');
-  const s = p.querySelector('span:not(.dot)');
-  if (s) s.textContent = text || '';
+  p.querySelector('span:last-child').textContent = text || '';
   p.title = title || text || '';
 }
 
 function paintNow() {
   const sl = S.slide || {}, c = S.cfg;
-  const key = JSON.stringify([sl.id, sl.text, sl.look, sl.mode, sl.level, sl.theme, c.energy, c.pattern, c.layout, c.wlook, c.style, c.font, c.width, c.height, c.top, c.family, c.theme, c.holes, c.loopTheme]);
+  const key = JSON.stringify([sl.id, sl.text, sl.look, sl.mode, sl.shows, sl.level, sl.theme, sl.section, c.mode, S.mode, c.energy, c.pattern, c.layout, c.wlook, c.style, c.font, c.width, c.height, c.top, c.family, c.theme, c.holes, c.loopTheme]);
   if (key === described) return;
   described = key;
   let d = null;
   try { d = sl.text ? E.describe(sl, c) : null; } catch (err) { d = null; }
-  $('nSong').textContent = sl.text ? (sl.song || 'Test line') : 'Nothing on screen';
+  $('nSong').textContent = sl.text ? (sl.song || 'Test line') : 'Nothing on the wall';
   $('nPart').hidden = !sl.text || !sl.section; $('nPart').textContent = sl.section || '';
   const pic = c.holes ? 'Resolume loop' : (THEMES[c.loopTheme] || (d && d.style === 'mix' && THEMES[d.theme]) || {}).name;
   $('nLook').hidden = !sl.text;
-  $('nLook').textContent = d ? ((d.worship ? WLOOKS : LOOKS)[d.look] || d.look) + (pic && d.style === 'mix' ? ' · ' + pic : '') : sl.text ? 'Too long for big lyrics' : '';
+  $('nLook').textContent = sl.text && sl.shows && !sl.shows.big ? 'Top line only (a verse)' : d ? (LOOKS[d.look] || d.look) + (pic && d.style === 'mix' && d.look !== 'holyname' ? ' · ' + pic : '') : sl.text ? 'Too long for big lyrics' : '';
   $('nMode').textContent = c.mode === 'call' ? 'Call to Worship' : !sl.text ? (S.mode === 'worship' ? 'Worship' : 'Praise') : d && d.worship ? 'Worship' : 'Praise · ' + (d ? LEVELS[d.level] : '–');
+  const on = !!sl.text;
+  $('onair').classList.toggle('on', on); $('onair').querySelector('span').textContent = on ? 'LIVE' : 'EMPTY';
 }
 
 function paint() {
   const c = S.cfg, m = S.music || {};
   $('old').hidden = S.version === PAGE_VERSION;
+  $('ver').textContent = S.version || ''; $('aboutVer').textContent = 'Version ' + (S.version || '');
 
-  // status lights
-  pill('pPP', S.pp.ok ? 'ok' : 'bad', '', S.pp.note);
+  // the four lights
+  const pp = S.pp || {}, looking = /looking/i.test(pp.note || '');
+  chip('cPP', pp.ok ? 'ok' : looking ? 'warn' : 'bad', pp.ok ? 'Connected' : looking ? 'Looking…' : 'Not connected', pp.note);
+  $('ppNote').textContent = pp.ok ? 'Connected' : pp.note || '';
   const rsd = S.rsd || {};
-  pill('pRS', c.resolume !== 'auto' ? '' : rsd.ok ? 'ok' : 'warn', c.resolume !== 'auto' ? 'By hand' : rsd.ok ? '' : 'Check', rsd.note || '');
-  const late = S.ndi.late || 0, live = S.ndi.ok && S.ndi.viewers > 0;
-  const smooth = S.ndi.fps >= 57 && late <= 3 ? 'ok' : S.ndi.fps >= 50 && late <= 60 ? 'warn' : 'bad';
-  pill('pWall', !S.ndi.ok ? 'bad' : !live ? 'warn' : smooth, !S.ndi.ok ? 'Off' : live ? S.ndi.fps + ' fps' : 'Not received',
-    !S.ndi.ok ? S.ndi.note : `${S.ndi.fps} fps, ${late} skipped in the last minute` + (live ? '' : ' (nothing is receiving it)'));
+  chip('cRS', c.resolume !== 'auto' ? '' : rsd.ok ? 'ok' : 'warn', c.resolume !== 'auto' ? 'By hand' : rsd.ok ? 'Running' : 'Check', rsd.note || '');
+  const ndi = S.ndi || {}, late = ndi.late || 0, live = ndi.ok && ndi.viewers > 0;
+  const smooth = ndi.fps >= 57 && late <= 3 ? 'ok' : ndi.fps >= 50 && late <= 60 ? 'warn' : 'bad';
+  chip('cWall', !ndi.ok ? 'bad' : !live ? 'warn' : smooth, !ndi.ok ? 'Off' : live ? ndi.fps + ' fps' : 'Not received',
+    !ndi.ok ? ndi.note : `${ndi.fps} frames a second, ${late} skipped in the last minute` + (live ? '' : ' (nothing is receiving it)'));
+  $('wallNote').textContent = !ndi.ok ? 'Wall output off' : live ? `${ndi.fps} fps · ${ndi.viewers} receiving` : 'Nothing receiving it';
   const hearing = c.music !== 'off' && m.ok && m.on && !m.silent;
-  pill('pBand', c.music === 'off' ? '' : hearing ? 'ok' : 'warn', c.music === 'off' ? 'Off' : hearing ? (m.bpm && m.steady >= 0.2 ? Math.round(m.bpm) + ' BPM' : 'On') : 'No sound', m.note || '');
+  chip('cBand', c.music === 'off' ? '' : hearing ? 'ok' : 'warn', c.music === 'off' ? 'Off' : hearing ? (m.bpm && m.steady >= 0.2 ? Math.round(m.bpm) + ' BPM' : 'Hearing') : 'No sound', m.note || '');
 
-  // every choice: segmented buttons and lists
-  for (const g of document.querySelectorAll('.seg[data-key]')) for (const b of g.querySelectorAll('button')) b.setAttribute('aria-pressed', String(String(c[g.dataset.key]) === b.value));
-  const fam = c.family === 'mix' ? 'mix' : 'classic';
-  fill($('selPattern'), [['auto', 'Auto'], ...SETS.pattern[fam].map(k => [k, LOOKS[k]])]);
-  fill($('selLayout'), [['auto', 'Auto'], ...SETS.layout[fam].map(k => [k, LOOKS[k]])]);
-  fill($('selWlook'), [['auto', 'Auto'], ...SETS.wlook[fam].map(k => [k, WLOOKS[k]])]);
-  for (const s of document.querySelectorAll('select[data-key]')) if (document.activeElement !== s) s.value = String(c[s.dataset.key]);
-  $('classicRows').hidden = fam === 'mix';
+  // every choice made of buttons
+  for (const g of document.querySelectorAll('[data-key]')) for (const b of g.querySelectorAll('button[value]')) b.setAttribute('aria-pressed', String(String(c[g.dataset.key]) === b.value));
+  const vt = !!c.wVerseTop; $('wVerseTop').setAttribute('aria-pressed', String(vt)); $('vtState').textContent = vt ? 'On' : 'Off';
 
   // live
-  $('modeNow').textContent = c.mode === 'auto' ? 'now ' + (S.mode === 'worship' ? 'Worship' : 'Praise') : c.mode === 'call' ? 'worship looks' : '';
-  for (const id of ['big', 'top']) { $(id).setAttribute('aria-pressed', String(!!c[id])); $(id).querySelector('b').textContent = c[id] ? 'On' : 'Off'; }
+  $('modeNow').textContent = c.mode === 'auto' ? 'Now ' + (S.mode === 'worship' ? 'Worship' : 'Praise') : '';
+  for (const id of ['big', 'top']) { $(id).setAttribute('aria-pressed', String(!!c[id])); $(id).querySelector('.st').textContent = c[id] ? 'ON' : 'OFF'; }
   $('demo').textContent = S.demo ? 'Stop demo' : 'Demo';
   $('demo').classList.toggle('gold', !!S.demo);
   $('bpm').firstChild.textContent = Math.round(c.bpm);
   const rsOn = c.tempo === 'resolume' && !!(S.rs && S.rs.ok), musicOn = c.tempo === 'music' && hearing;
   for (const id of ['slower', 'faster', 'half', 'double']) $(id).disabled = rsOn || musicOn;
-  $('tempoBy').textContent = c.tempo === 'music' ? 'from the band' : c.tempo === 'resolume' ? 'from Resolume' : '';
+  $('tempoBy').textContent = c.tempo === 'music' ? 'From the band' : c.tempo === 'resolume' ? 'From Resolume' : 'Tapped';
   $('tap').textContent = musicOn ? 'Tap the “1”' : 'Tap';
   $('rsNote').textContent = c.tempo === 'resolume' ? (S.rs && S.rs.note) || '' : c.tempo === 'music' ? 'Bar start: ' + ({ you: 'set by you', slides: 'learned from the slides' }[S.bar] || 'from the drums') : '';
 
   // inside the letters
   const loopPic = THEMES[c.loopTheme];
-  $('insideNow').textContent = c.holes ? 'loop' : loopPic ? loopPic.name : '';
+  $('insideNow').textContent = c.holes ? 'Now: Resolume loop' : loopPic ? 'Now: ' + loopPic.name : '';
   $('picRow').hidden = c.inside === 'resolume';
   $('lightRow').hidden = c.inside !== 'resolume';
   if (document.activeElement !== $('letterLight')) $('letterLight').value = c.letterLight ?? 0.45;
@@ -430,11 +777,11 @@ function paint() {
   $('endRow').hidden = c.lines !== 'auto';
 
   // band
-  $('bandNow').textContent = c.music === 'off' ? '' : hearing ? 'hearing' : 'no sound';
+  $('bandNow').textContent = c.music === 'off' ? '' : hearing ? 'Hearing the band' : 'No sound coming in';
   $('devRow').hidden = $('recRow').hidden = c.music !== 'live';
   $('fileRow').hidden = $('soundRow').hidden = c.music !== 'rehearsal';
   $('record').checked = c.record !== false; $('musicSound').checked = !!c.musicSound;
-  if (document.activeElement !== $('musicDevice')) $('musicDevice').value = String(c.musicDevice);
+  if (document.activeElement !== $('musicDevice')) $('musicDevice').value = devValue(c);
   if (document.activeElement !== $('musicFile')) $('musicFile').value = c.musicFile;
   $('mLevel').style.width = Math.round((hearing ? m.level || 0 : 0) * 100) + '%';
   $('mEnergy').style.width = Math.round((hearing ? m.energy || 0 : 0) * 100) + '%';
@@ -447,8 +794,9 @@ function paint() {
   $('intros').checked = c.intros !== false; $('introSound').checked = !!c.introSound;
   const runs = c.resolume === 'auto', deck = runs ? rsd.deck || '' : '';
   $('toManual').disabled = !runs;
+  $('toManual').title = runs ? '' : 'Only when Praise Lyrics runs Resolume (Setup)';
   $('toManual').setAttribute('aria-pressed', String(deck === 'away' || deck === 'fadeout'));
-  $('toManual').textContent = deck === 'fadeout' ? 'Fading out…' : deck === 'away' ? 'On Manual: pick a section to come back' : 'Manual (fade out)';
+  $('toManual').textContent = deck === 'fadeout' ? 'Fading out…' : deck === 'away' ? 'On Manual: pick a part to come back' : 'Fade to Manual';
   $('skipIntro').hidden = !(runs && rsd.intro);
   $('introNow').hidden = !(runs && rsd.intro);
   $('introNow').textContent = runs && rsd.intro ? rsd.note || '' : '';
@@ -458,15 +806,14 @@ function paint() {
   $('topSize').nextElementSibling.value = c.topSize; $('bigScale').nextElementSibling.value = Math.round(c.bigScale * 100) + '%';
   for (const b of document.querySelectorAll('[data-size]')) b.setAttribute('aria-pressed', String(b.dataset.size === c.width + 'x' + c.height));
   $('stage').style.aspectRatio = c.width + ' / ' + c.height;
-  if (document.activeElement !== $('names')) $('names').value = c.names.join(' ');
+  if (!namesDirty) drawNames(c.names || []);
   paintNow();
 }
 
-/* ---------- actions ---------- */
-for (const g of document.querySelectorAll('.seg[data-key]')) g.addEventListener('click', e => {
-  const b = e.target.closest('button'); if (b) set({ [g.dataset.key]: b.value });
+/* ---------- what the buttons do ---------- */
+for (const g of document.querySelectorAll('[data-key]')) g.addEventListener('click', e => {
+  const b = e.target.closest('button[value]'); if (b && g.contains(b)) set({ [g.dataset.key]: b.value });
 });
-for (const s of document.querySelectorAll('select[data-key]')) s.addEventListener('change', () => set({ [s.dataset.key]: s.value }));
 for (const b of document.querySelectorAll('.bgs button')) b.onclick = () => {
   $('stage').dataset.bg = b.dataset.bg;
   for (const x of document.querySelectorAll('.bgs button')) x.setAttribute('aria-pressed', String(x === b));
@@ -484,7 +831,9 @@ $('half').onclick = () => set({ bpm: S.cfg.bpm / 2 });
 $('double').onclick = () => set({ bpm: S.cfg.bpm * 2 });
 $('big').onclick = () => set({ big: !S.cfg.big });
 $('top').onclick = () => set({ top: !S.cfg.top });
+$('wVerseTop').onclick = () => set({ wVerseTop: !S.cfg.wVerseTop });
 $('show').onclick = () => post('text', { text: $('text').value });
+$('text').addEventListener('keydown', e => { if (e.key === 'Enter') post('text', { text: $('text').value }); });
 $('clear').onclick = () => post('text', { text: '' });
 $('demo').onclick = () => post('demo', { on: !S.demo });
 $('toManual').onclick = () => post('resolume/cmd', { do: 'manual' });
@@ -494,11 +843,47 @@ $('letterLight').addEventListener('input', () => set({ letterLight: +$('letterLi
 for (const k of ['topSize', 'bigScale']) $(k).addEventListener('input', () => set({ [k]: +$(k).value }));
 for (const k of ['width', 'height', 'ppPort']) $(k).addEventListener('change', () => { if ($(k).value !== '') set({ [k]: +$(k).value }); });
 $('ppHost').addEventListener('change', () => set({ ppHost: $('ppHost').value.trim() }));
-$('saveNames').onclick = () => set({ names: $('names').value.split(/[\s,]+/).filter(Boolean) });
-$('musicDevice').addEventListener('change', () => set({ musicDevice: +$('musicDevice').value }));
-$('musicFile').addEventListener('change', () => set({ musicFile: $('musicFile').value }));
 
-// the recording devices and rehearsal recordings this computer has (rebuilt only when they change, so an open list stays open)
+// names in highlight: little chips, saved together
+let namesDirty = false, names = [];
+function drawNames(list) {
+  names = [...list];
+  for (const s of [...$('names').querySelectorAll('span')]) s.remove();
+  for (const n of names) {
+    const s = document.createElement('span'); s.textContent = n;
+    const x = document.createElement('button'); x.textContent = '×'; x.title = 'Take away ' + n;
+    x.onclick = e => { e.stopPropagation(); names = names.filter(v => v !== n); namesDirty = true; $('saveNames').disabled = false; drawNames(names); };
+    s.appendChild(x); $('names').insertBefore(s, $('nameIn'));
+  }
+  $('namesNote').textContent = names.length + (names.length === 1 ? ' name' : ' names');
+}
+$('names').addEventListener('click', () => $('nameIn').focus());
+$('nameIn').addEventListener('keydown', e => {
+  if (e.key !== 'Enter' && e.key !== ',') return;
+  e.preventDefault();
+  const add = $('nameIn').value.split(/[\s,]+/).filter(Boolean).filter(n => !names.includes(n));
+  $('nameIn').value = '';
+  if (!add.length) return;
+  names.push(...add); namesDirty = true; $('saveNames').disabled = false; drawNames(names);
+});
+$('saveNames').onclick = () => { set({ names }); namesDirty = false; $('saveNames').disabled = true; };
+
+// the band's input is kept by its name too, so it is found again when Windows renumbers its inputs
+function devValue(c) {
+  const o = c.musicDeviceName && [...$('musicDevice').options].find(o => o.value !== '-1' && o.textContent === c.musicDeviceName);
+  return o ? o.value : String(c.musicDevice);
+}
+$('musicDevice').addEventListener('change', () => {
+  const v = +$('musicDevice').value, o = $('musicDevice').selectedOptions[0];
+  set({ musicDevice: v, musicDeviceName: v < 0 || !o ? '' : o.textContent });
+});
+$('musicFile').addEventListener('change', () => set({ musicFile: $('musicFile').value }));
+const fillSel = (sel, pairs) => {
+  const sig = JSON.stringify(pairs);
+  if (sel.dataset.sig === sig) return;
+  sel.dataset.sig = sig; sel.innerHTML = '';
+  for (const [v, t] of pairs) { const o = document.createElement('option'); o.value = v; o.textContent = t; sel.appendChild(o); }
+};
 let listSig = '';
 async function fillMusicLists() {
   try {
@@ -506,9 +891,9 @@ async function fillMusicLists() {
     const sig = JSON.stringify([dv.devices, fl.files]);
     if (sig === listSig) return;
     listSig = sig;
-    fill($('musicDevice'), [['-1', 'Windows default'], ...dv.devices.map(d => [String(d.id), d.name])]);
-    fill($('musicFile'), [['', 'Choose a recording'], ...fl.files.map(f => [f, f])]);
-    if (S) { $('musicDevice').value = String(S.cfg.musicDevice); $('musicFile').value = S.cfg.musicFile; }
+    fillSel($('musicDevice'), [['-1', 'Windows default'], ...dv.devices.map(d => [String(d.id), d.name])]);
+    fillSel($('musicFile'), [['', 'Choose a recording'], ...fl.files.map(f => [f, f])]);
+    if (S) { $('musicDevice').value = devValue(S.cfg); $('musicFile').value = S.cfg.musicFile; }
   } catch (err) { /* the lists stay as they were */ }
 }
 fillMusicLists();
@@ -524,10 +909,23 @@ $('rsSetup').onclick = async () => {
   setTimeout(() => { rsBusy = false; }, 8000);
 };
 
+// stopping (started from the icon there is no window to close)
+const askStop = () => $('askStop').showModal();
+$('stop').onclick = askStop; $('stop2').onclick = askStop;
+$('noStop').onclick = () => $('askStop').close();
+$('yesStop').onclick = async () => {
+  $('askStop').close(); stopped = true;
+  const r = await fetch('/api/quit', { method: 'POST', body: '{}' }).catch(() => null);
+  if (r && !r.ok) { stopped = false; return; }   // this copy cannot stop itself (a test copy)
+  $('goneH').textContent = 'Praise Lyrics has stopped';
+  $('goneP').textContent = 'Start it again from the Praise Lyrics icon on the desktop. This page comes back by itself.';
+  $('gone').hidden = false;
+};
+
 // keys (not while typing in a box or choosing in a list)
 addEventListener('keydown', e => {
   if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) && !/range|checkbox/.test(e.target.type)) return;
-  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || !S) return;
+  if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || !S || $('askStop').open) return;
   const k = e.key.toLowerCase(), lv = S.cfg.energy === 'auto' ? (S.slide.level ?? 2) : +S.cfg.energy;
   if (k === ' ' && e.target.type !== 'checkbox') { e.preventDefault(); post('tap', { t: Date.now() }); }
   else if (k === 'd') post('downbeat', { t: Date.now() });
@@ -536,7 +934,7 @@ addEventListener('keydown', e => {
   else if (k === 'r') set({ energy: 'auto' });
   else if (k === '[') set({ energy: String(Math.max(0, lv - 1)) });
   else if (k === ']') set({ energy: String(Math.min(4, lv + 1)) });
-  else if (/^[1-9]$/.test(k)) set({ pattern: SETS.pattern[S.cfg.family === 'mix' ? 'mix' : 'classic'][+k - 1] });
+  else if (/^[1-9]$/.test(k)) set({ pattern: PRAISE[+k - 1][0] });
 });
 addEventListener('keyup', e => { if (e.key === ' ' && e.target.tagName === 'BUTTON') e.preventDefault(); });
 
@@ -549,6 +947,7 @@ const lights = [...$('beats').children];
   }
   requestAnimationFrame(blink);
 })();
+try { const v = localStorage.getItem('pl-view'); if (v === 'looks' || v === 'setup') showView(v); } catch (e) { /* first page */ }
 </script>
 </body>
 </html>
