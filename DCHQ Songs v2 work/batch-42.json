@@ -1,0 +1,740 @@
+[
+ {
+  "title": "When I Think About Jesus (I Could Dance All Night)",
+  "from": [
+   "list:cp1-chant"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "When I think about Jesus\nWhat He's done for me",
+     "When I think about Jesus\nHow He set me free",
+     "I could dance, dance, dance, dance\nDance, dance, dance all night"
+    ],
+    "notes": [
+     "",
+     "",
+     "Leader's cue at the end (not on the screens): Say"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The chant that opens the first set. Two lines a slide, as the list has them; the leader's \"(Say)\" moved to the notes. \"(I Could Dance All Night)\" added to the title so the operator finds it by either line."
+  ],
+  "check": [
+   "Is there more to this chant than these six lines?"
+  ]
+ },
+ {
+  "title": "I Have Come to Give You Back",
+  "from": [
+   "v2:I Have Come to Give You Back.pro",
+   "list:cp1-1"
+  ],
+  "base": "I Have Come To Give You Back.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have come to give back to You\nI have come to say thank You Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Take all the praise, take all the praise\nYou deserve"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Take all the praise, take all the praise\nYes, I have come to say thank You Lord"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Verse 1",
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "7 Dec 2026: updated to the contemporary praise sets (service-list-2026-12-07-contemporary-praise.txt, section cp1-1).",
+   "Verse 1 as the list sings it: \"I have come to give back to You / I have come to say thank You Lord\", written once and sung twice by the arrangement. It replaces the two near-copies in the old song (\"Yes I have come...\" and the mistyped \"I have to come...\").",
+   "Chorus as the list sings it: \"Take all the praise, take all the praise / You deserve\" (the old slide had \"take all the praise\" three times).",
+   "The old ending \"Take all the praise, take all the praise / Yes, I have come to say thank You Lord\", which the list leaves out, is now a Tag at the end of the arrangement."
+  ],
+  "check": [
+   "The list sings \"I have come to say thank You Lord\"; the old copy had \"Yes, I have come...\". The list's words are now on the screen. Right?",
+   "The list's chorus has \"take all the praise\" twice before \"You deserve\"; the old copy had it three times. The list's way is now on the screen. Right?"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "replaces": "I Have Come to Give You Back.pro",
+  "source_batch": "batch-12.json",
+  "library_parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I have come, to give back to You\nYes I have come, to say thank You Lord",
+     "I have to come, to give back to You\nYes, I have come to say thank You Lord"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Take all the praise, take all the praise\nTake all the praise, You deserve",
+     "Take all the praise, take all the praise\nYes, I have come to say thank You Lord"
+    ]
+   }
+  ],
+  "library_sha256": "5a6fbe22305d843190281d445a7577660ca18ef825181801d2b3ec9871164a61"
+ },
+ {
+  "title": "You've Done Everything for Me",
+  "from": [
+   "list:cp1-2"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You've done everything for me\nYou've done everything for me",
+     "You've done everything for me\nSo we give You the glory"
+    ],
+    "notes": [
+     "Sung 3 times",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "What have You not done for me\nWhat have You not done for me",
+     "I give You the glory\nYou have done so much for me"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list writes \"You've done everything for me\" seven times, then \"So we give you the glory\". Written once: the first slide is sung 3 times (in its notes), then the line once more with the glory line.",
+   "\"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "The first slide says \"Sung 3 times\" (the list has the line 7 times). Right?",
+   "Part names: \"What have You not done for me\" as Chorus 2. Right?"
+  ]
+ },
+ {
+  "title": "What Shall I Say Unto My Father (Thank You Lord)",
+  "from": [
+   "list:cp1-3"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "What shall I say\nUnto my Father?",
+     "All I have to say\nIs thank You Lord!"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Thank You Lord!\nThank You Lord!",
+     "All I have to say\nIs thank You Lord!"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's \"THANK YOU LORD!!!\" written \"Thank You Lord!\": the theme already shows the words in capitals, and one \"!\" is enough. Title from the lyrics (\"Unto my Father\"); the heading said \"unto the Lord\"."
+  ],
+  "check": [
+   "Part names: \"What shall I say\" as Verse 1, \"Thank You Lord!\" as Chorus. Right?"
+  ]
+ },
+ {
+  "title": "Excess Love (Jesus, You Love Me Too Much)",
+  "from": [
+   "list:cp1-4"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {
+   "artist": "Mercy Chinwo",
+   "year": 2018
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, You love me too much, oh\nToo much, oh, too much, oh, excess love, oh"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Real title Excess Love (Mercy Chinwo, 2018, from a web search); the list's first line kept in brackets so the operator finds it either way.",
+   "The list has the two lines four times: written once, the arrangement sings them four times."
+  ],
+  "check": [
+   "Only the chorus is in the list (the published song also has verses). Add them?"
+  ]
+ },
+ {
+  "title": "Can't Stop Praising His Name",
+  "from": [
+   "list:cp1-5"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Can't stop praising His name\nI just can't stop praising His name",
+     "I just can't stop praising His name\nJesus"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Jesus\nHallelujah, Jesus\nPraising His name"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Two lines a slide, as the list has them; the closing \"Jesus / Hallelujah, Jesus / Praising His name\" is a Tag."
+  ],
+  "check": [
+   "Part names: the closing \"Jesus, hallelujah Jesus\" lines as a Tag. Right?"
+  ]
+ },
+ {
+  "title": "You Are Good and We Worship You",
+  "from": [
+   "list:cp1-6"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You are good and we worship You"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list has the line twice: written once, sung twice by the arrangement. \"You\" with a capital for the Lord.",
+   "Not the library's \"You Are Good (Your Mercy Is Forever)\" or the other \"You Are Good\" songs (other words)."
+  ],
+  "check": [
+   "Only one line in the list. Is there more to it?"
+  ]
+ },
+ {
+  "title": "Hallelujah, We Praise Your Name",
+  "from": [
+   "list:cp1-7"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, hallelujah, hallelujah\nWe praise Your name"
+    ],
+    "notes": [
+     "Modulation: the key goes up each time (the list: \"modulation 3ce\")"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"(repeat)\" and \"(modulation 3ce)\" taken off the slide: the arrangement sings it three times, and the modulation is in the notes for the operator."
+  ],
+  "check": [
+   "Three times, the key going up each time: right? (the list says \"repeat\" and \"modulation 3ce\")."
+  ]
+ },
+ {
+  "title": "Let Everything That Has Breath, Praise the Lord",
+  "from": [
+   "list:cp2-chant",
+   "list:cp2-chant-b",
+   "list:cp2-chant-c"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Let everything that has breath\nPraise the Lord"
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Let everything that has breath\nPraise the Lord, praise the Lord"
+    ],
+    "notes": [
+     "Call: Let everything that has breath; Response: Praise the Lord, praise the Lord. In the second contemporary praise set this call comes back after \"He Has Done Great Things\" and after \"Jehovah Nissi\""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The chant that opens the second set: \"(repeat)\" became Chorus, Chorus. The list calls it twice more between songs as \"Let everything that has breath / Praise the Lord, praise the Lord\": that is the Call/Response part, so the playlist needs the chant only once.",
+   "The list's \"breathe\" written \"breath\" (the noun, as in Psalm 150:6)."
+  ],
+  "check": [
+   "The playlist has the chant once, at the top; the operator goes back to it for the two later calls. Or should it be in the playlist at each of the three places?"
+  ],
+  "added_words": [
+   "breath"
+  ]
+ },
+ {
+  "title": "You Are Good (Lord, You Are Good)",
+  "from": [
+   "list:cp2-1"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {
+   "author": "Israel Houghton",
+   "artist": "Israel & New Breed",
+   "year": 2001
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Lord, You are good\nAnd Your mercy endureth forever",
+     "People from every nation and tongue\nFrom generation to generation"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "We worship You\nHallelujah, hallelujah",
+     "We worship You for who You are"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "You are good all the time\nAll the time You are good"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Bridge",
+   "Bridge"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Real title You Are Good (Israel Houghton, 2001; Israel & New Breed), from a web search; the list's first words kept in brackets. Not the library's other \"You Are Good\" songs.",
+   "\"Lord, You are good / And Your mercy endureth forever\" is sung twice (in the notes); \"You are good all the time\" twice by the arrangement. \"You\" with a capital for the Lord."
+  ],
+  "check": [
+   "Part names: \"Lord, You are good\" as Verse 1, \"We worship You\" as Chorus, \"You are good all the time\" as Bridge. Right?"
+  ]
+ },
+ {
+  "title": "Bless His Holy Name (Bless the Lord, Oh My Soul)",
+  "from": [
+   "v2:Bless His Holy Name (Bless the Lord, Oh My Soul).pro",
+   "list:cp2-2"
+  ],
+  "base": "Verse 1 3.pro",
+  "details": {
+   "author": "Andraé Crouch",
+   "number": 17566
+  },
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will bless the Lord, oh my soul\nAnd all that is within me",
+     "Bless His holy name"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "He has done great things\nHe has done great things",
+     "He has done great things\nBless His holy name"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Hallelujah, hallelujah"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Lord, You're worthy of the glory and the honor\nHallelu",
+     "Can't stop praising\nCan't stop dancing",
+     "Been too good, Lord\nHallelu"
+    ],
+    "notes": [
+     "Sung 2 times",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Lord, You're worthy, yes You're worthy\nYou're so worthy, Hallelu"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Bridge",
+   "Verse 1",
+   "Tag",
+   "Vamp"
+  ],
+  "changes": [
+   "7 Dec 2026: updated to the contemporary praise sets (service-list-2026-12-07-contemporary-praise.txt, section cp2-2).",
+   "The list calls it \"He has done great things / Lord you're worthy\": the Chorus twice, then the Bridge.",
+   "\"Can't stop praising / Can't stop dancing\" added to the Bridge from the list, before \"Been too good, Lord / Hallelu\" (now on two lines). The list confirms \"Been too good, Lord\" (no word missing).",
+   "\"Lord, You're worthy, yes You're worthy\", which the list leaves out, is now a Vamp at the end; Verse 1 and the Tag, which the list also leaves out, follow the list's parts in the arrangement."
+  ],
+  "check": [
+   "The library also has \"Lord, You're Worthy (Hallelu)\" on its own, with the same Bridge lines. Keep both?"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "replaces": "Bless His Holy Name (Bless the Lord, Oh My Soul).pro",
+  "source_batch": "batch-13.json",
+  "library_parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I will bless the Lord, oh my soul\nAnd all that is within me",
+     "Bless His holy name"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "He has done great things\nHe has done great things",
+     "He has done great things\nBless His holy name"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Hallelujah, hallelujah"
+    ]
+   },
+   {
+    "name": "Bridge",
+    "slides": [
+     "Lord, You're worthy of the glory and the honor\nHallelu",
+     "Been too good, Lord, Hallelu",
+     "Lord, You're worthy, yes You're worthy\nYou're so worthy, Hallelu"
+    ]
+   }
+  ],
+  "library_sha256": "f65e4599215652de045fb05ef1ee897e5b1140b59438b7938b3ccedbd00338f7"
+ },
+ {
+  "title": "You Surround Me with Many Victories (Jehovah Nissi)",
+  "from": [
+   "list:cp2-4"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "You surround me with many victories\nJehovah Nissi, You're my banner",
+     "You go before me, You fight my battles\nJehovah Nissi, Jehovah Nissi"
+    ],
+    "notes": [
+     "",
+     "Ad-lib in the list (not on the screens): that is who You are"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list has the four lines twice: written once, sung twice by the arrangement. The two \"Jehovah Nissi\" lines at the end of each time share one line. \"(that is who You are)\" moved to the notes.",
+   "No published title or writer found (one web search), so the title is the first line."
+  ],
+  "check": [
+   "Is \"that is who You are\" sung by everyone? Then it should be on the screen."
+  ]
+ },
+ {
+  "title": "Praise (As Long As I'm Breathing)",
+  "from": [
+   "v2:Praise (As Long As I'm Breathing).pro",
+   "list:cp2-5"
+  ],
+  "base": "As long as I'm breathing.pro",
+  "details": {
+   "artist": "Elevation Worship",
+   "year": 2023
+  },
+  "parts": [
+   {
+    "name": "Intro",
+    "slides": [
+     "Let everything that has breath\nPraise the Lord"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "I'll praise in the valley\nPraise on the mountain",
+     "I'll praise when I'm sure\nAnd praise when I'm doubting",
+     "I'll praise when outnumbered\nPraise when surrounded",
+     "'Cause praise is the water\nMy enemies drown in"
+    ],
+    "notes": [
+     "Ad-lib (not on the screens): yeah",
+     "Ad-lib (not on the screens): yes, sir",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Pre-Chorus",
+    "slides": [
+     "As long as I'm breathing\nI've got a reason to"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Praise the Lord (c'mon)\nOh, my soul",
+     "(So I'm gonna) praise the Lord\nOh, my soul (oh)",
+     "I won't be quiet, my God is alive\nSo how could I keep it inside?",
+     "Praise the Lord\nOh, my soul"
+    ]
+   }
+  ],
+  "order": [
+   "Intro",
+   "Verse 1",
+   "Pre-Chorus",
+   "Pre-Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "7 Dec 2026: updated to the contemporary praise sets (service-list-2026-12-07-contemporary-praise.txt, section cp2-5).",
+   "New Verse 1 from the list: \"I'll praise in the valley... My enemies drown in\", four slides; the ad-libs \"(yeah)\" and \"(yes, sir)\" in the notes.",
+   "\"Let everything that has breath / Praise the Lord\" renamed Intro (it was Verse 1), since the song now has its real verse. Arrangement as before, with the verse after the Intro. The Chorus stays as it was."
+  ],
+  "check": [
+   "The list writes \"praise is the water\"; the published words may be \"waters\". Kept as the list has it. Confirm."
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "replaces": "Praise (As Long As I'm Breathing).pro",
+  "source_batch": "batch-3.json",
+  "library_parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Let everything that has breath\nPraise the Lord"
+    ]
+   },
+   {
+    "name": "Pre-Chorus",
+    "slides": [
+     "As long as I'm breathing\nI've got a reason to"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Praise the Lord (c'mon)\nOh, my soul",
+     "(So I'm gonna) praise the Lord\nOh, my soul (oh)",
+     "I won't be quiet, my God is alive\nSo how could I keep it inside?",
+     "Praise the Lord\nOh, my soul"
+    ]
+   }
+  ],
+  "library_sha256": "61ecbc0c6e19808334d0bafac256e61966a8eb13896ec5f8efbd8247f40e2d4c"
+ },
+ {
+  "title": "Every Praise",
+  "from": [
+   "list:cp2-6"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {
+   "author": "Hezekiah Walker, John David Bratton",
+   "artist": "Hezekiah Walker",
+   "year": 2013
+  },
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Every praise is to our God\nEvery word of worship, with one accord",
+     "Every praise, every praise\nIs to our God",
+     "Sing hallelujah to our God\nGlory, hallelujah is due our God",
+     "Every praise, every praise\nIs to our God"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Hezekiah Walker's Every Praise (2013; writers Hezekiah Walker and John David Bratton), from a web search.",
+   "Two lines a slide, as the list has them. \"Every praise, every praise / Is to our God\" is on two slides on purpose: the song sings it twice, after different lines."
+  ],
+  "check": [
+   "Only the chorus is in the list. Add the verse?"
+  ]
+ },
+ {
+  "title": "Clap Your Hands If You Love Jesus (Yes, I Love Him)",
+  "from": [
+   "list:cp2-clap"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Clap your hands if you love Jesus\nClap your hands if you really love Jesus"
+    ],
+    "notes": [
+     "The list marks this chant 3x"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Yes, I love Him\nI really, really love Him"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Vamp",
+   "Vamp",
+   "Vamp"
+  ],
+  "changes": [
+   "New song from the contemporary praise sets the user pasted on 7 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's two Chorus lines twice and \"Yes I love Him - I really really love Him\" three times: each written once, the arrangement sings them that many times. The dash became a line break.",
+   "The same lines are Vamps of \"The Victory Is Ours (As We Sing Unto Jesus)\", but the list sings them as a chant of their own, so it is a short song of its own (The Victory Is Ours is unchanged)."
+  ],
+  "check": [
+   "\"3x\" in the list: the whole chant three times? (The arrangement sings it once; the notes say 3x.)"
+  ]
+ },
+ {
+  "title": "We Give You All the Glory, We Worship Our Lord",
+  "from": [
+   "v2:We Give You All the Glory, We Worship Our Lord.pro",
+   "list:cp2-7"
+  ],
+  "base": "We give you all the glory we w.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "We give You all the glory\nWe worship You, our Lord",
+     "You are worthy to be praised"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "7 Dec 2026: updated to the contemporary praise sets (service-list-2026-12-07-contemporary-praise.txt, section cp2-7).",
+   "\"We worship our Lord\" became \"We worship You, our Lord\", and \"You are worthy to be praised\" was added, as the list sings it (the same words as this song in the library's medley \"We Give You All the Glory, Jesus Christ...\")."
+  ],
+  "check": [
+   "The title still says \"We Worship Our Lord\" (kept, so it is found as before). Rename it \"We Give You All the Glory\"?"
+  ],
+  "list_file": "service-list-2026-12-07-contemporary-praise.txt",
+  "replaces": "We Give You All the Glory, We Worship Our Lord.pro",
+  "source_batch": "batch-33.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "We give You all the glory\nWe worship our Lord"
+    ]
+   }
+  ],
+  "library_sha256": "4efed7d10b44d4d9a91760661c718fdbc0bea7f983be3d490ec4920a219ea4bf"
+ }
+]

@@ -1,0 +1,462 @@
+The Igbo praise sets, as the user pasted them on Thursday 10 Dec 2026 (~17:40, passed on by the main session): FIRST
+PRAISE for a playlist "First Igbo Songs" and SECOND PRAISE (the user's sheet has "Ariaria" under that heading) for a
+playlist "Second Igbo Songs", in the order given. The user asked for clean, clear lyrics, easy to operate, unwanted
+repetitions removed, and "remove any existing playlist found on the propresenter 7".
+This is the source the batch-46 songs were made from (verify_list.py reads the sections below). The text is as given,
+only split into sections.
+
+## f-1 Kele nu Chineke Nihe na idinma
+Call: Kele nu Chineke Nihe na odinma ( give thanks to God for his good)
+Response: Nihe na ru e mgbe ebighe bi
+Ka Ebere ya Di ( for his mercies endures forever)
+
+## f-2 Nime Chineke mpim adiwo Eli
+Nime Chineke mpim adiwo Elu ( in God I make my boast )
+Onum asa wa mbara(  my mouth is widened with praise )
+
+## f-3 Jehovah ni di ebube, ebube Ka Chineke
+Call: Jehovah ni di ebube ( Jehovah you're Glorious)
+Response: Ebube Ka Chinekem Di 3x
+( My God is glorious)
+Ebube( glory )
+
+## f-4 Obi na tom Uto , Jesus biara na mbala ezi bem ta
+Obi na tom Uto ,  obi na tom Uto
+Jesus biara na mbala ezi bem ta ( My heart is gladened because Jesus visited me today)
+
+## f-5 Obim jawa Chukwu Nna
+Obim jawa Jehovah mma( my soul praise the Lord)
+Obim jawa Jehovah mma
+Obim jawa Jehovah mma
+Obu nkwa mkwere ya( it is the promise I made to Him)
+
+## f-6 Onye we anyi  kwere ndi ya nkwa
+Onye we anyi  kwere ndi ya nkwa, kwere ndi ya nkwa 2x ( God promised his people)
+A namu abia ozo , ozo ,Ozo( I'm coming again)
+Obu udo nke nnam kamu na eye unu ( it is the peace of my father that I bring to you)
+Obu ihunaya n'okwukwe Ka mu  jiri bia( it is love and faith that I've come with)
+Hallelujah unu kwe werem ugboro abuo ( hallelujah, everyone sing it twice)
+Hallelujah hallelujah
+
+## f-7 Amara nke nnam
+Call: Amara nke nnam oo
+( The grace of my father
+Response: Rue mgbe ebighe bi ( will abide forever and ever)
+
+## f-8 Toya toya obu dike
+Toya toya obu dike ( praise him, praise him for his Mighty)
+Toya Onye nwe anyi bu eze ( praise him, our Lord is King)
+
+## f-9 Agama ja gi nma
+Agama ja gi nma nututu ( I'll praise you in the morning)
+Ja gi nma n' ehinhe ( I'll praise you at noon time)
+Ja gi nma n'bali  ( I'll praise at evening time)
+Odighi Onye dika gi ( there's none like you)
+Odighi Onye yiri gi ( no one compares to you)
+I kariri ehe asi n'bu( you are bigger than what people say)
+Akaim ahutu Onye dika gi
+( I've never seen anyone like you)
+
+## f-10 Otua Ka Chinekem ra
+Otua Ka Chineke mu ra( this is how big my God is)
+Agidigba o ( very big oo)
+
+## f-11 Kelerem Chineke Onye nda bere
+Call: Kelerem Chineke Onye nda bere( Help me thank God, In whom I trust)
+Response: Kelerem Chineke Onye nda bere
+
+## f-12 Kele Chineke omeriwo
+Call: Kele Chineke ( give thanks to God)
+Response: omeriwo( for he has won)
+
+## f-13 No gi de no che Eze
+No gi de no che Eze( seat on the throne)
+Chukwu nogide n'ofitiri gi ( God seat on the throne because it fits you)
+Nogide n'che Eze ( seat on the throne)
+
+## f-14 Ekelem gi Eze , ihe ne me baru ba
+Ekelem gi Eze ( I thank you my king)
+ ihe ne me baru ba ( because you do wonderful things)
+Agu odo eligwe ( the lion of heaven)
+Anyi na chiliri gi aka elu ( we lift our hands in praise)
+
+## f-15 Owere ihe omerem
+Owere ihe omerem ( he did something for me)
+Mji asi ya Nara ekele ( that's why I give him thanks)
+
+## f-16 Kpo ya omemma
+Call: Kpo ya omemma 3x ( call him the doer of good things)
+Response: Omemma( doer of good things)
+
+## f-17 Eze ndi eze na ezo
+Eze
+Eze Ndi Eze n' ezo N'okpuru Ya
+The King that all Kings hide under His Coverage
+Ọ dighi onye gi na ya n'achi-eze
+There is no one who rules with you on the throne
+N'elu-igwe, N'elu uwa
+In heaven, on earth
+Chi Ukwu nani gi bu Okaka
+Great God, only you are sovereign
+Ọ dighi onye gi na ya n'achi-eze
+There is no one who rules with you on the throne
+I loro ihe loro enyi
+Nkpuru òdum n'onu na-turu ugò laa
+You who swallows what swallows the elephant with the Lion in its mouth and won victoriously
+Ọ dighi onye gi na ya n'achi-eze
+There is no one who rules with you on the throne
+Ibu Oke Muo
+(The Great Spirit)
+Mụọ ndị a na-atụ egwu na-atụ egwu gị
+Spirits that are feared dread and fear you
+Ọ dighi onye gi na ya n'achi-eze
+There is no one who rules with you on the throne
+
+## f-18 Je gwa ha ndi na esi agu go
+Jew gwa ha ndị n'esi agugo
+Go tell those who are doubting
+Gwa ha sị, na ihe iriba ma emela
+Tell them that signs and wonders has happened
+Okwere m nkwa n'ọna esi eba ana ekpopu ahịhịa bulie nwa ọgbọ nye elu, lẹnu omela ya
+He promised me that he will raise the poor from the incinerator and he has done it.
+Ụmụ nne m biale, chi ma emewo ya
+Brethren come and see the Lord has done it
+Ndị enyi m biale soro m nwụrụ ọnwụ
+My friends come and rejoice with me
+Jehova ehichawo m anya mmiri
+The Lord has wiped away my tears
+ụnụ biale ka anyị si ya chi anyi imeela
+Come together and let's thanks him
+
+## f-19 Chimle ee, Chim le ah
+Chim le ee , Chim le ah ( my God , my God)
+Call: Jehovah Jireh
+Response: we love you so much
+Onyeoma le ( repeat)
+
+## f-20 Onye agoziri agozi Kam bu le
+Onye agoziri agozi ka m bu lee. Kam bu lee. ( I'm blessed, I'm blessed)
+Kamgbem tukwasiri ya obi.( Since I trusted him)
+Mkpam agwula eh.( My needs are settled )
+Kamgbem tukwasiri ya obi.( Since I trusted him)
+Ibu arum agwula eh.( My burdens are lifted )
+ Mkpam niile eh gwula oh.
+
+## f-21 Ndi ebube, ndi omimi
+Idi ebube
+You are glorious
+ idi omimi
+You are mysterious
+idikwa itu aya
+You are awesome
+ikariri echiche mmadu
+You are beyond human thought ( or comprehension)
+ odighe onye di ka gi
+There is no one else like you
+
+## f-22 Ndi nmuozi be nigwe
+Ndi-muozi binigwe( the angels in heaven)
+Ha-nasi hallelujah( are saying Hallelujah)
+Ha-nasi hallelujah
+Jehovah emeliwo, omeliwo( Jehovah has won)
+Ndi-muozi binigwe
+Ha-nasi hallelujah
+Ha-nasi hallelujah
+Jehovah emeliwo
+
+## f-23 Omerem nma omerem nma
+Omeremu mma, Omeremu mma ( he has done me well)
+Omeremu mma
+(Jesus omeworom mma)
+Omeremu mma, Omeremu mma
+Omeremu mma } [x2]
+
+## f-24 Eze Abata
+Obata Obie okwu
+(When God arrives,my prayers are answered)
+Obata obuo agha
+(When God arrives,He fights my battle)
+Obatara be nwanyi aga,anu akwa nwa
+(He that arrives the barren woman's home and a cry of a baby is heard)
+Obata,ihe adi mma
+(When He arrives,things get better)
+Okechi na-eme mma eh
+(The great God that does wonderful things)
+Akpolie Chukwu Ebube,ihe Ebube emee
+(When you call on the God of miracles, miracles begin to happen)
+Eh e Eze abata e( the king has come)
+Eh e Eze abata e
+Obatara na ndum o, ihe ebube eme( he came into my life and something glorious happened)
+Okechi abata ogbo( the great God has entered)
+Ꭺkpolie Ꮯhukwu ebube, ihe ebube eme
+(When you call on the God of miracles, miracles begin to happen)
+
+## f-25 |WORSHIP| Ebube gi na ejere ndi gi ozi
+|WORSHIP|
+Ebube gi na ejere ndi gi ozi
+Ebube gi na agbara umugi ogu
+Ebube gi na emeri ekwensu
+Ebube gi na ekwuru umu gi onu ha
+Ebube gi mara mma, imara mma
+Ibu Ebube na onwe gi
+Ebube gi bata ebe ekere ogwu,
+Ogwu ahu aruo,
+Onye eke eke enwere onwe ya,
+Onye kpuru isi ahuwa uzo,
+Onye ihe na esiri ike odiri ya nfe,
+Chukwu ebube bia o
+
+## s-1 Agama soro ndi nmuozi
+Agam Esoro Ndi muo ozi na enye gi ekele (I will join the Angels to give You praise)
+Agam Esoro Ndi muo ozi na aja gi nma (I will join the Angels to glorify Your Name)
+Osimiri na erughari na Otito gi nna (Rivers roll in Your praise Father)
+Afifia no na ohia na efufe aka na enye gi ekele (Grasses in the Bush are waving to You in praise)
+Ndi mmadu bi na uwa na egbu ikpere na aja gi nma (People that live on the earth kneel down to glorify Your Name)
+Ha na asi imela imela imela (All are saying Thank You Thank You Thank You)
+
+## s-2 Madu Nile na si ebube
+Madunilee Nasi Ebube (Everybody testify)
+Ebube Jehovah Marama (You are good Jehovah, You are good) (x2)
+Madunilee Nasi Ebube (Everybody testify)
+Ebube Jehovah Marama (You are good Jehovah, You are good) (x2)
+
+## s-3 Aka aka ya , aka Jehovah
+Aka aka ya aka Jehovah neme nma
+(The arm of the Lord, The arm of the Lord does great things)
+Olu ebube ya nke nerughari nebe′m no
+(The display of His splendor, I see all around me)
+Isi iyi nke ndu nke nadighi ata ata
+(The stream of life, That never runs dry)
+Aka aka ya aka Jehovah neme nma
+
+## s-4 Chioma me chioma
+Chioma me Chioma ( Chioma me Chioma)
+My good God
+Chimara obim o Chioma ( chioma me chioma)
+The God that knows my heart
+Akaneburu mu aha Chioma ( chioma me chioma)
+The hand that fights for me
+Obata Obie chioma ( Chioma me Chioma)
+He settles controversies when he comes in
+
+## s-5 Ole Igwe ole Igwe
+Ole Igwe Ole Igwe
+(Where is the better place? Heaven)
+Chineke mu o, Igwe
+(My God, heaven)
+Merem amara
+(Show us grace )
+Igwe
+(Heaven)
+Okaka Igwe
+(Ancient One, Heaven)
+Merem amara, Igwe
+(Show us grace, Heaven)
+Ole ebe ka mma
+(Where is the better place)
+Eligwe ka mma
+(Heaven is the better place)
+
+## s-6 Agama ja gi nma nututu
+Agama ja gi nma nututu ( I'll praise you in the morning)
+Ja gi nma n' ehinhe ( I'll praise you at noon time)
+Ja gi nma n'bali  ( I'll praise at evening time)
+Odighi Onye dika gi ( there's none like you)
+Odighi Onye yiri gi ( no one compares to you)
+I kariri ehe asi n'bu( you are bigger than what people say)
+Akaim ahutu Onye dika gi
+( I've never seen anyone like you)
+
+## s-7 Aka mara ma Kam GA kuru
+Aka marama kan ga kuru
+Chineke mo
+Aka Marama
+Kuwa raya aka marama
+Aka Marama
+I will put my hands together and clap
+For My God
+Put my hands together
+Start clapping for Him
+My good hands
+
+## s-8 Abba father, Onye isi agha
+Abba me,  Abba me
+Abba father
+Onye isi agha ( the head of warfare)
+
+## s-9 Omemma Nara ekele dinma
+OMEMMA NARA EKELE DI MMA( THE ONE WHO DOES GOOD ACCEPT  WORTHY THANKS)
+OMEMMA NARA EKELE(THE ONE WHO DOES GOOD ACCEPT  THANKS)
+OMEMMA NARA EKELE DI MMA(THE ONE WHO DOES GOOD ACCEPT  WORTHY THANKS)
+OMEMMA BIKO NARA EKELE(THE ONE WHO DOES GOOD PLEASE ACCEPT THANKS)
+
+## s-10 I buchi mo ibuchim
+Ibuchimo ibuchim ibu chi'anyam ji'ahuzo agada gbachir'uzo nwok'obioma, olile'anya nkendinso, ohia nwuru oku ma'huya enwuru'oku, ogini kamgeji toro gi'ozuoro gi, agama kpisiala nye gi'eze mo, ibuchimo.
+you are the Lord, you are the Lord, you are the eyes that i used to see, you are the keys that open the door, you are the owner of my soul, the bush that burneth that never consume, what shall i render to you oh Lord, i will bow down and worship your name, your are the Lord.
+
+## s-11 Chukwu oma , Onye OMA nna
+Chukwu Oma
+Chukwu oma ( Good God)
+Onye oma nna ( Good father)
+Chukwu oma
+Onye oma nna
+Chukwu oma aaaaaa
+Chi obi oma( God with a good heart)
+Repeat 4x
+Soloist call (that is why we call His name)
+Chineme mma ( God that does good)
+Chinazam ekpere( God that answers my prayer)
+Chidinma ( Good God )
+Chinasa njo ( God that washes my sins away
+China enyem ike ( God that strengthens me)
+Chibu udo ( God is peace)
+Chineke oma ( Good God)
+Chi obi oma ( God with a good heart)
+
+## s-12 Nnam Nara Ekele Chineke
+Nnam Nara Ekele Chineke ( my father receive our thanks)
+Umu gi na ye gi Ekele( your children are giving you thanks)
+Izuru Ka eme( for you are worthy)
+
+## s-13 Aguneche MBA abata
+Call: Agu na-eche mba abatago( the Lion that protects the world has come)
+Response: Agu na-eche mba abatago
+
+## s-14 Akoro O'Mara O'Mara
+Akọro, akọrọ, akọ, akọrọ ọmara ọmara
+Tell the naughty
+Akọro ofeke ofebe
+Tell the unwise
+Jesus bụ odogwu
+Jesus is mighty
+Jesus n′eme ihe siri ịke
+Jesus does wonders
+Akọro, akọrọ, akọrọ, akọrọ ọmara ọmara
+Tell the naughty
+Akọro ofeke ofebe (eyi)
+Tell the unwise
+Jesus bụ odogwu (eyi)
+Jesus is mighty
+Jesus n'eme ihe siri ịke
+Jesus does wonders
+Eribe agwuagwu (eribe, eribe, eribe)
+All sufficient
+Eribe agwuagwu (Jesus m oh)
+All sufficient
+Eribe agwuagwu (Jesus m oh)
+All sufficient
+Eribe agwuagwu (Jesus m oh)
+All sufficient
+Eribe agwuagwu (Jesus m oh)
+All sufficient
+Eribe agwuagwu
+All sufficient
+
+## s-15 Anyi ga ja gi nma
+Anyi g′aja gi mma
+(We will exalt you)
+N'ihi na imara mma
+(Because you are beautiful)
+Ihunanya gi na obioma gi juru m anya
+(Your love and kindness overwhelm me)
+Inweghi mgbanwe
+(You never change)
+Odighi onye dika gi
+(There is no one like you)
+Ibu alpha na omega
+(You are the alpha and omega)
+Anyi nille g′aja gi mma
+(We will all give you praise)
+
+## s-16 Onye anyi Nunobi ya sirike
+Onye anyi no na obi ya siri Ike,
+Onye anyi no na obi ya kara aka ..
+The one we are in his presence is strong and mighty
+
+## s-17 Nani Jehovah bu Onye nwere
+Nani Jehovah bu onye m nwere
+(I have only Jehovah)
+Nani Jehovah by onye m nwere
+(I have only Jehovah)
+Eh aga m abuku ya abu
+(I will lift up a song to Him)
+Nani Jehovah bu onye m nwere
+(I have only Jehovah)
+
+## s-18 Jesus Obu otua Ka idi
+JESUS OBU ETUA KA IDI,
+( Jesus is this how you are)
+ ODIGHI ONYE DI KA GI.
+( There's none like you)
+ IHE GI ASOGBUE MU.
+( Everything about gladdens my heart)
+ PAPA IDI KA MMANU ANWU.
+( Father you are sweet like honey)
+
+## s-19 Ilo rihe ihe lorihe bia relom
+Iloro ihe, ihe loro ihe biara ilom
+(You swallowed what came to swallow me)
+Okwa gi loro ihe,
+Ihe loro ihe biara ilom (Yes you swallowed what came to swallow me)
+Iloro ihe, ihe loro ihe biara ilom
+(You swallowed what came to swallow me)
+Okwa gi loro ihe,
+Ihe loro ihe biara ilom (Yes you swallowed what came to swallow me)
+
+## s-20 Ebube ebube
+Call: Ebube Ebube ( Glory Glory)
+Response: Ebube ( Glory)
+Onye neme mma ( He who does good)
+Onye nagwo oria ( he who heals the sick)
+Ebube
+
+## s-21 Obuli wom enu higher higher
+Call: Obuli wom enu ( he has lifted me)
+Response: higher higher
+
+## s-22 Ebe nwere Eze Jesus
+ebe nwere eze Jisos ,( since I have king Jesus)
+ ngaga ne bu mu ebu ( I am boastful and proudful )
+
+## s-23 Ona puta wom nala piti
+Onaputawom na ala apiti,
+He has saved me from the mud
+Omewo kam guzo n'elu oke nkume,
+He made me stand on great rock
+Otiye wo abu uto na onum ta, abu otito Hallelujah
+He has deposited sweet hymns in my mouth, Hymns of praise hallelujah
+Ona edum wayo gafe ndagwuruwgwu, ona enyem onu,
+He gently leads me across bad situations, he gives me joy
+Ona akasim obi,
+He consoles me
+Nga abukwuru ya abu otito n′abali, okwesiri otito Halleluja
+Nga abukwuru ya abu otito n′abali, okwesiri otito Halleluja
+
+## s-24 Enu wa nmadu bi
+Enuwa Madu Bi
+Jaya nma
+Enu jah Jehovah
+Jaya nma
+Let the whole earth
+Praise the Lord
+Let us praise Jehovah
+Praise the Lord
+
+## s-25 Echetaram ihe omerem
+Echetaram ihe omerem
+( I remember what he did for me)
+Jesus,Onye obioma
+(Jesus,A father with a good heart)
+
+## s-26 Anya ma awugo
+Ayam ahuwo
+Nti m anuwo
+Okwu onu mu ga n'eto
+Olu ebube Chukwu
+My eyes have seen,
+My ears have heard,
+The words of my mouth will praise the glorious works of God
+
+## s-27 Oji chukwu ji ihe
+Oji chukwu ji ihe (2×)
+He who has God, has everything

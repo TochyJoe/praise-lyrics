@@ -1,0 +1,198 @@
+Two contemporary praise sets, as the user pasted them on Monday 7 Dec 2026 (~15:40), for the playlists
+"CONTEMPORARY PRAISE 1" (1st praise, Rock) and "CONTEMPORARY PRAISE 2" (2nd praise, Amapiano).
+This is the source the batch-42 songs were made from (verify_list.py reads the sections below). The text is as given,
+only split into sections; the "Interlude" in the first set has no words.
+
+## cp1-chant Rock. Chant: when I think about Jesus
+When I think about Jesus
+What He's done for me
+When I think about Jesus
+How He set me free
+I could dance, dance, dance, dance
+Dance, dance, dance all night (Say)
+
+## cp1-1 I have come to give back  to you.. I have come to say thank you lord
+I have come to give back to You
+I have come to say thank You Lord
+I have come to give back to You
+I have come to say thank You Lord
+
+Take all the praise
+Take all the praise
+You deserve
+
+## cp1-2 You've done everything for me
+You've done everything for me
+You've done everything for me
+You've done everything for me
+You've done everything for me
+You've done everything for me
+You've done everything for me
+You've done everything for me
+So we give you the glory
+
+What have you not done for me
+What have you not done for me
+I give you the glory
+You have done so much for me
+
+## cp1-3 What shall I say unto the lord
+What shall I say
+Unto my Father?
+All I have to say
+Is THANK YOU LORD!!!
+
+THANK YOU LORD!!!
+THANK YOU LORD!!!
+All I have to say
+Is THANK YOU LORD!!!
+
+## cp1-4 Jesus you love me to much
+Jesus, You love me too much, oh
+Too much, oh, too much, oh, excess love, oh
+Jesus, You love me too much, oh
+Too much, oh, too much, oh, excess love, oh
+Jesus, You love me too much, oh
+Too much, oh, too much, oh, excess love, oh
+Jesus, You love me too much, oh
+Too much, oh, too much, oh, excess love, oh
+
+## cp1-interlude Interlude (no words)
+
+## cp1-5 Can't stop praising his name
+Can't stop praising His name
+I just can't stop praising His name
+I just can't stop praising His name
+Jesus
+
+Jesus
+Hallelujah Jesus
+Praising His name
+
+## cp1-6 You are good and we worship you
+You are good and we worship you
+You are good and we worship you
+
+## cp1-7 Hallelujah hallelujah hallelujah we praise your name( modulation 3ce)
+Hallelujah hallelujah hallelujah
+we praise your name( repeat)
+
+## cp1-8 Forever and ever my God you are good
+Forever and ever my God you are good
+Forever and ever my God you are good( repeat)
+
+## cp1-9 ho ho ho , glory to your name I shout it loud
+Oh, oh, oh, glory to Your name
+I shout it loud, glory to Your name
+Oh, oh, oh, glory to Your name
+I shout it loud, glory to Your name
+
+## cp2-chant Amapiano. Chant: Let everything that has breathe praise the lord
+Let everything that has breathe praise the lord( repeat)
+
+## cp2-1 Lord you are good and your mercies
+Lord, You are good
+And Your mercy endureth forever
+Lord, You are good
+And Your mercy endureth forever
+
+People from every nation and tongue
+From generation to generation
+
+We worship you
+Hallelujah, Hallelujah
+We worship you for who you are
+
+You are good all the time
+All the time You are good
+You are good all the time
+All the time You are good
+
+## cp2-2 He has done great things / lord you're worthy
+He has done great things
+He has done great things
+He has done great things
+Bless His holy name
+He has done great things
+He has done great things
+He has done great things
+Bless His holy name
+
+Lord you're worthy of the glory and the honor
+Hallelu
+Lord you're worthy of the glory and the honor
+Hallelu
+
+Can't stop praising
+Can't stop dancing
+Been too good Lord
+Hallelu
+
+## cp2-chant-b (after song 2)
+      “Let everything that has breathe”
+Praise the lord, praise the lord
+
+## cp2-3 All my life you have been faithful
+Cause all my life you have been faithful (Oh, yes, you have)
+And all my life you have been so, so good
+With every breath that I am able
+Oh, I will sing of the goodness of God
+
+## cp2-4 You surround me many victories
+You surround me with many victories
+Jehovah Nissi, You're my banner
+You go before me, You fight my battles
+Jehovah Nissi (that is who You are)
+Jehovah Nissi
+You surround me with many victories
+Jehovah Nissi, You're my banner
+You go before me, You fight my battles
+Jehovah Nissi
+Jehovah Nissi
+
+## cp2-chant-c (after song 4)
+Let everything that has breathe"
+Praise the lord, praise the lord
+
+## cp2-5 I'll praise in valley / praise the lord
+I'll praise in the valley
+Praise on the mountain (yeah)
+I'll praise when I'm sure
+And praise when I'm doubting (yes, sir)
+
+I'll praise when outnumbered
+Praise when surrounded
+'Cause praise is the water
+My enemies drown in
+
+As long as I'm breathing
+I've got a reason to
+
+Praise the Lord
+Oh, my soul (c'mon)
+Praise the Lord
+Oh, my soul (hey)
+
+## cp2-6 Every praise is to our God
+Every praise is to our God
+Every word of worship, with one accord
+Every praise, every praise
+Is to our God
+Sing hallelujah to our God
+Glory hallelujah is due our God
+Every praise, every praise
+Is to our God
+
+## cp2-clap Chant :Clap your hands if you love Jesus (3x)
+Clap your hands if you love Jesus
+Clap your hands if you really love Jesus
+Clap your hands if you love Jesus
+Clap your hands if you really love Jesus
+
+Yes I love Him – I really really love Him
+Yes I love Him – I really really love Him
+Yes I love Him – I really really love Him
+
+## cp2-7
+We give you all the glory, we worship you our Lord
+You are worthy to be praised

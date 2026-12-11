@@ -35,10 +35,12 @@ canvas { display: block; width: 100vw; height: 100vh; object-fit: contain; }
   /* NDI mode: every worker runs the same engine on the same clock and draws one
      strip of the frame, so the work is shared between processor cores. */
   const parts = navigator.hardwareConcurrency >= 8 ? 4 : 2;
+  // 3.21.1: when this page started, sent with every strip, so the app knows frames from a restarted page are new
+  const run = Date.now();
   const waiting = new Array(parts).fill(0);
   let busy = true, ready = false, lastIdle = 0, seq = 0;
   const workers = waiting.map((_, i) => {
-    const w = new Worker(`/strip.js?part=${i}&parts=${parts}`);
+    const w = new Worker(`/strip.js?part=${i}&parts=${parts}&run=${run}`);
     w.onmessage = e => { waiting[i]--; busy = e.data.busy; };
     return w;
   });

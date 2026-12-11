@@ -1,0 +1,10 @@
+# Praise Lyrics plays the Delta loops for these songs only (and only the Delta loops for them).
+# One song title a line, as in ProPresenter. The part before " (" is enough. Lines starting with # are skipped.
+# Urhobo / Isoko songs found in DCHQ Songs v2 (9 Dec 2026); add or remove titles any time, the app rereads this file.
+Do Oghene Do (Thank You Lord)
+Oghene Woma (God Is Good)
+Oh Oh Oh, Oghene Doh (Thank You Lord)
+Otega, Oghene Tega (God Is Worthy of Our Praise)
+Ovie Mare Jirowhe (O King, We Are Praising You)
+The Air I Breathe You Gave (Oghene Me Do)
+Whenever I Call, You Are There (Oghene Do)

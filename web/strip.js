@@ -1,7 +1,7 @@
 /* Draws one horizontal strip of every frame (straight alpha RGBA) and posts it to the NDI sender. */
 importScripts('/engine.js');
 
-const q = new URLSearchParams(location.search), part = +q.get('part'), parts = +q.get('parts');
+const q = new URLSearchParams(location.search), part = +q.get('part'), parts = +q.get('parts'), run = +q.get('run') || 0;
 const engine = new PraiseEngine.Engine(1920, 1080);
 let canvas, g, top, rows;
 
@@ -59,7 +59,7 @@ onmessage = e => {
   if (!fontsIn) { postMessage({ busy: true }); return; }
   engine.render(g, m.now);
   const c = crop(new Uint32Array(g.getImageData(0, 0, engine.W, rows).data.buffer), engine.W, rows);
-  const url = `/frame?w=${engine.W}&h=${engine.H}&n=${m.n}&parts=${parts}&top=${top}&rows=${rows}&x=${c.x}&y=${c.y}&cw=${c.w}&ch=${c.h}&bg=${c.bg >>> 0}&b=${engine.busy ? 1 : 0}&t=${Math.round(m.now)}`;
+  const url = `/frame?w=${engine.W}&h=${engine.H}&n=${m.n}&parts=${parts}&top=${top}&rows=${rows}&x=${c.x}&y=${c.y}&cw=${c.w}&ch=${c.h}&bg=${c.bg >>> 0}&b=${engine.busy ? 1 : 0}&t=${Math.round(m.now)}&run=${run}`;
   queue = queue.then(() => fetch(url, { method: 'POST', body: c.px }))
     .catch(() => new Promise(r => setTimeout(r, 300)))
     .then(() => postMessage({ busy: engine.busy }));

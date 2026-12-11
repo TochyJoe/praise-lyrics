@@ -166,3 +166,85 @@ The user asked for ALL the songs, completely. So, in this order:
 - Playlists: the same PUT /v1/playlist/<id> as batch 39. Both playlists already existed (saved empty at 03:23 on 6 Dec), so
   only PUT was needed. ProPresenter saved Playlists\Library at once (03:42).
 - Two songs were last built in out/fixed-notes (27 Nov slide-loss fix), not out/batch-N: the "built" path for those points there.
+
+## 6 Dec 2026 ~08:08: one pasted song (batch 41)
+- "Give Thanks (With a Grateful Heart)" from the user's paste (song-list-2026-12-06-give-thanks.txt, section give-thanks).
+  batch41.py is the small pattern for a single new song: write batch-41.json, verify_list.py, --build, check_shape.py
+  out/batch-41, --install (never over a file). ProPresenter listed it at once (816 songs; v2 library id that day
+  3bc7a7e0-2a98-4e54-b022-8ebf09056c21). Not put in a playlist.
+- progress.json holds one lone surrogate ("\ud83c", half an emoji in a file name). json.dump with ensure_ascii=False
+  cannot write it as UTF-8 and leaves the file cut short: escape lone surrogates back to \uXXXX before writing, and
+  encode the text before opening the file. (A failed write on 6 Dec was restored from git.)
+
+## 7 Dec 2026 ~15:50: contemporary praise sets (batch 42)
+- The user pasted two sets ("CONTEMPORARY PRAISE", 1st praise Rock and 2nd praise Amapiano) and asked for the songs in
+  ProPresenter, two playlists "CONTEMPORARY PRAISE 1" and "CONTEMPORARY PRAISE 2", the songs arranged properly and the
+  repetitions removed. The paste is service-list-2026-12-07-contemporary-praise.txt (sections cp1-*, cp2-*).
+- batch42.py: 12 new songs from the list, 4 existing songs updated in place (same id), 3 existing songs used as they are
+  (USED_AS_IS). Repeated lines written once; the "Default" arrangement repeats them. Repeated songs in a set (the "Let
+  everything that has breath" chant, called three times) are in the playlist once.
+- Updates are now checked by a sha256 of the library file taken when batch-42.json is written (`library_sha256`), not by
+  comparing with an out/batch-N file: "Praise (As Long As I'm Breathing)" differs from out/batch-3 only because
+  ProPresenter re-saved it (group colours, modified time; words the same), which the old check would have refused.
+- `--build` and `--install` build from batch-42.json as written (what verify_list.py checked), not from the script.
+- `python batch42.py --playlists` makes the playlists through the API (GET /v1/libraries, /v1/library/<id>,
+  /v1/playlists; POST /v1/playlists if missing; PUT /v1/playlist/<uuid>; GET to check). A few light calls only.
+- Two songs had been added to DCHQ Songs v2 by someone in ProPresenter since 6 Dec ("You are good.pro" and
+  "Hallelujah,Hallelujah.pro", parts named "Group"): 818 files before this batch. They were left alone.
+
+## 8 Dec 2026 ~14:59: Hausa praise sets (batch 43)
+- The user pasted "Hausa First Praise C#" and "Second praise session Hausa" and asked for the songs "just as you did for
+  others", formatted, repetitions removed, and added to the playlists "first and second". Both "First Service Praise" and
+  "Second Service Praise" were empty (Playlists\Library saved 14:48), so those were filled: 9 and 4 songs.
+- The paste is service-list-2026-12-08-hausa-praise.txt (sections h1-1..h1-9, h2-1, h2-2, h2-3, h2-5; the second list
+  has no song 4). batch43.py: 11 new songs, no updates; "Munna Godiya Ka Allah Ah (We Are Grateful to You, Oh Lord)"
+  used as it is. The first set's song 1 and the second set's song 3 are one song ("Kai Kadai Ka Isa Yabo"), in both
+  playlists. 841 files in DCHQ Songs v2.
+- Native lines keep their meaning in brackets on the same slide; short call/response pairs use inline meanings
+  ("Alheri (Grace)" over "Mun gode (We thank You)"). Native spelling kept as typed; only English meaning slips fixed
+  (added_words: Eternal, taking, Father, praise), each in REVIEW.md "Batch 43".
+- `python batch43.py --record` wrote progress.json (via safejson) and the REVIEW.md section.
+
+## 8 Dec 2026 ~17:20: Hausa worship set (batch 44)
+- The user pasted "Hausa Worship" (key F#) and asked for the songs "as you did for others" plus a playlist for worship.
+  The paste is service-list-2026-12-08-hausa-worship.txt (sections w-1..w-4). batch44.py (imports P and call from
+  batch43.py): 3 new songs; song 2 is the library's "Ubangiji (Sovereign God)", used as it is. 844 files in DCHQ Songs v2.
+- New playlist "Hausa Worship" (4 songs, list order) made by POST /v1/playlists + PUT, like batch 39.
+
+## 9 Dec 2026 ~18:30: Niger Delta call to worship and praise (batch 45)
+- The user pasted a Delta set (two pastes; many items are a single cue line, each its own song) and asked to remove ALL
+  playlists and add the new ones, with clean lyrics and no repetitions. The paste is service-list-2026-12-09-delta.txt.
+- batch45.py: 19 new songs, 3 updated in place (If I Dey Count: a Tag for the Delta ending; Kpukpru S'abasi: a Vamp and
+  the list's meanings; Oma Dede: rebuilt with the list's two verses and spelling, the library's "Iloli dede" line kept),
+  7 used as they are. The Akwa Ibom chant had no words: not made. "doghouse" (phone autocorrect) shown as "doghe" until
+  the leader confirms. 863 files in DCHQ Songs v2.
+- Playlists "Call to Worship" (5) and "Praise" (24) made through the API (`python batch45.py --playlists-api`).
+- **The API cannot delete a playlist** (DELETE /v1/playlist/<id> answers 404). `python batch45.py --playlists` rewrites
+  Playlists\Library with only the two new playlists, but ONLY while ProPresenter is closed (it keeps playlists in memory
+  and saves them on close). The old file is backed up in Backups/propresenter-playlists-2026-12-09/Library.
+  Playlist file layout: root field 3 -> 12 (children) -> 1 (playlist: 1 uuid msg, 2 name, 13 items); item: 1 the
+  presentation uuid msg, 2 name, 4 {1 URL {1 absolute path, 3: 2, 4 {1: 10, 2 "Libraries/DCHQ Songs v2/<file>"}},
+  2 the .pro's top-level field 10 (selected arrangement uuid msg)}.
+- 26 of the titles were added to Videos\Praise Backgrounds\Delta\Delta songs.txt (Delta loops); "If I Dey Count" left
+  out (sung in other services too). Old list copy in out/batch-45.
+
+## 10 Dec 2026 ~17:40: Igbo praise sets (batch 46)
+- The user pasted FIRST PRAISE (25, the last marked |WORSHIP|) and SECOND PRAISE (27, "Ariaria") for two new playlists
+  "First Igbo Songs" and "Second Igbo Songs", clean, repetitions removed. The paste is service-list-2026-12-10-igbo.txt
+  (sections f-1..f-25, s-1..s-27).
+- batch46.py: 16 new songs, 7 updated in place (same id; the user said yes first), 29 used as they are
+  ("Agama Ja Gi Nma N'ututu" in both playlists). "Anyi Na Jaginma" was renamed "Anyi G'aja Gi Mma (We Will Exalt You)"
+  (the list's words). 884 files in DCHQ Songs v2.
+- Two library songs had been edited by hand in ProPresenter and were left alone: "Onwere Ihe Omere Mu" (6 Dec 07:55,
+  both lines on one slide, meanings taken off) and "Agama Ja Gi Nma N'ututu" (10 Dec 16:44). Look at a library file's
+  date against its out/batch-N copy before updating it.
+- New installs and updates were split (`--install-new`, then `--install-updates` once the user said yes). batch-46.json
+  holds each update's library sha256; the script refuses to rewrite batch-46.json after the install (the renamed file
+  is gone, so its sha could not be taken again).
+- Sung answers are never in brackets: "Chim Le Ee" had "(We love You so much)", which the wall did not show.
+  Call/response lines with a fixed answer ("Chioma me Chioma") carry the answer as the slide's last line.
+- Playlists made with `python batch46.py --playlists-api`. The user asked to remove every playlist and chose to delete
+  the two old ones ("Call to Worship", "Praise") by hand in ProPresenter; `--remove-old` (ProPresenter closed only)
+  is there if that is ever wanted instead.
+- The playlists' titles were added to Videos\Praise Backgrounds\Igbo\Igbo songs.txt ("Anyi Na Jaginma" replaced by
+  its new name).

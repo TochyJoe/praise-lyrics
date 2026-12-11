@@ -1,0 +1,32 @@
+{
+ "playlists": {
+  "CONTEMPORARY PRAISE 1": [
+   "When I Think About Jesus (I Could Dance All Night)",
+   "I Have Come to Give You Back",
+   "You've Done Everything for Me",
+   "What Shall I Say Unto My Father (Thank You Lord)",
+   "Excess Love (Jesus, You Love Me Too Much)",
+   "Can't Stop Praising His Name",
+   "You Are Good and We Worship You",
+   "Hallelujah, We Praise Your Name",
+   "Forever and Ever",
+   "I Will Sing of Your Mercy and Your Love"
+  ],
+  "CONTEMPORARY PRAISE 2": [
+   "Let Everything That Has Breath, Praise the Lord",
+   "You Are Good (Lord, You Are Good)",
+   "Bless His Holy Name (Bless the Lord, Oh My Soul)",
+   "Goodness of God (I Love You Lord)",
+   "You Surround Me with Many Victories (Jehovah Nissi)",
+   "Praise (As Long As I'm Breathing)",
+   "Every Praise",
+   "Clap Your Hands If You Love Jesus (Yes, I Love Him)",
+   "We Give You All the Glory, We Worship Our Lord"
+  ]
+ },
+ "used_as_is": {
+  "Forever and Ever": "The list sings only the chorus (\"my God, You are good\"; the library says \"Our God, You are good\", kept). Its arrangement starts with the chorus five times, as the list sings it.",
+  "I Will Sing of Your Mercy and Your Love": "The list sings only the chorus (\"Oh oh oh, glory to Your name / I shout it loud\"), twice; the song's own arrangement (verse twice, chorus twice) is kept.",
+  "Goodness of God (I Love You Lord)": "The list sings only the chorus, the same words (\"'Cause\" / \"And\" at the start of the list's lines and the ad-lib \"(Oh, yes, You have)\" are not on the slides). The song's own arrangement is kept."
+ }
+}

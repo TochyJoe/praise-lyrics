@@ -239,6 +239,7 @@ dialog p { margin: 0 0 20px; color: var(--mute); }
   </div>
 </header>
 <div class="banner" id="old" hidden>This page belongs to another version of Praise Lyrics. Press F5 to reload it.</div>
+<div class="banner" id="memWarn" hidden></div>
 
 <main>
   <!-- ============================== LIVE ============================== -->
@@ -354,6 +355,11 @@ dialog p { margin: 0 0 20px; color: var(--mute); }
       <div class="seg" data-key="resolume"><button value="off">By hand</button><button value="auto">Praise Lyrics runs it</button></div>
       <div class="row" style="margin-top:12px"><button class="btn" id="rsSetup" style="flex:none">Set up Resolume</button></div>
       <div class="note" id="rsdNote"></div>
+      <div class="sub">Loops in Resolume</div>
+      <div class="seg" data-key="loopSet"><button value="all">All loops</button><button value="Igbo">Igbo only</button><button value="Delta">Delta only</button><button value="Hausa">Hausa only</button></div>
+      <div class="sub">Edge light round the wall (follows the song: its parts, the band, the loop's two colours)</div>
+      <div class="seg" data-key="rope"><button value="off">Off</button><button value="praise">Praise only</button><button value="both">Praise &amp; Worship</button></div>
+      <div class="seg" data-key="ropeLevel" style="margin-top:6px"><button value="soft">Soft</button><button value="normal">Normal</button><button value="bright">Bright</button></div>
       <label class="sw"><input type="checkbox" id="rsFx"><i></i><span>Effects follow the band</span></label>
       <label class="sw"><input type="checkbox" id="rsStrobe"><i></i><span>Safe strobe at the peak</span></label>
       <label class="sw"><input type="checkbox" id="introSound"><i></i><span>Intro clips play their sound</span></label>
@@ -417,7 +423,24 @@ dialog p { margin: 0 0 20px; color: var(--mute); }
 
 <script src="/engine.js"></script>
 <script>
-const PAGE_VERSION = '3.13.1';
+// 3.19.1: filled in by the app as it sends this page, so it always matches the app that served it. Before, it was typed
+// by hand and was missed once (3.19.0 page said 3.18.0), so "another version" showed even after F5.
+const PAGE_VERSION = '__APP_VERSION__';
+// True when the app running now is not the one that sent this page (it was updated and restarted while the page was
+// open). Then the page loads itself again, once, so nobody has to press F5; the banner only stays if that did not help
+// or if something is being typed on the page right now (a reload would lose it).
+function pageIsOld(v) {
+  if (!v || PAGE_VERSION.startsWith('__') || v === PAGE_VERSION) return false;
+  const el = document.activeElement;
+  const typing = el && /^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName);
+  let tried = null;
+  try { tried = sessionStorage.getItem('reloadedFor'); } catch (e) {}
+  if (!typing && tried !== v) {
+    try { sessionStorage.setItem('reloadedFor', v); } catch (e) {}
+    location.reload();
+  }
+  return true;
+}
 const $ = id => document.getElementById(id);
 const post = (path, body = {}) => fetch('/api/' + path, { method: 'POST', body: JSON.stringify(body) }).catch(() => {});
 const set = body => post('set', body);
@@ -610,7 +633,7 @@ const G = {
     const nm = document.createElement('span'); nm.className = 'nm'; nm.textContent = name;
     b.append(th, nm); el.appendChild(b);
   };
-  const keys = Object.keys(THEMES);
+  const keys = Object.keys(THEMES).filter(k => !THEMES[k].loop);   // (a loop's own picture is never chosen here)
   mkTile('auto', 'Two per song', keys.slice(0, 4).map(k => `/tex-${k}.jpg`));
   for (const k of keys) mkTile(k, THEMES[k].name, [`/tex-${k}.jpg`]);
 })();
@@ -700,7 +723,7 @@ for (const c of document.querySelectorAll('.chip')) c.onclick = () => { showView
 let S = null, described = '', stopped = false;
 function connect() {
   const es = new EventSource('/events?role=control');
-  es.onmessage = e => { S = JSON.parse(e.data); if (!$('gone').hidden) stopped = false; $('gone').hidden = true; paint(); };
+  es.onmessage = e => { S = JSON.parse(e.data); if (E.learnLoopPic) E.learnLoopPic(S.cfg); if (!$('gone').hidden) stopped = false; $('gone').hidden = true; paint(); };
   es.onerror = () => {
     if (!stopped) { $('goneH').textContent = 'Praise Lyrics is not running'; $('goneP').textContent = 'Start it from the Praise Lyrics icon on the desktop. This page comes back by itself.'; }
     $('gone').hidden = false;
@@ -733,7 +756,7 @@ function paintNow() {
 
 function paint() {
   const c = S.cfg, m = S.music || {};
-  $('old').hidden = S.version === PAGE_VERSION;
+  $('old').hidden = !pageIsOld(S.version);
   $('ver').textContent = S.version || ''; $('aboutVer').textContent = 'Version ' + (S.version || '');
 
   // the four lights
@@ -742,6 +765,8 @@ function paint() {
   $('ppNote').textContent = pp.ok ? 'Connected' : pp.note || '';
   const rsd = S.rsd || {};
   chip('cRS', c.resolume !== 'auto' ? '' : rsd.ok ? 'ok' : 'warn', c.resolume !== 'auto' ? 'By hand' : rsd.ok ? 'Running' : 'Check', rsd.note || '');
+  if (rsd.mem) chip('cRS', 'bad', 'Memory!', rsd.mem);   // 3.16.2: Resolume's memory climbing or too full
+  $('memWarn').hidden = !rsd.mem; $('memWarn').textContent = rsd.mem || '';
   const ndi = S.ndi || {}, late = ndi.late || 0, live = ndi.ok && ndi.viewers > 0;
   const smooth = ndi.fps >= 57 && late <= 3 ? 'ok' : ndi.fps >= 50 && late <= 60 ? 'warn' : 'bad';
   chip('cWall', !ndi.ok ? 'bad' : !live ? 'warn' : smooth, !ndi.ok ? 'Off' : live ? ndi.fps + ' fps' : 'Not received',

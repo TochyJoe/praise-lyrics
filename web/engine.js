@@ -229,6 +229,10 @@ function paint(e, g, c, st, role, t, fs, x, y, sy, fam, m) {
         shade('rgba(0,0,10,0.5)', 0.22, 0.05); shade('rgba(0,0,10,0.55)', 0.05, 0.02);
         stroke('rgba(255,255,255,0.62)', 0.026); return;
       }
+      if (role === 'underb') {  // 3.18: the same on a busy loop: a wider, deeper soft shadow, so the letters stand clear of the pattern
+        shade('rgba(0,0,10,0.62)', 0.3, 0.04); shade('rgba(0,0,10,0.6)', 0.07, 0.02);
+        stroke('rgba(255,255,255,0.7)', 0.026); return;
+      }
       if (role === 'underw') {  // under a letter that is a window onto the Resolume loop: a soft glow of light and a
         // crisp light rim, so the letter reads like a lit sign even when the loop inside it is dark or busy
         shade('rgba(255,236,200,0.5)', 0.16, 0); shade('rgba(0,0,10,0.5)', 0.05, 0.02);
@@ -408,6 +412,9 @@ const BLUR = 7, EXIT = 200, ENTER_GAP = 140;
 // Worship changes: the old words dissolve in a third of a second, the new ones start a moment later (a short overlap)
 const W_EXIT = 320, W_GAP = 110, W_LEAD = 300;
 const AMP = [0.35, 0.6, 1, 1.35, 1.6];
+// 3.21.1 (10 Dec): Praise a notch calmer, at the user's request ("a little much"): the beat punches, hops, shakes and
+// flashes of every Praise look, and the band's moves, at 3/4 of before. Worship is not touched.
+const PRAISE_CALM = 0.75;
 const ORDER = ['drum', 'answer', 'flip', 'wave', 'clap', 'echo', 'stomp', 'shout', 'rise'];
 
 const MOVES = {
@@ -1304,6 +1311,29 @@ const THEMES = {
   fire:   { name: 'Fire',         bar: '#981E08', hi: '#FFC79A' },
   ocean:  { name: 'Ocean',        bar: '#075766', hi: '#B0F4F8' },
 };
+/* 3.15: the picture the app made by itself from the loop playing in Resolume (any loop, looppics.py): it comes with the
+   settings as loopPic {key, bar, hi} and is served as /tex-<key>.jpg. Never picked for a song (loop: true). */
+function learnLoopPic(c) {
+  const p = c && c.loopPic;
+  if (p && p.key && !THEMES[p.key]) THEMES[p.key] = { name: 'Picture of the loop', bar: p.bar, hi: p.hi, loop: true };
+  if (c && THEMES[c.loopTheme] && typeof c.loopBusy === 'number') TEXBUSY[c.loopTheme] = c.loopBusy;
+}
+/* 3.18: how busy each loop's pattern is (0 calm .. about 0.7 for the lace), measured by the app. On a busy loop the
+   picture inside the letters is calmer and lighter and the letters get a deeper shadow, or they hide in the pattern. */
+const TEXBUSY = {};
+const busyK = k => clamp(((TEXBUSY[k] || 0) - 0.25) / 0.35);   // 0 up to 0.25, all of it from 0.6
+const DEEP = 0.35;                                              // from here (busy about 0.37) the deeper shadow
+const PIC_FADE = 1400;   // ms: the letters' picture changes with Resolume's 1.5 s crossfade to the next loop
+const mixHex = (a, b, u) => '#' + [1, 3, 5].map(i => Math.round(lerp(parseInt(a.slice(i, i + 2), 16), parseInt(b.slice(i, i + 2), 16), u)).toString(16).padStart(2, '0')).join('');
+/* A busy loop's picture made calmer for inside the letters, once per picture: a touch of blur and a wash of its own
+   light colour, so the letters read as bright shapes on the busy wall and still show the pattern. */
+function softPic(b, soft, hi) {
+  const c = new OffscreenCanvas(b.width, b.height), g = c.getContext('2d');
+  g.filter = `blur(${(0.7 * soft).toFixed(2)}px)`; g.drawImage(b, 0, 0); g.filter = 'none';
+  g.globalAlpha = 0.45 * soft; g.fillStyle = hi; g.fillRect(0, 0, b.width, b.height);
+  b.close();
+  return c.transferToImageBitmap();
+}
 /* The pictures, loaded once by each drawing worker. Until one arrives, its letters are filled with its light colour. */
 const TEXIMG = {};
 function texImage(k) {
@@ -1326,7 +1356,7 @@ STYLES.mix = { name: 'Mix', big: 'black', body: 'black', pad: 0.46 };
 EFFORT.mix = 1.7;
 /* The room around a Mix picture of a word: shadows need some, bars more, a plain letter shape (italic overhang only) very little.
    Smaller pictures are quicker to draw every frame. */
-const mixPad = role => role === 'mask' ? 0.14 : role === 'blur' ? 0.2 : role.startsWith('bar') ? 0.46 : 0.32;
+const mixPad = role => role === 'mask' ? 0.14 : role === 'blur' ? 0.2 : role.startsWith('bar') || role === 'underb' ? 0.46 : 0.32;
 const famBase = f => String(f || 'big').split('@')[0];
 const famTrack = f => (TRACK[famBase(f)] || 0) + (+String(f).split('@')[1] || 0);
 
@@ -1646,11 +1676,11 @@ const MIX_MOVES = {
         const f = e.fx(sc, t), st = settledAt(t), k = clamp(ms / 220);
         const kick = 1 + 0.035 * f.amp * f.hb * st * (mod(f.ib, 4) === 0 ? 1.3 : 0.8), sh = st * hit(f.d, 7, 0.02) * f.amp;
         return { x: w.x * kick + Math.sin(t * 0.09) * l.fs * 0.012 * sh, y: w.y * kick + Math.cos(t * 0.11) * l.fs * 0.01 * sh,
-          s: lerp(1.7, 1, outBack(k, 2.0)) * kick, rot: (w.i % 2 ? -1 : 1) * 0.07 * (1 - outCubic(k)), a: clamp(ms / 40) };
+          s: lerp(1.5, 1, outBack(k, 1.6)) * kick, rot: (w.i % 2 ? -1 : 1) * 0.05 * (1 - outCubic(k)), a: clamp(ms / 40) };
       };
       for (const w of l.words) {   // a faint copy bursts outward as each word lands
         const ms = now - T[w.i];
-        if (ms > 0 && ms < 300) { const q = ms / 300; e.word(g, sc, w, 'main', { x: w.x, y: w.y, s: 1 + 0.3 * outCubic(q), a: 0.26 * (1 - q) }, null, f0); }
+        if (ms > 0 && ms < 300) { const q = ms / 300; e.word(g, sc, w, 'main', { x: w.x, y: w.y, s: 1 + 0.22 * outCubic(q), a: 0.18 * (1 - q) }, null, f0); }
       }
       for (const w of l.words) e.word(g, sc, w, mixWho(w), tf(w, now), tf(w, now - BLUR), f0);
       e.flush(g);
@@ -1785,7 +1815,7 @@ const MIX_MOVES = {
     },
     mixJobs: (e, sc, l) => pairs(l.words, 'mask', 'main'),
     draw(e, g, sc, l, now) {
-      const f = e.fx(sc, now), S = l.slab, col = dimHex((THEMES[sc.theme] || THEMES.adire).hi, 0.8);
+      const f = e.fx(sc, now), S = l.slab, col = dimHex(e.liveHi(sc), 0.8);
       const open = outExpo(clamp((now - sc.at) / 220));
       const every = sc.level >= 3 ? 1 : 2, b0 = Math.floor(e.beatAt(sc.at) / 4) * 4;
       const u = Math.max(0, (f.beat - b0) / (4 * every)), seg = Math.floor(u), into = (u - seg) * 4 * every * e.beatMs;
@@ -2386,6 +2416,19 @@ Object.assign(WMIX, {
         }
         if (far > 0.01) { g.save(); g.translate(-sc.zone.cx, -sc.zone.cy); e.skyGlow(g, sc.seed, far); g.restore(); }
       }
+      // 3.15.1: while the name is held, the light far away comes back now and then, softly: every 7 to 11 s (never on
+      // a set count, like a real storm far off), from either side of the sky, about half as bright as the first, and
+      // the name catches only a little of it
+      for (let i = 0, at = (M.storm ? 1.6 : 2.85) + 5.5; at <= S.sT && i < 60; i++) {
+        const t = S.sT - at;
+        if (t < 0.85) {
+          let v = 0;
+          for (const [d, k] of [[0, 0.3], [0.24, 0.14]]) { const u = t - d; if (u >= 0 && u < 0.6) v = Math.max(v, k * Math.exp(-u * 8)); }
+          if (v > 0.01) { g.save(); g.translate(-sc.zone.cx, -sc.zone.cy); e.skyGlow(g, sc.seed + 1 + i * 7919, v); g.restore(); flash = Math.max(flash, 0.25 * v); }
+        }
+        const h = Math.sin((sc.seed + i * 31.7) * 12.9898) * 43758.5453;
+        at += 7 + 4 * (h - Math.floor(h));
+      }
       const s = (1.03 - 0.03 * outCubic(S.sT / 1.8)) * (1 + 0.02 * smooth(S.sT / 14)) * (1 + pulse);
       // with the thunder: the wall goes dark, the name glimmers in it, and on the strike (0.6 s) it stands full white;
       // without, it fades up
@@ -2436,6 +2479,7 @@ class Engine {
     const old = this.cfg;
     this.cfg = { ...old, ...cfg };
     const c = this.cfg;
+    learnLoopPic(c);
     this.names = new Set((c.names || []).map(bare));
     if (c.width !== this.W || c.height !== this.H) this.setSize(c.width, c.height);
     if (c.palette !== old.palette || String(c.names) !== String(old.names)) { this.sprites.clear(); this.tiles = null; }
@@ -2559,7 +2603,8 @@ class Engine {
     const sc = { p, level, st, at, id: slide.id | 0, seed: hash((slide.id | 0) + '|' + p.words.join(' ')), zone: this.zone, layout: null };
     sc.look = slide.look || '';   // the look the app chose for this slide, from the song, the section and the music
     // the picture inside the letters: chosen here, or by the app for the song and the part of it
-    sc.theme = THEMES[c.theme] ? c.theme : THEMES[slide.theme] ? slide.theme : 'nebula';
+    // 3.14.2: while a loop with its own picture plays (Gangan, or one the app made), its colours go with it too, not only the picture
+    sc.theme = THEMES[c.loopTheme] ? c.loopTheme : THEMES[c.theme] ? c.theme : THEMES[slide.theme] ? slide.theme : 'nebula';
     // a long slide, line by line: one line big at a time (on the bar in Praise, slowly in Worship); the full slide stays small on top
     const lm = slide.lines;
     if (lm && +lm.every > 0 && p.ranges.length >= 2) {
@@ -2666,17 +2711,18 @@ class Engine {
     let kick = (P.kick || [])[cur] || 0;
     if (cur % 2 && kick < 0.75) kick = 0;                   // off-beat kicks only when they are really there
     const snare = (P.snare || [])[cur] || 0;
-    let s = 1 + 0.022 * kick * env * gain, dy = 0;
+    const C = PRAISE_CALM;
+    let s = 1 + 0.022 * C * kick * env * gain, dy = 0;
     const side = mod(Math.floor(e8 / 2), 2) ? 1 : -1;
     const dx = snare > 0.35 && B.scene !== 'Breakdown' && B.scene !== 'Stop'
-      ? side * 0.006 * this.W * ((snare - 0.35) / 0.65) * env * gain : 0;
-    if (B.scene === 'Build') { const p = clamp(since / 8000); s *= 1 + 0.06 * p; dy = -0.012 * this.H * p; }
+      ? side * 0.006 * C * this.W * ((snare - 0.35) / 0.65) * env * gain : 0;
+    if (B.scene === 'Build') { const p = clamp(since / 8000); s *= 1 + 0.06 * C * p; dy = -0.012 * C * this.H * p; }
     if (B.scene === 'Breakdown') s *= lerp(1, 0.97, smooth(since / 800));
     for (const [ms, kind] of B.moments) {
       const t = now - ms;
       if (kind === 'drop' && t >= 0 && t < 400) {            // the slam: in big, then settle, with a quick shake
-        s *= 1 + 0.16 * (1 - outCubic(t / 400));
-        if (t < 160) dy += Math.sin(t / 18) * 0.005 * this.H * (1 - t / 160);
+        s *= 1 + 0.16 * C * (1 - outCubic(t / 400));
+        if (t < 160) dy += Math.sin(t / 18) * 0.005 * C * this.H * (1 - t / 160);
       }
     }
     return { s, dx, dy };
@@ -2759,7 +2805,7 @@ class Engine {
   get beatMs() { return 60000 / this.cfg.bpm; }
   fx(sc, t) {
     const beat = this.beatAt(t), ib = Math.floor(beat), ph = beat - ib, d = mod(beat, 4);
-    return { t, tb: (t - sc.at) / this.beatMs, beat, ib, ph, d, amp: AMP[sc.level], level: sc.level, hb: hit(ph, 5), hd: hit(d, 3.2) };
+    return { t, tb: (t - sc.at) / this.beatMs, beat, ib, ph, d, amp: AMP[sc.level] * (worshipy(sc) ? 1 : PRAISE_CALM), level: sc.level, hb: hit(ph, 5), hd: hit(d, 3.2) };
   }
   /* How much a half of the line leads (0..1). The lead changes every two beats with a short cross-fade. */
   lead(group, f) {
@@ -2915,15 +2961,54 @@ class Engine {
   }
   /* The picture made once at the layer's scale (half the wall's), so each frame only copies pixels instead of resizing it. */
   texReady(k, img) {
-    const c = this.tscale || (this.tscale = new Map()), P = this.texPlace(img, 0), hw = Math.round(P.dw / 2), hh = Math.round(P.dh / 2), key = `${k}|${hw}x${hh}`;
+    const soft = busyK(k), c = this.tscale || (this.tscale = new Map()), P = this.texPlace(img, 0), hw = Math.round(P.dw / 2), hh = Math.round(P.dh / 2);
+    const key = `${k}|${hw}x${hh}|${soft.toFixed(2)}`;
     const got = c.get(key);
     if (got) return got === 'wait' ? null : got;
     c.set(key, 'wait');
-    createImageBitmap(img, { resizeWidth: hw, resizeHeight: hh, resizeQuality: 'medium' }).then(b => {
+    createImageBitmap(img, { resizeWidth: hw, resizeHeight: hh, resizeQuality: 'medium' }).then(b => (soft > 0.02 && THEMES[k] ? softPic(b, soft, THEMES[k].hi) : b)).then(b => {
       c.set(key, b);
       for (const [kk, v] of c) if (c.size > 3 && kk !== key && v !== 'wait') { v.close(); c.delete(kk); }
     }, () => c.delete(key));
     return null;
+  }
+  /* 3.18: the picture inside the letters follows Resolume's loop. When the loop changes, Resolume crossfades for 1.5 s
+     and the letters crossfade from the old loop's picture to the new one over the same time (before, they cut, and for
+     a few seconds could even show the old loop's picture over the new loop). Followed every frame, so every strip of
+     the wall sees the change on the same frame and they stay alike. want: the loop's picture, or null. */
+  picFade(want, now) {
+    let p = this.pf;
+    if (!p || !want) { p = this.pf = { cur: want, old: null, at: -1e9, u: 1 }; if (want) texImage(want); return p; }
+    if (want !== p.cur) {
+      // a change in the middle of a fade carries on from whichever picture showed most
+      p.old = p.old && p.u < 0.5 ? p.old : p.cur; p.cur = want; p.at = now;
+      texImage(want);
+    }
+    p.u = p.old ? smooth((now - p.at) / PIC_FADE) : 1;
+    if (p.u >= 1) p.old = null;
+    return p;
+  }
+  /* The light colour of the picture showing now: it glides with the picture when the loop changes. */
+  liveHi(sc) {
+    const p = this.pf, hi = k => (THEMES[k] || THEMES[sc.theme] || THEMES.adire).hi;
+    if (!p || !p.cur) return hi(sc.theme);
+    return p.old ? mixHex(hi(p.old), hi(p.cur), p.u) : hi(p.cur);
+  }
+  /* How much of the deeper shadow the picture words have now (busy loops; it glides with the picture too). */
+  deepAt() {
+    const p = this.pf, d = k => (busyK(k) >= DEEP ? 1 : 0);
+    if (this.cfg.holes || !p || !p.cur) return 0;
+    return p.old ? lerp(d(p.old), d(p.cur), p.u) : d(p.cur);
+  }
+  /* One picture into the shapes in the layer (with the layer's current blending); false if it has not loaded yet. */
+  texPaint(L, k, x0, y0, w, h, now) {
+    const img = texImage(k);
+    if (!img) return false;
+    const P = this.texPlace(img, now), off = this.offset || 0, big = this.texReady(k, img);
+    const tx = Math.round(P.x / 2), ty = Math.round((P.y - off) / 2);
+    if (big) { L.imageSmoothingEnabled = false; L.drawImage(big, x0 - tx, y0 - ty, w, h, x0, y0, w, h); L.imageSmoothingEnabled = true; }
+    else L.drawImage(img, (2 * x0 - P.x) / P.k, (2 * y0 + off - P.y) / P.k, 2 * w / P.k, 2 * h / P.k, x0, y0, w, h);
+    return true;
   }
   /* Paints the picture into the shapes put in the layer, then lays the result on the canvas. Looks call it between
      layers (a picture word behind white words); the frame calls it once more at the end. */
@@ -2954,14 +3039,13 @@ class Engine {
       L.clearRect(x0, y0, w, h);
       return;
     }
-    const pic = THEMES[this.cfg.loopTheme] ? this.cfg.loopTheme : theme, img = texImage(pic);
+    const F = this.pf && this.pf.cur ? this.pf : null, pic = F ? F.cur : THEMES[this.cfg.loopTheme] ? this.cfg.loopTheme : theme;
     L.globalAlpha = 1; L.globalCompositeOperation = 'source-in';
-    if (img) {
-      const P = this.texPlace(img, now), off = this.offset || 0, big = this.texReady(pic, img);
-      const tx = Math.round(P.x / 2), ty = Math.round((P.y - off) / 2);
-      if (big) { L.imageSmoothingEnabled = false; L.drawImage(big, x0 - tx, y0 - ty, w, h, x0, y0, w, h); L.imageSmoothingEnabled = true; }
-      else L.drawImage(img, (2 * x0 - P.x) / P.k, (2 * y0 + off - P.y) / P.k, 2 * w / P.k, 2 * h / P.k, x0, y0, w, h);
-    } else { L.fillStyle = THEMES[pic].hi; L.fillRect(x0, y0, w, h); }
+    // the loop's old picture first, the new one over it as it fades in (3.18); a picture not loaded yet: its light colour
+    const under = F && F.old ? (this.texPaint(L, F.old, x0, y0, w, h, now) || (L.fillStyle = (THEMES[F.old] || THEMES[pic]).hi, L.fillRect(x0, y0, w, h), true)) : false;
+    if (under) { L.globalCompositeOperation = 'source-atop'; L.globalAlpha = F.u; }
+    if (!this.texPaint(L, pic, x0, y0, w, h, now)) { L.fillStyle = THEMES[pic].hi; L.fillRect(x0, y0, w, h); }
+    L.globalAlpha = 1;
     if (lift > 0.025) { L.globalCompositeOperation = 'source-atop'; L.globalAlpha = Math.min(0.5, lift); L.fillStyle = '#FFFFFF'; L.fillRect(x0, y0, w, h); }
     L.globalCompositeOperation = 'source-over'; L.globalAlpha = 1;
     g.save(); g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.imageSmoothingEnabled = true;
@@ -3031,9 +3115,12 @@ class Engine {
     }
     const fam = it.fam || sc.fam, sy = it.sy || 1;
     if (want === 'tex') {   // filled with the song's picture: the shade and rim now, the picture at the end of the frame
-      const u = this.spr(sc.st, fam, this.cfg.holes ? 'underw' : 'under', it.t, it.fs, sy), m = this.spr(sc.st, fam, 'mask', it.t, it.fs, sy);
+      const deep = this.deepAt(), m = this.spr(sc.st, fam, 'mask', it.t, it.fs, sy);
+      const ub = deep > 0.003 ? this.spr(sc.st, fam, 'underb', it.t, it.fs, sy) : null;
+      const u = !ub || deep < 0.997 ? this.spr(sc.st, fam, this.cfg.holes ? 'underw' : 'under', it.t, it.fs, sy) : null;
       this.ttheme = sc.theme || this.ttheme;
-      if (u) this.moving(g, u, a, b, mul);
+      if (u) this.moving(g, u, a, b, mul * (ub ? 1 - deep : 1));
+      if (ub) this.moving(g, ub, a, b, mul * deep);
       if (m) this.moving(g, m, a, b, mul, true);
       return;
     }
@@ -3442,6 +3529,7 @@ class Engine {
     this.ghosts = 0;
     this.spent = 0;
     this.tbox = null; this.texAt = now;   // the layer is left empty by every flush, so it needs no clearing here
+    this.picFade(!this.cfg.holes && THEMES[this.cfg.loopTheme] ? this.cfg.loopTheme : null, now);
     if (this.restart) { this.restart = false; if (this.slide) this.begin(now); }
     const veil = this.veilAt(now);
     if (veil > 0.003) { g.fillStyle = this.scene && this.scene.name === 'holyname' ? `rgba(3,8,26,${veil.toFixed(3)})` : `rgba(0,0,0,${veil.toFixed(3)})`; g.fillRect(0, 0, this.W, this.H); }
@@ -3503,12 +3591,12 @@ class Engine {
       const W = WORSHIP[sc.name];
       if (!W || !W.mix) return [];
       if (!sc.layout) sc.layout = W.layout(this, sc);
-      return sc.layout ? W.mixJobs(this, sc, sc.layout).map(([it, role]) => [sc.st, it.fam || sc.fam, role === 'under' && this.cfg.holes ? 'underw' : role, it.t, it.fs, it.sy || 1]) : [];
+      return sc.layout ? W.mixJobs(this, sc, sc.layout).map(([it, role]) => [sc.st, it.fam || sc.fam, role === 'under' ? this.underRole() : role, it.t, it.fs, it.sy || 1]) : [];
     }
     const L = this.look(sc);
     if (L && L.mix) {
       if (!sc.layout) sc.layout = L.layout(this, sc);
-      return sc.layout ? L.mixJobs(this, sc, sc.layout).map(([it, role]) => [sc.st, it.fam || sc.fam, role === 'under' && this.cfg.holes ? 'underw' : role, it.t, it.fs, it.sy || 1]) : [];
+      return sc.layout ? L.mixJobs(this, sc, sc.layout).map(([it, role]) => [sc.st, it.fam || sc.fam, role === 'under' ? this.underRole() : role, it.t, it.fs, it.sy || 1]) : [];
     }
     if (!sc.layout) sc.layout = L.layout(this, sc);
     const l = sc.layout, jobs = [];
@@ -3538,11 +3626,18 @@ class Engine {
       // the song's pictures, so the next part of the song never waits for one
       if (!this.cfg.holes) for (const k of [this.cfg.loopTheme, (this.scene && this.scene.theme), ...((this.slide && this.slide.themes) || [])]) if (THEMES[k]) texImage(k);
     }
+    if (!this.cfg.holes && this.pf && this.pf.cur) {   // 3.18: the loop's picture made at the wall's scale (and calmer if busy) before a word needs it
+      const img = texImage(this.pf.cur);
+      if (img) this.texReady(this.pf.cur, img);
+    }
     while (this.jobs.length && this.spent < WARM_PER_FRAME) {
       if (!this.spr(...this.jobs[0], WARM_PER_FRAME)) break;
       this.jobs.shift();
     }
   }
+
+  /* The shade made ready under picture words: a window letter's glow, the deeper shadow on a busy loop (3.18), or the usual. */
+  underRole() { return this.cfg.holes ? 'underw' : this.pf && this.pf.cur && busyK(this.pf.cur) >= DEEP ? 'underb' : 'under'; }
 
   /* True while something is on screen and every frame matters. */
   get busy() { return !!(this.prev || this.topPrev || this.top || (this.scene && this.bigOn) || (this.vfrom && this.vfrom.v > 0.003 && Date.now() < this.vfrom.at + 2400)); }
@@ -3557,6 +3652,6 @@ function describe(slide, cfg) {
     fits: sc.p.tier === 'big' && !sc.worship ? Object.keys(MOVES).filter(n => MOVES[n].fits(e, sc.p)) : [] } : null;
 }
 
-globalThis.PraiseEngine = { Engine, loadFonts, PALETTES, STYLES, FONT_CHOICES, ORDER, LAYOUTS: Object.keys(LAYOUTS), WORSHIP: Object.keys(WORSHIP), clean, slideOf, describe,
+globalThis.PraiseEngine = { Engine, loadFonts, learnLoopPic, PALETTES, STYLES, FONT_CHOICES, ORDER, LAYOUTS: Object.keys(LAYOUTS), WORSHIP: Object.keys(WORSHIP), clean, slideOf, describe,
   THEMES, MIX: [...MIX_NAMES], MIX_MOVES: Object.keys(MIX_MOVES), sylOf, lineStarts, WT: Object.keys(WT), WT_QUIET, WT_BIG };
 })();

@@ -1,0 +1,392 @@
+[
+ {
+  "title": "Kai Kadai Ka Isa Yabo (You Alone Deserve the Praise)",
+  "from": [
+   "list:h1-1",
+   "list:h2-3"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kai kadai, Ubangiji\n(Only You, my Lord)\nKai kadai ka isa yabo\n(You alone deserve all the praise)"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Yesu, mun gode maka yau\n(Jesus, we thank You)\nUbangiji, Kai kadai ka isa yabo\n(Lord, You alone deserve all the praise)"
+    ],
+    "notes": [
+     "The first Hausa praise set sings only this part (its opening song)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "One song in both sets: the first set opens with \"Yesu mungode ma ka yau / Ubangiji Kai kadai ka isa yabo\", and the second set's song 3 sings \"Kai kadai\" first, then the same lines. Made once, in both playlists.",
+   "\"Kai ka-dai\" written \"Kai kadai\" (the hyphen only showed the sung syllables). \"Yesu mungode ma ka yau\" (first set) written as the second set has it: \"Yesu, mun gode maka yau\".",
+   "The second set's last line \"Kai kadai ka isa\" written whole, \"Kai kadai ka isa yabo\", as the first set has it.",
+   "Meaning \"(Jesus, we thank You)\" from the first set (the second set has \"we are thankful Lord\").",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The first set spells it \"mungode ma ka yau\", the second \"mun gode maka yau\"; the second is on the slide. Right?",
+   "The second set ends \"Kai kadai ka isa\" (no \"yabo\"); the slide says \"Kai kadai ka isa yabo\" as in the first set. Right?"
+  ]
+ },
+ {
+  "title": "Godiya Ga Allah (Thank You Lord)",
+  "from": [
+   "list:h1-2"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Godiya\nGodiya ga Allah\n(Thank You, Lord)",
+     "Mun ka wo godiya mu\nAgabar ka ya Yesu\n(We bring You our sacrifices of thanks)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The two lines and their meanings on two slides, as the list has them.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Hausa spelling kept as typed: \"Mun ka wo godiya mu / Agabar ka ya Yesu\". Should it be \"Mun kawo godiyarmu / A gabanka ya Yesu\"?"
+  ]
+ },
+ {
+  "title": "Ko Mai Na Naka Ne (Everything I Have Is Yours)",
+  "from": [
+   "list:h1-3"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ko mai na naka ne, ya Yesu\n(Everything I have is Yours)",
+     "Yeshua Hamashiach\nKo mai na naka ne\n(Everything I have is Yours)"
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Alheri (Grace)\nMun gode (We thank You)\nKa ba ni (You gave us)\nMun gode (We thank You)",
+     "Salama (Peace of mind)\nMun gode (We thank You)\nKa ba ni (You gave us)\nMun gode (We thank You)"
+    ],
+    "notes": [
+     "Call: Alheri; Response: Mun gode; Call: Ka ba ni; Response: Mun gode",
+     "Call: Salama; Response: Mun gode; Call: Ka ba ni; Response: Mun gode"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's four calls (Alheri, Ka ba ni, Salama, Ka ba ni), each answered \"Mun gode\", are two slides: one for grace, one for peace. \"Call:\" and \"Res:\" moved to the notes; the \"....\" after the calls taken out.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "\"Ka ba ni\" keeps the list's meaning \"(You gave us)\"; word for word it is \"You gave me\". Change it?"
+  ]
+ },
+ {
+  "title": "Do Wo We (Thank You Lord)",
+  "from": [
+   "list:h1-5"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Do wo we\n(Thank You, Lord)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ojo ki Chile\n(God of creation)\nNadugwa unwe\n(I give You glory)",
+     "Ugefileyi enenedu kidabuweno\n(Looking at the world, there's none like You)",
+     "Ojo odoba\n(Mighty God of glory)\nOdoba ogalagwu\n(Eternal Rock of Ages)",
+     "Ukpa ihiu chakaaa\nEdo wo we\n(All power is in Your hands)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Do wo we\" as the Chorus and the list's \"Verse\" as Verse 1, two native lines a slide with their meanings.",
+   "Meaning \"(Internal rock of ages)\" written \"(Eternal Rock of Ages)\": a slip in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "After the verse, back to \"Do wo we\"? (The list shows it once, before the verse; the arrangement stops after the verse.)",
+   "Meaning \"Internal rock of ages\" changed to \"Eternal Rock of Ages\". Right?"
+  ],
+  "added_words": [
+   "Eternal"
+  ]
+ },
+ {
+  "title": "Ye Ye Yesu Ya Ko Ma Lo (The Love of Christ Has No End)",
+  "from": [
+   "list:h1-6"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ye ye ooo\nYe ye Yesu ya ko ma lo\n(The love of Christ has no end)"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Yabo, yabo, yabo\n(Praise, praise, praise)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Vamp"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Yabo yabo yabo...\" is a Vamp (sung over and over); the \"...\" taken off the slide.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Part names: \"Yabo, yabo, yabo\" as a Vamp. Right?"
+  ]
+ },
+ {
+  "title": "Ojo Kia Chubione Agba (God Who Takes Care of Us, Thank You)",
+  "from": [
+   "list:h1-7"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ojo kia chubione agba ooh\n(God who takes care of us, thank You)",
+     "Ewola eju ke do tewa wayini\n(Thank You for taking care of us until now)\nAchubione agba ooh\n(Care giver, thank You)"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"- 2time\" taken off the slide: the first slide's notes say \"Sung 2 times\". The comma and full stop at the line ends taken out.",
+   "Meaning \"(Thank for thanking care of us until now)\" written \"(Thank You for taking care of us until now)\": slips in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Meaning \"Thank for thanking care of us\" changed to \"Thank You for taking care of us\". Right?"
+  ],
+  "added_words": [
+   "taking"
+  ]
+ },
+ {
+  "title": "Yesu Shokwe Ga Mi Lo (Father, We Bring You Praise)",
+  "from": [
+   "list:h1-8"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oh ah, oh ah\nYesu shokwe ga mi lo\n(Father, we bring You praise)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Meaning \"(Fther we bring you priase)\" written \"(Father, we bring You praise)\": typing slips in the list.",
+   "\"Oh ah....oh ah\" written \"Oh ah, oh ah\"."
+  ],
+  "check": [
+   "The meaning says \"Father\" for \"Yesu\" (Jesus), as the list has it. Right?"
+  ],
+  "added_words": [
+   "Father",
+   "praise"
+  ]
+ },
+ {
+  "title": "Ah Eh Wana Allah (This Kind God, Another One No De)",
+  "from": [
+   "list:h1-9"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ah eh, wana Allah\nBa bu wa ni kar ba ka\n(Ah eh, this kind God, another one no de)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's one long line split after \"wana Allah\", with its meaning under it.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Hausa spelling kept as typed: \"wana Allah, ba bu wa ni kar ba ka\". Should it be \"Wannan Allah, babu wani kamar ka\"?"
+  ]
+ },
+ {
+  "title": "Ya Ubangiji Na, Allah Mun Gode (My Lord, We Are Grateful)",
+  "from": [
+   "list:h2-1"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ya Ubangiji na\n(My Lord)\nAllah, mun gode\n(Lord, we are grateful)",
+     "Mun gode Allah Uba\n(We are grateful, Lord)\nAllah, mun gode\n(Lord, we are grateful)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Shi ya sa chikin zuciyata\nChike da murna\n(You fill my heart with so much joy)",
+     "Allah Uba\n(My Lord and King)\nAllah, mun gode\n(Lord, we are grateful)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's eight lines on four slides, each with its meaning. \"Shi ya sa chikin zuciyata / Chike da murna\" share one meaning line.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Part names: \"Ya Ubangiji na\" as Chorus, \"Shi ya sa chikin zuciyata\" as Verse 1. Right?"
+  ]
+ },
+ {
+  "title": "Kaunar Yesu Ba Iyaka (The Love of Christ Has No End)",
+  "from": [
+   "list:h2-2"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Hallelujah, hallelujah\nKaunar Yesu ba iyaka\n(The love of Christ is overwhelming, it has no end)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Yesu ya cece ni\n(The Lord saved me)\nBan biya komai ba\n(I didn't have to pay anything)",
+     "Yesu ya cece ni\n(The Lord saved me)\nYa wanke zunubai na\n(Washed away all my sin and poured out His love on me)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Hallelujah, hallelujah / Kaunar Yesu ba iyaka\" as the Chorus, \"Yesu ya cece ni\" as Verse 1.",
+   "The second \"(The Lord saved)\" written \"(The Lord saved me)\" like the first; \"pay a anything\" written \"pay anything\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "After the verse, back to \"Hallelujah, hallelujah\"? (The list shows it once, before the verse.)"
+  ]
+ },
+ {
+  "title": "Yan Uwana, Alherin Allah Ne (It's the Grace of God)",
+  "from": [
+   "list:h2-5"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-praise.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Yan uwana\nAlherin Yesu ne\nAlherin Allah ne\n(It's the grace of God)",
+     "Shi ya kawo mu yau\nShi ya kawo mu yau\n(That is what has brought us thus far)",
+     "Ba iyawan mu ba\nAlherin Allah ne\n(It is not by our power nor by our might)\n(It's the grace of God)",
+     "Ya kawo mu\nMuna godiya\n(That brought us)\n(We are eternally grateful)"
+    ],
+    "notes": [
+     "Call: Yan uwana, alherin Yesu ne; Response: Alherin Allah ne",
+     "Call: Shi ya kawo mu yau; Response: the same",
+     "Call: Ba iyawan mu ba; Response: Alherin Allah ne",
+     "Call: Ya kawo mu, muna godiya (the list gives no response here)"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Hausa praise sets the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Call and response on one slide, call first, with the English meaning under them; \"Call-:\" and \"Res-:\" moved to the notes.",
+   "The response \"Shi ya kawu mu yau\" written \"Shi ya kawo mu yau\", the same as the call; \"Ya ka-wo mu\" written \"Ya kawo mu\" (the hyphen only showed the sung syllables).",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The call says \"Alherin Yesu ne\", the response \"Alherin Allah ne\", as the list has them. Right?",
+   "The response \"kawu\" written \"kawo\" like the call. Right?"
+  ]
+ }
+]

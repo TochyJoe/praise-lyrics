@@ -24,6 +24,8 @@ The letters of the picture looks are windows onto this background (the app cuts 
   then the section's own background, each one starting on the last frame of the one before. They sit in the Intros
   folder next to the backgrounds and are loaded into the Praise layer by themselves; a missing one is skipped.
 """
+import colorsys
+import ctypes
 import http.client
 import json
 import math
@@ -34,6 +36,13 @@ import time
 import urllib.parse
 import zlib
 
+import looppics
+
+try:
+    import psutil   # 3.16.2: Resolume's memory watch (without it the watch is simply off)
+except ImportError:
+    psutil = None
+
 DECK = "Praise & Worship"   # 3.10: the clean composition names it so; the old name still works
 DECK_NAMES = (DECK, "Praise Lyrics")
 GROUP = "Praise Lyrics"
@@ -41,6 +50,10 @@ BASE, WORSHIP, PRAISE, LYRICS = "Wall base", "Worship", "Praise", "Lyrics"
 STACK = (BASE, WORSHIP, PRAISE, LYRICS)   # bottom to top
 # looks where the letters are full of a picture: without letter windows, the background is dimmed behind them
 DIM_LOOKS = ("window", "glowwin", "giantname", "holymix", "dropmix", "namewall", "callresp")
+# 3.18: a busy loop (the lace and sequins, the Durbar quilt, the Babban riga) is dimmed while lyrics show, by how busy its pattern is, or the
+# letters hide in it: the busiest to BUSY_DIM, a calm loop (the waterfront, the creeks) not at all
+BUSY_DIM = 0.55
+BUSY_FROM, BUSY_TO = 0.12, 0.57   # looppics' measure of the pattern: no dimming up to BUSY_FROM, all of it from BUSY_TO
 PEAK_LOOKS = ("shout", "drop", "stadium", "slam", "party", "dropmix", "slice", "speed")
 BRIGHT = ("BrightnessContrast", "Bright.Contrast")   # Resolume 7.23 lists it as Bright.Contrast but names it BrightnessContrast
 FADE = 2.0   # seconds for Praise <-> Worship
@@ -62,6 +75,187 @@ INTRO_STEPS = {"praise": ("logo", "hype"), "worship": ("logo",), "call": ("logo"
 INTRO_IN = 0.5            # the first intro clip comes in over this; after that each clip starts on the last frame of the one before
 LEAD = 0.02               # the next clip is started this much early (about the time Resolume takes to answer)
 SILENT = -192.0           # Resolume's lowest clip volume
+# 3.13.2: the Hausa loops sit in their own folder next to the backgrounds. The app loads them into the Praise and Worship
+# layers by itself, and plays them only for the songs listed in that folder (those songs get only them)
+# 3.14.0: the same for every such group: each is a folder, and the first word of its loops' clip names; in the folder,
+# "<group> songs.txt" lists its songs (one title a line; the part before " (" is enough)
+# 3.19.0: Igbo (Videos\Praise Backgrounds\Igbo, tools/igbo_backgrounds.py), 5 praise + 5 worship
+GROUPS = ("Hausa", "Delta", "Igbo")
+# 3.14.1: "Loops in Resolume" on the control page can hold the Praise and Worship layers to one group's loops (Delta only):
+# every other loop is set aside (its clip emptied, never while it plays) and every song plays that group's loops. The
+# loops set aside are written down here, and come back when the setting goes back to all loops
+SET_ASIDE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "loops-set-aside.json")
+# 3.20: the edge light round the wall (tools/edge_light.py), in place of 3.17's neon tube and bulbs: a thin line of
+# light on the wall's very edge with a short soft glow, stronger on the two ends, the middle of the top left dark behind
+# the small top lines. Its two layers sit just UNDER the Lyrics layer (blend "50 Add"), so a word is never covered.
+# What it does follows the song:
+#   ProPresenter's group names   the plan: verse glow, pre-chorus and bridge rise, chorus opens (a soft bloom as it
+#                                comes in), the last chorus (after the bridge, or sung a third time) comets, tag/vamp/
+#                                ending sparkle. Songs with no group names: the band (or the slide's energy) alone.
+#   the band (the listener)      the energy and the timing: changes land on the start of a bar; Groove pulses a verse,
+#                                Peak brings the comets, Jubilation the sparkle, a soft band keeps it calmer; the band
+#                                stopping drops it at once to a thin line, its return brings one warm flash.
+#   Praise or Worship            the family: praise looks follow the beat; worship looks never do (dawn on the verses,
+#                                still glow, breath when the worship swells, side light for prayer, the slow tide when a
+#                                worship song goes on a long time).
+#   the playing loop             the colour (Hue Rotate: the loop's own, lifted) and the strength (a brighter loop gets
+#                                a little more), and the control page's Soft / Normal / Bright on top.
+# 3.21: the line twice as thick (the glow just as short; fuller in the chorus and the peak, thin when the band stops)
+# and a SECOND colour, picked by the app from the playing loop itself (any loop: looppics.second_of): the ends keep the
+# main colour, the middle of the top and bottom melts into the second, and the moving parts (the sweep, the comet heads,
+# the rise's front, the tide) carry it. One colour on the verses and the groove, two from the build up; Worship one
+# colour or two close shades. Each look is a pair of clips started together on two layers, "Edge colour 1" and
+# "Edge colour 2", each with its own Hue Rotate; a one-colour look plays "Off" on colour 2 (then the layer is emptied).
+EDGE_DIR = "Edge light 2"        # the folder of its clips, in the backgrounds folder (3.20's one-colour clips: "Edge light")
+EDGE_LAYERS = {"light": "Edge colour 1", "second": "Edge colour 2", "accents": "Edge hits"}
+EDGE_FILES = {"light": "Colour 1", "second": "Colour 2", "accents": "Hits"}   # "<this> - <title>.mov"
+EDGE_CLIP = {"light": "Edge: ", "second": "Edge 2: ", "accents": "Edge: "}   # their clip names in Resolume
+EDGE_LOOKS = {"light": (("verse", "Verse glow"), ("pulse", "Bar pulse"), ("rise", "Rise"), ("open", "Open"),
+                        ("comets", "Comets"), ("sparkle", "Sparkle base"), ("hold", "Hold"), ("still", "Worship still"),
+                        ("breath", "Worship breath"), ("dawn", "Worship dawn"), ("sides", "Worship side light"),
+                        ("tide", "Worship tide")),
+              "second": (("rise", "Rise"), ("open", "Open"), ("comets", "Comets"), ("sparkle", "Sparkle base"),
+                         ("still", "Worship still"), ("breath", "Worship breath"), ("dawn", "Worship dawn"),
+                         ("tide", "Worship tide"), ("off", "Off")),
+              "accents": (("points", "Sparkle points"), ("bloom", "Chorus bloom"), ("flash", "Comeback flash"))}
+OLD_EDGE = ("Edge light", "Edge accents")   # 3.20's layers: taken away
+EDGE_SYNC = {"pulse", "rise", "open", "comets", "sparkle", "points"}   # 16 beats long, played with BPM Sync
+EDGE_ONCE = {"rise": None, "bloom": 2.0, "flash": 1.5}   # played once and held (their last frame: rise full, hits black)
+EDGE_WORSHIP = {"still", "breath", "dawn", "sides", "tide"}
+EDGE_XFADE = {"praise": 0.5, "worship": 3.0}   # seconds from one look to the next (the band stopping or back: a cut)
+EDGE_OUT = 2.0                   # seconds for the whole light to come or go (song start and end, intros, the Holy name)
+EDGE_SETTLE = {"praise": 3.0, "worship": 6.0}   # a look the band asks for, only once the band has stayed there this long
+EDGE_GAP = {"praise": 4.0, "worship": 15.0}     # and at most one such change in this long (a new part of the song: at once)
+EDGE_HIT_GAP = 20.0              # at most one bloom or flash in this long
+EDGE_LONG = 240.0                # a worship song on the wall this long moves from the still glow to the slow tide
+OLD_FRAME = ("Frame tube", "Frame bulbs", *OLD_EDGE)   # 3.17's (and 3.20's) layers: taken away (their clips stay in Praise Backgrounds\Frame light)
+OLD_ROPE = "Rope light"
+ROPE_LEVEL = {"soft": 0.8, "normal": 1.0, "bright": 1.2}   # 3.20: x the loop's strength (the clips are drawn at full)
+ROPE_HOLD = 12.0                 # seconds the light stays up on a blank slide inside a song
+# 3.16.1: the Lyrics layer covers what is below it (blend Alpha), so the app's dark backdrops (the Holy name's navy wall)
+# and its solid letters show as drawn. The composition had it on Add, which can only add light: the loop showed through
+# the letters and the navy never appeared. The director keeps it on Alpha while it runs Resolume.
+LYRICS_BLEND = "Alpha"
+# The frame light's kill switch (True: the director never adds or plays it, whatever the setting says). On 9 Dec
+# 13:32-13:40 Resolume's memory climbed about 130 MB a second until it froze, and the rope light was paused (3.16.1).
+# Guarded tests then cleared it: with the rope light running, Resolume's memory stays flat. What climbed was most
+# likely an effect (Slice Transform) left showing in Resolume's Preview Monitor. Since 3.16.2 the MemWatch below
+# warns on the control page, and takes the rope light away, whenever Resolume's memory climbs fast again.
+ROPE_PAUSED = False
+# 3.16.3: Resolume's plain "Add" is a crossfader: above 50% it fades out everything under the layer (at 80% the lyrics
+# and the loop kept only 40%, and white letters looked grey). "50 Add" only adds the rope's light: the wall stays as it is.
+ROPE_BLEND = "50 Add"
+
+
+class GB_PERF(ctypes.Structure):
+    _fields_ = [("cb", ctypes.c_ulong), ("CommitTotal", ctypes.c_size_t), ("CommitLimit", ctypes.c_size_t),
+                ("CommitPeak", ctypes.c_size_t), ("PhysicalTotal", ctypes.c_size_t), ("PhysicalAvailable", ctypes.c_size_t),
+                ("SystemCache", ctypes.c_size_t), ("KernelTotal", ctypes.c_size_t), ("KernelPaged", ctypes.c_size_t),
+                ("KernelNonpaged", ctypes.c_size_t), ("PageSize", ctypes.c_size_t), ("HandleCount", ctypes.c_ulong),
+                ("ProcessCount", ctypes.c_ulong), ("ThreadCount", ctypes.c_ulong)]
+
+
+def commit_used():
+    """How full the computer's memory is (committed / commit limit, 0..1), or None."""
+    try:
+        pi = GB_PERF()
+        pi.cb = ctypes.sizeof(pi)
+        if ctypes.windll.psapi.GetPerformanceInfo(ctypes.byref(pi), pi.cb) and pi.CommitLimit:
+            return pi.CommitTotal / pi.CommitLimit
+    except (AttributeError, OSError):
+        pass
+    return None
+
+
+class MemWatch:
+    """3.16.2: keeps an eye on Resolume's memory (Arena.exe), every 2 s. It warns when the memory climbs fast and keeps
+    climbing (40 MB a second over 16 s, in both halves of that time, so a clip being loaded does not count), when
+    Resolume holds more than 20 GB (it runs at about 4), or when the computer's memory is nearly full. While it warns,
+    the rope light stays off. It stops warning once the climb stops and the memory is back in bounds, or Resolume is
+    started again."""
+    EVERY, SPAN = 2.0, 16.0
+    FAST, CALM = 40.0, 10.0       # MB a second
+    BIG = 20 * 1024               # MB
+    FULL, FINE = 0.88, 0.82       # of the commit limit
+
+    def __init__(self):
+        self.proc, self.pts, self.t, self.look_t = None, [], 0.0, 0.0
+        self.climb = self.high = False
+        self.rate, self.text, self.kind, self.shown = 0.0, "", "", 0.0
+
+    @property
+    def alarm(self):
+        return self.climb or self.high
+
+    def arena(self, now):
+        if self.proc is not None:
+            try:
+                if self.proc.is_running():
+                    return self.proc
+            except psutil.Error:
+                pass
+            self.proc, self.pts, self.climb, self.high = None, [], False, False   # Resolume closed: a new one starts afresh
+        if now - self.look_t < 10.0:
+            return None
+        self.look_t = now
+        try:
+            self.proc = next((p for p in psutil.process_iter(["name"]) if (p.info["name"] or "").lower() == "arena.exe"), None)
+        except psutil.Error:
+            self.proc = None
+        return self.proc
+
+    def check(self, now):
+        """The warning to show ("" for none) when it changes, and every 10 s while it shows (its numbers move); else None."""
+        if psutil is None or now - self.t < self.EVERY:
+            return None
+        self.t = now
+        p, mb = self.arena(now), None
+        if p is not None:
+            try:
+                mb = p.memory_info().private / 2**20
+            except psutil.Error:
+                self.proc = None
+        if mb is None:
+            self.pts, self.climb, self.high = [], False, False
+        else:
+            self.pts = [x for x in self.pts if now - x[0] <= self.SPAN + 1] + [(now, mb)]
+            rate = lambda a, b: (b[1] - a[1]) / max(1e-6, b[0] - a[0])
+            if self.pts[-1][0] - self.pts[0][0] >= self.SPAN - 1:
+                first, last = self.pts[0], self.pts[-1]
+                mid = min(self.pts, key=lambda x: abs(x[0] - (first[0] + last[0]) / 2))
+                r1, r2, self.rate = rate(first, mid), rate(mid, last), rate(first, last)
+                if r1 > self.FAST * 0.6 and r2 > self.FAST * 0.6 and self.rate > self.FAST:
+                    self.climb = True
+                elif r2 < self.CALM:
+                    self.climb = False
+            full = commit_used()
+            if mb > self.BIG or (full is not None and full > self.FULL):
+                self.high = True
+            elif mb < self.BIG * 0.9 and (full is None or full < self.FINE):
+                self.high = False
+        if self.climb:
+            self.text = (f"Resolume's memory is climbing fast: {mb / 1024:.1f} GB, up {self.rate:.0f} MB a second. "
+                         "If an effect is showing in Resolume's Preview Monitor, click something else. Save and restart "
+                         "Resolume when you can. The rope light is off until it settles.")
+        elif self.high:
+            self.text = (f"Resolume is using {mb / 1024:.0f} GB of memory" + (" and the computer is nearly full" if full and full > self.FULL else "")
+                         + ". Save and restart Resolume when you can. The rope light is off until then.")
+        else:
+            self.text = ""
+        kind = "climb" if self.climb else "high" if self.high else ""
+        if kind != self.kind or (kind and now - self.shown >= 10.0):
+            self.kind, self.shown = kind, now
+            return self.text
+        return None
+
+
+def keep_lyrics_blend(api, layer):
+    """Puts the Lyrics layer back on Alpha if it is on anything else. True when it changed it."""
+    mx = ((layer.get("video") or {}).get("mixer") or {}).get("Blend Mode") or {}
+    if mx.get("id") is not None and mx.get("value") != LYRICS_BLEND:
+        api.set(mx["id"], LYRICS_BLEND)
+        return True
+    return False
 v = lambda p: p.get("value") if isinstance(p, dict) else p
 
 
@@ -126,6 +320,428 @@ def backgrounds(folder):
             found[title] = (mode, title, os.path.join(folder, n))
     order = {"praise": 0, "worship": 1}
     return sorted(found.values(), key=lambda x: (order[x[0]], x[1]))
+
+
+def loop_group(clip):
+    """The group a loop belongs to (its clip name starts with "Hausa ", "Delta "...), or None for the usual loops."""
+    name = (clip.get("name") or "").strip().lower()
+    return next((g for g in GROUPS if name.startswith(g.lower() + " ")), None)
+
+
+def song_key(name):
+    """A song title as the group lists compare it: the part before " (", small letters, no commas."""
+    return " ".join((name or "").split(" (")[0].lower().replace(",", " ").split())
+
+
+_LISTS = {}
+
+
+def group_songs(folder, group):
+    """The songs of a group's list, read again when the file changes (looked at every 5 seconds at most)."""
+    path = os.path.join(folder or "", group, f"{group} songs.txt")
+    st = _LISTS.setdefault(group, {"path": None, "mtime": None, "titles": frozenset(), "checked": 0.0})
+    now = time.time()
+    if st["path"] == path and now - st["checked"] < 5:
+        return st["titles"]
+    st.update(path=path, checked=now)
+    try:
+        mt = os.path.getmtime(path)
+    except OSError:
+        st.update(mtime=None, titles=frozenset())
+        return st["titles"]
+    if mt != st["mtime"]:
+        try:
+            with open(path, encoding="utf-8-sig", errors="replace") as f:
+                lines = [ln.strip() for ln in f]
+        except OSError:
+            lines = []
+        st.update(mtime=mt, titles=frozenset(song_key(ln) for ln in lines if ln and not ln.startswith("#")))
+    return st["titles"]
+
+
+def song_group(folder, song):
+    """The group whose list has this song (the first one, if two do), or None."""
+    key = song_key(song)
+    return next((g for g in GROUPS if key and key in group_songs(folder, g)), None)
+
+
+def group_loops(folder, only=None):
+    """Every group folder's loops (or only that group's), as backgrounds() gives them."""
+    return [x for g in GROUPS if only in (None, g) for x in backgrounds(os.path.join(folder or "", g))]
+
+
+def only_group(name, folder):
+    """The group the layers are held to ("Delta"...), or None for all loops. A group with no loops in its folder is
+    never used, so the wall is never left with nothing."""
+    return name if name in GROUPS and backgrounds(os.path.join(folder or "", name)) else None
+
+
+def _read_set_aside():
+    try:
+        with open(SET_ASIDE, encoding="utf-8") as f:
+            got = json.load(f)
+        return got if isinstance(got, list) else []
+    except (OSError, ValueError):
+        return []
+
+
+def set_aside(api, comp, only):
+    """Empties every clip of the Praise and Worship layers that is not one of the group's loops (the intro clips stay;
+    never one that plays), writing each down first so it can come back. True when it emptied one."""
+    mine = our_layers(comp)
+    kept = _read_set_aside()
+    changed = False
+    for layer in (PRAISE, WORSHIP):
+        for c in filled(mine.get(layer) or {}):
+            name = (v(c.get("name")) or "").strip()
+            if is_intro(c) or loop_group({"name": name}) == only or v(c.get("connected")) == "Connected":
+                continue
+            path = clip_path(c)
+            if path and not any((k.get("layer"), k.get("name"), k.get("path")) == (layer, name, path) for k in kept):
+                bpm = v(c.get("transporttype")) == "BPM Sync"
+                kept.append({"layer": layer, "name": name, "path": path, "bpm": bpm})
+                tmp = SET_ASIDE + ".part"
+                with open(tmp, "w", encoding="utf-8") as f:
+                    json.dump(kept, f, indent=1)
+                os.replace(tmp, SET_ASIDE)
+            if api.post(f"/composition/clips/by-id/{c['id']}/clear") in (200, 204):
+                changed = True
+    return changed
+
+
+def bring_back(api, comp):
+    """The loops set aside go back into empty slots of their layers (those whose video is still there and that are not
+    there already), and the list is removed. True when it opened one."""
+    kept = _read_set_aside()
+    if not kept:
+        return False
+    mine = our_layers(comp)
+    if not (mine.get(PRAISE) and mine.get(WORSHIP)):
+        return False
+    opened = False
+    for k in kept:
+        layer, name, path = k.get("layer"), k.get("name") or "", k.get("path") or ""
+        if layer not in (PRAISE, WORSHIP) or not os.path.isfile(path):
+            continue
+        if any((v(c.get("name")) or "").strip() == name or clip_path(c) == path for c in filled(mine[layer])):
+            continue
+        slot = next((c for c in mine[layer].get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+        if slot is None:
+            if api.post("/composition/columns/add") not in (200, 204):
+                continue
+            mine = our_layers(api.get("/composition"))
+            slot = next((c for c in mine[layer].get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+            if slot is None:
+                continue
+        if api.post(f"/composition/clips/by-id/{slot['id']}/open", file_url(path)) not in (200, 204):
+            continue
+        time.sleep(0.3)
+        clip = api.get(f"/composition/clips/by-id/{slot['id']}")
+        if name:
+            api.set(clip["name"]["id"], name)
+        if k.get("bpm") and isinstance(clip.get("transporttype"), dict):
+            api.set(clip["transporttype"]["id"], "BPM Sync")
+        opened = True
+        mine = our_layers(api.get("/composition"))
+    try:
+        os.remove(SET_ASIDE)
+    except OSError:
+        pass
+    return opened
+
+
+def tidy_groups(api, comp, folder):
+    """3.13.3: a group's loop taken out of its folder (its file moved away) leaves Resolume too. A clip of the Praise
+    or Worship layer whose video was in a group folder and is gone is emptied; one of the app's own loops that had such a
+    file dropped on it by hand (Gele...) gets its own video back. Never while it plays. True when it changed one."""
+    gdirs = {os.path.normcase(os.path.join(folder or "", g)) for g in GROUPS}
+    own = {title: (mode, path) for mode, title, path in backgrounds(folder)}
+    mine = our_layers(comp)
+    changed = False
+    for layer in (PRAISE, WORSHIP):
+        for c in filled(mine.get(layer) or {}):
+            path = clip_path(c)
+            if not path or os.path.normcase(os.path.dirname(path)) not in gdirs or os.path.isfile(path):
+                continue
+            if v(c.get("connected")) == "Connected":
+                continue
+            name = (v(c.get("name")) or "").strip()
+            if name in own and api.post(f"/composition/clips/by-id/{c['id']}/open", file_url(own[name][1])) in (200, 204):
+                time.sleep(0.3)
+                clip = api.get(f"/composition/clips/by-id/{c['id']}")
+                api.set(clip["name"]["id"], name)
+                if layer == PRAISE and isinstance(clip.get("transporttype"), dict):
+                    api.set(clip["transporttype"]["id"], "BPM Sync")
+            else:
+                api.post(f"/composition/clips/by-id/{c['id']}/clear")
+            changed = True
+    return changed
+
+
+def load_groups(api, comp, folder, only=None):
+    """Opens the loops of the group folders (or only that group's) into empty slots of the Praise and Worship layers,
+    each once (a clip that is opened is not played, so nothing shows). Returns True when it opened one."""
+    loops = group_loops(folder, only)
+    mine = our_layers(comp)
+    if not loops or not (mine.get(PRAISE) and mine.get(WORSHIP)):
+        return False
+    opened = False
+    for mode, title, path in loops:
+        layer = PRAISE if mode == "praise" else WORSHIP
+        if any((v(c.get("name")) or "").strip() == title for c in filled(mine[layer])):
+            continue
+        slot = next((c for c in mine[layer].get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+        if slot is None:
+            if api.post("/composition/columns/add") not in (200, 204):
+                continue
+            mine = our_layers(api.get("/composition"))
+            slot = next((c for c in mine[layer].get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+            if slot is None:
+                continue
+        if api.post(f"/composition/clips/by-id/{slot['id']}/open", file_url(path)) not in (200, 204):
+            continue
+        time.sleep(0.3)
+        clip = api.get(f"/composition/clips/by-id/{slot['id']}")
+        api.set(clip["name"]["id"], title)
+        if mode == "praise" and isinstance(clip.get("transporttype"), dict):
+            api.set(clip["transporttype"]["id"], "BPM Sync")   # 16 beats long, like the other praise loops
+        opened = True
+        mine = our_layers(api.get("/composition"))
+    return opened
+
+
+def edge_files(folder):
+    """The edge light's clips that are there: {(layer, key): path}."""
+    d = os.path.join(folder or "", EDGE_DIR)
+    out = {}
+    for layer, looks in EDGE_LOOKS.items():
+        for key, title in looks:
+            path = os.path.join(d, f"{EDGE_FILES[layer]} - {title}.mov")
+            if os.path.isfile(path):
+                out[(layer, key)] = path
+    return out
+
+
+def group_of(comp):
+    return next((g for g in comp.get("layergroups", []) or [] if (v(g.get("name")) or "").strip() == GROUP), None)
+
+
+def layer_named(comp, name):
+    """A layer of our group by name (None when it is not there), and the group."""
+    g = group_of(comp)
+    if not g:
+        return None, None
+    return next((L for L in g.get("layers", []) or [] if (v(L.get("name")) or "").strip() == name), None), g
+
+
+def drop_layer(api, comp, name):
+    """Takes one of our group's layers away (stopped first). Never while the layer or one of its clips is selected:
+    deleting a layer shown in Resolume's Preview Monitor froze Resolume on 9 Dec. Then the selection is moved to the
+    Lyrics clip (selecting plays nothing) and the layer goes on the next look. True when it was deleted."""
+    L, _ = layer_named(comp, name)
+    if L is None:
+        return False
+    if v(L.get("selected")) or any(v(c.get("selected")) for c in L.get("clips", []) or []):
+        lyr, _ = layer_named(comp, LYRICS)
+        clip = next(iter(filled(lyr)), None) if lyr else None
+        if clip:
+            api.post(f"/composition/clips/by-id/{clip['id']}/select")
+        return False
+    api.post(f"/composition/layers/by-id/{L['id']}/clear")
+    time.sleep(0.3)
+    api.req("DELETE", f"/composition/layers/by-id/{L['id']}")
+    return True
+
+
+def drop_old_rope(api, comp):
+    """3.16's rope light and (3.20) 3.17's tube and bulbs layers go. True when one was deleted."""
+    return any([drop_layer(api, comp, name) for name in (OLD_ROPE, *OLD_FRAME)])
+
+
+def ensure_edge(api, comp, folder):
+    """The edge light's three layers just under the Lyrics layer (colour 1, colour 2, the hits on top), set up (blend
+    50 Add, Hue Rotate on the two colours) and holding their clips (opened, not played: nothing shows). Called while
+    our deck is selected. True when something was changed."""
+    files = edge_files(folder)
+    if len(files) < sum(len(x) for x in EDGE_LOOKS.values()):
+        return False   # (until all its clips are made)
+    changed = False
+    for layer in ("light", "second", "accents"):
+        name = EDGE_LAYERS[layer]
+        L, g = layer_named(comp, name)
+        if g is None:
+            return changed
+        if L is None:
+            lyr, _ = layer_named(comp, LYRICS)
+            if lyr is None:
+                return changed
+            gi = [x["id"] for x in comp["layergroups"]].index(g["id"]) + 1
+            before = {x["id"] for x in g.get("layers", []) or []}
+            # a new layer just under the Lyrics layer (so the light is never over a word)
+            if api.post(f"/composition/layergroups/{gi}/add-layer", f"/composition/layers/by-id/{lyr['id']}") not in (200, 204):
+                return changed
+            new = next((x for x in (group_of(api.get("/composition")) or {}).get("layers", []) or [] if x["id"] not in before), None)
+            if not new:
+                return changed
+            api.set(new["name"]["id"], name)
+            api.set(new["video"]["opacity"]["id"], 0.0)   # unseen until the director brings it up
+            changed = True
+            L, _ = layer_named(api.get("/composition"), name)
+            if L is None:
+                return changed
+        vid = L.get("video") or {}
+        blend = (vid.get("mixer") or {}).get("Blend Mode") or {}
+        if blend.get("id") is not None and blend.get("value") != ROPE_BLEND:
+            api.set(blend["id"], ROPE_BLEND)
+        if layer != "accents" and not any(e.get("name") == "HueRotate" for e in vid.get("effects", []) or []):
+            api.post(f"/composition/layers/by-id/{L['id']}/effects/video/add", "effect:///video/Hue%20Rotate")
+            changed = True
+        have = {(v(c.get("name")) or "").strip() for c in filled(L)}
+        for key, title in EDGE_LOOKS[layer]:
+            cname = EDGE_CLIP[layer] + title
+            if cname in have:
+                continue
+            slot = next((c for c in L.get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+            if slot is None:
+                if api.post("/composition/columns/add") not in (200, 204):
+                    continue
+                L, _ = layer_named(api.get("/composition"), name)
+                slot = next((c for c in (L or {}).get("clips", []) if v(c.get("connected")) in (None, "Empty")), None)
+                if slot is None:
+                    continue
+            if api.post(f"/composition/clips/by-id/{slot['id']}/open", file_url(files[(layer, key)])) not in (200, 204):
+                continue
+            time.sleep(0.3)
+            clip = api.get(f"/composition/clips/by-id/{slot['id']}")
+            api.set(clip["name"]["id"], cname)
+            if key in EDGE_SYNC and isinstance(clip.get("transporttype"), dict):
+                api.set(clip["transporttype"]["id"], "BPM Sync")   # 16 beats: it follows the band's tempo
+            pm = ((clip.get("transport") or {}).get("controls") or {}).get("playmode") or {}
+            if key in EDGE_ONCE and pm.get("id") is not None:
+                api.set(pm["id"], "Play Once & Hold")
+            changed = True
+            L, _ = layer_named(api.get("/composition"), name)
+        comp = api.get("/composition")
+    return changed
+
+
+def edge_map(comp):
+    """Where the edge light's layers, the colours' Hue Rotates and the clips are (None until all have all their clips)."""
+    out = {}
+    for layer, name in EDGE_LAYERS.items():
+        L, _ = layer_named(comp, name)
+        if L is None:
+            return None
+        vid = L.get("video") or {}
+        fx = next((e for e in vid.get("effects", []) or [] if e.get("name") == "HueRotate"), None)
+        prm = (fx or {}).get("params") or {}
+        ids = {k: (prm.get(k) or {}).get("id") for k in ("Hue Rotate", "Sat. Scale", "Hue Scale", "Opacity")}
+        clips = {}
+        for c in filled(L):
+            nm = (v(c.get("name")) or "").strip()
+            key = next((k for k, t in EDGE_LOOKS[layer] if nm == EDGE_CLIP[layer] + t), None)
+            if key:
+                clips[key] = {"id": c["id"], "connected": v(c.get("connected")) == "Connected"}
+        op = vid.get("opacity") or {}
+        if len(clips) < len(EDGE_LOOKS[layer]) or op.get("id") is None or (layer != "accents" and ids["Hue Rotate"] is None):
+            return None
+        out[layer] = {"layer": L["id"], "opacity": op["id"],
+                      "op_now": op.get("value") if isinstance(op.get("value"), (int, float)) else 0.0,
+                      "trans": ((L.get("transition") or {}).get("duration") or {}).get("id"),
+                      "hue": ids["Hue Rotate"], "sat": ids["Sat. Scale"], "huescale": ids["Hue Scale"], "mix": ids["Opacity"],
+                      "bypass": ((fx or {}).get("bypassed") or {}).get("id"), "clips": clips,
+                      "playing": next((k for k, c in clips.items() if c["connected"]), None)}
+    return out
+
+
+def edge_hue(rgb, fam, keep_red=False):
+    """Hue Rotate's settings for a loop colour (r, g, b 0..1): the hue (0..1) and Sat. Scale. Measured in Resolume:
+    Hue Rotate works in HSL (white and greys stay) and multiplies the saturation by twice Sat. Scale. The clips are
+    drawn at HSV saturation 0.75, so k = 1.667 s / (2 - s) gives saturation s: the loop's own, lifted toward white for
+    Praise (x 0.8) and a little deeper for Worship (x 0.95). keep_red (3.21, the second colour): a red one stays red
+    in Praise (lifted toward white, red reads as pink)."""
+    h, s, _ = colorsys.rgb_to_hsv(*rgb)
+    s = min(0.75, s * (0.80 if fam == "praise" else 0.95))
+    if keep_red and fam == "praise" and (h < 15 / 360 or h > 345 / 360):
+        s = max(s, 0.80)
+    return h, min(2.0, 1.6667 * s / (2 - s)) / 2
+
+
+_EDGE_LUMA = {}
+
+
+def edge_luma(path):
+    """How bright a loop is along its edges, where the light lands (0..1). Worked out once, in the background, from one
+    frame (None until then)."""
+    if not path:
+        return None
+    if path not in _EDGE_LUMA:
+        _EDGE_LUMA[path] = None
+
+        def work():
+            val = 0.1
+            try:
+                fr = looppics.frame_of(path)
+                if fr is not None:
+                    h, w = fr.shape[:2]
+                    b = max(2, round(120 * w / 2560))
+                    y = fr[..., 0] * 0.2126 + fr[..., 1] * 0.7152 + fr[..., 2] * 0.0722
+                    ring = float(y.sum() - y[b:h - b, b:w - b].sum()) / max(1, h * w - (h - 2 * b) * (w - 2 * b))
+                    val = round(ring, 3)
+            except Exception:
+                pass
+            _EDGE_LUMA[path] = val
+        threading.Thread(target=work, daemon=True).start()
+    return _EDGE_LUMA[path]
+
+
+def edge_gain(luma, fam):
+    """The light's strength for the playing loop: a brighter loop gets a little more (the same presence on each);
+    Worship is lower again."""
+    g = min(1.0, max(0.80, 0.80 + 0.5 * (0.1 if luma is None else luma)))
+    return g * (0.70 if fam == "worship" else 1.0)
+
+
+def edge_kind(section):
+    """Verse, pre-chorus, chorus, bridge, vamp, intro or other, from the ProPresenter group name (as praise_lyrics)."""
+    s = (section or "").lower()
+    if "pre" in s and "chorus" in s:
+        return "pre"
+    for kind, words in (("chorus", ("chorus", "refrain", "hook", "response")), ("verse", ("verse",)), ("bridge", ("bridge",)),
+                        ("vamp", ("vamp", "tag", "outro", "ending", "coda")), ("intro", ("intro",))):
+        if any(w in s for w in words):
+            return kind
+    return "other"
+
+
+def edge_look(fam, kind, scene, heard, quiet, level, last, long_song):
+    """The look for this moment of the song: the plan from the group name, the energy from the band."""
+    if fam != "praise":
+        if heard and (quiet or scene in ("Prayer", "Stop")):
+            return "sides"
+        if heard and scene in ("Swell", "Cry-out"):
+            return "breath"
+        if kind == "verse":
+            return "dawn"
+        return "tide" if long_song else "still"
+    if heard and scene == "Stop":
+        return "hold"
+    plan = {"verse": "verse", "intro": "verse", "pre": "rise", "bridge": "rise", "chorus": "comets" if last else "open",
+            "vamp": "sparkle"}.get(kind)
+    if not heard:   # no band: the group names, or else the slide's energy
+        return plan or ("open" if level >= 4 else "pulse" if level >= 3 else "verse")
+    soft = quiet or scene == "Breakdown"
+    if plan is None:   # no group names: the band alone
+        return "verse" if soft else {"Groove": "pulse", "Build": "rise", "Peak": "comets", "Jubilation": "sparkle"}.get(scene, "verse")
+    if soft:           # a soft band keeps it calmer than the plan
+        return {"open": "pulse", "comets": "open", "sparkle": "open", "rise": "verse", "pulse": "verse"}.get(plan, plan)
+    if scene == "Jubilation":
+        return "sparkle"
+    if scene == "Peak" and plan == "open":
+        return "comets"
+    if plan == "verse":
+        return {"Groove": "pulse", "Build": "rise", "Peak": "pulse"}.get(scene, "verse")
+    return plan
 
 
 def black_png(path, w, h):
@@ -230,7 +846,7 @@ def load_intros(api, comp, folder):
     return opened
 
 
-def setup(port, folder, width=2560, height=768):
+def setup(port, folder, width=2560, height=768, only=None):
     """Builds (or refreshes) the Praise Lyrics deck and layer group. Returns a short note for the control page.
     Resolume is left on the deck that was selected before, so nothing on the wall changes."""
     api = Api(port)
@@ -300,7 +916,8 @@ def setup(port, folder, width=2560, height=768):
                 api.post(f"/composition/clips/by-id/{slot['id']}/effects/video/add", "effect:///video/Exposure")
             return True
 
-        loops = backgrounds(folder)
+        only = only_group(only, folder)
+        loops = group_loops(folder, only) if only else backgrounds(folder) + group_loops(folder)
         if not loops:
             raise OSError(f"no background videos found in {folder}")
         for mode, title, path in loops:
@@ -319,6 +936,7 @@ def setup(port, folder, width=2560, height=768):
             api.set(mine[name]["transition"]["duration"]["id"], 1.5)
         for name in STACK:   # Resolume gives layers added to a group half opacity
             api.set(mine[name]["video"]["opacity"]["id"], 1.0)
+        keep_lyrics_blend(api, mine[LYRICS])   # 3.16.1: the lyrics cover what is below (Alpha), not add onto it
         # the 3.3/3.4 setup kept everything on the composition's first and last layers of this deck: those clips move here
         group_ids = {L["id"] for L in mine.values()}
         for L in comp.get("layers", []):
@@ -336,7 +954,11 @@ def setup(port, folder, width=2560, height=768):
     finally:
         if was and was != deck["id"]:
             api.post(f"/composition/decks/by-id/{was}/select")   # back to the deck that was showing
-    note = f"Ready: layer group {GROUP} with {p} praise and {w} worship backgrounds" + (f" and {intros} intro clip{'s' * (intros != 1)}" if intros else "") \
+    if only:
+        set_aside(api, api.get("/composition"), only)   # (the director does this too, while the deck is selected)
+        mine = our_layers(api.get("/composition"))
+        p, w = len([c for c in filled(mine[PRAISE]) if not is_intro(c)]), len(filled(mine[WORSHIP]))
+    note = f"Ready: layer group {GROUP} with {p} praise and {w} worship {only + ' ' if only else ''}backgrounds" + (f" and {intros} intro clip{'s' * (intros != 1)}" if intros else "") \
         + ("" if ndi else ", but the Praise Lyrics NDI source was not found")
     if moved:
         note += f" (the old clips of the {DECK} deck were moved into it)"
@@ -353,13 +975,15 @@ class Director:
 
     RATE = 25   # updates a second while running
 
-    def __init__(self, read, report):
-        self.read, self.report = read, report
+    def __init__(self, read, report, warn=None):
+        self.read, self.report, self.warn = read, report, warn
+        self.mem = MemWatch()   # 3.16.2
         self.api = None
         self.map = None
         self.sent = {}
         self.mix = None          # how much of the Praise layer shows over Worship (0..1)
         self.live = {PRAISE: None, WORSHIP: None}   # the clip playing on each background layer
+        self.busy = {}                    # 3.18: loop file -> how far it is dimmed under lyrics (busy_dim)
         self.master = None
         self.resync_beat = None
         self.burst_bar = None    # the bar the last strobe burst started on
@@ -381,6 +1005,7 @@ class Director:
         self.intro_out = None    # an intro cut short over the Worship background: (start, seconds) of its fade
         self.trans_back = None   # when the Praise layer gets its own crossfade back after an intro's cut
         self.pvol = None         # the Praise layer's own volume in Resolume (an intro with its sound opens it, then puts it back)
+        self.rp = self.frame_fresh(None)   # 3.17: the frame light now (moment, brightness of each light, colour)
         threading.Thread(target=self.run, daemon=True).start()
 
     def where(self):
@@ -390,9 +1015,9 @@ class Director:
             return "fadeout" if g["b"] < g["a"] else "fadein"
         return "pw" if self.map else "away" if self.away else ""
 
-    def note(self, ok, text, bg=False, clip=""):
+    def note(self, ok, text, bg=False, clip="", path=""):
         it = self.intro
-        self.report(ok, text, bg, clip, deck=self.where(), intro=it["steps"][it["i"]]["title"] if it and it["i"] >= 0 else "")
+        self.report(ok, text, bg, clip, path=path, deck=self.where(), intro=it["steps"][it["i"]]["title"] if it and it["i"] >= 0 else "")
 
     def clip_info(self, cl):
         fx = {e.get("name"): e for e in (cl.get("video") or {}).get("effects", [])}
@@ -413,14 +1038,16 @@ class Director:
             band["Saturation"]["value"] = pid("Saturation", "Saturation")
         return {"band": band, "contrast": (bc.get("Contrast") or {}).get("id"), "has": set(fx),
                 "id": cl["id"], "name": (v(cl.get("name")) or "").strip(), "exposure": (ex.get("Exposure") or {}).get("id"),
+                "path": clip_path(cl),
                 "scale": (tp.get("Scale") or {}).get("id"), "bright": (bc.get("Brightness") or {}).get("id"),
                 "speed": ((cl.get("transport") or {}).get("controls", {}).get("speed") or {}).get("id"),
                 # each clip dims itself, so the crossfade between the two layers stays separate from the dimming
                 "opacity": ((cl.get("video") or {}).get("opacity") or {}).get("id"),
                 "connected": v(cl.get("connected")) == "Connected"}
 
-    def refresh(self, folder=None):
-        """Learns where everything is in our deck (ids change when clips are loaded)."""
+    def refresh(self, folder=None, only=None, rope=False):
+        """Learns where everything is in our deck (ids change when clips are loaded). only: the group the Praise and
+        Worship layers are held to (None: all loops). rope: the rope light is switched on (its layer is made if needed)."""
         comp = self.api.get("/composition")
         deck, selected = find(comp)
         mine = our_layers(comp)
@@ -441,6 +1068,24 @@ class Director:
             return (f"Handed over to the {MANUAL} deck. Pick a section on this page to bring {DECK} back" if self.away
                     else f"Select the {DECK} deck in Resolume to let the app run it")
         if folder and load_intros(self.api, comp, folder):
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if folder and tidy_groups(self.api, comp, folder):  # (loops taken out of a group folder leave first)
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if folder and only and set_aside(self.api, comp, only):  # (first, so the group's loops can use the slots it frees)
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if folder and load_groups(self.api, comp, folder, only):  # (after the intros, on the composition as it is now)
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if folder and not only and bring_back(self.api, comp):
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if folder and rope and ensure_edge(self.api, comp, folder):   # 3.20 (only once its clips have been made)
+            comp = self.api.get("/composition")
+            mine = our_layers(comp)
+        if drop_old_rope(self.api, comp):   # 3.16's rope light and 3.17's tube and bulbs go
             comp = self.api.get("/composition")
             mine = our_layers(comp)
         bgs = {name: [self.clip_info(c) for c in filled(mine[name]) if not is_intro(c)] for name in (PRAISE, WORSHIP)}
@@ -480,6 +1125,9 @@ class Director:
                     intros[key] = {"id": c["id"], "title": base, "path": clip_path(c), "secs": float(ms) / 1000 if ms else secs,
                                    "opacity": ((c.get("video") or {}).get("opacity") or {}).get("id"),
                                    "volume": ((c.get("audio") or {}).get("volume") or {}).get("id")}
+        keep_lyrics_blend(self.api, mine[LYRICS])   # 3.16.1: the lyrics cover what is below them
+        if looppics.MAKER:   # 3.15: each loop's letter picture is made once, in the background, before it is needed
+            looppics.MAKER.want([c["path"] for name in (PRAISE, WORSHIP) for c in bgs[name]])
         tc = comp.get("tempocontroller") or comp.get("tempo_controller") or {}
         first = self.map is None
         self.map = {"deck": deck["id"], "bgs": bgs, "layer": {n: mine[n]["id"] for n in STACK}, "intros": intros,
@@ -490,7 +1138,8 @@ class Director:
                     "base_on": any(v(c.get("connected")) == "Connected" for c in filled(mine[BASE])),
                     "lyrics": next((c["id"] for c in filled(mine[LYRICS])), None),
                     "lyrics_on": any(v(c.get("connected")) == "Connected" for c in filled(mine[LYRICS])),
-                    "tempo": (tc.get("tempo") or {}).get("id"), "resync": (tc.get("resync") or {}).get("id")}
+                    "tempo": (tc.get("tempo") or {}).get("id"), "resync": (tc.get("resync") or {}).get("id"),
+                    "frame": edge_map(comp)}
         if self.sent.get("pvol") is None:   # the Praise layer's volume as set in Resolume (not while an intro has it open)
             self.pvol = ((mine[PRAISE].get("audio") or {}).get("volume") or {}).get("value")
         if first:
@@ -514,11 +1163,17 @@ class Director:
             if self.map[key] and not self.map[key + "_on"]:
                 self.api.post(f"/composition/clips/by-id/{self.map[key]}/connect")
         for name in (PRAISE, WORSHIP):
-            self.live[name] = next((c for c in bgs[name] if c["connected"]), None)
+            # 3.18: in a layer's crossfade BOTH loops say "Connected" (measured: for about 1.4 of its 1.5 s). The first
+            # one in the row was taken before, often the OLD loop, so for a few seconds the letters and the frame
+            # light went back to the old loop's picture and colour. The loop the app started itself is kept now.
+            on, was = [c for c in bgs[name] if c["connected"]], self.live.get(name)
+            keep = next((c for c in on if was and (c["id"] == was["id"] or (c["path"] and c["path"] == was.get("path")))), None)
+            self.live[name] = keep or (on[0] if on else None)
         if first:
             self.sent = {}
             self.mix = None
             self.bfx["clean"] = set()     # after taking over (or Resolume restarted), every loop is checked again
+            self.rp = self.frame_fresh(self.map["frame"])
         return None
 
     def settle_new(self, cid):
@@ -549,6 +1204,9 @@ class Director:
         last_map_try = 0.0
         while True:
             try:
+                said = self.mem.check(time.time())   # 3.16.2: Resolume's memory, every 2 s
+                if said is not None and self.warn:
+                    self.warn(said)
                 s = self.read()
                 cfg = s["cfg"]
                 cmd = s.get("cmd") or {}
@@ -588,7 +1246,7 @@ class Director:
                         last_map_try = 0.0
                 if now - last_map_try > 3:
                     last_map_try = now
-                    problem = self.refresh(s.get("folder"))
+                    problem = self.refresh(s.get("folder"), only_group(cfg.get("loopSet"), s.get("folder")), cfg.get("rope", "off") != "off" and not ROPE_PAUSED and not self.mem.alarm)
                     if problem:
                         self.note(False, problem)
                 if not self.map:
@@ -719,11 +1377,14 @@ class Director:
             if clear:
                 for name in STACK:
                     self.api.post(f"/composition/layers/by-id/{m['layer'][name]}/clear")
+                for R in (m.get("frame") or {}).values():   # (layers are shared by every deck: the frame must not stay over the Manual deck)
+                    self.api.post(f"/composition/layers/by-id/{R['layer']}/clear")
         finally:
             self.intro = self.intro_out = self.trans_back = None
             self.sent, self.master, self.mix, self.light = {}, None, None, None
             self.bfx = {"flashes": [], "flash": (0.0, 0.0), "storm": None, "seen": set(), "sm": {}, "rush": None}
             self.live = {PRAISE: None, WORSHIP: None}
+            self.rp = self.frame_fresh(None)
 
     def put(self, key, pid, value, close=0.0):
         """Sends a value only when it changed (by more than close), so Resolume is not flooded."""
@@ -744,6 +1405,20 @@ class Director:
         self.api.post(f"/composition/clips/by-id/{clip['id']}/connect")
         self.put(f"speed{clip['id']}", clip["speed"], 0.6 if mode == "worship" else 1.0)
         self.live[name] = clip
+
+    def busy_dim(self, clip):
+        """3.18: how far a loop is dimmed under lyrics for how busy its pattern is (1.0: not at all). Remembered per file."""
+        path = (clip or {}).get("path") or ""
+        if not path:
+            return 1.0
+        k = self.busy.get(path)
+        if k is None:
+            pic = looppics.ready(path)
+            if not pic:
+                return 1.0   # its picture is not made yet (asked again next time)
+            u = max(0.0, min(1.0, (pic.get("busy", 0.0) - BUSY_FROM) / (BUSY_TO - BUSY_FROM)))
+            k = self.busy[path] = round(1.0 - (1.0 - BUSY_DIM) * u, 3)
+        return k
 
     def band_off(self, c):
         """A clip's band effects back to doing nothing (and bypassed)."""
@@ -866,6 +1541,162 @@ class Director:
                 self.put(f"val{e}{c['id']}", ids["value"], round(value, 3), 0.004)
         self.put(f"contrast{c['id']}", c.get("contrast"), round(out["contrast"], 3), 0.005)
 
+    @staticmethod
+    def frame_fresh(F):
+        """The edge light's state. Found playing in Resolume (the app restarted), it carries on from where it is."""
+        st = {"look": None, "want": None, "want_t": 0.0, "why": "", "changed_t": -1e9, "bar": None, "t": None,
+              "text_t": 0.0, "up": 0.0, "rgb": None, "gain": None, "song": None, "song_t": 0.0, "bridge": False,
+              "kind": "", "bloom": False, "part_t": 0.0, "hit_t": -1e9, "acc": None, "acc_t": 0.0, "ashare": 0.0, "dark_t": None,
+              "c2": None, "c2_t": 0.0, "rgb2": None}
+        R, R2, A = (F or {}).get("light"), (F or {}).get("second"), (F or {}).get("accents")
+        if R and R["playing"]:
+            st["look"], st["up"] = R["playing"], 1.0
+        if R2 and R2["playing"]:
+            st["c2"], st["c2_t"] = R2["playing"], time.time()
+        if A and A["playing"]:
+            st["acc"], st["acc_t"], st["ashare"] = A["playing"], time.time(), 1.0
+        return st
+
+    def frame(self, s, now, mode, band, quiet, intro, loop=None):
+        """3.20/3.21: the edge light round the wall (see EDGE_LOOKS): while a song is on the wall (not under an intro,
+        not between songs), stepping aside for the Holy name. The look follows the song's plan (ProPresenter's group
+        names) and the band; it changes on the start of a bar, in the playing loop's two colours."""
+        F = self.map.get("frame")
+        st = self.rp
+        held = ROPE_PAUSED or self.mem.alarm   # (3.16.2: Resolume's memory climbing: the light goes away)
+        if not F or (held and st["up"] <= 0.0 and not st["look"] and not st["acc"]):
+            return
+        R, R2, A = F["light"], F["second"], F["accents"]
+        cfg, sl, music = s["cfg"], s["slide"], s["music"]
+        fam = "praise" if mode == "praise" else "worship"
+        sw = "off" if held else cfg.get("rope", "off")
+        level = ROPE_LEVEL.get(cfg.get("ropeLevel"), ROPE_LEVEL["soft"])
+        dt = min(0.25, now - st["t"]) if st["t"] else 1 / self.RATE
+        st["t"] = now
+        text = bool((sl.get("text") or "").strip())
+        if text:
+            st["text_t"] = now
+        show = (sw == "both" or (sw == "praise" and mode == "praise")) and not intro and not sl.get("end") \
+            and (text or now - st["text_t"] < ROPE_HOLD) and sl.get("look") != "holyname"
+
+        # the song's plan, from ProPresenter's group names (a blank slide keeps the part it is in)
+        song = sl.get("song") or ""
+        if sl.get("end"):
+            st["song"] = None   # (the same song sung again later starts afresh)
+        elif text and song and song != st["song"]:   # (a blank slide may carry no song name: it keeps the song)
+            st.update(song=song, song_t=now, bridge=False, kind="", bloom=False)
+        kind = edge_kind(sl.get("section")) if text else st["kind"]
+        new_part = text and kind != st["kind"]
+        if kind == "bridge":
+            st["bridge"] = True
+        last = kind == "chorus" and (st["bridge"] or int(sl.get("count") or 0) >= 3)
+        heard = band is not None
+        scene = music.get("scene", "") if heard else ""
+        raw = edge_look(fam, kind, scene, heard, bool(quiet), int(sl.get("level") or 2), last, now - st["song_t"] > EDGE_LONG)
+        if new_part:
+            st["bloom"] = fam == "praise" and kind == "chorus" and not quiet   # a soft bloom as the chorus comes in
+            st["part_t"] = now
+        if text:
+            st["kind"] = kind
+        if raw != st["want"]:
+            st["want"], st["want_t"], st["why"] = raw, now, "part" if new_part else "band"
+
+        # when it changes: a new part of the song on the next bar; what the band asks for once it has stayed there;
+        # the band stopping, and its return, at once (a cut); Worship never on the beat, slowly
+        bpm, anchor = cfg.get("bpm") or 120.0, cfg.get("anchor") or 0.0
+        bar = math.floor((now * 1000 - anchor) * bpm / 60000 / 4)
+        new_bar = st["bar"] is not None and bar != st["bar"]
+        st["bar"] = bar
+        cur, want = st["look"], st["want"]
+        go = cut = False
+        if want and want != cur and show:
+            if cur is None or st["up"] <= 0.0 or (want in EDGE_WORSHIP) != (cur in EDGE_WORSHIP):
+                go = True
+            elif "hold" in (want, cur):
+                go = cut = True
+            else:
+                settled = now - st["want_t"] >= (0.0 if st["why"] == "part" else EDGE_SETTLE[fam])
+                spaced = st["why"] == "part" or now - st["changed_t"] >= EDGE_GAP[fam]
+                go = settled and spaced and (fam == "worship" or new_bar)
+        if go:
+            # the pair started together (so they stay in step), with the same crossfade
+            k2 = want if want in R2["clips"] and want != "off" else "off"
+            for X in (R, R2):
+                self.put(f"edge_tr{X['layer']}", X["trans"], 0.0 if cut else EDGE_XFADE[fam])
+            self.api.post(f"/composition/clips/by-id/{R['clips'][want]['id']}/connect")
+            if k2 != "off" or st["c2"] not in (None, "off"):
+                self.api.post(f"/composition/clips/by-id/{R2['clips'][k2]['id']}/connect")
+                st["c2"], st["c2_t"] = k2, now
+            st["look"], st["changed_t"] = want, now
+            st["dark_t"] = None
+            hit = None
+            if cur == "hold" and fam == "praise":
+                hit = "flash"                                      # the band crashes back in
+            elif st["bloom"] and want in ("open", "comets") and now - st["part_t"] < 4.0:   # (only as it comes in)
+                hit = "bloom"
+            if want in ("open", "comets", "sparkle") or hit:
+                st["bloom"] = False
+            if hit and now - st["hit_t"] >= EDGE_HIT_GAP:
+                self.put(f"edge_tr{A['layer']}", A["trans"], 0.0)
+                self.api.post(f"/composition/clips/by-id/{A['clips'][hit]['id']}/connect")
+                st["acc"], st["acc_t"], st["hit_t"], st["ashare"] = hit, now, now, 1.0
+
+        # colour 2 faded to "Off": once the crossfade is over, the layer is emptied (nothing plays unseen)
+        if st["c2"] == "off" and now - st["c2_t"] > EDGE_XFADE["worship"] + 0.5:
+            self.api.post(f"/composition/layers/by-id/{R2['layer']}/clear")
+            st["c2"] = None
+
+        # the accents: a hit plays once and then the layer is emptied (so the next one starts from its first frame);
+        # the gold points twinkle while the look is the sparkle
+        if st["acc"] in ("bloom", "flash") and now - st["acc_t"] > EDGE_ONCE[st["acc"]] + 0.2:
+            self.api.post(f"/composition/layers/by-id/{A['layer']}/clear")
+            st["acc"], st["ashare"] = None, 0.0
+        points = show and st["look"] == "sparkle"
+        if points and st["acc"] is None:
+            self.put(f"edge_tr{A['layer']}", A["trans"], 1.0)
+            self.api.post(f"/composition/clips/by-id/{A['clips']['points']['id']}/connect")
+            st["acc"], st["acc_t"] = "points", now
+        if st["acc"] == "points":
+            st["ashare"] = min(1.0, st["ashare"] + dt / 0.8) if points else max(0.0, st["ashare"] - dt / 0.8)
+            if st["ashare"] <= 0.0 and not points:
+                self.api.post(f"/composition/layers/by-id/{A['layer']}/clear")
+                st["acc"] = None
+
+        # how strong: the control page's level x the loop's strength, coming and going with the song
+        up_t = 1.0 if show else 0.0
+        st["up"] = min(up_t, st["up"] + dt / EDGE_OUT) if up_t > st["up"] else max(up_t, st["up"] - dt / EDGE_OUT)
+        gain = edge_gain(edge_luma((loop or {}).get("path")), fam)
+        st["gain"] = gain if st["gain"] is None else st["gain"] + (gain - st["gain"]) * min(1.0, dt / 2.0)
+        op = min(1.0, level * st["gain"] * st["up"])
+        for X in (R, R2):
+            self.put(f"frame_op{X['layer']}", X["opacity"], round(op, 3), 0.004 if 0.0 < op < 1.0 else 0.0)
+        aop = op * st["ashare"]
+        self.put(f"frame_op{A['layer']}", A["opacity"], round(aop, 3), 0.004 if 0.0 < aop < 1.0 else 0.0)
+        if st["up"] <= 0.0 and not show and (st["look"] or st["acc"]):
+            st["dark_t"] = st["dark_t"] or now
+            if now - st["dark_t"] > 1.0:   # gone for a second: the clips stop, so the graphics card does not play them unseen
+                for X in (R, R2, A):
+                    self.api.post(f"/composition/layers/by-id/{X['layer']}/clear")
+                st["look"], st["acc"], st["ashare"], st["dark_t"], st["want"], st["c2"] = None, None, 0.0, None, None, None
+        elif show:
+            st["dark_t"] = None
+
+        # the colours: each Hue Rotate turns its layer to one of the loop's two colours (the second picked by the app
+        # from the loop itself, in the background: until then both are the main one); each glides to a new colour in ~2 s
+        hexc = s.get("rope") or "#ffd18cff"
+        tgt = tuple(int(hexc[i:i + 2], 16) / 255 for i in (1, 3, 5))
+        tgt2 = looppics.second_of((loop or {}).get("path"), tgt, fam) or tgt
+        for key, goal, X, red in (("rgb", tgt, R, False), ("rgb2", tgt2, R2, True)):
+            rgb = st[key]
+            rgb = goal if rgb is None or st["up"] <= 0.0 else tuple(a + (b - a) * min(1.0, 2.0 * dt) for a, b in zip(rgb, goal))
+            st[key] = rgb
+            hue, sat = edge_hue(rgb, fam, keep_red=red)
+            self.put(f"frame_hue{X['layer']}", X["hue"], round(hue, 4), 0.002)
+            self.put(f"frame_sat{X['layer']}", X["sat"], round(sat, 4), 0.002)
+            self.put(f"frame_hs{X['layer']}", X["huescale"], 1.0)
+            self.put(f"frame_mix{X['layer']}", X["mix"], 1.0)
+            self.put(f"frame_bypass{X['layer']}", X["bypass"], False)
+
     def start_intro(self, section, s, now):
         """The section's intro clips that are there (file and clip both): the logo, and for Praise the hype clip."""
         m = self.map
@@ -959,6 +1790,12 @@ class Director:
         if not m["bgs"][name]:
             name = WORSHIP if name == PRAISE else PRAISE   # only one layer has loops: it serves both
         pool = m["bgs"][name]
+        # 3.13.2: a song on a group's list (Hausa, Delta) gets only that group's loops, every other song only the usual
+        # ones (so its usual pick)
+        # 3.14.1: held to one group's loops (Delta only), every song plays them
+        only = cfg.get("loopSet") if cfg.get("loopSet") in GROUPS else None
+        group = only or song_group(s.get("folder"), sl.get("song"))
+        pool = [c for c in pool if loop_group(c) == group] or (not only and [c for c in pool if loop_group(c) is None]) or pool
         want = pool[song_pick(s["song"], int(sl.get("part") or 0), len(pool))] if pool else None
         # the intro clips play on the Praise layer, over the background; then the section's own background takes over
         if self.intro_wait and not self.intro:
@@ -1004,7 +1841,7 @@ class Director:
             text = "Intro: " + ", then ".join([x["title"] for x in it["steps"][it["i"]:]] + [f"the {'Praise' if name == PRAISE else 'Worship'} background"])
         else:
             text = f"Running: {show['name']}" if show else "Running, but the Praise and Worship layers have no loops"
-        self.note(True, text, bool(show), show["name"] if show else "")
+        self.note(True, text, bool(show), show["name"] if show else "", show.get("path", "") if show else "")
 
         # Resolume's tempo follows the app's (unless the app is following Resolume), and is lined up on a downbeat now and then
         if cfg.get("tempo") != "resolume" and m["tempo"]:
@@ -1025,9 +1862,12 @@ class Director:
             target = 0.3 if quiet else (0.45 + 0.5 * energy if mode == "worship" else 1.0)
         look = sl.get("look") or cfg.get("pattern")
         windows = s.get("holes") and look in DIM_LOOKS
-        if not s.get("holes") and not only and cfg.get("dimWall", True) and look in DIM_LOOKS and not quiet:
+        if not s.get("holes") and not only and cfg.get("dimWall", True) and not quiet:
             # (with letter windows the app darkens the wall around the letters itself, in step with each word)
-            target *= 0.45 if mode == "praise" else 0.6
+            dim = (0.45 if mode == "praise" else 0.6) if look in DIM_LOOKS else 1.0
+            if (sl.get("text") or "").strip():
+                dim = min(dim, self.busy_dim(self.live[name]))   # 3.18 (back to full between lyrics)
+            target *= dim
         if band:
             target *= band["dim"]
         self.master = target if self.master is None else self.master + (target - self.master) * 0.06
@@ -1098,3 +1938,4 @@ class Director:
                 self.put(f"speed{c['id']}", c["speed"], 0.6 if mode == "worship" else 1.0)
                 clean.add(c["id"])
                 self.bfx["sm"] = {}
+        self.frame(s, now, mode, band, quiet, intro, c)

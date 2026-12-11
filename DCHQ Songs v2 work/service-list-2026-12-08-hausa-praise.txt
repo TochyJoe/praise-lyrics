@@ -1,0 +1,118 @@
+Two Hausa praise sets, as the user pasted them on Tuesday 8 Dec 2026 (~14:50): "Hausa First Praise C#" and
+"Second praise session Hausa", for the playlists "First Service Praise" and "Second Service Praise".
+This is the source the batch-43 songs were made from (verify_list.py reads the sections below). The text is as given,
+only split into sections. The first set is in C#. The second set has no song 4 (it goes 1, 2, 3, 5).
+
+## h1-1 Yesu mungode ma ka yau
+Yesu mungode ma ka yau (Jesus we thank You)
+Ubangiji Kai kadai ka isa yabo
+(You alone deserve the praise Lord)
+
+## h1-2 Godiya
+Godiya
+Godiya ga allah (Thank You Lord)
+Mun ka wo godiya mu
+Agabar ka ya Yesu (We bring you our sacrifices of thanks)
+
+## h1-3 Ko mai na naka ne ya Yesu
+Ko mai na naka ne ya Yesu  (Everything I have is yours)
+Yeshua Hamashiach
+Ko mai na naka ne (Everything I have is yours)
+
+    Call: Alheri....(Grace)
+Res: mun gode (we thank You)
+    Call: Ka ba ni .... (You gave us)
+Res: mun gode (We thank you)
+Call: Salama...... (Peace of mind)
+Res: Mun gode (We thank You)
+Call: Ka ba ni (You gave us)
+Res: Mun gode (We thank you)
+
+## h1-4 Mu na godiya ga allah
+Mu na godiya ga allah .... (We thank you Lord)
+Mu na godiya ga yesu mu (We thank you our Savior)
+
+## h1-5 Do wo we
+Do wo we( Thank You Lord)
+
+Verse
+Ojo ki Chile
+(God of creation)
+Nadugwa unwe
+(I give you glory )
+Ugefileyi enenedu kidabuweno
+(Looking at the world
+There's none like you)
+Ojo odoba,
+(Mighty God of Glory)
+Odoba ogalagwu
+(Internal rock of ages)
+Ukpa ihiu chakaaa
+(All power
+ edo wo we
+ ( Is in your hands)
+
+## h1-6 Ye ye ooo
+Ye ye ooo
+Ye ye yesu ya ko ma lo
+(The Love of Christ has no end)
+
+Yabo yabo yabo... (Praise Praise Praise)
+
+## h1-7 Ojo Kia Chubione agba ooh
+Ojo Kia Chubione agba ooh - 2time
+(God who takes care of us, Thank you)
+Ewola eju ke do Tewa wayini,
+(Thank for thanking care of us until now)
+achubione agba ooh.
+(Care giver thank you)
+
+## h1-8 Oh ah....oh ah
+Oh ah....oh ah
+Yesu shokwe ga mi lo
+(Fther we bring you priase)
+
+## h1-9 Ah eh wana allah
+Ah eh wana allah, ba bu wa ni kar ba ka (Ah eh this kind God another one no de)
+
+## h2-1 Ya ubangiji na
+Ya ubangiji na (My Lord)
+Allah mun gode ( Lord we are  grateful)
+Mun gode Allah uba ( We are  grateful Lord)
+Allah mun gode ( Lord we are grateful)
+Shi ya sa chikin zuciyata (You fill my heart)
+chike da Murna (with so much joy)
+Allah uba (My Lord and King)
+Allah mun gode (Lord we are grateful)
+
+## h2-2 Hallelujah Hallelujah.... Kaunar yesu ba iyaka
+Hallelujah Hallelujah....
+Kaunar yesu ba iyaka (The Love of Christ is overwhelming, it has no end)
+
+Yesu ya cece ni ( The Lord saved me)
+Ban biya komai ba (I didn’t have to pay a anything)
+Yesu ya cece ni (The Lord saved)
+Ya wanke zunubai na (washed away all my sin and poured out his love on me)
+
+## h2-3 Kai ka-dai
+Kai ka-dai (Only You)
+Ubangiji (My Lord)
+Kai kadai ka isa yabo (You alone deserve all the praise)
+
+Yesu mun gode maka yau (we are thankful Lord)
+Ubangiji (My Lord)
+Kai kadai ka isa (You alone deserve all the praise)
+
+## h2-5 Yan uwana (call and response)
+Call-:Yan uwana
+Alherin yesu ne (It’s the grace of God)
+
+Res-:Alherin Allah ne. (Grace of God)
+
+Call-:Shi ya kawo mu yau (That is what has brought us thus far)
+
+Res-:Shi ya kawu mu yau (That is what has brought us thus far)
+Call-:Ba iyawan mu ba (It is not by our power nor by our might)
+Res-:Alherin Allah ne (It’s the grace of God)
+Call -:Ya ka-wo mu (That brought us)
+Muna godiya (We are eternally grateful)

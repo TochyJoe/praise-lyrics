@@ -24,6 +24,7 @@ import zlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
+import looppics
 import music
 import resolume
 
@@ -33,7 +34,7 @@ SETTINGS = os.environ.get("PRAISE_SETTINGS") or os.path.join(HERE, "settings.jso
 PORT = int(os.environ.get("PRAISE_PORT", "8777"))
 NDI_NAME = os.environ.get("PRAISE_NDI_NAME", "Praise Lyrics")
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
-VERSION = "3.13.1"  # the control page checks this, and a second start compares it
+VERSION = "3.21.1"  # sent into the control page as it is served (3.19.1), and a second start compares it
 VIDEOS = os.path.join(os.path.expanduser("~"), "Videos")
 # where rehearsal recordings are looked for
 RECORDINGS = [os.path.join(HERE, "recordings"), os.path.join(VIDEOS, "Praise Recordings", "Tests"), os.path.join(VIDEOS, "Praise Recordings")]
@@ -50,7 +51,8 @@ DEFAULTS = {
     "mode": "auto", "wlook": "auto", "music": "off", "musicDevice": -1, "musicDeviceName": "", "musicFile": "", "musicSound": True,
     "resolume": "off", "rsFx": True, "rsStrobe": False, "lines": "off", "record": True,
     "family": "mix", "theme": "auto", "dimWall": True, "inside": "auto", "wDark": True, "letterLight": 0.45, "linesEnd": "hold",
-    "wTrans": "auto", "intros": True, "introSound": False, "wVerseTop": False,
+    "wTrans": "auto", "intros": True, "introSound": False, "wVerseTop": False, "loopSet": "all",
+    "rope": "both", "ropeLevel": "soft",
 }
 BACKGROUNDS = os.path.join(VIDEOS, "Praise Backgrounds")
 SERVICES = os.path.join(VIDEOS, "Praise Recordings", "Services")   # live services recorded for learning songs
@@ -185,6 +187,9 @@ CHOICES = {
     "mode": {"auto", "call", "praise", "worship"}, "wTrans": {"auto", "simple", *W_TRANS}, "wlook": {"auto", *MIX_WORSHIP}, "music": {"off", "live", "rehearsal"},
     "family": {"mix"}, "theme": {"auto", *THEMES}, "inside": {"auto", "resolume", "app"},
     "resolume": {"off", "auto"}, "lines": {"off", "auto"}, "linesEnd": {"hold", "last", "loop"},
+    "loopSet": {"all", *resolume.GROUPS},   # 3.14.1: the loops Resolume holds: all, or one group's only
+    # 3.16/3.17/3.20: the light round the wall (3.20: the edge light; Resolume plays it, the director steers it), how bright
+    "rope": {"off", "praise", "both"}, "ropeLevel": set(resolume.ROPE_LEVEL),
 }
 # Choosing a section on the control page also sets what shows (unless the same click sets it): Call to Worship has
 # the top line only, Praise and Worship (and Auto) the big lyrics only. The operator can still switch either by hand.
@@ -274,7 +279,7 @@ class State:
         self.slide_at = 0.0                        # when the current slide came up (the Resolume director times the drop from it)
         self.shown_at = 0.0                        # when ProPresenter put the current slide up (a new choice on the page does not move it)
         self.slide_live = False                    # the current slide came from ProPresenter while the band was heard live
-        self.rsd = {"ok": False, "note": "Off", "bg": False, "clip": "", "deck": "", "intro": ""}    # the Resolume director (bg: our loop is playing, clip: its name)
+        self.rsd = {"ok": False, "note": "Off", "bg": False, "clip": "", "path": "", "deck": "", "intro": "", "mem": ""}    # the Resolume director (bg: our loop is playing, clip: its name)
         # what the control page asks of the Resolume director (a section picked, Manual, Skip intro); seq counts the presses
         self.rs_cmd = {"seq": 0}
         self.taps = []
@@ -617,12 +622,41 @@ class State:
         return self.cfg.get("inside", "auto") == "resolume"
 
     def loop_theme(self):
-        """Auto: the app's picture made from the Resolume loop that is playing (Gangan drum -> gangan), so the
-        letters match the background; "" when the loop has no picture of its own or the app is not running Resolume."""
+        """Auto: the picture inside the letters made from the Resolume loop that is playing, so the letters match the
+        background: the hand-made one of the church's first four loops (Gangan drum -> gangan), else the one the app
+        made by itself from the loop's video file (3.15, looppics.py: any loop, also one added later); "" while it is
+        not made yet, or when the app is not running Resolume."""
         if self.cfg.get("inside", "auto") != "auto" or self.cfg.get("theme") != "auto" or self.cfg.get("resolume") != "auto" or not self.rsd.get("bg"):
             return ""
         words = re.findall(r"[a-z]+", (self.rsd.get("clip") or "").lower())
-        return next((t for t in THEMES if t in words[:2]), "")
+        own = next((t for t in THEMES if t in words[:2]), "")
+        if own:
+            return own
+        pic = looppics.ready(self.rsd.get("path") or "")
+        return pic["key"] if pic else ""
+
+    def rope_key(self):
+        """3.16: the picture the rope light takes its colour from: the playing loop's (the church's own four by name, else
+        the one the app made from the loop's video), else the picture inside the letters."""
+        words = re.findall(r"[a-z]+", (self.rsd.get("clip") or "").lower())
+        own = next((t for t in THEMES if t in words[:2]), "")
+        if own:
+            return own
+        pic = looppics.ready(self.rsd.get("path") or "")
+        if pic:
+            return pic["key"]
+        th = self.cfg.get("theme")
+        return th if th in THEMES else (self.slide.get("theme") or "nebula")
+
+    def loop_pic(self, key):
+        """The colours of a picture the app made ({"key", "bar", "hi"}), for the drawing to know it; else None."""
+        return looppics.ready(self.rsd.get("path") or "") if key.startswith("auto-") else None
+
+    def loop_busy(self, key):
+        """3.18: how busy the playing loop's pattern is (0 calm .. about 0.7), for the wall to make the letters clearer on
+        busy loops: also for the church's own four pictures (their loops were measured like any other)."""
+        pic = looppics.ready(self.rsd.get("path") or "") if key else None
+        return round(pic["busy"], 3) if pic else 0.0
 
     def save_soon(self):
         if self._save:
@@ -752,7 +786,10 @@ class State:
         if self.cfg["lines"] != "auto":
             return None
         words, lines, chars = self.words_of(text)
-        if lines < 2 or (len(words) <= 12 and chars <= 72):
+        # 3.15.1: from 11 words or 59 letters (was 13 and 73): "I could dance, dance dance dance / Dance dance dance
+        # all night" (11 words) was squeezed into one stack, its last row small; on this wide, low wall a two-line
+        # slide that long reads better a line at a time (about one slide in six at the services so far)
+        if lines < 2 or (len(words) <= 10 and chars <= 58):
             return None
         rows = [ln for ln in (" ".join(re.sub(r"[(\[{][^)\]}]*[)\]}]?", " ", x).split()) for x in text.split("\n")) if ln]
         seen = self.learned.get(" ".join(text.lower().split())) or []
@@ -860,7 +897,7 @@ class State:
 
     def snapshot(self):
         with self.lock:
-            return json.dumps({"version": VERSION, "cfg": {**self.cfg, "holes": self.holes(), "loopTheme": self.loop_theme()}, "slide": self.slide, "demo": self.demo,
+            return json.dumps({"version": VERSION, "cfg": {**self.cfg, "holes": self.holes(), "loopTheme": (lt := self.loop_theme()), "loopPic": self.loop_pic(lt), "loopBusy": self.loop_busy(lt)}, "slide": self.slide, "demo": self.demo,
                                "pp": self.pp, "ndi": self.ndi, "rs": self.rs, "music": self.music, "mode": self.mode,
                                "rsd": self.rsd, "bar": self.bar_by}, ensure_ascii=False)
 
@@ -880,6 +917,16 @@ class State:
 
 
 STATE = State()
+
+
+def mem_warn(text):
+    """3.16.2: the director's warning about Resolume's memory, for the control page (logged when it starts, changes or ends)."""
+    kind = lambda t: "climb" if t.startswith("Resolume's memory") else "high" if t else ""
+    if kind(text) != kind(STATE.rsd.get("mem", "")):
+        log("Resolume memory:", text or "back to normal")
+    STATE.status("rsd", mem=text)
+if looppics.MAKER:
+    looppics.MAKER.done = STATE.push   # a loop's letter picture just made: the wall gets it now
 
 
 # ---------------------------------------------------------------- NDI sender
@@ -931,15 +978,25 @@ class NDI:
         self.lock = threading.Lock()
         self.pool, self.size, self.last, self.held = [], 0, 0, None
         self.open = {}
+        self.run = 0   # 3.21.1: which drawing browser the frames come from (its start time, sent with every strip)
         self.times = []
         self.gaps = []
         self.last_busy = self.last_when = 0.0
 
-    def take(self, size, n):
-        """The buffer for frame n. All strips of a frame share one."""
+    def take(self, size, n, run=0):
+        """The buffer for frame n. All strips of a frame share one. None for a strip from a drawing browser that has
+        since been replaced.
+        3.21.1: a restarted drawing browser counts its frames from 1 again, but its first frame never arrives (the strips
+        wait for their fonts), so only "frame 1" could not tell it apart: every new frame stayed below the old count and
+        none went out until it caught up, which took hours (10 Dec 20:27). Now the browser's start time comes with each
+        strip, and a frame number far below the last one also counts as a new start."""
         with self.lock:
-            if size != self.size or n == 1 and 1 not in self.open:
+            if run and run < self.run:
+                return None
+            if (size != self.size or (run and run != self.run) or (n == 1 and 1 not in self.open)
+                    or n < self.last - 600):
                 self.pool, self.open, self.size, self.last = [], {}, size, 0
+                self.run = run or self.run
             if n not in self.open:
                 self.open[n] = [self.pool.pop() if self.pool else (ctypes.c_char * size)(), 0]
             return self.open[n][0]
@@ -1541,9 +1598,12 @@ def rs_port():
 def director_state():
     """What the Resolume director needs to know, many times a second."""
     with STATE.lock:
-        return {"cfg": dict(STATE.cfg), "holes": STATE.holes(), "lettersOnly": STATE.letters_only(), "mode": STATE.mode, "song": STATE.song, "slide": dict(STATE.slide),
-                "slide_at": STATE.slide_at, "shown_at": STATE.shown_at, "music": dict(STATE.music), "port": rs_port(),
-                "cmd": dict(STATE.rs_cmd), "folder": BACKGROUNDS}
+        st = {"cfg": dict(STATE.cfg), "holes": STATE.holes(), "lettersOnly": STATE.letters_only(), "mode": STATE.mode, "song": STATE.song, "slide": dict(STATE.slide),
+              "slide_at": STATE.slide_at, "shown_at": STATE.shown_at, "music": dict(STATE.music), "port": rs_port(),
+              "cmd": dict(STATE.rs_cmd), "folder": BACKGROUNDS}
+        key = STATE.rope_key()
+    st["rope"] = looppics.rope_of(key, WEB)   # 3.16: the rope light's colour (worked out once a picture, outside the lock)
+    return st
 
 
 DIRECTOR = None
@@ -1551,7 +1611,8 @@ DIRECTOR = None
 
 def run_director():
     global DIRECTOR
-    DIRECTOR = resolume.Director(director_state, lambda ok, note, bg=False, clip="", **kw: STATE.status("rsd", ok=ok, note=note, bg=bool(bg), clip=clip or "", **kw))
+    DIRECTOR = resolume.Director(director_state, lambda ok, note, bg=False, clip="", **kw: STATE.status("rsd", ok=ok, note=note, bg=bool(bg), clip=clip or "", **kw),
+                                 warn=mem_warn)
 
 
 def run_demo():
@@ -1610,12 +1671,15 @@ class Handler(BaseHTTPRequestHandler):
         if path == "/api/music/files":
             return self.reply(200, json.dumps({"files": [n for n, _ in music.recordings(RECORDINGS)]}, ensure_ascii=False))
         name = "control.html" if path == "/" else os.path.basename(path)
-        full = os.path.join(WEB, name)
+        full = looppics.file_for(name) or os.path.join(WEB, name)   # (3.15: the letter pictures the app made itself)
         ext = os.path.splitext(name)[1]
         if ext not in TYPES or not os.path.isfile(full):
             return self.reply(404)
         with open(full, "rb") as f:
-            self.reply(200, f.read(), TYPES[ext])
+            data = f.read()
+        if name == "control.html":   # 3.19.1: the page carries the version of the app that sent it (never typed by hand)
+            data = data.replace(b"__APP_VERSION__", VERSION.encode())
+        self.reply(200, data, TYPES[ext])
 
     def events(self):
         q = queue.Queue()
@@ -1686,7 +1750,7 @@ class Handler(BaseHTTPRequestHandler):
                 return None
             elif url.path == "/api/resolume/setup":
                 try:
-                    note = resolume.setup(rs_port(), BACKGROUNDS, STATE.cfg["width"], STATE.cfg["height"])
+                    note = resolume.setup(rs_port(), BACKGROUNDS, STATE.cfg["width"], STATE.cfg["height"], STATE.cfg.get("loopSet"))
                     log("Resolume:", note)
                     STATE.status("rsd", ok=True, note=note)
                     return self.reply(200, json.dumps({"ok": True, "note": note}))
@@ -1722,7 +1786,14 @@ class Handler(BaseHTTPRequestHandler):
             bg = (int(qs.get("bg", ["0"])[0]) & 0xFFFFFFFF).to_bytes(4, "little")
         except ValueError:
             bg = bytes(4)
-        buf = NDI_OUT.take(w * h * 4, n)
+        try:
+            run = int(qs.get("run", ["0"])[0])
+        except ValueError:
+            run = 0
+        buf = NDI_OUT.take(w * h * 4, n, run)
+        if buf is None:   # from the drawing browser before the one now running
+            self.close_connection = True
+            return self.reply(204)
         if x == 0 and cw == w:
             # Whole rows: read them straight into the picture, and paint only the rows of the strip left out.
             base, line = ctypes.addressof(buf), w * 4

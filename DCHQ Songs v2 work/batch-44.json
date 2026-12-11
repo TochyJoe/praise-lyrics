@@ -1,0 +1,112 @@
+[
+ {
+  "title": "Yahweh, Godiya Garai Ka (You Alone Deserve Our Thanksgiving)",
+  "from": [
+   "list:w-1"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-worship.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Yahweh, eh, eh, eh\nGodiya garai ka\n(You alone deserve our thanksgiving)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Hausa worship set the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Yahweh.. eh.. eh.. eh\" written \"Yahweh, eh, eh, eh\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Hausa spelling kept as typed: \"Godiya garai ka\". Should it be \"Godiya gare Ka\"?"
+  ]
+ },
+ {
+  "title": "Sabon Rai Ka Ba Ni (New Life You Gave to Me)",
+  "from": [
+   "list:w-3"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-worship.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Sabon rai ka ba ni (New life You gave to me)\nNa gode (Thank You Lord)\nCeto ka ba ni (Salvation You gave to me)\nNa gode (Thank You Lord)",
+     "Nasara ka ba ni (Victory You gave to me)\nNa gode (Thank You Lord)\nAbokane ka ba ni (Good friends, You have given to me)\nNa gode (Thank You Lord)"
+    ],
+    "notes": [
+     "Leader: the \"ka ba ni\" lines; All: Na gode",
+     "Leader: the \"ka ba ni\" lines; All: Na gode"
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Sujada ne na ke (Worship is all I bring my Lover)\nSujada, sujada (Worship, worship)",
+     "Godiya ne na ke (My thanksgiving is all I bring my Lover)\nGodiya, godiya (Thanks, thanks)"
+    ],
+    "notes": [
+     "Call: Sujada ne na ke; Response: Sujada, sujada",
+     "Call: Godiya ne na ke; Response: Godiya, godiya"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Hausa worship set the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The four \"ka ba ni\" lines, each answered \"Na gode\", are two slides (two gifts a slide), each line with its meaning, as in \"Ko Mai Na Naka Ne\".",
+   "\"Call:\" and \"Rsp:\" moved to the notes; the Sujada and Godiya calls are the Call/Response part.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Part names: the \"ka ba ni / Na gode\" lines as the Chorus, \"Sujada ne na ke\" as Call/Response. Right?"
+  ]
+ },
+ {
+  "title": "Ga Shi Nan (The King of Glory Is Here)",
+  "from": [
+   "list:w-4"
+  ],
+  "list_file": "service-list-2026-12-08-hausa-worship.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ga shi nan\nGa mu nan\nSarki aljana yanana\n(The King of glory is here)"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Sarkin sarakuna\n(King of glory)\nYa na nan, ya na nan, ya na nan\n(He is here)"
+    ],
+    "notes": [
+     "\"Ya na nan\" is sung 3 times"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus 2"
+  ],
+  "changes": [
+   "New song from the Hausa worship set the user pasted on 8 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Ya na nan\", three lines in the list, written once on one line: \"Ya na nan, ya na nan, ya na nan\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Hausa spelling kept as typed: \"Sarki aljana yanana\". Should it be \"Sarkin aljanna yana nan\"?",
+   "\"Sarkin sarakuna\" keeps the list's meaning \"(King of glory)\"; word for word it is \"King of kings\". Change it?"
+  ]
+ }
+]

@@ -1,0 +1,49 @@
+{
+ "playlists": {
+  "Call to Worship": [
+   "Ki Di E Me Wo Pkeweh (What Can I Use to Thank You)",
+   "Benin Chant (Edo Wa Bokhia)",
+   "Ikwerre Chant (Ikwerre Anu Meka Wey)",
+   "Urhobo Chant (Urhobo Wado)",
+   "Pidgin Chant (Thank Papa God)"
+  ],
+  "Praise": [
+   "Mi De Kperisewe (When I Call on You, You Answer)",
+   "We Ko Hu Ye",
+   "If I Dey Count (Uncountable)",
+   "Ewe Ewe Wo (Akpo Tu Ba Siri Ti Ye)",
+   "Urhobo, Isoko, We Ku Ri Ye",
+   "Abo Na",
+   "We Ku Wuye (Let's Hail Our God)",
+   "Ovie Mare Jirowhe (O King, We Are Praising You)",
+   "Wavanima Doghe Osema Gbe",
+   "Amanam Enye Na Bassey",
+   "Kpukpru S'abasi (What God Did in My Life Is Marvelous)",
+   "Oma Dede Timone Teren (All the Children That I Have Are Yours)",
+   "Wa Teke Tamuno Oribime (The God We Serve Is Good)",
+   "Tamuno Be",
+   "Uwese Baba (Thank You, My Father)",
+   "Kpobo Ni Jesu (Clap Your Hands for Jesus)",
+   "Obilo Osalobua (Thank You, God)",
+   "Weghe Weghe (Come and See What the Lord Has Done)",
+   "Weja Kparo Oderoghene Kpenu (Let's Lift Up the Name of the Lord)",
+   "Imonime Re Gbare (Wawa Koiye)",
+   "Agbunure God",
+   "Oghene Woma (God Is Good)",
+   "Mare Jiri Owhe, Eh Oghene",
+   "Oghene Woruro Weyere Kewe"
+  ]
+ },
+ "used_as_is": {
+  "We Ku Wuye (Let's Hail Our God)": "List song 7, \"We Ku wi ye: eye eye\": the library's \"We ku wuye\" with its \"Iyeh! Iyeh! Iyeh!\" vamp.",
+  "Ovie Mare Jirowhe (O King, We Are Praising You)": "List song 8, \"Ovie ma re ji ro we / Oh king we are praising you\": the same words and meaning.",
+  "Wa Teke Tamuno Oribime (The God We Serve Is Good)": "List song 13, \"Wa te ke Tamuno ori bi me\" (first line only).",
+  "Tamuno Be": "List song 14, \"Tamuno be si ki ma\" (= the library's \"Tamuno Be Sikima\").",
+  "Uwese Baba (Thank You, My Father)": "List song 15. The library says \"Uwese Obuhime\" (Thank You, my Creator); the list says \"Uwẹsẹ Ọbọyimwẹn\" (\"Thank you, my beloved Father\") and adds \"Uwẹsẹ Baba ọ\".",
+  "Agbunure God": "List song 21, \"Agbunure God\" (first line only).",
+  "Oghene Woma (God Is Good)": "List song 22, \"Oghene no wo ma\": the library's chant is \"Oghene woma (God is good)\"."
+ },
+ "not_made": {
+  "Akwa Ibom chant": "The paste has the heading \"Akwa ibom\" under the tribal chants but no words. Nothing made; send the words to add it."
+ }
+}

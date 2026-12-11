@@ -1345,3 +1345,318 @@ Changed (same presentation id): Joy Overflows in My Heart; Oluwa Ma Seun O (Lord
 **You Are the Great I AM (So Mighty Are Your Works)**
 - Confirm: The list writes "turing around doing good" (as "Ebube Dike (Glorious Warrior)" does); this song's copy says "going around doing good" (kept).
 - Confirm: The library has this song twice: "You Are the Great I AM (So Mighty Are Your Works)" and "Ebube Dike (Glorious Warrior)". The playlist uses the first. Merge them later?
+
+## Batch 41 (one song, added 6 Dec 2026 ~08:08)
+
+Made from the words the user pasted (saved in song-list-2026-12-06-give-thanks.txt), not from old copies. "Default" arrangement in the order the paste sings it: Verse 1, Verse 1, Chorus, Chorus, Tag. Not added to a playlist.
+
+New song: Give Thanks (With a Grateful Heart).
+
+**Give Thanks (With a Grateful Heart)**
+- Confirm: Verse = "Give thanks...", Chorus = "And now let the weak say...". Should it be the other way round?
+- Confirm: No writer or CCLI number added (the paste gives none). Add them?
+- Confirm: The quote "I am rich" now closes after "rich" (the paste closed it after "done for us"). Fine?
+
+
+## Batch 42 (contemporary praise sets, added 7 Dec 2026 ~15:52)
+
+Made from the two contemporary praise sets the user pasted (saved in service-list-2026-12-07-contemporary-praise.txt), not from old copies. Playlists "CONTEMPORARY PRAISE 1" (10 songs) and "CONTEMPORARY PRAISE 2" (9 songs) made in ProPresenter, in the list's order. Lines the list writes out more than once are written once and repeated by the "Default" arrangement; parts the list leaves out stay at the end. The "Let everything that has breath" chant is in the second playlist once, at the top (the list calls it three times). The first set's "Interlude" has no words, so it has no song.
+
+New songs: When I Think About Jesus (I Could Dance All Night); You've Done Everything for Me; What Shall I Say Unto My Father (Thank You Lord); Excess Love (Jesus, You Love Me Too Much); Can't Stop Praising His Name; You Are Good and We Worship You; Hallelujah, We Praise Your Name; Let Everything That Has Breath, Praise the Lord; You Are Good (Lord, You Are Good); You Surround Me with Many Victories (Jehovah Nissi); Every Praise; Clap Your Hands If You Love Jesus (Yes, I Love Him).
+
+Changed (same presentation id): I Have Come to Give You Back; Bless His Holy Name (Bless the Lord, Oh My Soul); Praise (As Long As I'm Breathing); We Give You All the Glory, We Worship Our Lord. Old files in out/batch-42/replaced.
+
+Used as they are: Forever and Ever; I Will Sing of Your Mercy and Your Love; Goodness of God (I Love You Lord).
+
+**When I Think About Jesus (I Could Dance All Night)**
+- Confirm: Is there more to this chant than these six lines?
+
+**I Have Come to Give You Back**
+- Confirm: The list sings "I have come to say thank You Lord"; the old copy had "Yes, I have come...". The list's words are now on the screen. Right?
+- Confirm: The list's chorus has "take all the praise" twice before "You deserve"; the old copy had it three times. The list's way is now on the screen. Right?
+
+**You've Done Everything for Me**
+- Confirm: The first slide says "Sung 3 times" (the list has the line 7 times). Right?
+- Confirm: Part names: "What have You not done for me" as Chorus 2. Right?
+
+**What Shall I Say Unto My Father (Thank You Lord)**
+- Confirm: Part names: "What shall I say" as Verse 1, "Thank You Lord!" as Chorus. Right?
+
+**Excess Love (Jesus, You Love Me Too Much)**
+- Confirm: Only the chorus is in the list (the published song also has verses). Add them?
+
+**Can't Stop Praising His Name**
+- Confirm: Part names: the closing "Jesus, hallelujah Jesus" lines as a Tag. Right?
+
+**You Are Good and We Worship You**
+- Confirm: Only one line in the list. Is there more to it?
+
+**Hallelujah, We Praise Your Name**
+- Confirm: Three times, the key going up each time: right? (the list says "repeat" and "modulation 3ce").
+
+**Let Everything That Has Breath, Praise the Lord**
+- Answered 7 Dec 2026: the user said keep it once. The chant stays in the playlist once, at the top; the operator goes back to it for the two later calls.
+
+**You Are Good (Lord, You Are Good)**
+- Confirm: Part names: "Lord, You are good" as Verse 1, "We worship You" as Chorus, "You are good all the time" as Bridge. Right?
+
+**Bless His Holy Name (Bless the Lord, Oh My Soul)**
+- Confirm: The library also has "Lord, You're Worthy (Hallelu)" on its own, with the same Bridge lines. Keep both?
+
+**You Surround Me with Many Victories (Jehovah Nissi)**
+- Confirm: Is "that is who You are" sung by everyone? Then it should be on the screen.
+
+**Praise (As Long As I'm Breathing)**
+- Confirm: The list writes "praise is the water"; the published words may be "waters". Kept as the list has it. Confirm.
+
+**Every Praise**
+- Confirm: Only the chorus is in the list. Add the verse?
+
+**Clap Your Hands If You Love Jesus (Yes, I Love Him)**
+- Confirm: "3x" in the list: the whole chant three times? (The arrangement sings it once; the notes say 3x.)
+
+**We Give You All the Glory, We Worship Our Lord**
+- Confirm: The title still says "We Worship Our Lord" (kept, so it is found as before). Rename it "We Give You All the Glory"?
+
+**Forever and Ever** (used as it is)
+- Note: The list sings only the chorus ("my God, You are good"; the library says "Our God, You are good", kept). Its arrangement starts with the chorus five times, as the list sings it.
+- Confirm: The list sings "my God, You are good"; the song says "Our God, You are good" (kept). Change it to "my God"?
+
+**I Will Sing of Your Mercy and Your Love** (used as it is)
+- Note: The list sings only the chorus ("Oh oh oh, glory to Your name / I shout it loud"), twice; the song's own arrangement (verse twice, chorus twice) is kept.
+
+**Goodness of God (I Love You Lord)** (used as it is)
+- Note: The list sings only the chorus, the same words ("'Cause" / "And" at the start of the list's lines and the ad-lib "(Oh, yes, You have)" are not on the slides). The song's own arrangement is kept.
+
+## Batch 43 (Hausa praise sets, added 8 Dec 2026)
+
+Made from the two Hausa praise sets the user pasted (saved in service-list-2026-12-08-hausa-praise.txt), not from old copies. Playlists "First Service Praise" (9 songs, the first set, in C#) and "Second Service Praise" (4 songs) filled in ProPresenter, in the list's order. Both were empty. The first set's opening song and the second set's song 3 are one song, "Kai Kadai Ka Isa Yabo", in both playlists. The second list has no song 4 (it goes 1, 2, 3, 5).
+
+New songs: Kai Kadai Ka Isa Yabo (You Alone Deserve the Praise); Godiya Ga Allah (Thank You Lord); Ko Mai Na Naka Ne (Everything I Have Is Yours); Do Wo We (Thank You Lord); Ye Ye Yesu Ya Ko Ma Lo (The Love of Christ Has No End); Ojo Kia Chubione Agba (God Who Takes Care of Us, Thank You); Yesu Shokwe Ga Mi Lo (Father, We Bring You Praise); Ah Eh Wana Allah (This Kind God, Another One No De); Ya Ubangiji Na, Allah Mun Gode (My Lord, We Are Grateful); Kaunar Yesu Ba Iyaka (The Love of Christ Has No End); Yan Uwana, Alherin Allah Ne (It's the Grace of God).
+
+Used as it is: Munna Godiya Ka Allah Ah (We Are Grateful to You, Oh Lord).
+
+**Kai Kadai Ka Isa Yabo (You Alone Deserve the Praise)**
+- Confirm: The first set spells it "mungode ma ka yau", the second "mun gode maka yau"; the second is on the slide. Right?
+- Confirm: The second set ends "Kai kadai ka isa" (no "yabo"); the slide says "Kai kadai ka isa yabo" as in the first set. Right?
+
+**Godiya Ga Allah (Thank You Lord)**
+- Confirm: Hausa spelling kept as typed: "Mun ka wo godiya mu / Agabar ka ya Yesu". Should it be "Mun kawo godiyarmu / A gabanka ya Yesu"?
+
+**Ko Mai Na Naka Ne (Everything I Have Is Yours)**
+- Confirm: "Ka ba ni" keeps the list's meaning "(You gave us)"; word for word it is "You gave me". Change it?
+
+**Do Wo We (Thank You Lord)**
+- Confirm: After the verse, back to "Do wo we"? (The list shows it once, before the verse; the arrangement stops after the verse.)
+- Confirm: Meaning "Internal rock of ages" changed to "Eternal Rock of Ages". Right?
+
+**Ye Ye Yesu Ya Ko Ma Lo (The Love of Christ Has No End)**
+- Confirm: Part names: "Yabo, yabo, yabo" as a Vamp. Right?
+
+**Ojo Kia Chubione Agba (God Who Takes Care of Us, Thank You)**
+- Confirm: Meaning "Thank for thanking care of us" changed to "Thank You for taking care of us". Right?
+
+**Yesu Shokwe Ga Mi Lo (Father, We Bring You Praise)**
+- Confirm: The meaning says "Father" for "Yesu" (Jesus), as the list has it. Right?
+
+**Ah Eh Wana Allah (This Kind God, Another One No De)**
+- Confirm: Hausa spelling kept as typed: "wana Allah, ba bu wa ni kar ba ka". Should it be "Wannan Allah, babu wani kamar ka"?
+
+**Ya Ubangiji Na, Allah Mun Gode (My Lord, We Are Grateful)**
+- Confirm: Part names: "Ya Ubangiji na" as Chorus, "Shi ya sa chikin zuciyata" as Verse 1. Right?
+
+**Kaunar Yesu Ba Iyaka (The Love of Christ Has No End)**
+- Confirm: After the verse, back to "Hallelujah, hallelujah"? (The list shows it once, before the verse.)
+
+**Yan Uwana, Alherin Allah Ne (It's the Grace of God)**
+- Confirm: The call says "Alherin Yesu ne", the response "Alherin Allah ne", as the list has them. Right?
+- Confirm: The response "kawu" written "kawo" like the call. Right?
+
+**Munna Godiya Ka Allah Ah (We Are Grateful to You, Oh Lord)** (used as it is)
+- Note: The first set's song 4. The library's words are kept: "Munna godiya ka Allah ah / Muna godiya ga Yesu mu" with the meanings "We are grateful to You oh Lord / We are grateful to You our Lord". The list writes "Mu na godiya ga Allah" and the meanings "We thank You Lord / We thank You our Savior".
+- Confirm: The list writes "Mu na godiya ga Allah"; the song says "Munna godiya ka Allah ah" (kept). Change it to the list's words?
+
+## Batch 44 (Hausa worship set, added 8 Dec 2026)
+
+Made from the Hausa worship set the user pasted (saved in service-list-2026-12-08-hausa-worship.txt), not from old copies. New playlist "Hausa Worship" (4 songs, key F#) made in ProPresenter, in the list's order.
+
+New songs: Yahweh, Godiya Garai Ka (You Alone Deserve Our Thanksgiving); Sabon Rai Ka Ba Ni (New Life You Gave to Me); Ga Shi Nan (The King of Glory Is Here).
+
+Used as it is: Ubangiji (Sovereign God).
+
+**Yahweh, Godiya Garai Ka (You Alone Deserve Our Thanksgiving)**
+- Confirm: Hausa spelling kept as typed: "Godiya garai ka". Should it be "Godiya gare Ka"?
+
+**Sabon Rai Ka Ba Ni (New Life You Gave to Me)**
+- Confirm: Part names: the "ka ba ni / Na gode" lines as the Chorus, "Sujada ne na ke" as Call/Response. Right?
+
+**Ga Shi Nan (The King of Glory Is Here)**
+- Confirm: Hausa spelling kept as typed: "Sarki aljana yanana". Should it be "Sarkin aljanna yana nan"?
+- Confirm: "Sarkin sarakuna" keeps the list's meaning "(King of glory)"; word for word it is "King of kings". Change it?
+
+**Ubangiji (Sovereign God)** (used as it is)
+- Note: Song 2 of the set. The library's words are the list's ("Nabaka godiya" / "Nagode" written as one word) and are kept, with the library's meanings: "Sovereign God", "Jesus", "I give You thanks", "The King of all the Earth", "Thank You". The list's meanings are "Lord Jesus", "We give you thanks", "King of all the earth", "Thank You Sir".
+- Confirm: Keep the library's meanings, or change them to the list's ("Lord Jesus", "We give You thanks", "Thank You Sir")?
+
+## Batch 45 (Niger Delta call to worship and praise, added 9 Dec 2026)
+
+Made from the set the user pasted (saved in service-list-2026-12-09-delta.txt), not from old copies. At the user's request every old playlist was removed (First Service Praise, Second Service Praise, CONTEMPORARY PRAISE 1 and 2, Hausa Worship; the songs stay in the library; the old playlist file is in Backups/propresenter-playlists-2026-12-09) and two new ones made: "Call to Worship" (5 songs, key A) and "Praise" (24 songs, key C), in the list's order.
+
+New songs: Ki Di E Me Wo Pkeweh (What Can I Use to Thank You); Benin Chant (Edo Wa Bokhia); Ikwerre Chant (Ikwerre Anu Meka Wey); Urhobo Chant (Urhobo Wado); Pidgin Chant (Thank Papa God); Mi De Kperisewe (When I Call on You, You Answer); We Ko Hu Ye; Ewe Ewe Wo (Akpo Tu Ba Siri Ti Ye); Urhobo, Isoko, We Ku Ri Ye; Abo Na; Wavanima Doghe Osema Gbe; Amanam Enye Na Bassey; Kpobo Ni Jesu (Clap Your Hands for Jesus); Obilo Osalobua (Thank You, God); Weghe Weghe (Come and See What the Lord Has Done); Weja Kparo Oderoghene Kpenu (Let's Lift Up the Name of the Lord); Imonime Re Gbare (Wawa Koiye); Mare Jiri Owhe, Eh Oghene; Oghene Woruro Weyere Kewe.
+
+Updated in place (same id; old files in out/batch-45/replaced): If I Dey Count (Uncountable); Kpukpru S'abasi (What God Did in My Life Is Marvelous); Oma Dede Timone Teren (All the Children That I Have Are Yours).
+
+Used as they are: We Ku Wuye (Let's Hail Our God); Ovie Mare Jirowhe (O King, We Are Praising You); Wa Teke Tamuno Oribime (The God We Serve Is Good); Tamuno Be; Uwese Baba (Thank You, My Father); Agbunure God; Oghene Woma (God Is Good).
+
+Not made: Akwa Ibom chant (The paste has the heading "Akwa ibom" under the tribal chants but no words. Nothing made; send the words to add it.)
+
+**Ki Di E Me Wo Pkeweh (What Can I Use to Thank You)**
+- Confirm: The list types "rururo" once and "ruruor" once; both slides say "rururo". Right?
+- Confirm: "pkeweh" kept as typed. Should it be "kpeweh"?
+
+**Benin Chant (Edo Wa Bokhia)**
+- Confirm: Edo spelling kept as typed ("bokhia", "bosham", "bokan", "Oriemo ne vha", "vhi'yeke"...). Right?
+
+**Ikwerre Chant (Ikwerre Anu Meka Wey)**
+- Confirm: Which lines are the leader's and which are the answers ("De Eli", "Eleriya nma", "Oyoyo")?
+
+**Urhobo Chant (Urhobo Wado)**
+- Confirm: Urhobo spelling kept as typed ("Agbdabruruu", "Oghene mingwor", "Aware shigwe kewe weh", "ri yne ru weh tani"). Right?
+
+**Pidgin Chant (Thank Papa God)**
+- Confirm: "Pile wey no get rival / Pile wey sabi pass Google": "Pile" kept as typed. Is it right?
+
+**Mi De Kperisewe (When I Call on You, You Answer)**
+- Confirm: Urhobo spelling kept as typed. Right?
+
+**We Ko Hu Ye**
+- Confirm: Is this the same chant as "We Ku Wuye (Let's Hail Our God)" (song 7 of the list)? If so, this one can go.
+
+**If I Dey Count (Uncountable)**
+- Confirm: The Delta set ends with "Eye mi se ke ra re / Uncountable" instead of "E plenty plenty / Uncountable". Both are in the song now (the operator skips the one not sung). Right?
+
+**Ewe Ewe Wo (Akpo Tu Ba Siri Ti Ye)**
+- Confirm: The list has "Ewe ewe wo .... Akpo tu ba siri ti ye eee": are words missing at the "...."?
+
+**Urhobo, Isoko, We Ku Ri Ye**
+- Confirm: Is this a line of "We Ku Wuye (Let's Hail Our God)"? ("we ku ri ye" as typed)
+
+**Abo Na**
+- Confirm: The list has only "Abo na". Is there more to it?
+
+**Wavanima Doghe Osema Gbe**
+- Confirm: IMPORTANT: "doghouse" in the list was changed to "doghe". What is the right word?
+
+**Amanam Enye Na Bassey**
+- Confirm: "bassey" kept as typed (with a capital). Should it be "Abasi" (God)? Is this one of the library's two "Amanam" songs?
+
+**Kpukpru S'abasi (What God Did in My Life Is Marvelous)**
+- Confirm: The list spells "Kpukpru se abasi anamde ke-uwem mmi" and "Emeyene nyo"; the song keeps the library's "Kpukpru S'abasi, anamde ku'wem mi" and "Emenyene nyo". Which is right?
+
+**Oma Dede Timone Teren (All the Children That I Have Are Yours)**
+- Confirm: The song now uses the list's spelling ("ti mo ne, Tere") and keeps the library's "Iloli dede" line in that spelling. Right?
+
+**Kpobo Ni Jesu (Clap Your Hands for Jesus)**
+- Confirm: "Kpobo, kpokpo" was changed to "Kpobo, kpobo". Right?
+
+**Weja Kparo Oderoghene Kpenu (Let's Lift Up the Name of the Lord)**
+- Confirm: "We jakparo" written "Weja kparo". Right?
+
+**We Ku Wuye (Let's Hail Our God)** (used as it is)
+- Note: List song 7, "We Ku wi ye: eye eye": the library's "We ku wuye" with its "Iyeh! Iyeh! Iyeh!" vamp.
+
+**Ovie Mare Jirowhe (O King, We Are Praising You)** (used as it is)
+- Note: List song 8, "Ovie ma re ji ro we / Oh king we are praising you": the same words and meaning.
+
+**Wa Teke Tamuno Oribime (The God We Serve Is Good)** (used as it is)
+- Note: List song 13, "Wa te ke Tamuno ori bi me" (first line only).
+
+**Tamuno Be** (used as it is)
+- Note: List song 14, "Tamuno be si ki ma" (= the library's "Tamuno Be Sikima").
+
+**Uwese Baba (Thank You, My Father)** (used as it is)
+- Note: List song 15. The library says "Uwese Obuhime" (Thank You, my Creator); the list says "Uwẹsẹ Ọbọyimwẹn" ("Thank you, my beloved Father") and adds "Uwẹsẹ Baba ọ".
+- Confirm: Change "Uwese Obuhime" to the list's "Uwese Oboyimwen" and add "Uwese Baba o"?
+
+**Agbunure God** (used as it is)
+- Note: List song 21, "Agbunure God" (first line only).
+
+**Oghene Woma (God Is Good)** (used as it is)
+- Note: List song 22, "Oghene no wo ma": the library's chant is "Oghene woma (God is good)".
+- Confirm: The list writes "Oghene no wo ma". Is it this song ("Oghene woma")?
+
+## Batch 46 (Igbo praise sets, added 10 Dec 2026)
+
+Made from the two sets the user pasted (saved in service-list-2026-12-10-igbo.txt), not from old copies. Two new playlists in the list's order: "First Igbo Songs" (25 songs) and "Second Igbo Songs" (27 songs). "Agama Ja Gi Nma N'ututu" is in both.
+Old playlists: the user asked to remove every playlist and chose to delete "Call to Worship" (4 songs) and "Praise" (24 songs, the Delta set of 9 Dec) by hand in ProPresenter (its API cannot delete a playlist); the songs stay in the library.
+
+New songs: Ebube Gi Na Ejere Ndi Gi Ozi; Chioma Me Chioma (My Good God); Omemma Nara Ekele Di Mma (Accept Worthy Thanks); Chukwu Oma (Good God); Nnam Nara Ekele Chineke (My Father, Receive Our Thanks); Agu Na-eche Mba Abatago (The Lion That Protects the World Has Come); Akoro Omara Omara (Jesus Is Mighty); Onye Anyi No Na Obi Ya Siri Ike (Strong and Mighty); Nani Jehovah Bu Onye M Nwere (I Have Only Jehovah); Jesus Obu Etua Ka Idi (Jesus, Is This How You Are); Ebube Ebube (Glory, Glory); Obuli Wom Enu (He Has Lifted Me Higher); Ebe Nwere Eze Jesus (Since I Have King Jesus); Enuwa Madu Bi (Let the Whole Earth Praise the Lord); Anya Ma Awugo (My Eyes Have Seen); Oji Chukwu Ji Ihe (He Who Has God Has Everything).
+
+Updated in place (same id; old files in out/batch-46/replaced): Je Gwa Ha (Go and Tell Them); Chim Le Ee, Chim Le Ah (My God, My God); Mmadu Niile Na-asi Ebube; Aka Aka Ya; Kuwara Ya Aka Mara Nma (Clap for Jesus); Anyi G'aja Gi Mma (We Will Exalt You) (was "Anyi Na Jaginma"); Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad).
+
+Used as they are: Kele Nu Chineke Nihe Na Odinma (Give Thanks to God for He Is Good); N'ime Chineke Mpim Adiwo Elu (In God I Make My Boast); Jehovah Ni Di Ebube (Jehovah, You Are Glorious); Obi Na Tom Uto (My Heart Is Glad); Obim Jawa Jehovah Mma (My Soul Praises the Lord); Onye Wé Anyi Kwere Ndi Ya Nkwa (God Who Promised His People); Amara Nke Nnam Oo (The Grace of My Father); Toya Toya Obu Dike (Praise Him, for He Is Mighty); Agama Ja Gi Nma N'ututu (I Will Praise You in the Morning); Otua Ka Chineke M Ra (This Is How Great My God Is); Kelerem Chineke Onye M Dabere (Help Me Thank God Whom I Trust); Kele Chineke (Give Thanks to God); No Gi De No Che Eze (Sit on the Throne, King); Ekele M Gi Eze (I Thank You My King); Onwere Ihe Omere Mu (There Is Something He Did for Me); Kpo Ya Omemma (Call Him the Doer of Good Things); Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide); Onye Agoziri Agozi Ka M Bu Lee (I Am Blessed); Idi Ebube (You Are Glorious); Ndi Muozi Bi N'igwe (Glory, Honor, Power); Omerem Nma (He Has Done Me Well); Obata Obie Okwu (When God Arrives, Prayers Are Answered); Agam Esoro Ndi Muozi N'enye Gi Ekele; Ole Igwe (Heaven Is the Better Place); Abba Muo, Abba Father; Ibuchi Mo (You Are My God); Onaputawom Na Ala Apiti (He Has Saved Me from the Mud); Echetaram Ihe Omerem (I Remembered What He Did for Me).
+
+**Je Gwa Ha (Go and Tell Them)**
+- Confirm: The song now has the list's words and spelling ("ndị n'esi agugo", "ihe iriba ma emela"); the library had "Ndi na esi agu go" and "Ehe iru bama emela". Right?
+- Confirm: The list shows no repeats, so the order is Chorus, Verse 1. Is the chorus sung again after the verse?
+
+**Chim Le Ee, Chim Le Ah (My God, My God)**
+- Confirm: The library's last line "Anyị hụrụ Gi n'anya (We love You)" is not in the list. Keep it?
+
+**Ebube Gi Na Ejere Ndi Gi Ozi**
+- Confirm: The list gives no English meanings for this worship song: send them to add them under the lines.
+- Confirm: Part names (Verse 1, Chorus, Verse 2, Tag) were chosen from the words. Which part comes back when it is sung?
+
+**Mmadu Niile Na-asi Ebube**
+- Confirm: The list spells "Madunilee Nasi Ebube / Ebube Jehovah Marama"; the song keeps "Mmadu niile na-asi ebube / Ebube Jehovah mara nma". Right?
+- Confirm: The library also has "Madunilee Nasi (Everybody Testify)" (an older copy with an English verse "God Immortal, God Invisible..."). Is it the same song? If so, one of them can go.
+
+**Aka Aka Ya**
+- Confirm: The list spells "aka Jehovah neme nma", "nke nerughari nebe'm no", "nke nadighi ata ata"; the song keeps the library's "na'eme mma", "Nke na eruari na'ebem no", "Nke na dighi ata'ta". Right?
+
+**Chioma Me Chioma (My Good God)**
+- Confirm: Igbo spelling kept as typed ("Akaneburu mu aha", "Chimara obim o"). Right?
+
+**Kuwara Ya Aka Mara Nma (Clap for Jesus)**
+- Confirm: The list spells "marama" (the library had "mara nma") and "Kuwa raya" (the library "Kuwara ya"): the song now says "Kuwara ya aka marama". Right?
+- Confirm: "kan ga kuru" kept as typed. Right?
+
+**Chukwu Oma (Good God)**
+- Confirm: What does everyone answer after each name the soloist calls? (The list does not say.)
+
+**Akoro Omara Omara (Jesus Is Mighty)**
+- Confirm: The library's "Jesu Christi, Nwa David (Jesus Christ, Son of David)" has these lines as its chorus, with other meanings ("Tell it to the wise and he will become wiser"...). This is the chant on its own with the list's meanings. Right to keep both?
+- Confirm: Tone marks kept as typed, though they differ between words ("Akọro" and "akọrọ"). Right?
+
+**Anyi G'aja Gi Mma (We Will Exalt You)**
+- Confirm: The song now sings "Anyi g'aja gi mma" (the list) instead of "Anyi na jaginma" (the old copy), and is renamed to match. Right?
+
+**Onye Anyi No Na Obi Ya Siri Ike (Strong and Mighty)**
+- Confirm: The heading says "Onye anyi Nunobi ya sirike", the words "Onye anyi no na obi ya siri ike" (used). Right?
+
+**Jesus Obu Etua Ka Idi (Jesus, Is This How You Are)**
+- Confirm: The heading says "Jesus Obu otua Ka idi", the words "JESUS OBU ETUA KA IDI" (used). Right?
+
+**Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad)**
+- Confirm: The library's "Okwa gi lori ihe biara ilo m" became the list's "Okwa gi loro ihe, ihe loro ihe biara ilom". Right?
+
+**Ebe Nwere Eze Jesus (Since I Have King Jesus)**
+- Confirm: The heading says "Jesus", the words "Jisos" (kept on the slide). Right?
+
+**Enuwa Madu Bi (Let the Whole Earth Praise the Lord)**
+- Confirm: Igbo spelling kept as typed ("Enuwa madu bi", "Enu jah Jehovah"). Right?
+
+**Anya Ma Awugo (My Eyes Have Seen)**
+- Confirm: The heading says "Anya ma awugo" (the title), the first line "Ayam ahuwo" (the slide). Which spelling is right?
+
+**Ndi Muozi Bi N'igwe (Glory, Honor, Power)** (used as it is)
+- Note: First set 22: the Igbo verse is the list's song; the library song also has the English chorus "Glory, honor, power".
+- Confirm: The list has only the Igbo verse. Is the English chorus "Glory, honor, power" sung with it in this set? (If not, the operator skips it.)
+
+**Abba Muo, Abba Father** (used as it is)
+- Note: Second set 8 ("Abba me, Abba me / Abba father / Onye isi agha").
+- Confirm: The list sings "Abba me, Abba me"; this song says "Abba muo, abba muo". Is it the same song? (The library also has "Abba Lei": "Abba lei! Abba lei! / Abba father / Onye isi-agha".)
+
+**Onaputawom Na Ala Apiti (He Has Saved Me from the Mud)** (used as it is)
+- Note: Second set 23: the library's Chorus and Verse 2 are the list's lines (the song starts with Verse 1, which the list does not sing).
+- Confirm: The list starts with the Chorus "Onaputawom na ala apiti"; the song's order starts with Verse 1 ("Onaputa wom n'ime uwa ojo n'ile"). Start at the Chorus?

@@ -1,0 +1,74 @@
+# Praise Lyrics plays the Igbo loops for these songs only (and only the Igbo loops for them), when "Loops in Resolume" is
+# on All loops. On "Igbo only" every song plays the Igbo loops and this list does not matter.
+# One song title a line, as in ProPresenter. The part before " (" is enough. Lines starting with # are skipped.
+# Songs with Igbo titles found by name in DCHQ Songs v2 (10 Dec 2026); add or remove titles any time, the app rereads this file.
+# Left out (language or mix unsure): Amara Kanu, Ole Igwe, Oga O Otobi, Iyekele Kele, and English songs with an Igbo
+# line in brackets (What You've Done for Me (Onye Oma), My God Is Not Their Mate (Odogwu), When I Look Over the Years...).
+A Na M Enye Gi Ekele (I Give You Thanks)
+Abum Onye Ehh
+Aga Ma Turu Chineke
+Agam Esoro Ndi Muozi N'enye Gi Ekele
+Akpoaza Ka Chineke Mu Bu Oo
+Amara Nke Nnam Oo (The Grace of My Father)
+Anyi Na Jaginma
+Bia Kanyi Kele Nu Jehovah
+Bianulee Chineke Mee
+Chim Le Ee, Chim Le Ah (My God, My God)
+Chukwu Ebuka
+Chukwu Ihe Nile Ikere Dinma (God, All That You Created Is Good)
+Chukwu Kere Igwe Na Uwa (God, Creator of Heaven and Earth)
+Chukwu Na No N'elu Igwe (God Who Lives in Heaven)
+E Mma Mma Imela (Yea You've Been So Good)
+Ebube Dike (Glorious Warrior)
+Echetaram Ihe Omerem (I Remembered What He Did for Me)
+Ekele M Gi Eze (I Thank You My King)
+Eze Ebube (More Than My Mouth Can Testify)
+Eze Ndi Eze N'ezo N'okpuru Ya (The King Under Whom All Kings Hide)
+Ezi Chim Le
+He Anyi N'eme Bu Ihe Mmuo (What We Are Doing Is Spiritual)
+Hosanna Diri Eze Nke Eluigwe (Hosanna to the King of Heaven)
+I Bụ Chukwu, Ị Bụghị Mmadụ (You Are God, You're Not Man)
+Ibu Chukwu Onyedike
+Ibuchi Mo (You Are My God)
+Idi Ebube (You Are Glorious)
+Ihe I Na-emere M Di Mma
+Imela Chineke Mu O (Thank You My God)
+Imela Ooo (Thank You Lord)
+Imela Ooo, Chineke Imela
+Ina Eme Ka Mmadu Nile Tuo Gi Egwu (You Make Every Man Tremble)
+Jehovah Ni Di Ebube (Jehovah, You Are Glorious)
+Jesu Christi, Nwa David (Jesus Christ, Son of David)
+Ka Anyi Si Ya Mma Mma (Let Us Give Him the Praise)
+Kele Chineke (Give Thanks to God)
+Kele Nu Chineke Nihe Na Odinma (Give Thanks to God for He Is Good)
+Kelerem Chineke Onye M Dabere (Help Me Thank God Whom I Trust)
+Kpo Ya Omemma (Call Him the Doer of Good Things)
+Kuwara Ya Aka Mara Nma (Clap for Jesus)
+Medley - Chukwu Kere Igwe Na Uwa, Okwa Gi Lori Ihe Biara Ilo M
+Mmadu Niile Na-asi Ebube
+N'ime Chineke Mpim Adiwo Elu (In God I Make My Boast)
+Nara (You've Done So Much for Me)
+Ndi M'ozi Na Madu Nenye Ekele (I Will Enter His Gates)
+Ndi Muozi Bi N'igwe (Glory, Honor, Power)
+No Gi De No Che Eze (Sit on the Throne, King)
+Obi Na Tom Uto (My Heart Is Glad)
+Obim Jawa Jehovah Mma (My Soul Praises the Lord)
+Odi Ka Onye Ozo
+Odigi Onye (In All the Earth)
+Odogwu N'agha Dike N'agha (Mighty Man in Battle)
+Oga Di Ka Olu Ebube
+Okaka Okaka (Eze Idi Ebube)
+Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad)
+Omekannaya (Jesus Omeka Nnaya)
+Omemma (Always)
+Onwere Ihe Omere Mu (There Is Something He Did for Me)
+Onye Agoziri Agozi Ka M Bu Lee (I Am Blessed)
+Onye N'eme Mma (Imela)
+Onye Na Eme Mma (The One Who Does Good)
+Onye Ndi Muo Ozi Na Mmadu Nekele
+Onye Oma (That's the God We Serve)
+Onye Wé Anyi Kwere Ndi Ya Nkwa (God Who Promised His People)
+Otua Ka Chineke M Ra (This Is How Great My God Is)
+Tobechukwu (Praise God)
+Toya Toya Obu Dike (Praise Him, for He Is Mighty)
+Ìga Asim Efela Ya (Are You Going to Tell Me Not to Worship Him)

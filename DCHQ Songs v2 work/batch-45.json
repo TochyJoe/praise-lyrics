@@ -1,0 +1,851 @@
+[
+ {
+  "title": "Ki Di E Me Wo Pkeweh (What Can I Use to Thank You)",
+  "from": [
+   "list:c-1"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ki di e me wo pkeweh\n(What can I use to thank You)\nEh Oghene ose wo rururo\n(Oh my God, You have done so much)",
+     "Uye uye uye, eh ovo\n(Ye ye ye, which one)\nEh Oghene ose wo rururo\n(Oh my God, You have done so much)"
+    ],
+    "notes": [
+     "Key A. Call to worship.",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's two meaning lines for \"Uye uye uye / Eh ovo\" put on one line: \"(Ye ye ye, which one)\".",
+   "The last line is typed \"ruruor\" the second time and \"rururo\" the first: both slides say \"rururo\".",
+   "\"Key A\" in the first slide's notes (operator only).",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The list types \"rururo\" once and \"ruruor\" once; both slides say \"rururo\". Right?",
+   "\"pkeweh\" kept as typed. Should it be \"kpeweh\"?"
+  ]
+ },
+ {
+  "title": "Benin Chant (Edo Wa Bokhia)",
+  "from": [
+   "list:c-benin"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Edo wa bokhia (Edo, welcome)\nEsan wa bosham (Esan, welcome)\nOra wa bokan (Ora, welcome)"
+    ],
+    "notes": [
+     "Tribal chant. Leader calls each people; everyone answers \"Eh\" after each one."
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ma lare na do go Osa na\n(We have to serve this God)\nOsa no kpolo gbe\n(This very big God)",
+     "Oriemo ne vha\n(He has given us children)\nOrie'iwina ni ma\n(He has given us jobs)",
+     "Orie egberavhen ni ma\n(He has given us divine health)\nOma gie'su gi ma\n(He did not allow the enemies to laugh at us)",
+     "Osa no mudia nima\n(God that stood for us)\nKe node do se ede ne ena\n(From time past to present)",
+     "Omu dia ni ma\n(He defended us)\nO mudia vhi'yeke\n(He stood behind us)",
+     "U kpolo gbe o\n(You are big o)",
+     "Oba no S'Oba\n(King of kings)\nOgie no S'Ogie\n(Lord of lords)",
+     "Uwese Baba\n(Thank You, Father)\nUwese Ijesu\n(Thank You, Jesus)",
+     "Uwese Ogie Pataki\n(Thank You, O great Lord)"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Oba no S'Oba, ua to pe e\n(King of all kings, You will reign forever)\nIseee\n(Amen)"
+    ],
+    "notes": [
+     "Call: Oba no S'Oba, ua to pe e; Response: Iseee (Amen)"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response",
+   "Verse 1",
+   "Tag"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The three greetings (Edo, Esan, Ora) on one slide, each with its meaning on the same line; the answer \"Eh\" (said after each) is in the notes, so it is not written three times.",
+   "The chant: two lines a slide, each with its meaning under it. The closing call and answer are the Tag.",
+   "Meaning slips put right: \"(Eshan welcome)\" -> \"(Esan, welcome)\", \"laugh at is\" -> \"laugh at us\", \"Thank you On great Lord\" -> \"Thank You, O great Lord\", \"(Amennn)\" -> \"(Amen)\".",
+   "\"Iseeee\" written \"Iseee\"; the \"...\" after \"ua to pe e\" taken out.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Edo spelling kept as typed (\"bokhia\", \"bosham\", \"bokan\", \"Oriemo ne vha\", \"vhi'yeke\"...). Right?"
+  ],
+  "added_words": [
+   "Iseee",
+   "Amen"
+  ]
+ },
+ {
+  "title": "Ikwerre Chant (Ikwerre Anu Meka Wey)",
+  "from": [
+   "list:c-ikwerre"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Ikwerre anu meka wey\n(Greetings, Ikwerre people)\nDe Eli",
+     "Meka wey\nEleriya nma\nOyoyo"
+    ],
+    "notes": [
+     "Tribal chant. The list does not say who calls and who answers.",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's six lines on two slides; its meaning line \"Greetings ikwerre people\" put in brackets under the line it explains.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Which lines are the leader's and which are the answers (\"De Eli\", \"Eleriya nma\", \"Oyoyo\")?"
+  ]
+ },
+ {
+  "title": "Urhobo Chant (Urhobo Wado)",
+  "from": [
+   "list:c-urhobo"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Urhobo wado\nEdo wado\nItsekiri wado\n(Greetings to every tribe present)",
+     "Isoko wado\nIgbo vi Yoruba wado"
+    ],
+    "notes": [
+     "Tribal chant. Leader greets each tribe; everyone answers \"Eh\" after each one.",
+     "Leader greets each tribe; everyone answers \"Eh\" after each one."
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Awan reh emo Dominion City Angels\nRi yne ru weh tani\n(We, the children of Dominion City Angels, have come to appreciate You, saying)\nOghene mingwor",
+     "Aware shigwe kewe weh\nKobirwo doh\n(God, we are on our knees, well done)",
+     "Agbdabruruu\n(The One whose voice is like thunder)",
+     "Ovie ri vie\n(King of kings)\nElegbete\n(Mighty God)"
+    ],
+    "notes": [
+     "Call: Awan reh emo Dominion City Angels ri yne ru weh tani; Response: Oghene mingwor",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Ejiro Oghene\n(Praise the Lord)\nHallelujah",
+     "E\nIyeee"
+    ],
+    "notes": [
+     "Call: Ejiro Oghene; Response: Hallelujah (3 times)",
+     "Call: E; Response: Iyeee"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response",
+   "Verse 1",
+   "Tag"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Tribe names written in their usual spelling: \"Uruboh\" -> \"Urhobo\", \"Itskiri\" -> \"Itsekiri\". The answer \"ehh\" (said after each greeting) is in the notes, not written five times.",
+   "\"Hallelujah x3\" written once; \"3 times\" is in the notes. \"dohhh\" -> \"doh\", \"Iyeeeee\" -> \"Iyeee\".",
+   "Meaning slips put right: \"tribe presented\" -> \"tribe present\", \"Dominon\" -> \"Dominion\", \"on our kneels\" -> \"on our knees\", \"voice like thunder\" -> \"voice is like thunder\".",
+   "The long call \"Awan reh emo Dominion City Angels ri yne ru weh tani\" split after \"Angels\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Urhobo spelling kept as typed (\"Agbdabruruu\", \"Oghene mingwor\", \"Aware shigwe kewe weh\", \"ri yne ru weh tani\"). Right?"
+  ],
+  "added_words": [
+   "Urhobo",
+   "Itsekiri",
+   "present",
+   "knees",
+   "doh",
+   "is",
+   "Iyeee"
+  ]
+ },
+ {
+  "title": "Pidgin Chant (Thank Papa God)",
+  "from": [
+   "list:c-pidgin"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Hey, make una come join we people\nThank Papa God",
+     "Na bokku bokku thanksgiving\nWe don carry come\nFrom January to December",
+     "Talki na do master\nSurest plug",
+     "Pile wey no get rival\nPile wey sabi pass Google\nPresido gen we hail",
+     "When we call, E dey answer\nE dey show up, E dey deliver"
+    ],
+    "notes": [
+     "Tribal chant (Pidgin), led by the leader.",
+     "",
+     "",
+     "",
+     ""
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "We throway You hailings from South-South\nNa who run am, oooo\nPapa God"
+    ],
+    "notes": [
+     "Call: We throway You hailings from South-South, na who run am; Response: Papa God"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Sixteen short lines on six slides, two or three a slide. \"January - December\" -> \"January to December\"; \"south south\" -> \"South-South\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "\"Pile wey no get rival / Pile wey sabi pass Google\": \"Pile\" kept as typed. Is it right?"
+  ],
+  "added_words": [
+   "to"
+  ]
+ },
+ {
+  "title": "Mi De Kperisewe (When I Call on You, You Answer)",
+  "from": [
+   "list:p-1"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mi de kperisewe womri nyovwe\n(When I call on You, You answer)\nMe da no miewe wome kevwe\n(When I ask something from You, You give me)",
+     "Oghene uriri todewe\n(Glory be to Your name, Lord)\nWo siuywe na boriwigre wokevwekpo\n(You made me great and covered my shame)",
+     "Oma gene vwerovwe me eh me\n(That's why my heart is full of joy)\nBranama ee"
+    ],
+    "notes": [
+     "Key C. Praise opens with this chant.",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Six lines on three slides, each native line with its meaning under it. \"Key C\" in the first slide's notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Urhobo spelling kept as typed. Right?"
+  ]
+ },
+ {
+  "title": "We Ko Hu Ye",
+  "from": [
+   "list:p-2"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "We ko hu ye"
+    ],
+    "notes": [
+     "Sung 2 times (the list writes it twice)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"We ko hu ye weko hu ye\" written once; \"Sung 2 times\" is in the notes. No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Is this the same chant as \"We Ku Wuye (Let's Hail Our God)\" (song 7 of the list)? If so, this one can go."
+  ]
+ },
+ {
+  "title": "If I Dey Count (Uncountable)",
+  "from": [
+   "v2:If I Dey Count (Uncountable).pro",
+   "list:p-3"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If I dey count all the things\nWey God dey do\nFor my life",
+     "Number 1\nNumber 2\nNumber 3",
+     "Number 4\nNumber 5",
+     "E plenty plenty\nUncountable"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Eye mi se ke ra re\nUncountable, oooo"
+    ],
+    "notes": [
+     "How the Delta praise set (9 Dec) ends it, in place of \"E plenty plenty\""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "9 Dec 2026: updated with the Delta praise set (service-list-2026-12-09-delta.txt, section p-3).",
+   "The library's song kept as it was; the list's ending \"eye mi se ke ra re uncountable oooo\" added as a Tag."
+  ],
+  "check": [
+   "The Delta set ends with \"Eye mi se ke ra re / Uncountable\" instead of \"E plenty plenty / Uncountable\". Both are in the song now (the operator skips the one not sung). Right?"
+  ],
+  "replaces": "If I Dey Count (Uncountable).pro",
+  "source_batch": "batch-40.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "If I dey count all the things\nWey God dey do\nFor my life",
+     "Number 1\nNumber 2\nNumber 3",
+     "Number 4\nNumber 5",
+     "E plenty plenty\nUncountable"
+    ]
+   }
+  ],
+  "library_sha256": "4d7c96d7fc0604afded9b4b2d61505bc279058cfbe3f685d1833598fdc811420"
+ },
+ {
+  "title": "Ewe Ewe Wo (Akpo Tu Ba Siri Ti Ye)",
+  "from": [
+   "list:p-4"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ewe ewe wo\nAkpo tu ba siri ti ye eee"
+    ],
+    "notes": [
+     "The list has \"....\" between the two lines"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The one line split at the list's \"....\"; no meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The list has \"Ewe ewe wo .... Akpo tu ba siri ti ye eee\": are words missing at the \"....\"?"
+  ]
+ },
+ {
+  "title": "Urhobo, Isoko, We Ku Ri Ye",
+  "from": [
+   "list:p-5"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Urhobo, Isoko\nWe ku ri ye"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Urhoboh, isokoh\" written \"Urhobo, Isoko\" (the usual spelling of the two peoples). No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Is this a line of \"We Ku Wuye (Let's Hail Our God)\"? (\"we ku ri ye\" as typed)"
+  ],
+  "added_words": [
+   "Urhobo",
+   "Isoko"
+  ]
+ },
+ {
+  "title": "Abo Na",
+  "from": [
+   "list:p-6"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Abo na"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "One line, as the list has it. No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The list has only \"Abo na\". Is there more to it?"
+  ]
+ },
+ {
+  "title": "Wavanima Doghe Osema Gbe",
+  "from": [
+   "list:p-9"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Wavanima doghe osema gbe"
+    ],
+    "notes": [
+     "The list says \"doghouse\" here (a phone spelling fix); the slide says \"doghe\" until the leader confirms"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list types \"Wavanima doghouse osema gbe\": \"doghouse\" is an English word the phone's spelling check put in, and would show on the wall. The slide says \"doghe\" until the worship leader gives the right spelling."
+  ],
+  "check": [
+   "IMPORTANT: \"doghouse\" in the list was changed to \"doghe\". What is the right word?"
+  ],
+  "added_words": [
+   "doghe"
+  ]
+ },
+ {
+  "title": "Amanam Enye Na Bassey",
+  "from": [
+   "list:p-10"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Amanam enye na Bassey\nAmanam ba we"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The one line split after \"Bassey\". No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "\"bassey\" kept as typed (with a capital). Should it be \"Abasi\" (God)? Is this one of the library's two \"Amanam\" songs?"
+  ]
+ },
+ {
+  "title": "Kpukpru S'abasi (What God Did in My Life Is Marvelous)",
+  "from": [
+   "v2:Kpukpru S'abasi (What God Did in My Life Is Marvelous).pro",
+   "list:p-11"
+  ],
+  "base": "Kpukpru S’abasi.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpukpru S'abasi, anamde ku'wem mi\n(All that the Lord has done in my life)",
+     "Emenyene nyo\n(Is full of wonders)"
+    ],
+    "notes": [
+     "",
+     "Sung 2 times"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Oh oh oh oh oh oh\nEmenyene nyo\n(It is full of wonders)",
+     "Eh eh eh eh eh eh\nEmenyene nyo\n(It is full of wonders)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Vamp"
+  ],
+  "changes": [
+   "9 Dec 2026: updated with the Delta praise set (service-list-2026-12-09-delta.txt, section p-11).",
+   "The meanings are now the list's: \"(All that the Lord has done in my life)\" / \"(Is full of wonders)\" (the library had \"(What God did in my life is ...)\" / \"(Marvelous)\").",
+   "The list's \"Oh oh oh... / Eh eh eh...\" lines added as a Vamp; \"Emeyene nyo (2x)\" written once, \"Sung 2 times\" in the notes.",
+   "The library's spelling kept: \"Kpukpru S'abasi, anamde ku'wem mi\" and \"Emenyene nyo\"."
+  ],
+  "check": [
+   "The list spells \"Kpukpru se abasi anamde ke-uwem mmi\" and \"Emeyene nyo\"; the song keeps the library's \"Kpukpru S'abasi, anamde ku'wem mi\" and \"Emenyene nyo\". Which is right?"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "replaces": "Kpukpru S'abasi (What God Did in My Life Is Marvelous).pro",
+  "source_batch": "batch-20.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpukpru S'abasi, anamde ku'wem mi\n(What God did in my life is …)",
+     "Emenyene nyo\n(Marvelous)"
+    ]
+   }
+  ],
+  "library_sha256": "d25f5be38fc366eaf0eb80424d4b5a73d73863bcc4d665248a3c6f1920c69c7a"
+ },
+ {
+  "title": "Oma Dede Timone Teren (All the Children That I Have Are Yours)",
+  "from": [
+   "v2:Oma Dede Timone Teren (All the Children That I Have Are Yours).pro",
+   "list:p-12"
+  ],
+  "base": "Oma dede timone Teren.pro",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Oma dede ti mo ne, Tere\n(All the children I have are Yours)\nUwa dede ti mo ne, Tere\n(All the wealth I have is Yours)",
+     "Oye dede ti mo ne, Tere\n(All the titles and recognition I have are Yours)\nIloli dede ti mo ne, Tere\n(All the landed properties I have are Yours)"
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Eh eh, Tere\n(They are Yours)\nOkpe bi yiri, Tere\n(The thanks and praises are Yours)"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Ebi dede ti mo ne, Tere\n(All my family are Yours)\nAranini ti mo ne, Tere\n(The good health I have is Yours)",
+     "Ukpeoronfo ti mo ne, Tere\n(The truth I know is Yours)"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Chorus"
+  ],
+  "changes": [
+   "9 Dec 2026: updated with the Delta praise set (service-list-2026-12-09-delta.txt, section p-12).",
+   "Rebuilt from the list, which has two verses (the library had one); the list's spelling throughout (\"ti mo ne, Tere\", \"Okpe bi yiri\"; the library had \"timone Teren\", \"okpe kuyeri\").",
+   "The library's \"Iloli dede\" line (landed properties), which the list does not have, kept in Verse 1 in the same spelling as the others.",
+   "\"Eh eh Tere / Okpe bi yiri Tere\", written twice in the list, is the Chorus, written once.",
+   "Meanings in brackets now (the library showed them as lyrics); slips put right: \"children I have is your\" -> \"are Yours\", \"wealth I have are yours\" -> \"is Yours\", \"belongs to you\" -> \"are Yours\". The \"!\" marks taken off."
+  ],
+  "check": [
+   "The song now uses the list's spelling (\"ti mo ne, Tere\") and keeps the library's \"Iloli dede\" line in that spelling. Right?"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "replaces": "Oma Dede Timone Teren (All the Children That I Have Are Yours).pro",
+  "source_batch": "batch-28.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oma dede timone Teren\nAll the children that I have are Yours",
+     "Uwa dede timone Teren\nAll the wealth that I have is Yours",
+     "Iloli dede timone oo Teren\nAll the landed properties that I have are Yours",
+     "Eh eh, Teren okpe kuyeri Teren\nThey are all Yours, including my heartfelt thanksgiving"
+    ]
+   }
+  ],
+  "library_sha256": "b8bd872ca992e4325243b3fbc6126387c1148cfce10f167cd90f2058406f81d4",
+  "added_words": [
+   "Iloli"
+  ]
+ },
+ {
+  "title": "Kpobo Ni Jesu (Clap Your Hands for Jesus)",
+  "from": [
+   "list:p-16"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kpobo, kpobo\n(Clap your hands)\nKpobo ni Jesu men\n(Clap your hands for Jesus)",
+     "Kpobo, kpobo, kpobo ni Jesu\n(Clap, clap, clap for Jesus)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Kpobo, kpokpo\" written \"Kpobo, kpobo\" (the other two lines say \"kpobo\"). The \"—\" meanings put in brackets under each line; \"(Clap, clap, clap)\" -> \"(Clap, clap, clap for Jesus)\"."
+  ],
+  "check": [
+   "\"Kpobo, kpokpo\" was changed to \"Kpobo, kpobo\". Right?"
+  ]
+ },
+ {
+  "title": "Obilo Osalobua (Thank You, God)",
+  "from": [
+   "list:p-17"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Obilo\n(Thank you)\nObilo Osalobua\n(Thank You, God)",
+     "Obilo\n(Thank you)\nOsalobua\n(God)"
+    ],
+    "notes": [
+     "Call: Obilo (3 times); Response: Obilo Osalobua",
+     "Call: Obilo; Response: Osalobua"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"obilo ( 3x) / Thank you ( 3x)\" written once; \"3 times\" is in the notes. \"Call:\" and \"Response:\" moved to the notes.",
+   "\"Osalobua\" alone given the meaning \"(God)\", from the list's \"obilo Osalobua = Thank you God\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Weghe Weghe (Come and See What the Lord Has Done)",
+  "from": [
+   "list:p-18"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Weghe, weghe, eboselunimen\n(Come and see what the Lord has done for me)\nWeghe, weghe\n(Come and see)"
+    ],
+    "notes": [
+     "Call: Weghe, weghe, eboselunimen; Response: Weghe, weghe"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Call and response on one slide with their meanings; \"Call:\" and \"Res:\" moved to the notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Weja Kparo Oderoghene Kpenu (Let's Lift Up the Name of the Lord)",
+  "from": [
+   "list:p-19"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Weja kparo oderoghene kpenu\n(Let's lift up the name of the Lord)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Iwho ra akponejebio\n(All the people of the earth)\nWeja tieyeresiri Oghene\n(Let's spread His gospel)",
+     "Iwho ra akponejebio\n(All ye people of the earth)\nWamo, wamo e\n(Everyone come)"
+    ],
+    "notes": [
+     "",
+     "\"Wamo, wamo e\" is sung 2 times"
+    ]
+   },
+   {
+    "name": "Chorus 2",
+    "slides": [
+     "Weja kparo oderoye kpenu\n(Let's lift up the name)\nOderoghene koya kpari kpenu\n(The name of God)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus 2"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The first line is typed \"We jakparo\" and later \"Weja kparo\" (as in \"Weja tieyeresiri\"): both written \"Weja kparo\". The \"--\" and the \"-\" after \"kparo\" and \"kpenu\" taken out.",
+   "\"Wamo, wamo e\" 2 times: in the notes. Meaning \"(The name of the Oghene)\" -> \"(The name of God)\" (Oghene is God).",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "\"We jakparo\" written \"Weja kparo\". Right?"
+  ],
+  "added_words": [
+   "God"
+  ]
+ },
+ {
+  "title": "Imonime Re Gbare (Wawa Koiye)",
+  "from": [
+   "list:p-20"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Imonime re gbare\nWawa koiye"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The one line split at the list's full stop. No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Mare Jiri Owhe, Eh Oghene",
+  "from": [
+   "list:p-23"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mare jiri owhe, eh Oghene\nMere ko woru"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The one line split at the list's comma. No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Oghene Woruro Weyere Kewe",
+  "from": [
+   "list:p-24"
+  ],
+  "list_file": "service-list-2026-12-09-delta.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oghene woruro weyere kewe"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Niger Delta call to worship / praise set the user pasted on 9 Dec 2026 (not in DCHQ Songs v2 before).",
+   "One line, as the list has it. No meaning in the list.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ }
+]

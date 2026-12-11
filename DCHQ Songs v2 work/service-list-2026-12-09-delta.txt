@@ -1,0 +1,246 @@
+The Niger Delta call to worship and praise set, as the user pasted it on Wednesday 9 Dec 2026 (~17:00), in two pastes.
+The user said: "from Naija Delta mostly", "there are praise and call to worship", "these are several lyrics not just
+one"; remove all playlists from ProPresenter and add these; format properly and remove repetitions.
+This is the source the batch-45 songs were made from (verify_list.py reads the sections below). The text is as given,
+only split into sections; invisible direction marks (U+200E, U+2069) in the paste were taken out.
+
+## c-1 Call to worship: Ki di e me wo pkeweh (key A)
+Call to worship* -ki di e me wo pkeweh key A
+
+KEY A
+
+Ki di e me wo pkeweh
+(What can I use to thank you )
+Eh Oghene ose wo rururo
+( Oh my God you have done so much)
+Uye uye uye
+Eh ovo
+(Ye ye ye
+Which one )
+Eh Oghene ose wo ruruor
+( Oh my God you have done so much)
+
+## c-akwa Tribal chants: Akwa Ibom (no words in the paste)
+*Tribal chants*
+Akwa ibom
+
+## c-benin Benin chant
+*Benin chant*
+call:Edo wa bokhia(Edo welcome)
+Resp:Eh
+Call:Esan WA bosham(Eshan welcome)
+Resp:Eh
+Call:Ora wa bokan(Ora welcome)
+Resp:Eh
+Chant:
+Ma Lare na do go Osa na(We have to serve this God)
+Osa no kpolo gbe (This very big God)
+Oriemo ne vha (He has given us Children)
+Orie'iwina ni ma(He has given us jobs)
+Orie egberavhen ni Ma(He has given us divine health)
+Oma gie'su gi Ma(He did not allow the enemies to laugh at is)
+Osa no mudia nima(God that stood for us)
+Ke node do se ede ne ena(From time past to present)
+Omu dia ni ma(He defended us(
+O mudia vhi'yeke(He stood behind us)
+U kpolo gbe o(You are big o)
+Oba no S'Oba(King of Kings)
+Ogie no S'Ogie(Lord of Lords)
+Uwese Baba(Thank you Father)
+Uwese Ijesu(Thank you Jesus)
+Uwese Ogie Pataki(Thank you On great Lord)
+
+
+Oba no S'Oba Ua to pe e ...(King of all kings you will reign forever)
+Response: Iseeee(Amennn)
+
+## c-ikwerre Ikwerre chant
+*Ikwerre chant*
+Ikwerre anu meka wey
+Greetings ikwerre people
+De Eli
+
+Meka wey
+Eleriya Nma
+Oyoyo
+
+## c-urhobo Urhobo chant
+*Uroboh Chant*
+Call : Uruboh wado
+Resp : ehh
+Edo wado
+Res: ehh
+Itskiri wado:
+Resp ; ehh
+Isoko wado ehe
+Igbo vi Yoruba wado
+Resp ehh (greetings to every tribe presented)
+Call : Awan reh emo Dominion City Angels ri yne ru weh tani  ( we children of Dominon City angels have come to appreciate you  saying )
+Resp: Oghene mingwor
+Aware shigwe kewe  weh kobirwo dohhh (God we are on our kneels well done) Agbdabruruu
+ (The one whose voice like thunder)
+Ovie ri vie (king of kings)
+Elegbete
+(Mighty God)
+Call : Ejiro Oghene (praise the Lord)
+Resp : Hallelujah×3
+Call : E
+Resp : Iyeeeee
+
+## c-pidgin Pidgin chant
+*Pidgin chant*
+Hey make Una come join we People thank Papa God
+Na Bokku Bokku thanksgiving
+We don carry come
+From January - December
+Talki na do master
+Surest plug
+Pile wey no get rival
+Pile wey sabi pass google
+Presido  gen we hail
+When we call
+E Dey answer
+E Dey show up
+E Dey Deliver
+We throway  you hailings from south south
+Na who run am oooo
+Response- Papa God
+
+## p-1 Praise: Chant Mi de kperisewe (key C)
+Praise
+*Chant Mi de kperisewe*
+
+KEY C
+
+Mi de kperisewe womri nyovwe( when I call on you, you answer )
+Me da no miewe wome kevwe( when I ask something from you, you give me)
+Oghene uriri todewe( Glory  be to your name Lord)
+Wo siuywe na boriwigre wokevwekpo( you made me great and covered my Shame)
+Oma gene vwerovwe me eh me( that's why my heart is full of Joy)
+Branama ee
+
+## p-2 We ko hu ye
+-We ko hu ye weko hu ye
+
+## p-3 If I Dey count
+-If I Dey count all the things wen God
+Dey do for my life number 1 , number 2 , number 3 ,number 4 , number 5 eye mi se ke ra re uncountable oooo
+
+## p-4 Ewe ewe wo
+-Ewe ewe wo …. Akpo tu ba Siri ti ye eee
+
+## p-5 Urhoboh, isokoh
+-Urhoboh, isokoh we Ku ri ye
+
+## p-6 Abo na
+-Abo na
+
+## p-7 We Ku wi ye
+-We Ku wi ye: eye eye
+
+## p-8 Ovie ma re ji ro we
+-Ovie ma re ji ro we
+Oh king we are praising you
+
+## p-9 Wavanima
+-Wavanima doghouse osema gbe
+
+## p-10 Amanam enye na bassey
+-Amanam enye na bassey amanam ba we
+
+## p-11 Kpukpru se abasi
+-Kpukpru se abasi anamde ke-uwem mmi (All that the Lord has done in my life)
+Emeyene nyo(2x)(Is full of wonders)
+Oh oh oh oh oh oh
+Emeyene nyo(it is full of wonders)
+Eh eh eh eh eh eh
+Emeyene nyo. (It is full of wonders)
+
+## p-12 Oma dede ti mo ne
+-Oma dede ti mo ne , Tere!
+*all the children I have is your*
+Uwa dede ti mo ne, Tere!
+*All the wealth I have are yours*
+Oye dede ti mo ne, Tere!
+*All the titles and recognition that I have are yours*
+Eh eh Tere
+*they are yours*
+Okpe bi yiri, Tere
+*The thanks and praises are yours*
+
+Ebi dede ti mo ne Tere!
+*All my family are yours*
+Aranini ti mo ne, Tere!
+*The good health I have is yours*
+Ukpeoronfo ti mo ne, Tere
+*The truth I know is yours*
+Eh eh Tere
+*They are yours*
+Okpe bi yiri Tere!
+*The thanks and praises belongs to you.*
+
+## p-13 Wa te ke Tamuno
+-Wa te ke Tamuno ori bi me
+
+## p-14 Tamuno be si ki ma
+-Tamuno be si ki ma
+
+## p-15 Uwese Baba
+-Uwẹsẹ Baba — Thank you, Father.
+Uwẹsẹ Ọbọyimwẹn — Thank you, my beloved Father.
+Uwẹsẹ, Uwẹsẹ — Thank you, thank you.
+Uwẹsẹ Baba ọ — Oh, thank you, Father.
+
+## p-16 Kpobo (second paste starts here)
+-Kpobo, kpokpo — Clap your hands,
+Kpobo ni Jesu men — Clap your hands for Jesus.
+Kpobo, kpobo, kpobo ni Jesu — Clap, clap, clap
+
+## p-17 Obilo
+-Call : obilo ( 3x)
+Thank you ( 3x)
+Response :  obilo Osalobua
+Thank you God
+
+Call: obilo
+Thank you
+Response : Osalobua
+
+## p-18 Weghe
+-Call : Weghe , weghe , eboselunimen
+Come and see what the lord has done for me
+
+Res: weghe , weghe
+
+Come and see
+
+## p-19 We jakparo
+-We jakparo oderoghene kpenu
+Let's lift up the name of the lord
+-- iwho ra akponejebio
+All the people of the earth
+Weja tieyeresiri Oghene
+Let's spread his gospel
+Iwho ra akponejebio
+All ye people of the earth
+Wamo, wamo e
+Everyone come )2ce
+Weja kparo- oderoye kpenu-
+Let's lift up the name
+Oderoghene koya kpari kpenu
+The name of the Oghene
+
+## p-20 Imonime re gbare
+-Imonime re gbare. Wawa koiye
+
+## p-21 Agbunure God
+-Agbunure God
+
+## p-22 Oghene no wo ma
+-Oghene no wo ma
+
+## p-23 Mare jiri owhe
+-Mare jiri owhe eh oghene, mere ko woru
+
+## p-24 Oghene woruro
+-Oghene woruro weyere kewe

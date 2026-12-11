@@ -1,0 +1,41 @@
+The Hausa worship set, as the user pasted it on Tuesday 8 Dec 2026 (~17:15): "Hausa Worship", key F#, for a new
+playlist "Hausa Worship".
+This is the source the batch-44 songs were made from (verify_list.py reads the sections below). The text is as given,
+only split into sections.
+
+## w-1 Yahweh.. eh.. eh.. eh
+Yahweh.. eh.. eh.. eh
+Godiya garai ka
+(You alone deserve our thanksgiving)
+
+## w-2 Ubangiji Yesu
+Ubangiji Yesu (Lord Jesus)
+Na baka godiya (We give you thanks)
+Sarkin duniya (King of all the earth)
+Na gode (Thank You Sir)
+
+## w-3 Sabon rai ka ba ni
+Sabon rai ka ba ni (New life you gave to me)
+Na gode (Thank You Lord)
+Ceto ka ba ni (Salvation You gave to me)
+Na gode (Thank You Lord)
+Nasara ka ba ni (Victory you gave to me)
+Na gode (Thank You Lord)
+Abokane ka ba ni (Good friends, you have given to me)
+Na gode (Thank you Lord)
+Call: Sujada ne na ke (Worship is all I bring my Lover)
+Rsp: Sujada sujada (Worship Worship)
+Call: Godiya ne na ke (My thanksgiving is all I bring my Lover)
+Rsp: Godiya godiya (Thanks Thanks)
+
+## w-4 Ga shi nan
+Ga shi nan
+Ga mu nan
+Sarki aljana yanana
+(The King of glory is here)
+
+Sarkin sarakuna (King of glory )
+Ya na nan
+Ya na nan
+Ya na nan
+(He Is here)

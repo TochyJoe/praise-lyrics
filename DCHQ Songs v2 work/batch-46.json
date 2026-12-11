@@ -1,0 +1,905 @@
+[
+ {
+  "title": "Je Gwa Ha (Go and Tell Them)",
+  "from": [
+   "v2:Je Gwa Ha (Go and Tell Them).pro",
+   "list:f-18"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Je gwa ha ndị n'esi agugo\n(Go tell those who are doubting)\nGwa ha sị, na ihe iriba ma emela\n(Tell them that signs and wonders have happened)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Okwere m nkwa n'ọna esi eba ana ekpopu ahịhịa\nBulie nwa ọgbọ nye elu, lẹnu omela ya\n(He promised me that He will raise the poor from the incinerator, and He has done it)",
+     "Ụmụ nne m biale, chi ma emewo ya\n(Brethren, come and see, the Lord has done it)\nNdị enyi m biale soro m nwụrụ ọnwụ\n(My friends, come and rejoice with me)",
+     "Jehova ehichawo m anya mmiri\n(The Lord has wiped away my tears)\nỤnụ biale ka anyị si ya chi anyi imeela\n(Come together and let's thank Him)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section f-18).",
+   "Rebuilt from the list, which has the whole song; the library had only its first four short lines (\"Je gwa ha / Ndi na esi agu go / Gwa ha si / Ehe iru bama emela\"). The list's spelling throughout.",
+   "\"Jew gwa ha\" (a slip) written \"Je gwa ha\", as the song's title. The long promise line split after \"ahịhịa\". The full stop and commas at line ends taken off.",
+   "Meaning slips put right: \"has happened\" -> \"have happened\", \"let's thanks him\" -> \"let's thank Him\"; commas added in \"Brethren, come and see, the Lord has done it\"."
+  ],
+  "check": [
+   "The song now has the list's words and spelling (\"ndị n'esi agugo\", \"ihe iriba ma emela\"); the library had \"Ndi na esi agu go\" and \"Ehe iru bama emela\". Right?",
+   "The list shows no repeats, so the order is Chorus, Verse 1. Is the chorus sung again after the verse?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Je Gwa Ha (Go and Tell Them).pro",
+  "source_batch": "batch-16.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Je gwa ha\n(Go and tell them)",
+     "Ndi na esi agu go\n(Those who doubt)",
+     "Gwa ha si\n(Tell them that)",
+     "Ehe iru bama emela\n(Something significant has happened)"
+    ]
+   }
+  ],
+  "library_sha256": "e0cc6d699b8032b70eee40c840eac7e2654d8665c33807182812d6999998c374",
+  "added_words": [
+   "Je",
+   "have",
+   "thank"
+  ]
+ },
+ {
+  "title": "Chim Le Ee, Chim Le Ah (My God, My God)",
+  "from": [
+   "v2:Chim Le Ee, Chim Le Ah (My God, My God).pro",
+   "list:f-19"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chim le ee, Chim le ah\n(My God, my God)"
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Jehovah Jireh\nWe love You so much",
+     "Onye oma le\n(Good God)",
+     "Anyị hụrụ Gi n'anya\n(We love You)"
+    ],
+    "notes": [
+     "Call: Jehovah Jireh; Response: We love You so much",
+     "Sung again (the list says \"repeat\")",
+     "From the church's older copy (the list does not have this line)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section f-19).",
+   "\"We love You so much\" is the sung answer to \"Jehovah Jireh\" (the list: Call / Response), so it is no longer in brackets: Praise Lyrics leaves bracketed words off the big screen, so the wall did not show it.",
+   "Split into Chorus and Call/Response. The words stay as they were (the list's \"Onyeoma le\" is the library's \"Onye oma le\"); the library's \"Anyị hụrụ Gi n'anya\" line kept at the end."
+  ],
+  "check": [
+   "The library's last line \"Anyị hụrụ Gi n'anya (We love You)\" is not in the list. Keep it?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Chim Le Ee, Chim Le Ah (My God, My God).pro",
+  "source_batch": "batch-4.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chim le ee, Chim le ah\n(My God, my God)",
+     "Jehovah Jireh\n(We love You so much)",
+     "Onye oma le\n(Good God)",
+     "Anyị hụrụ Gi n'anya\n(We love You)"
+    ]
+   }
+  ],
+  "library_sha256": "0d7e9c4ff0e39bee7acd164e947f3d5ef0b0b24348c3a65c795ca4139279f281"
+ },
+ {
+  "title": "Ebube Gi Na Ejere Ndi Gi Ozi",
+  "from": [
+   "list:f-25"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Ebube gi na ejere ndi gi ozi\nEbube gi na agbara umu gi ogu",
+     "Ebube gi na emeri ekwensu\nEbube gi na ekwuru umu gi onu ha"
+    ],
+    "notes": [
+     "Worship (the list marks this song |WORSHIP|). The list gives no English meanings.",
+     ""
+    ]
+   },
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ebube gi mara mma, imara mma\nIbu Ebube na onwe gi"
+    ]
+   },
+   {
+    "name": "Verse 2",
+    "slides": [
+     "Ebube gi bata ebe ekere ogwu\nOgwu ahu aruo",
+     "Onye eke eke enwere onwe ya\nOnye kpuru isi ahuwa uzo",
+     "Onye ihe na esiri ike odiri ya nfe"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "Chukwu ebube bia o"
+    ]
+   }
+  ],
+  "order": [
+   "Verse 1",
+   "Chorus",
+   "Verse 2",
+   "Tag"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Twelve lines on seven slides, two a slide. Part names from the words: the four \"Ebube gi na...\" lines (Verse 1), \"Ebube gi mara mma\" (Chorus), the \"when Your glory comes\" lines (Verse 2), \"Chukwu ebube bia o\" (Tag). The list shows no repeats, so the order is the list's.",
+   "\"umugi\" written \"umu gi\", as the next line has it. Commas at line ends taken off. The list's \"|WORSHIP|\" mark is in the first slide's notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The list gives no English meanings for this worship song: send them to add them under the lines.",
+   "Part names (Verse 1, Chorus, Verse 2, Tag) were chosen from the words. Which part comes back when it is sung?"
+  ]
+ },
+ {
+  "title": "Mmadu Niile Na-asi Ebube",
+  "from": [
+   "v2:Mmadu Niile Na-asi Ebube.pro",
+   "list:s-2"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mmadu niile na-asi ebube\n(Everybody testify)\nEbube Jehovah mara nma\n(You are good, Jehovah, You are good)"
+    ],
+    "notes": [
+     "Sung 2 times (the list writes it twice, each \"(x2)\")"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section s-2).",
+   "The list's English meanings added under the two lines; \"mara Nma\" -> \"mara nma\". The library's spelling kept (the list: \"Madunilee Nasi Ebube / Ebube Jehovah Marama\"). The block the list types twice is the arrangement's two Choruses, as before."
+  ],
+  "check": [
+   "The list spells \"Madunilee Nasi Ebube / Ebube Jehovah Marama\"; the song keeps \"Mmadu niile na-asi ebube / Ebube Jehovah mara nma\". Right?",
+   "The library also has \"Madunilee Nasi (Everybody Testify)\" (an older copy with an English verse \"God Immortal, God Invisible...\"). Is it the same song? If so, one of them can go."
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Mmadu Niile Na-asi Ebube.pro",
+  "source_batch": "batch-22.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Mmadu niile na-asi ebube\nEbube Jehovah mara Nma"
+    ]
+   }
+  ],
+  "library_sha256": "94fb75a6b2bb74a2b001fbd67c501c3cdeca81aeb725b68fe92feda2e15a69cc"
+ },
+ {
+  "title": "Aka Aka Ya",
+  "from": [
+   "v2:Aka Aka Ya.pro",
+   "list:s-3"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Aka aka ya\nAka Jehovah na'eme mma\n(The arm of the Lord, the arm of the Lord does great things)"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Olu Ebube ya\nNke na eruari na'ebem no\n(The display of His splendor, I see all around me)",
+     "Isi iyi nke ndu\nNke na dighi ata'ta\n(The stream of life that never runs dry)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Verse 1",
+   "Chorus"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section s-3).",
+   "The list's English meanings added under each pair of lines. The words, parts and order stay as they were (the list also ends on the chorus)."
+  ],
+  "check": [
+   "The list spells \"aka Jehovah neme nma\", \"nke nerughari nebe'm no\", \"nke nadighi ata ata\"; the song keeps the library's \"na'eme mma\", \"Nke na eruari na'ebem no\", \"Nke na dighi ata'ta\". Right?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Aka Aka Ya.pro",
+  "source_batch": "batch-2.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Aka aka ya\nAka Jehovah na'eme mma"
+    ]
+   },
+   {
+    "name": "Verse 1",
+    "slides": [
+     "Olu Ebube ya\nNke na eruari na'ebem no",
+     "Isi iyi nke ndu\nNke na dighi ata'ta"
+    ]
+   }
+  ],
+  "library_sha256": "af0a1cb3e5538dd7096bb2397ab3d107676b8a143e9c962be42197135cff6d8a"
+ },
+ {
+  "title": "Chioma Me Chioma (My Good God)",
+  "from": [
+   "list:s-4"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Chioma me Chioma\n(My good God)\nChioma me Chioma",
+     "Chimara obim o Chioma\n(The God that knows my heart)\nChioma me Chioma",
+     "Akaneburu mu aha Chioma\n(The hand that fights for me)\nChioma me Chioma",
+     "Obata Obie Chioma\n(He settles controversies when He comes in)\nChioma me Chioma"
+    ],
+    "notes": [
+     "Leader: the first line; All: Chioma me Chioma",
+     "Leader: the first line; All: Chioma me Chioma",
+     "Leader: the first line; All: Chioma me Chioma",
+     "Leader: the first line; All: Chioma me Chioma"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's \"( Chioma me Chioma)\" after each line is the sung answer, not a meaning: it is the last line of each slide, without brackets. The English lines are the meanings, in brackets under the leader's line.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Igbo spelling kept as typed (\"Akaneburu mu aha\", \"Chimara obim o\"). Right?"
+  ]
+ },
+ {
+  "title": "Kuwara Ya Aka Mara Nma (Clap for Jesus)",
+  "from": [
+   "v2:Kuwara Ya Aka Mara Nma (Clap for Jesus).pro",
+   "list:s-7"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Aka marama kan ga kuru\n(I will put my hands together and clap)\nChineke mo\n(For my God)",
+     "Aka marama\n(Put my hands together)\nKuwara ya aka marama\n(Start clapping for Him)",
+     "Aka marama\n(My good hands)"
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Aka eh eh eh\nAka eh eh eh",
+     "Aka eh eh eh\nAka ah ah ah"
+    ],
+    "notes": [
+     "Aka (clap)",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Vamp"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section s-7).",
+   "The list's five lines and their meanings are the Chorus (the library had only \"Kuwara ya aka mara nma\"). The library's \"Aka eh eh eh\" lines kept as a Vamp; its first slide (\"Kuwara ya aka mara nma / Aka (Clap)\") is now the Chorus line \"Kuwara ya aka marama\".",
+   "\"Kuwa raya\" (the list) written \"Kuwara ya\", as the library has it. \"marama\" as the list spells it."
+  ],
+  "check": [
+   "The list spells \"marama\" (the library had \"mara nma\") and \"Kuwa raya\" (the library \"Kuwara ya\"): the song now says \"Kuwara ya aka marama\". Right?",
+   "\"kan ga kuru\" kept as typed. Right?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Kuwara Ya Aka Mara Nma (Clap for Jesus).pro",
+  "source_batch": "batch-20.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Kuwara ya aka mara nma\nAka (Clap)",
+     "Aka eh eh eh\nAka eh eh eh",
+     "Aka eh eh eh\nAka ah ah ah"
+    ],
+    "notes": [
+     "Meaning: Clap those beautiful hands for Him (the other copy: Clap for Jesus)",
+     "All",
+     ""
+    ]
+   }
+  ],
+  "library_sha256": "673f47baaa4c62e0340137192d55d3e0d4d3bfb356428ed9964922673153acf1"
+ },
+ {
+  "title": "Omemma Nara Ekele Di Mma (Accept Worthy Thanks)",
+  "from": [
+   "list:s-9"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Omemma, nara ekele di mma\n(The One who does good, accept worthy thanks)\nOmemma, nara ekele\n(The One who does good, accept thanks)",
+     "Omemma, nara ekele di mma\n(The One who does good, accept worthy thanks)\nOmemma, biko nara ekele\n(The One who does good, please accept thanks)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Written in normal capitals (the list is all capitals). Four lines on two slides; the third line is the first line again, so the second slide starts with it. Commas added after \"Omemma\" and in the meanings.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Chukwu Oma (Good God)",
+  "from": [
+   "list:s-11"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Chukwu oma\n(Good God)\nOnye oma nna\n(Good Father)",
+     "Chukwu oma\nChi obi oma\n(God with a good heart)"
+    ],
+    "notes": [
+     "Sung 2 times. The whole Chorus is sung 4 times (the list says \"Repeat 4x\").",
+     ""
+    ]
+   },
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Chineme mma\n(God that does good)\nChinazam ekpere\n(God that answers my prayer)",
+     "Chidinma\n(Good God)\nChinasa njo\n(God that washes my sins away)",
+     "China enyem ike\n(God that strengthens me)\nChibu udo\n(God is peace)",
+     "Chineke oma\n(Good God)\nChi obi oma\n(God with a good heart)"
+    ],
+    "notes": [
+     "Soloist calls the names (\"that is why we call His name\")",
+     "",
+     "",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Chorus",
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list writes \"Chukwu oma / Onye oma nna\" twice: written once, \"Sung 2 times\" in the notes. \"Repeat 4x\" is the arrangement's four Choruses. The held \"aaaaaa\" after the last \"Chukwu oma\" is left off the slide.",
+   "The soloist's names, two a slide, each with its meaning, are the Call/Response part; \"Soloist call (that is why we call His name)\" is in its notes. The missing \")\" after \"washes my sins away\" put back.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "What does everyone answer after each name the soloist calls? (The list does not say.)"
+  ]
+ },
+ {
+  "title": "Nnam Nara Ekele Chineke (My Father, Receive Our Thanks)",
+  "from": [
+   "list:s-12"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nnam, nara ekele Chineke\n(My Father, receive our thanks)\nUmu gi na ye gi ekele\n(Your children are giving You thanks)",
+     "Izuru ka eme\n(For You are worthy)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Three lines on two slides, each with its meaning; comma after \"Nnam\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Agu Na-eche Mba Abatago (The Lion That Protects the World Has Come)",
+  "from": [
+   "list:s-13"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Agu na-eche mba abatago\n(The Lion that protects the world has come)"
+    ],
+    "notes": [
+     "Call and response: the leader sings the line, everyone sings it back"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The call and the response are the same line: written once; \"Call:\" and \"Response:\" moved to the notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Akoro Omara Omara (Jesus Is Mighty)",
+  "from": [
+   "list:s-14"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Akọro, akọrọ, akọrọ, akọrọ ọmara ọmara\n(Tell the naughty)\nAkọro ofeke ofebe\n(Tell the unwise)",
+     "Jesus bụ odogwu\n(Jesus is mighty)\nJesus n'eme ihe siri ịke\n(Jesus does wonders)"
+    ],
+    "notes": [
+     "The second time, the singers add \"eyi\" after the lines",
+     ""
+    ]
+   },
+   {
+    "name": "Vamp",
+    "slides": [
+     "Eribe agwuagwu\n(All sufficient)"
+    ],
+    "notes": [
+     "Sung 6 times. Singers add \"eribe, eribe, eribe\", then \"Jesus m oh\""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Vamp"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The chorus the list types twice is written once; the arrangement has it twice. The singers' \"(eyi)\", \"(eribe, eribe, eribe)\" and \"(Jesus m oh)\" are in the notes (in brackets on a slide they would look like meanings). \"Eribe agwuagwu\", typed six times, is the Vamp, written once.",
+   "The first time the list types \"Akọro, akọrọ, akọ, akọrọ\"; the slide has the second time's \"Akọro, akọrọ, akọrọ, akọrọ\". \"n′eme\" written with a straight apostrophe.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The library's \"Jesu Christi, Nwa David (Jesus Christ, Son of David)\" has these lines as its chorus, with other meanings (\"Tell it to the wise and he will become wiser\"...). This is the chant on its own with the list's meanings. Right to keep both?",
+   "Tone marks kept as typed, though they differ between words (\"Akọro\" and \"akọrọ\"). Right?"
+  ]
+ },
+ {
+  "title": "Anyi G'aja Gi Mma (We Will Exalt You)",
+  "from": [
+   "v2:Anyi Na Jaginma.pro",
+   "list:s-15"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Anyi g'aja gi mma\n(We will exalt You)\nN'ihi na imara mma\n(Because You are beautiful)",
+     "Ihunanya gi na obioma gi juru m anya\n(Your love and kindness overwhelm me)",
+     "Inweghi mgbanwe\n(You never change)\nOdighi onye dika gi\n(There is no one like You)",
+     "Ibu alpha na omega\n(You are the alpha and omega)\nAnyi nille g'aja gi mma\n(We will all give You praise)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section s-15).",
+   "Rebuilt from the list: its words and spelling (the library had \"Anyi na jaginma\", \"Nihi na\", \"jurum anya\", \"Inwegi\", \"Odigi\", \"n'omega\", \"Anyi nine na jaginma\") and its English meanings (the library had none). Same four slides.",
+   "Renamed from \"Anyi Na Jaginma\" to \"Anyi G'aja Gi Mma (We Will Exalt You)\", the list's words, so the operator finds it by what is sung. \"g′aja\" written with a straight apostrophe."
+  ],
+  "check": [
+   "The song now sings \"Anyi g'aja gi mma\" (the list) instead of \"Anyi na jaginma\" (the old copy), and is renamed to match. Right?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Anyi Na Jaginma.pro",
+  "source_batch": "batch-3.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Anyi na jaginma\nNihi na imara mma",
+     "N'ihunanya gi na obioma gi jurum anya",
+     "Inwegi mgbanwe\nOdigi onye dika gi",
+     "Ibu alpha n'omega\nAnyi nine na jaginma"
+    ]
+   }
+  ],
+  "library_sha256": "1b0d1ee36b2a0e91329b242807223238b63e4d320d78c6bc96d98ce352d899d5",
+  "added_words": [
+   "g'aja"
+  ]
+ },
+ {
+  "title": "Onye Anyi No Na Obi Ya Siri Ike (Strong and Mighty)",
+  "from": [
+   "list:s-16"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Onye anyi no na obi ya siri ike\nOnye anyi no na obi ya kara aka\n(The One in whose presence we are is strong and mighty)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Two lines and their one meaning on a slide. \"Ike\" -> \"ike\"; the comma and \"..\" at the line ends taken off.",
+   "Meaning put in plain English: \"The one we are in his presence is strong and mighty\" -> \"The One in whose presence we are is strong and mighty\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The heading says \"Onye anyi Nunobi ya sirike\", the words \"Onye anyi no na obi ya siri ike\" (used). Right?"
+  ],
+  "added_words": [
+   "whose"
+  ]
+ },
+ {
+  "title": "Nani Jehovah Bu Onye M Nwere (I Have Only Jehovah)",
+  "from": [
+   "list:s-17"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Nani Jehovah bu onye m nwere\n(I have only Jehovah)",
+     "Eh, aga m abuku ya abu\n(I will lift up a song to Him)\nNani Jehovah bu onye m nwere\n(I have only Jehovah)"
+    ],
+    "notes": [
+     "Sung 2 times",
+     ""
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The first line, typed twice (the second time \"by onye m nwere\", a slip), written once; \"Sung 2 times\" is in the notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Jesus Obu Etua Ka Idi (Jesus, Is This How You Are)",
+  "from": [
+   "list:s-18"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Jesus, obu etua ka idi\n(Jesus, is this how You are)\nOdighi onye di ka gi\n(There's none like You)",
+     "Ihe gi asogbue mu\n(Everything about You gladdens my heart)\nPapa, idi ka mmanu anwu\n(Father, You are sweet like honey)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Written in normal capitals (the list is all capitals); the commas and full stops at line ends taken off.",
+   "Meaning slip put right: \"Everything about gladdens my heart\" -> \"Everything about You gladdens my heart\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The heading says \"Jesus Obu otua Ka idi\", the words \"JESUS OBU ETUA KA IDI\" (used). Right?"
+  ]
+ },
+ {
+  "title": "Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad)",
+  "from": [
+   "v2:Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad).pro",
+   "list:s-19"
+  ],
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Iloro ihe, ihe loro ihe biara ilom\n(You swallowed what came to swallow me)\nOkwa gi loro ihe, ihe loro ihe biara ilom\n(Yes, You swallowed what came to swallow me)"
+    ]
+   },
+   {
+    "name": "Tag",
+    "slides": [
+     "You make diviners mad!\nFrustrate the plans of the enemy!"
+    ],
+    "notes": [
+     "From the church's older copy (the list does not have it)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus",
+   "Chorus",
+   "Tag"
+  ],
+  "changes": [
+   "10 Dec 2026: updated with the Igbo praise sets (service-list-2026-12-10-igbo.txt, section s-19).",
+   "The list's two lines with their meanings are the Chorus (the list types them twice: the arrangement has two Choruses). The library's short line \"Okwa gi lori ihe biara ilo m\" is now the list's full line \"Okwa gi loro ihe, ihe loro ihe biara ilom\". The library's English lines kept as the Tag."
+  ],
+  "check": [
+   "The library's \"Okwa gi lori ihe biara ilo m\" became the list's \"Okwa gi loro ihe, ihe loro ihe biara ilom\". Right?"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "replaces": "Okwa Gi Lori Ihe Biara Ilo M (You Make Diviners Mad).pro",
+  "source_batch": "batch-28.json",
+  "library_parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Okwa gi lori ihe biara ilo m",
+     "You make diviners mad!\nFrustrate the plans of the enemy!"
+    ]
+   }
+  ],
+  "library_sha256": "a862aedbe7829e082364a2d2688ffab3d69f9836c59b8bf77518f366bb24a213"
+ },
+ {
+  "title": "Ebube Ebube (Glory, Glory)",
+  "from": [
+   "list:s-20"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Ebube, ebube\n(Glory, glory)\nEbube\n(Glory)",
+     "Onye neme mma\n(He who does good)\nOnye nagwo oria\n(He who heals the sick)"
+    ],
+    "notes": [
+     "Call: Ebube, ebube; Response: Ebube",
+     "Everyone answers \"Ebube\" (the list ends with it)"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Call and response on the first slide with their meanings; \"Call:\" and \"Response:\" moved to the notes.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Obuli Wom Enu (He Has Lifted Me Higher)",
+  "from": [
+   "list:s-21"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Call/Response",
+    "slides": [
+     "Obuli wom enu\n(He has lifted me)\nHigher, higher"
+    ],
+    "notes": [
+     "Call: Obuli wom enu; Response: Higher, higher"
+    ]
+   }
+  ],
+  "order": [
+   "Call/Response"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"Call:\" and \"Response:\" moved to the notes; the answer \"Higher, higher\" (sung in English) is not in brackets.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ },
+ {
+  "title": "Ebe Nwere Eze Jesus (Since I Have King Jesus)",
+  "from": [
+   "list:s-22"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ebe nwere Eze Jisos\n(Since I have King Jesus)\nNgaga ne bu mu ebu\n(I am boastful and proud)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "Capitals tidied (\"ebe nwere eze Jisos\" -> \"Ebe nwere Eze Jisos\"); the comma at the line end taken off.",
+   "Meaning slip put right: \"boastful and proudful\" -> \"boastful and proud\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The heading says \"Jesus\", the words \"Jisos\" (kept on the slide). Right?"
+  ],
+  "added_words": [
+   "proud"
+  ]
+ },
+ {
+  "title": "Enuwa Madu Bi (Let the Whole Earth Praise the Lord)",
+  "from": [
+   "list:s-24"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Enuwa madu bi\n(Let the whole earth)\nJaya nma\n(Praise the Lord)",
+     "Enu jah Jehovah\n(Let us praise Jehovah)\nJaya nma\n(Praise the Lord)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's four Igbo lines and four English lines matched up in order, each meaning under its line.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "Igbo spelling kept as typed (\"Enuwa madu bi\", \"Enu jah Jehovah\"). Right?"
+  ]
+ },
+ {
+  "title": "Anya Ma Awugo (My Eyes Have Seen)",
+  "from": [
+   "list:s-26"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Ayam ahuwo\n(My eyes have seen)\nNti m anuwo\n(My ears have heard)",
+     "Okwu onu mu ga n'eto\nOlu ebube Chukwu\n(The words of my mouth will praise the glorious works of God)"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "The list's English lines matched to the Igbo lines; the last two Igbo lines share one meaning. Commas at line ends taken off.",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": [
+   "The heading says \"Anya ma awugo\" (the title), the first line \"Ayam ahuwo\" (the slide). Which spelling is right?"
+  ]
+ },
+ {
+  "title": "Oji Chukwu Ji Ihe (He Who Has God Has Everything)",
+  "from": [
+   "list:s-27"
+  ],
+  "list_file": "service-list-2026-12-10-igbo.txt",
+  "details": {},
+  "parts": [
+   {
+    "name": "Chorus",
+    "slides": [
+     "Oji Chukwu ji ihe\n(He who has God has everything)"
+    ],
+    "notes": [
+     "Sung 2 times"
+    ]
+   }
+  ],
+  "order": [
+   "Chorus"
+  ],
+  "changes": [
+   "New song from the Igbo praise sets the user pasted on 10 Dec 2026 (not in DCHQ Songs v2 before).",
+   "\"(2×)\" written once; \"Sung 2 times\" is in the notes. \"chukwu\" -> \"Chukwu\".",
+   "Native words spelled as the list has them; only capitals and spacing tidied."
+  ],
+  "check": []
+ }
+]
