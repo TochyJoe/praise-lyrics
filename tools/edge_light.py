@@ -69,11 +69,18 @@ IGBO = os.path.join(os.path.expanduser("~"), "Videos", "Praise Backgrounds", "Ig
 
 # the shape (px at full size)
 CORE = 6.0                                      # the bright line on the edge
-SPILL = ((3, 0.30), (12, 0.30), (30, 0.25), (60, 0.06))     # the glow: (blur size, how much), each 1.0 at the edge
+# 11 Dec ("hall" strength): on the real 10 x 3 m wall the 3.21 light hardly showed (the line ~5 cm, the top and bottom
+# at half, then the soft level x0.8 on top). Between that and the first preview (too strong, ~150 px of wash): a line
+# about twice as thick and brighter, top and bottom nearly as strong as the ends, a glow a little wider but still
+# hugging the edge. (3.21: SPILL (3,.30)(12,.30)(30,.25)(60,.06), LONG_W .50, TH2 12, core x.85, no STRENGTH)
+SPILL = ((4, 0.30), (16, 0.30), (40, 0.25), (90, 0.08))     # the glow: (blur size, how much), each 1.0 at the edge
 # (10 Dec: the first preview reached ~150 px in and covered too much of the wall; now it hugs the edge)
-SIDE_W, LONG_W = 1.0, 0.50                      # the two short ends; the long top and bottom
+SIDE_W, LONG_W = 1.0, 0.80                      # the two short ends; the long top and bottom
+CORE_K = 1.0                                    # the line's own brightness (3.21: 0.85)
+STRENGTH = 1.25                                 # the clips' light x this (3.21: 1)
+W_STRENGTH = 1.35                               # and the worship looks x this again (Resolume plays them at 70%: dark loops)
 GAP_IN, GAP_OUT = 430, 900                      # along the top: dark within GAP_IN of the centre, full from GAP_OUT
-TH_MAX = 26.0                                   # the deepest line any look draws (px in from the edge)
+TH_MAX = 40.0                                   # the deepest line any look draws (px in from the edge; 3.21: 26)
 
 
 def env(dt, attack=0.05, decay=0.55):
@@ -159,7 +166,7 @@ class Edge:
         prof, norm, _ = self.profile(self.th0 if th is None else th)
         img = np.zeros((self.h, self.w), f32)
         img[self.idx] = prof * self.wgt * I
-        core = img * 0.85
+        core = img * CORE_K
         spill = np.zeros_like(img)
         for (s, k), n in zip(SPILL, norm):
             spill += blur(img, s * self.S * spread) * (k / n)
@@ -546,7 +553,7 @@ def preview(folder, fps=30):
 # a second colour taken from the loop's own picture, used as a slow blend along the line (the ends keep the main
 # colour, the middle of the top and bottom melts into the second) and carried by the moving parts (the sweep, the
 # comet heads, the rise's front, the tide). More colour as the song lifts; worship keeps one colour or two close shades.
-TH2 = 12.0                                      # the v2 line (today's is CORE, 6 px)
+TH2 = 26.0                                      # the line (3.20: CORE, 6 px; 3.21: 12 px; 11 Dec hall: 26 px, ~10 cm)
 THICK = {"verse": 1.0, "pulse": 1.0, "rise": 1.05, "open": 1.2, "comets": 1.3, "sparkle": 1.3, "hold": 0.6,
          "still": 1.0, "breath": 1.0, "dawn": 1.0, "sides": 0.9, "tide": 1.0}
 BLEND = {"verse": 0.0, "pulse": 0.0, "hold": 0.0, "rise": 0.35, "open": 0.8, "comets": 0.8, "sparkle": 0.8,
@@ -821,7 +828,7 @@ def preview2(folder, fps=30):
 # and "Colour 2" (the second colour's share and the moving parts), each turned to its colour by its own Hue Rotate.
 # One-colour looks play "Off" (black) on Colour 2. The hits (gold, not turned) are on their own layer.
 # (3.20's clips, one layer, 6 px, are in Praise Backgrounds\\Edge light.)
-OUT = os.path.join(os.path.expanduser("~"), "Videos", "Praise Backgrounds", "Edge light 2")
+OUT = os.environ.get("EDGE_OUT") or os.path.join(os.path.expanduser("~"), "Videos", "Praise Backgrounds", "Edge light 2")
 BASE0 = np.array(colorsys.hsv_to_rgb(0.0, 0.75, 1.0), f32)   # the clips' colour; Hue Rotate turns it to the loop's
 FILES = {"c1": "Colour 1", "c2": "Colour 2", "hits": "Hits"}
 SECOND = ("rise", "open", "comets", "sparkle", "still", "breath", "dawn", "tide")   # the looks with a Colour 2 clip
@@ -851,7 +858,7 @@ def clip_frame(E, layer, key, t):
     if layer == "hits":
         if key == "points":
             return E.sparkle(t)[..., None] * ACCENT
-        hit = float(env(t, 0.06, 0.9)) * 0.40 if key == "bloom" else float(env(t, 0.04, 0.6)) * 0.75
+        hit = (float(env(t, 0.06, 0.9)) * 0.40 if key == "bloom" else float(env(t, 0.04, 0.6)) * 0.75) * STRENGTH
         hit *= fade_end(t, secs)
         c, sp, _ = E.light(np.float32(hit), 1.1 if key == "bloom" else 1.2, th=TH2 * THICK["open"])
         return c[..., None] * WHITE * 0.8 + sp[..., None] * ACCENT
@@ -863,7 +870,8 @@ def clip_frame(E, layer, key, t):
         I = Is * (1 - m) + (0.0 if key in SECOND else Im)
     else:
         I = Is * m + Im
-    c, sp, _ = E.light(np.asarray(I, f32) * np.ones_like(E.mix), th=TH2 * THICK[key])
+    k = STRENGTH * (W_STRENGTH if key in ("still", "breath", "dawn", "sides", "tide") else 1.0)
+    c, sp, _ = E.light(np.asarray(I, f32) * k * np.ones_like(E.mix), th=TH2 * THICK[key])
     return c[..., None] * (BASE0 * 0.75 + WHITE * 0.25) + sp[..., None] * BASE0
 
 
